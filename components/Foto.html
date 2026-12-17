@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foto – OKNRW Designsystem</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+<style>body{background:var(--ok-bg-base)}</style>
+</head>
+<body>
+<div class="ok-stage ok-stage--grid">
+ <div><span class="ok-cap">Punktfassung (--punkt) mit Beschriftung oben</span><figure class="ok-foto ok-foto--punkt ok-foto--oben" style="aspect-ratio:4/3"><div class="ok-foto__platzhalter">[Foto in Punktfassung, Grün 700 auf Weiß, 4:3]</div><figcaption>Barcamp 2026</figcaption></figure></div>
+ <div><span class="ok-cap">Punktfassung, Hover: Bild zoomt auf 104 %</span><figure class="ok-foto ok-foto--punkt is-hover" style="aspect-ratio:4/3"><div class="ok-foto__platzhalter">[Foto in Punktfassung]</div></figure></div>
+ <div><span class="ok-cap">Ohne Punktfassung: entsättigt mit Mint-Schleier</span><figure class="ok-foto" style="aspect-ratio:4/3"><div class="ok-foto__platzhalter">[Foto, Farbe wird per CSS entsättigt]</div><figcaption>Beschriftung unten</figcaption></figure></div>
+</div>
+<div class="ok-stage" style="display:block;padding-inline:0"><span class="ok-cap">Band (--band): Gruppenfoto über die volle Breite, hell in Schwarz-Weiß</span></div>
+<figure class="ok-foto ok-foto--band"><div class="ok-foto__platzhalter">[Gruppenfoto der Teilnehmenden, volle Breite]</div><figcaption>Barcamp in der Bergischen Volkshochschule, Wuppertal</figcaption></figure>
+<script src="../js/oknrw.js"></script>
+</body>
+</html>

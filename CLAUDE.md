@@ -26,10 +26,11 @@ Dieses Repository ist das Designsystem von Offene Kommunen.NRW Institut e.V. (OK
 
 - Hintergründe: Weiß (`--ok-bg-base`) und Mint (`--ok-bg-mint`) dominieren; Sektionen wechseln zwischen beiden. Dunkelmint (`--ok-bg-subtle`) nur für Hover und Trennflächen, darauf nur `--ok-text-primary`.
 - Call to Action: starkes Grün `--ok-action-primary` mit dunkler Schrift `--ok-text-on-action`. Nie weiße Schrift auf Grün (3,0:1). Hover wird heller (`--ok-action-primary-hover`), nicht dunkler.
-- Rot (`--ok-text-highlight`, `--ok-text-error`) selten: höchstens eine Hervorhebung je Ansicht; Fehler immer mit Symbol und Text. `--ok-rot-500` nur im Logo.
+- Rot (`--ok-text-highlight`, `--ok-text-error`) als Akzent: auf jeder Bildschirmseite genau eine kleine Stelle (Symbol, Punkt, Unterstreichung, „neu“), nie als Fläche oder Button (Entscheidung 44); Fehler immer mit Symbol und Text. `--ok-rot-500` nur im Logo.
 - Grün und Rot nie als einziges Unterscheidungsmerkmal (Rot-Grün-Sehschwäche).
 - Markengrau `--ok-grau-400` und starkes Grün sind keine Textfarben.
-- Verläufe (`--ok-verlauf-*`) nur für Hero und Projektkacheln; Text darauf nur `--ok-text-primary`.
+- Verläufe (`--ok-verlauf-*`) nur für Hero, Projektkacheln und Sektionsflächen (`ok-section--flaeche`, Entscheidung 45); Text darauf nur `--ok-text-primary`. Keine dunklen Kacheln (Entscheidung 47).
+- Bildsprache: Punktstil nur für Fotos; Grafiken flach, reduziert, durchsichtig (Entscheidungen 42 und 43). Keine Fotos von Menschen in diesem öffentlichen Repository.
 - Neue Farben nur nach Entscheidung und mit Eintrag in `scripts/check-contrast.mjs`.
 
 ## Typografie und Form
@@ -43,7 +44,7 @@ Dieses Repository ist das Designsystem von Offene Kommunen.NRW Institut e.V. (OK
 ## Bewegung
 
 - Dauer `--ok-dur-base` (180 ms) und `--ok-dur-slow` (320 ms), Kurve `--ok-ease`.
-- Erlaubt: Anheben (Buttons 2 px, Karten 4 px), wachsende Linien, gleitende Pfeile, Bildzoom bis 104 %, Spotlight, Magnet (höchstens 4 px), Scroll-Einblendung per CSS (`animation-timeline: view()`), Laufband mit Stopp-Button.
+- Erlaubt: Anheben (Buttons 2 px, Karten 4 px), wachsende Linien und Säulen (auch beim Scrollen), gleitende Pfeile, Bildzoom bis 104 %, Spotlight, Magnet (höchstens 4 px), Scroll-Einblendung per CSS (`animation-timeline: view()`), Laufband mit Stopp-Button.
 - Jede neue Bewegung muss unter `@media (prefers-reduced-motion: reduce)` abgeschaltet werden.
 - Inhalte müssen ohne JavaScript lesbar und bedienbar bleiben. `js/oknrw.js` ergänzt nur Verhalten; keine Abhängigkeiten, kein Build-Schritt.
 

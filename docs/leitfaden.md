@@ -1,8 +1,8 @@
 # Offene Kommunen.NRW
 
-Designsystem von Offene Kommunen.NRW Institut e.V. (OKNRW) für Website, Webanwendungen und Kommunikationsmaterial. Gestaltung: Damian Paderta. Stand: 24.11.2026, Version 0.3 (Entwurf).
+Designsystem von Offene Kommunen.NRW Institut e.V. (OKNRW) für Website, Webanwendungen und Kommunikationsmaterial. Gestaltung: Damian Paderta. Stand: 17.12.2026, Version 0.4 (Entwurf).
 
-Grundlage sind die Website oknrw.de, das Logo-Redesign und das Entscheidungsprotokoll vom 24.11.2026 (29 Entscheidungen; Entscheidung 18 zu den Ecken und die Regeln zu Schatten und Verläufen wurden am selben Tag für Version 0.2 und 0.3 angepasst). Alle Farb- und Kontrastwerte sind nach WCAG 2.2 AA geprüft.
+Grundlage sind die Website oknrw.de, das Logo-Redesign und das Entscheidungsprotokoll vom 24.11.2026 (29 Entscheidungen; Entscheidung 18 zu den Ecken und die Regeln zu Schatten und Verläufen wurden am selben Tag für Version 0.2 und 0.3 angepasst). Version 0.4 übernimmt die Bausteine der neuen Startseite (Entscheidungen 41 bis 51 vom 17.12.2026). Alle Farb- und Kontrastwerte sind nach WCAG 2.2 AA geprüft.
 
 ## Haltung und Sprache
 
@@ -25,7 +25,7 @@ Die Palette leitet sich aus dem Logo ab: Grün, Grau und Rot der Buchstaben „N
 | Handlung | `--ok-action-primary` | Starkes Grün für Call to Actions, Schrift `--ok-text-on-action` (dunkel). Hover heller. |
 | Text | `--ok-text-primary`, `--ok-text-secondary` | Fast-Schwarz und Dunkelgrau. Markengrau nie für Text. |
 | Links | `--ok-text-link` | Dunkelgrün, immer mit feiner Linie; beim Hover wächst ein grüner Balken von links. |
-| Hervorhebung | `--ok-text-highlight` | Rot, selten: höchstens eine Hervorhebung je Ansicht. |
+| Hervorhebung | `--ok-text-highlight` | Rot als Akzent: auf jeder Bildschirmseite genau eine kleine Stelle (Symbol, Punkt, Unterstreichung, „neu“), nie als Fläche oder Button (Entscheidung 44). |
 | Fehler und Erfolg | `--ok-text-error`, `--ok-text-success` | Immer mit Symbol und Text, nie Farbe allein. |
 | Marke | `--ok-brand-gruen`, `--ok-brand-grau`, `--ok-brand-rot` | Nur Logo und Grafik. |
 
@@ -46,11 +46,13 @@ Nicht zulässige Paare (Kontrastprotokoll): `--ok-text-secondary`, `--ok-text-li
 - Abstände auf 4-px-Basis (`--ok-space-1` bis `--ok-space-16`). Die Abstandsstufen sind ein Vorschlag und noch nicht beschlossen.
 - Inhaltsbreite höchstens `--ok-breite-inhalt` (1200 px). Sektionen: 96 px Abstand oben und unten (mobil 48 px).
 - Ecken gestaffelt: `--ok-radius-base` (6 px) für Buttons und Felder, `--ok-radius-lg` (12 px) für Karten, Meldungen und Flächen, `--ok-radius-full` für Badges und Icon-Buttons. Sektionen über die volle Breite eckig.
-- Im Ruhezustand flach: keine Schatten; Verläufe nur für Hero und Kacheln (siehe unten). Gliederung über Fläche (Weiß/Mint) und 1-px-Linien in `--ok-border-subtle`. Schatten (`--ok-shadow-hover`, `--ok-shadow-menu`) nur bei Hover und geöffneten Menüs.
+- Im Ruhezustand flach: keine Schatten; Verläufe nur für Hero, Kacheln und Sektionsflächen (siehe unten). Gliederung über Fläche (Weiß/Mint) und 1-px-Linien in `--ok-border-subtle`. Schatten (`--ok-shadow-hover`, `--ok-shadow-menu`) nur bei Hover und geöffneten Menüs.
 
 ## Verläufe und Muster
 
-Seit Version 0.3 sind weiche Verläufe erlaubt, aber nur für Flächen: `--ok-verlauf-hero` im Hero, `--ok-verlauf-kachel` und `--ok-verlauf-kachel-hover` in Projektkacheln. Text auf Verläufen ist immer `--ok-text-primary`. Der Hero trägt zusätzlich ein Muster aus Punktraster und Leiterbahnen, das an das Barcamp-Motiv „Wurzeln und Leiterbahnen“ anschließt und rechts weich ausläuft. Ein Textmarker (`ok-mark`) hebt einzelne Begriffe in großen Überschriften hervor; höchstens einer je Seite.
+Seit Version 0.3 sind weiche Verläufe erlaubt, aber nur für Flächen: `--ok-verlauf-hero` im Hero, `--ok-verlauf-kachel` und `--ok-verlauf-kachel-hover` in Projektkacheln. Seit Version 0.4 auch für Sektionsflächen (`ok-section--flaeche`): der Verlauf des Hero, oben und unten nach Weiß auslaufend, im Wechsel mit weißen Sektionen; die letzte Sektion vor dem Fußbereich läuft von Weiß nach Mint aus (`ok-section--abschluss`, Entscheidung 45). Text auf Verläufen ist immer `--ok-text-primary`. Der Hero trägt zusätzlich ein Muster aus Punktraster und Leiterbahnen, das an das Barcamp-Motiv „Wurzeln und Leiterbahnen“ anschließt und rechts weich ausläuft. Ein Textmarker (`ok-mark`) hebt einzelne Begriffe in großen Überschriften hervor; höchstens einer je Seite.
+
+Punktfelder (`ok-punktfeld`, Dateien in `muster/`) geben Hero, Flächen und Abschluss eine organische Textur: Punkte in Mint 300 auf hellem Grund, leichte weiße Punkte auf Mint. Höchstens drei je Seite, immer dekorativ (Entscheidung 46). Ovale oder weiche Hintergrundformen und dunkle Kacheln werden nicht verwendet (Entscheidungen 43 und 47).
 
 ## Bewegung
 
@@ -65,7 +67,8 @@ Interaktion wird durch kurze, gleichmäßige Bewegung sichtbar. Werte als CSS-Va
 - Spotlight (`ok-spot`): ein weicher grüner Lichtfleck folgt dem Zeiger auf Karten und Kacheln.
 - Magnet (`ok-magnet`): die Primäraktion im Hero folgt dem Zeiger um höchstens 4 px.
 - Laufband: läuft langsam, hält beim Hover an und lässt sich per Button stoppen.
-- Spotlight, Magnet und der Button des Laufbands brauchen `js/oknrw.js` (`window.OKNRW.init()`); ohne Skript bleibt alles bedienbar und lesbar.
+- Wachsende Linien (Version 0.4): Anteilsbalken, die Linie der Chronik und die Säulen der Kennzahlen wachsen beim Scrollen von links bzw. unten (CSS, `animation-timeline: view()`); die Linie über einem Gedanken wächst beim Hover (Entscheidung 50).
+- Spotlight, Magnet, der Button des Laufbands und die Anzeige im Themenverlauf brauchen `js/oknrw.js` (`window.OKNRW.init()`); ohne Skript bleibt alles bedienbar und lesbar, der Themenverlauf zeigt dann alle Zeilen.
 - Bei `prefers-reduced-motion: reduce` entfallen Bewegungen; Farbwechsel bleiben.
 - Fokus immer sichtbar: 2 px `--ok-border-focus` mit 2 px Abstand. Klickflächen mindestens 48 px.
 
@@ -75,7 +78,11 @@ Lucide (ISC-Lizenz): Strich 2 px, runde Enden, 24-px-Raster. Icons übernehmen d
 
 ## Bildsprache
 
-Kontrastreiche, flächige Illustration ist der Standard, orientiert an den bestehenden Beitragsbildern. Fotos werden dokumentarisch eingesetzt (Veranstaltungen, Menschen), nicht als Stimmungsbilder. Bilder in Karten im Format 16:9. Die Grafiken in den Komponenten sind Platzhalter.
+Kontrastreiche, flächige Illustration ist der Standard für Beitragsbilder. Fotos werden dokumentarisch eingesetzt (Veranstaltungen, Menschen), nicht als Stimmungsbilder. Bilder in Karten im Format 16:9.
+
+- **Fotos** erscheinen in der Punktfassung (Variante A): feines, gewichtetes Stippling in `gruen-700` auf Weiß, erzeugt mit `werkzeug/bildstil/punktfoto.py`. Fotos ohne Punktfassung werden per CSS entsättigt und erhalten einen Mint-Schleier. Ein Gruppenfoto darf als helles Schwarz-Weiß-Band über die volle Breite stehen (Komponente Foto, Entscheidung 42).
+- **Grafiken** übernehmen den Stil der Beitragsbilder, nicht deren Motiv: wenige Kreise mit schwarzer Kontur, Grün und Weiß, schwarze Linien, durchsichtiger Hintergrund, höchstens ein Knoten mit roter Kontur (`assets/grafiken/`, `werkzeug/bildstil/grafik.py`, Entscheidung 43). Punktgrafiken sind nicht zulässig; der Punktstil gehört nur zu Fotos.
+- Kein Text in Fotos. Alternativtext immer; Fotos von Menschen und Zitate nur mit Einwilligung und Nachweis. Das öffentliche Repository enthält deshalb nur Platzhalter.
 
 ## Logo und Unterprojekte
 
@@ -85,12 +92,12 @@ Kontrastreiche, flächige Illustration ist der Standard, orientiert an den beste
 
 ## Komponenten
 
-Die Komponenten sind HTML mit Klassen aus `css/oknrw-components.css` (Präfix `ok-`). Die CSS-Variablen tragen ebenfalls das Präfix `--ok-` (z. B. `--ok-text-primary`); sie kommen aus `dist/oknrw-tokens.css`. Ein kleines Skript (`js/oknrw.js`) ergänzt Spotlight, Magnet und Laufband. Gruppen:
+Die Komponenten sind HTML mit Klassen aus `css/oknrw-components.css` (Präfix `ok-`). Die CSS-Variablen tragen ebenfalls das Präfix `--ok-` (z. B. `--ok-text-primary`); sie kommen aus `dist/oknrw-tokens.css`. Ein kleines Skript (`js/oknrw.js`) ergänzt Spotlight, Magnet, Laufband, mobiles Menü und Themenverlauf. Gruppen:
 
-- **Grundelemente:** Button, Eingabefeld, Auswahl, Meldung, Badge
-- **Inhaltsbausteine:** Beitragskarte, Veranstaltungskarte, Projektraster, Teaser, Zitat, Infokasten
-- **Navigation:** Kopfbereich, Mobiles Menü, Brotkrumen, Fußbereich
-- **Sektionen:** Hero, Laufband, Newsletter, Matrixblock, Partnerleiste
+- **Grundelemente:** Button, Eingabefeld, Auswahl, Meldung, Badge, Kicker, Akzent
+- **Inhaltsbausteine:** Beitragskarte, Beitragsliste, Veranstaltungskarte, Kalenderblatt, Projektraster, Anteilsbalken, Kennzahlen, Themenverlauf, Chronik, Gedanke, Checkliste, Foto, Grafik, Stimme, Kanal, Teaser, Zitat, Infokasten
+- **Navigation:** Kopfbereich (mit Sprunglink und Primäraktion), Mobiles Menü, Brotkrumen, Fußbereich
+- **Sektionen:** Hero, Sektionsfläche, Punktfeld, Laufband, Newsletter, Matrixblock, Partnerleiste
 
 Jede Vorschau zeigt die Zustände Normal, Hover, Fokus, Fehler und Deaktiviert, soweit sie vorkommen. Für den Einsatz in WordPress wird `dist/oknrw.css` (oder die drei Einzeldateien) im Child-Theme geladen, `js/oknrw.js` im Footer.
 

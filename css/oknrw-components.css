@@ -264,3 +264,209 @@ body{margin:0;font-family:var(--ok-font-body);font-size:18px;line-height:1.6;col
 
 @media (max-width:720px){.ok-section--hero .ok-hero{grid-template-columns:1fr}.ok-event{grid-template-columns:64px 1fr;gap:var(--ok-space-4);padding:var(--ok-space-4)}.ok-event__day{font-size:28px}.ok-bento{grid-template-columns:1fr}.ok-tile--xl,.ok-tile--wide{grid-column:auto;grid-row:auto}.ok-hero__pattern{width:100%;opacity:.6}.ok-marquee__list li{font-size:18px}}
 @media (prefers-reduced-motion:reduce){.ok-reveal{animation:none !important;opacity:1;transform:none}.ok-marquee__track{animation:none}.ok-marquee__list[aria-hidden]{display:none}.ok-marquee__viewport{-webkit-mask-image:none;mask-image:none}.ok-marquee__track{width:auto}.ok-marquee__list{flex-wrap:wrap;gap:var(--ok-space-4) var(--ok-space-8);padding:var(--ok-space-4) var(--ok-space-16) var(--ok-space-4) var(--ok-space-6)}.ok-marquee__toggle{display:none}.ok-hero__pattern .trace{animation:none}.ok-btn.ok-magnet:hover{transform:none}.ok-tile:hover,.ok-tile:hover .ok-tile__icon{transform:none}}
+
+/* ---------- v0.4: Bausteine der Startseite (Entscheidungen 41 bis 51) ---------- */
+
+/* Sprunglink: erstes Tastaturziel, sichtbar erst mit Fokus. Anker landen unterhalb des fixierten Kopfbereichs. */
+.ok-skip{position:absolute;left:var(--ok-space-4);top:-120px;z-index:30;padding:var(--ok-space-3) var(--ok-space-4);border-radius:var(--ok-radius-base);background:var(--ok-bg-base);box-shadow:var(--ok-shadow-menu);font-weight:700;color:var(--ok-text-primary)}
+.ok-skip:focus,.ok-skip.is-focus{top:var(--ok-space-3);outline:2px solid var(--ok-border-focus);outline-offset:2px}
+main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
+
+/* Kopfbereich: Primäraktion rechts neben dem Menü, mobil im Menü */
+.ok-header__cta{flex:none}
+@media (max-width:960px){.ok-header__cta{display:none}}
+
+/* Fußbereich: Link „Nach oben“ */
+.ok-footer__hoch{display:inline-flex;align-items:center;gap:var(--ok-space-1)}
+.ok-footer__hoch .ok-icon{width:16px;height:16px}
+
+/* Kicker: kurze Zeile über einer Überschrift mit Punkt in Markengrün */
+.ok-kicker{display:flex;align-items:center;gap:var(--ok-space-2);margin:0 0 var(--ok-space-3);font:700 16px/1.4 var(--ok-font-body);color:var(--ok-text-secondary)}
+.ok-kicker::before{content:"";flex:none;width:10px;height:10px;border-radius:var(--ok-radius-full);background:var(--ok-brand-gruen)}
+.ok-kicker--sub::before{background:none;box-shadow:inset 0 0 0 2px var(--ok-text-success)}
+.ok-kicker--akzent::before{background:var(--ok-text-highlight)}
+
+/* Rotakzent: eine kleine Stelle je Bildschirmseite (Entscheidung 44) */
+.ok-akzent{color:var(--ok-text-highlight)}
+.ok-akzent-linie{text-decoration:underline;text-decoration-color:var(--ok-text-highlight);text-decoration-thickness:2px;text-underline-offset:5px}
+.ok-neu{margin-left:var(--ok-space-2);font:700 14px/1 var(--ok-font-body);color:var(--ok-text-highlight)}
+.ok-neu:empty{display:none}
+
+/* Sektionsfläche: Verlauf wie im Hero (verlauf-hero), oben und unten nach Weiß auslaufend.
+   rgba(255,255,255,0) = bg-base, vollständig durchsichtig. */
+.ok-section--flaeche{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 14%,rgba(255,255,255,0) 86%,var(--ok-bg-base) 100%),var(--ok-verlauf-hero)}
+.ok-section--flaeche>.ok-section__inner{position:relative;z-index:1}
+.ok-section--abschluss{background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 35%),linear-gradient(200deg,var(--ok-bg-base) 10%,var(--ok-bg-mint) 100%)}
+
+/* Punktfeld: organisch gestreute Punkte als Hintergrund (muster/). Nur in Hero, Fläche und Abschluss. */
+.ok-punktfeld{position:absolute;inset:0;background:url(../muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;pointer-events:none}
+.ok-punktfeld--weiss{background:url(../muster/punktfeld-weiss.svg) right -80px top 18% / 1100px auto no-repeat}
+.ok-punktfeld--links{transform:scaleX(-1)}
+@media (max-width:960px){.ok-punktfeld{background-size:1000px auto;background-position:right bottom}.ok-punktfeld--weiss{background-size:760px auto;background-position:right -60px top 40px}}
+
+/* Foto: entsättigt mit Mint-Schleier; --punkt für Punktbilder (Variante A), --band für das helle Schwarz-Weiß-Band */
+.ok-foto{position:relative;margin:0;overflow:hidden;border-radius:var(--ok-radius-lg);background:var(--ok-bg-mint);isolation:isolate}
+.ok-foto img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.38) contrast(1.06) brightness(1.04);transition:transform var(--ok-dur-slow) var(--ok-ease)}
+.ok-foto::after{content:"";position:absolute;inset:0;background:var(--ok-mint-300);mix-blend-mode:multiply;opacity:.4;pointer-events:none}
+.ok-foto:hover img,.ok-foto.is-hover img{transform:scale(1.04)}
+.ok-foto figcaption{position:absolute;left:var(--ok-space-3);bottom:var(--ok-space-3);z-index:1;max-width:calc(100% - 24px);box-sizing:border-box;padding:var(--ok-space-1) 10px;border-radius:var(--ok-radius-base);background:var(--ok-bg-base);font-size:14px;line-height:1.4;color:var(--ok-text-primary)}
+.ok-foto--oben figcaption{top:var(--ok-space-3);bottom:auto}
+.ok-foto--punkt{background:var(--ok-bg-base)}
+.ok-foto--punkt img{filter:none}
+.ok-foto--punkt::after{background:none;mix-blend-mode:normal;opacity:1;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--ok-border-subtle)}
+.ok-foto--band{height:clamp(300px,40vw,540px);border-radius:0}
+.ok-foto--band img{object-position:50% 40%;filter:grayscale(1) brightness(1.16) contrast(.9)}
+.ok-foto--band::after{display:none}
+.ok-foto--band figcaption{left:max(var(--ok-space-4),calc((100% - 1200px) / 2))}
+.ok-foto__platzhalter{display:grid;place-items:center;width:100%;height:100%;min-height:200px;padding:var(--ok-space-4);box-sizing:border-box;background:repeating-linear-gradient(135deg,var(--ok-mint-100) 0 14px,var(--ok-bg-base) 14px 28px);color:var(--ok-text-secondary);font-size:14px;text-align:center}
+
+/* Grafik mit Beschriftung: flache Grafik auf durchsichtigem Grund, Beschriftungen als Pillen (Lage per --x und --y) */
+.ok-grafik{position:relative;margin:0}
+.ok-grafik img{display:block;width:100%;height:auto}
+.ok-grafik__chip{position:absolute;left:var(--x,50%);top:var(--y,50%);z-index:1;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:var(--ok-space-2);padding:6px 14px;border-radius:var(--ok-radius-full);border:1px solid var(--ok-border-subtle);background:var(--ok-bg-base);font:700 14px/1.3 var(--ok-font-body);white-space:nowrap}
+.ok-grafik__chip::before{content:"";flex:none;width:8px;height:8px;border-radius:var(--ok-radius-full);background:var(--ok-brand-gruen)}
+
+/* Gedanke: Absatz mit Linie, die beim Hover in Markengrün wächst */
+.ok-gedanken{display:grid;gap:var(--ok-space-6)}
+.ok-gedanke{position:relative;border-top:3px solid var(--ok-border-subtle);padding-top:var(--ok-space-6)}
+.ok-gedanke::before{content:"";position:absolute;left:0;top:-3px;width:0;height:3px;background:var(--ok-brand-gruen);transition:width var(--ok-dur-slow) var(--ok-ease)}
+.ok-gedanke:hover::before,.ok-gedanke.is-hover::before{width:100%}
+.ok-gedanke__titel{margin:0 0 var(--ok-space-3)}
+.ok-gedanke__text{margin:0}
+
+/* Kennzahlen: Zahl mit kleiner Grafik (Punkte, Raster, Säulen, Ring) */
+.ok-kennzahlen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--ok-space-8);margin:0;padding:0;list-style:none}
+.ok-kennzahl{margin:0}
+.ok-kennzahl strong{display:block;padding-top:var(--ok-space-4);border-top:2px solid var(--ok-text-primary);font:600 44px/1.1 var(--ok-font-headline);letter-spacing:-.02em}
+.ok-kennzahl__grafik{display:flex;align-items:flex-end;gap:var(--ok-space-1);height:44px;margin-bottom:6px}
+.ok-kennzahl__grafik i{display:block;flex:none;width:10px;height:10px;border-radius:var(--ok-radius-full);background:var(--ok-text-success)}
+.ok-kennzahl__grafik i.is-leer{background:none;box-shadow:inset 0 0 0 2px var(--ok-text-success)}
+.ok-kennzahl__grafik--raster{display:grid;grid-template-columns:repeat(8,10px);grid-auto-rows:10px;gap:6px;align-content:end}
+.ok-kennzahl__grafik--saeulen{gap:3px}
+.ok-kennzahl__grafik--saeulen i{width:9px;height:auto;border-radius:2px 2px 0 0;transform-origin:bottom}
+.ok-kennzahl__grafik svg{display:block;width:44px;height:44px}
+.ok-kennzahl__ring{fill:none;stroke:var(--ok-border-subtle);stroke-width:6}
+.ok-kennzahl__ring--wert{stroke:var(--ok-text-success)}
+@media (max-width:960px){.ok-kennzahlen{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.ok-kennzahlen{gap:var(--ok-space-8) var(--ok-space-4)}.ok-kennzahl__grafik:not(.ok-kennzahl__grafik--saeulen){flex-wrap:wrap;height:auto;min-height:44px;align-content:flex-end}.ok-kennzahl strong{font-size:28px}}
+
+/* Anteilsbalken: Anteil an einer Gesamtzahl, z. B. in Kacheln; die Zahl steht immer als Text daneben */
+.ok-anteil{display:block;height:6px;margin-top:auto;border-radius:var(--ok-radius-full);background:var(--ok-bg-base);overflow:hidden}
+.ok-anteil i{display:block;height:100%;min-width:2%;border-radius:inherit;background:var(--ok-text-success);transform-origin:left}
+
+/* Themenverlauf: Tabelle mit fünf Wertstufen, waagerecht scrollbar, erste Spalte fixiert */
+.ok-verlauf__anzeige{min-height:26px;margin:0 0 var(--ok-space-3);font-size:16px;color:var(--ok-text-secondary)}
+.ok-verlauf__anzeige.is-wert{font-size:18px;font-weight:700;color:var(--ok-text-primary)}
+.ok-verlauf__rahmen{overflow-x:auto;contain:paint;border-radius:var(--ok-radius-lg)}
+.ok-verlauf__rahmen:focus-visible,.ok-verlauf__rahmen.is-focus{outline:2px solid var(--ok-border-focus);outline-offset:2px}
+.ok-verlauf__tabelle{width:100%;min-width:900px;border-collapse:separate;border-spacing:3px;font-size:14px;line-height:1.2;font-variant-numeric:tabular-nums}
+.ok-verlauf__tabelle th,.ok-verlauf__tabelle td{padding:0}
+.ok-verlauf__tabelle thead th{font-weight:700;text-align:center}
+.ok-verlauf__tabelle th[scope=row]{position:sticky;left:0;z-index:1;min-width:230px;padding-right:10px;background:var(--ok-bg-base);font-weight:700;text-align:left}
+.ok-verlauf__n th[scope=row],.ok-verlauf__n td{font-weight:400;text-align:center}
+.ok-verlauf__n th[scope=row]{text-align:left}
+.ok-verlauf__n td.is-wenig{font-style:italic}
+.ok-verlauf__gruppe th{padding-top:14px;color:var(--ok-text-secondary);font-weight:700;text-align:left}
+.ok-verlauf__wert{min-width:44px;height:40px;border-radius:4px;text-align:center;font-weight:700}
+.ok-verlauf__wert:hover,.ok-verlauf__wert.is-hover{outline:2px solid var(--ok-border-focus);outline-offset:1px}
+.ok-verlauf__wert--0{background:var(--ok-bg-base);box-shadow:inset 0 0 0 1px var(--ok-border-subtle);color:var(--ok-text-secondary);font-weight:400}
+.ok-verlauf__wert--1{background:var(--ok-mint-100);color:var(--ok-text-primary)}
+.ok-verlauf__wert--2{background:var(--ok-mint-300);color:var(--ok-text-primary)}
+.ok-verlauf__wert--3{background:var(--ok-gruen-400);color:var(--ok-text-primary)}
+.ok-verlauf__wert--4{background:var(--ok-gruen-700);color:var(--ok-text-on-dark)}
+.ok-verlauf.is-kompakt .ok-verlauf__weitere{display:none}
+.ok-verlauf__legende{display:flex;flex-wrap:wrap;gap:var(--ok-space-2) var(--ok-space-6);margin:var(--ok-space-4) 0 0;padding:0;list-style:none;font-size:14px}
+.ok-verlauf__farbe{display:inline-block;width:28px;height:16px;margin-right:6px;border-radius:4px;vertical-align:-3px}
+@media (max-width:720px){.ok-verlauf__tabelle{width:max-content;min-width:0}.ok-verlauf__tabelle th[scope=row]{min-width:150px;max-width:150px}}
+
+/* Chronik: Jahre auf einer Linie, die beim Scrollen wächst; der jüngste Punkt in Rot */
+.ok-chronik{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:var(--ok-space-12);margin:0;padding:0;list-style:none}
+.ok-chronik li{position:relative;padding:var(--ok-space-6) var(--ok-space-4) 0 0;border-top:3px solid transparent}
+.ok-chronik li::after{content:"";position:absolute;top:-3px;left:0;right:0;height:3px;background:var(--ok-text-primary);transform-origin:left}
+.ok-chronik li::before{content:"";position:absolute;z-index:1;top:-10px;left:0;width:14px;height:14px;border-radius:50%;background:var(--ok-brand-gruen);border:3px solid var(--ok-bg-mint)}
+.ok-chronik li.is-aktuell::before{background:var(--ok-text-highlight)}
+.ok-chronik__jahr{display:block;font:600 28px/1 var(--ok-font-headline)}
+.ok-chronik__motto{margin:var(--ok-space-3) 0 var(--ok-space-2);font-weight:700;font-size:16px;line-height:1.4}
+@media (max-width:960px){.ok-chronik{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:720px){.ok-chronik{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Stimme: Aussage einer teilnehmenden Person mit Bild oder Platzhalter */
+.ok-stimmen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ok-space-6)}
+.ok-stimme{margin:0;padding:var(--ok-space-6);gap:var(--ok-space-6);border-top:4px solid var(--ok-brand-gruen)}
+.ok-stimme blockquote{margin:0;font:500 22px/1.4 var(--ok-font-headline)}
+.ok-stimme figcaption{display:flex;gap:var(--ok-space-3);align-items:center;margin-top:auto}
+.ok-stimme__bild{width:56px;height:56px;flex:none;border-radius:var(--ok-radius-full);border:1px solid var(--ok-border-subtle);background:repeating-linear-gradient(135deg,var(--ok-mint-100) 0 6px,var(--ok-bg-base) 6px 12px);object-fit:cover}
+.ok-stimme__name{color:var(--ok-text-primary)}
+@media (max-width:960px){.ok-stimmen{grid-template-columns:1fr}}
+
+/* Checkliste: Grundsätze mit Häkchen in zwei Spalten */
+.ok-checkliste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ok-space-8) var(--ok-space-6);margin:0;padding:0;list-style:none}
+.ok-checkliste li{display:flex;gap:var(--ok-space-3)}
+.ok-checkliste .ok-icon{flex:none;margin-top:var(--ok-space-1);color:var(--ok-text-success)}
+@media (max-width:720px){.ok-checkliste{grid-template-columns:1fr}}
+
+/* Beitragsliste: ein Hauptbeitrag als Karte, daneben eine Liste mit kleinen Bildern */
+.ok-beitraege{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--ok-space-8);align-items:start}
+.ok-beitraege .ok-card__title{font-size:28px}
+.ok-beitraege__liste{display:flex;flex-direction:column;margin:0;padding:0;list-style:none}
+.ok-beitraege__liste li{padding:var(--ok-space-6) 0;border-top:1px solid var(--ok-border-subtle)}
+.ok-beitraege__liste li:first-child{padding-top:0;border-top:0}
+.ok-beitraege__eintrag{position:relative;display:grid;grid-template-columns:168px minmax(0,1fr);gap:var(--ok-space-4);align-items:start}
+.ok-beitraege__eintrag img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--ok-radius-base);border:1px solid var(--ok-border-subtle)}
+.ok-beitraege__titel{margin:var(--ok-space-2) 0 0;font:600 18px/1.35 var(--ok-font-headline);text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+.ok-beitraege__titel a{color:var(--ok-text-primary);text-decoration:none;background-image:linear-gradient(var(--ok-brand-gruen),var(--ok-brand-gruen));background-repeat:no-repeat;background-position:0 100%;background-size:0% 2px;transition:background-size var(--ok-dur-slow) var(--ok-ease)}
+.ok-beitraege__titel a::after{content:"";position:absolute;inset:0}
+.ok-beitraege__eintrag:hover .ok-beitraege__titel a,.ok-beitraege__eintrag.is-hover .ok-beitraege__titel a,.ok-beitraege__titel a:focus-visible{background-size:100% 2px}
+.ok-beitraege__titel a:focus-visible,.ok-beitraege__titel a.is-focus{outline:2px solid var(--ok-border-focus);outline-offset:2px}
+@media (max-width:960px){.ok-beitraege{grid-template-columns:1fr}}
+@media (max-width:720px){.ok-beitraege__eintrag{grid-template-columns:112px minmax(0,1fr)}}
+
+/* Kanal: Weg in Newsletter, Matrix, Fediverse oder RSS */
+.ok-kanaele{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ok-space-6)}
+.ok-kanal{display:flex;flex-direction:column;gap:var(--ok-space-3);padding:var(--ok-space-6);border-radius:var(--ok-radius-lg);background:var(--ok-bg-mint)}
+.ok-kanal__icon{display:grid;place-items:center;width:48px;height:48px;border-radius:var(--ok-radius-full);background:var(--ok-bg-base);color:var(--ok-text-primary)}
+.ok-kanal__titel,.ok-kanal__text{margin:0}
+.ok-kanal__links{display:flex;flex-wrap:wrap;gap:var(--ok-space-2) var(--ok-space-6);align-items:center;margin-top:auto;padding-top:var(--ok-space-2)}
+@media (max-width:960px){.ok-kanaele{grid-template-columns:1fr}}
+
+/* Kalenderblatt mit Notiz: Termin als Grafik, das Datum steht immer zusätzlich im Text */
+.ok-kalender{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--ok-space-8);align-items:center;padding:var(--ok-space-8);border-radius:var(--ok-radius-lg);border:1px solid var(--ok-border-subtle);background:var(--ok-bg-base)}
+.ok-kalender__tag{display:flex;flex-direction:column;gap:var(--ok-space-1);font-weight:700}
+.ok-kalender__zahl{font:600 96px/.9 var(--ok-font-headline);letter-spacing:-.03em}
+.ok-kalender__monat{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;justify-items:center;align-items:center;font-size:14px;color:var(--ok-text-secondary)}
+.ok-kalender__monat b{font-weight:700}
+.ok-kalender__monat i{display:block;width:10px;height:10px;border-radius:var(--ok-radius-full);background:var(--ok-mint-300)}
+.ok-kalender__monat i.is-tag{display:grid;place-items:center;width:32px;height:32px;background:var(--ok-text-highlight);color:var(--ok-text-on-dark);font:700 14px/1 var(--ok-font-body);font-style:normal}
+.ok-collage{position:relative;padding:0 0 56px 48px}
+.ok-collage>.ok-notiz{position:absolute;left:0;bottom:0}
+.ok-notiz{position:relative;z-index:2;width:264px;padding:14px var(--ok-space-4);box-sizing:border-box;border-radius:var(--ok-radius-base);border:1px solid var(--ok-border-subtle);background:var(--ok-mint-100);font-size:14px;line-height:1.4;transition:transform var(--ok-dur-slow) var(--ok-ease),box-shadow var(--ok-dur-slow) var(--ok-ease)}
+.ok-notiz:hover,.ok-notiz.is-hover{transform:translateY(var(--ok-lift-card));box-shadow:var(--ok-shadow-hover)}
+.ok-notiz__kicker{display:flex;align-items:center;gap:var(--ok-space-2)}
+.ok-notiz__kicker::before{content:"";flex:none;width:8px;height:8px;border-radius:var(--ok-radius-full);background:var(--ok-brand-gruen)}
+.ok-notiz__titel{display:block;margin-top:6px;font:600 16px/1.3 var(--ok-font-headline)}
+@media (max-width:720px){.ok-kalender{grid-template-columns:1fr;padding:var(--ok-space-6)}.ok-kalender__zahl{font-size:72px}.ok-collage{padding:0 0 64px var(--ok-space-4)}}
+
+/* Layout-Ergänzungen der Startseite: knappe Sektion, Split 1 : 2, weiße Kacheln auf Flächen, Bento mit zwei Spalten im mittleren Bereich */
+.ok-section--knapp{padding-block:var(--ok-space-12)}
+.ok-hero__text--weit{gap:var(--ok-space-6)}
+@media (min-width:721px){.ok-split--1-2{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start}}
+@media (min-width:721px) and (max-width:960px){.ok-bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ok-tile--weiss,.ok-tile--weiss:hover,.ok-tile--weiss.is-hover{background:var(--ok-bg-base)}
+.ok-tile--weiss .ok-tile__icon{background:var(--ok-bg-mint)}
+.ok-liste-schritte{margin:var(--ok-space-12) 0 0;padding:0;list-style:none}
+.ok-liste-schritte>li{display:flex;flex-direction:column;gap:var(--ok-space-4)}
+.ok-liste-schritte h3{margin:var(--ok-space-3) 0 var(--ok-space-2)}
+.ok-liste-schritte p{margin:0}
+
+/* Wachsende Linien und Säulen beim Scrollen (scroll-driven animations; ohne Unterstützung sofort sichtbar) */
+@keyframes ok-breit{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ok-hoch{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@supports (animation-timeline:view()){
+  .ok-anteil i,.ok-chronik li::after{animation:ok-breit linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+  .ok-kennzahl__grafik--saeulen i{animation:ok-hoch linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+
+/* Kacheln mobil: Symbol neben dem Titel, damit acht Themen nicht acht Bildschirmhöhen brauchen */
+@media (max-width:720px){.ok-tile{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;column-gap:var(--ok-space-4);row-gap:var(--ok-space-3);padding:var(--ok-space-6) var(--ok-space-4)}.ok-tile>*{grid-column:1 / -1}.ok-tile>.ok-tile__icon{grid-column:1;width:44px;height:44px}.ok-tile>.ok-tile__title{grid-column:2}}
+
+@media (prefers-reduced-motion:reduce){.ok-anteil i,.ok-chronik li::after,.ok-kennzahl__grafik--saeulen i{animation:none !important;transform:none !important}.ok-foto img,.ok-foto:hover img,.ok-foto.is-hover img{transition:none;transform:none}.ok-beitraege__titel a{transition:none}.ok-notiz,.ok-notiz:hover,.ok-notiz.is-hover{transition:none;transform:none;box-shadow:none}.ok-gedanke::before{transition:none}}
