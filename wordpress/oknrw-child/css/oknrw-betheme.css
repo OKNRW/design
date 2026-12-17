@@ -33,8 +33,16 @@ a:hover {
   color: var(--ok-text-primary);
 }
 
-/* Fokus immer sichtbar: 2 px mit 2 px Abstand. */
-:focus-visible {
+/* Fokus immer sichtbar: 2 px mit 2 px Abstand.
+   Betheme setzt „a, a:focus { outline: 0 }“ (Spezifität 0,1,1); die body-Selektoren liegen darüber. */
+:focus-visible,
+body a:focus-visible,
+body button:focus-visible,
+body input:focus-visible,
+body select:focus-visible,
+body textarea:focus-visible,
+body summary:focus-visible,
+body [tabindex]:focus-visible {
   outline: 2px solid var(--ok-border-focus);
   outline-offset: 2px;
 }
@@ -56,6 +64,7 @@ body {
   --mfn-button-theme-icon-color: var(--ok-text-on-action);
   --mfn-button-theme-icon-color-hover: var(--ok-text-on-action);
   --mfn-button-box-shadow: none;
+  --mfn-button-border-radius: var(--ok-radius-base);
   --mfn-icon-box-icon: var(--ok-text-primary);
   --mfn-section-tabber-nav-active-color: var(--ok-text-primary);
 }
@@ -89,6 +98,19 @@ html,
     border: 1px solid var(--ok-border-subtle);
   }
 }
+/* Zwischen 768 und 1239 px bricht das Menü in eine zweite Zeile. Die Kopf-Karte ist bei
+   header-modern absolut gesetzt und würde dann den Seitentitel überdecken. In diesem Bereich
+   nimmt sie deshalb ihren Platz im Fluss ein (61 px Abstand wie bei Betheme), der Inhalt rückt nach.
+   flow-root hält die Floats der Karte zusammen; sonst schieben sie den Hero (negativer Abstand) zur Seite. */
+@media only screen and (min-width: 768px) and (max-width: 1239px) {
+  #Header #Top_bar:not(.is-sticky) {
+    display: flow-root;
+    position: relative;
+    top: auto;
+    margin-top: 61px;
+  }
+}
+
 #Subheader .title {
   color: var(--ok-text-primary);
 }
@@ -195,6 +217,15 @@ a.button_theme,
 .mfn-footer .footer_copy .social-menu a {
   color: var(--ok-text-primary);
 }
+/* Social-Icons: Klickfläche 48 px, Symbol bleibt klein. */
+.mfn-footer .footer_copy .social li a,
+#Side_slide .social li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--ok-ziel-min);
+  min-height: var(--ok-ziel-min);
+}
 .mfn-footer .footer_copy .social li a:hover,
 .mfn-footer .footer_copy .social-menu a:hover {
   color: var(--ok-text-link);
@@ -287,6 +318,19 @@ blockquote {
   color: var(--ok-text-primary);
 }
 
+/* Metadaten in Beitragslisten und Beiträgen: Betheme färbt sie in der Theme-Farbe #00ad2c
+   (2,99:1 auf Weiß). Datum und Symbole als Sekundärtext, Links bleiben text-link. */
+.post-meta,
+.post-meta i,
+.post-footer,
+.post-footer i {
+  color: var(--ok-text-secondary);
+}
+.post-meta a,
+.post-footer a {
+  color: var(--ok-text-link);
+}
+
 /* Datums-Etiketten wie Badge: Dunkelmint mit dunkler Schrift. */
 .date_label,
 .timeline_items > li h3 span,
@@ -354,4 +398,22 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
 }
 .gv-themed.gv-container a:not(.button) {
   color: var(--ok-text-link) !important;
+}
+
+/* 2.9 Cookie-Banner (Complianz). Variablen am Banner selbst, damit sie die Plugin-Werte auf :root überdecken.
+   Zustimmen und Ablehnen gleichrangig: Ablehnen nicht in Rot, keine weiße Schrift auf Grün (Entscheidung 7). */
+.cmplz-cookiebanner {
+  --cmplz_text_color: var(--ok-text-primary);
+  --cmplz_hyperlink_color: var(--ok-text-link);
+  --cmplz_button_border_radius: var(--ok-radius-base);
+  --cmplz_button_accept_background_color: var(--ok-action-primary);
+  --cmplz_button_accept_border_color: var(--ok-action-primary);
+  --cmplz_button_accept_text_color: var(--ok-text-on-action);
+  --cmplz_button_deny_background_color: var(--ok-bg-base);
+  --cmplz_button_deny_border_color: var(--ok-border-control);
+  --cmplz_button_deny_text_color: var(--ok-text-primary);
+  --cmplz_button_settings_background_color: var(--ok-bg-base);
+  --cmplz_button_settings_border_color: var(--ok-border-control);
+  --cmplz_button_settings_text_color: var(--ok-text-primary);
+  --cmplz_slider_active_color: var(--ok-text-link);
 }
