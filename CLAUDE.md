@@ -62,6 +62,7 @@ Dieses Repository ist das Designsystem von Offene Kommunen.NRW Institut e.V. (OK
 - CSS der Komponente als eigener, kommentierter Abschnitt in `css/oknrw-components.css`; Klassen mit Präfix `ok-` und BEM-Schreibweise (`ok-card__title`, `ok-btn--primary`).
 - Neue Komponente in `components/README.md` eintragen und, wenn sinnvoll, in `examples/startseite.html` zeigen.
 - Logos nie verändern, umfärben oder nachzeichnen. Fehlende Logo-Fassungen stehen in `docs/offene-punkte.md`.
+- BeBuilder (ab 0.5, Entscheidung 52): Elemente auf oknrw.de tragen Brückenklassen `ok-bb-…` aus `wordpress/oknrw-child/css/oknrw-betheme.css` (Teil 3), Datenbausteine sind Shortcodes aus `wordpress/oknrw-child/inc/bausteine.php`. Eine Komponente, die in BeBuilder gebraucht wird, bekommt dort ihre Brückenklasse und eine Zeile in `docs/bebuilder.md`. Die Shortcodes geben dasselbe Markup aus wie `examples/startseite.html`.
 
 ## Nächste Aufgaben
 

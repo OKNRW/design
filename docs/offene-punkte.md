@@ -28,5 +28,11 @@
 - [ ] Erläuterungen zum Themenverlauf (Offene Daten als Konstante, Souveränität als Wachstumsfeld, KI als neues Thema, Methode) auf der Seite des Wissensarchivs unterbringen.
 - [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, dann die Kalenderdatei (`examples/oknrw-barcamp-2027.ics`) um `LOCATION` erweitern und in die Mediathek laden.
 - [ ] Platzhalter der Startseite füllen: Mitgliedsbeitrag, Spendenweg, Anschrift, Partnerlogos, Zeitraum Arbeitskreis Open Government.
-- [ ] `ok-tile--dark` mit Version 0.5 entfernen (Entscheidung 47).
-- [ ] Startseite als BeBuilder-Entwurf aufbauen (Repository OKNRW/oknrw-website).
+- [x] `ok-tile--dark` mit Version 0.5 entfernt (Entscheidung 47).
+- [x] Startseite als BeBuilder-Entwurf aufbauen (Repository OKNRW/oknrw-website): Entwurf mit HTML-Elementen angelegt.
+
+## Aus dem Seitenbau mit nativen BeBuilder-Elementen (Version 0.5, 2026-12-17)
+
+- [ ] Startseite und Open Government nativ neu bauen (Entscheidung 52), danach im BeBuilder öffnen und speichern und die Brücke an der Vorschau prüfen.
+- [ ] Ausgabe von „Plain Text“ mit Shortcode-Parser und von „Caption“ am Image-Element an einer echten Seite prüfen; beide sind bisher nur angenommen.
+- [ ] Themenseite nach den Themenfeldern aufbauen; die Anker der Kacheln (`/themen/#offene-daten` …) dort setzen.

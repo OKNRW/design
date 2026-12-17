@@ -1,0 +1,48 @@
+{
+ "_hinweis": "Auswertung der Barcamp-Protokolle 2013 bis 2026, Stand 17.12.2026. Quelle der Zahlen: examples/startseite.html (Version 0.4). Änderungen hier wirken auf die Shortcodes in inc/bausteine.php.",
+ "runden_gesamt": 349,
+ "veranstaltungen": 16,
+ "minuten_je_runde": 45,
+ "jahre": [
+  {"jahr": 2013, "motto": "Schritte in die Praxis", "ort": "Wuppertal", "runden": 7},
+  {"jahr": 2014, "motto": "Mehr Energie!", "ort": "Wuppertal", "runden": 15},
+  {"jahr": 2015, "motto": "Geht doch!", "ort": "Wuppertal", "runden": 32},
+  {"jahr": 2016, "motto": "Mehr Verkehr!", "ort": "Wuppertal", "runden": 26},
+  {"jahr": 2017, "motto": "Wie wird die City smart?", "ort": "Wuppertal", "runden": 46},
+  {"jahr": 2018, "motto": "Lernende Stadt", "ort": "Wuppertal und Köln", "runden": 51},
+  {"jahr": 2019, "motto": "Klima-Unkonferenz, mehr Klimaschutz durch mehr Demokratie", "ort": "Wuppertal", "runden": 30},
+  {"jahr": 2020, "motto": "10 Jahre OKNRW, auf zur nächsten Version!", "ort": "online", "runden": 24},
+  {"jahr": 2021, "motto": "Offene Infrastrukturen für resiliente Kommunen", "ort": "online", "runden": 33},
+  {"jahr": 2022, "motto": "Auf Augenhöhe", "ort": "Wuppertal", "runden": 10},
+  {"jahr": 2023, "motto": "Offene Ökosysteme, von der Open-Source-Tomate zur digitalen Souveränität", "ort": "Wuppertal", "runden": 12},
+  {"jahr": 2024, "motto": "Von der Ohnmacht zum Handeln", "ort": "Wuppertal", "runden": 24},
+  {"jahr": 2025, "motto": "Dis/connected, was uns trennt, was uns verbindet", "ort": "Wuppertal", "runden": 24},
+  {"jahr": 2026, "motto": "Gemeinsam (un)abhängig? Demokratie und Technik zum Selbermachen", "ort": "Wuppertal", "runden": 15}
+ ],
+ "themen": [
+  {"gruppe": "kern", "name": "Offene Verwaltung und Transparenz", "kurz": "Offene Verwaltung und Transparenz", "anker": "offene-verwaltung", "icon": "eye", "akzent": false, "text": "Menschen können nur mitreden, wenn sie wissen, was entschieden wird und warum.", "runden": 80, "hinweis": "", "neu": false, "anteile": [14, 53, 25, 23, 26, 22, 20, 21, 27, 10, 17, 21, 17, 13]},
+  {"gruppe": "kern", "name": "Offene Daten und Standards", "kurz": "Offene Daten und Standards", "anker": "offene-daten", "icon": "database", "akzent": false, "text": "Daten der öffentlichen Hand nützen dann, wenn man sie finden, verstehen und weiterverwenden kann.", "runden": 116, "hinweis": "", "neu": false, "anteile": [29, 40, 28, 23, 33, 43, 33, 33, 67, 30, 25, 8, 17, 27]},
+  {"gruppe": "kern", "name": "Beteiligung", "kurz": "Beteiligung", "anker": "beteiligung", "icon": "users", "akzent": false, "text": "Gute Entscheidungen vor Ort entstehen, wenn die Betroffenen früh gehört werden.", "runden": 46, "hinweis": "", "neu": false, "anteile": [57, 27, 16, 4, 9, 2, 10, 25, 12, 30, 8, 25, 12, 7]},
+  {"gruppe": "kern", "name": "Kommunale Verwaltungs­entwicklung", "kurz": "Verwaltungs­entwicklung", "anker": "verwaltungsentwicklung", "icon": "building-2", "akzent": false, "text": "Offenheit gelingt, wenn Verwaltungen Raum zum Lernen und Ausprobieren haben.", "runden": 91, "hinweis": "", "neu": false, "anteile": [0, 27, 31, 8, 24, 31, 23, 33, 36, 40, 33, 8, 33, 20]},
+  {"gruppe": "gewachsen", "name": "Digitale Souveränität, freie Software und Gemeingüter", "kurz": "Digitale Souveränität, freie Software", "anker": "digitale-souveraenitaet", "icon": "code", "akzent": false, "text": "Wer digitale Werkzeuge nutzt, sollte sie verstehen, prüfen und wechseln können.", "runden": 57, "hinweis": "", "neu": false, "anteile": [14, 13, 6, 0, 13, 0, 20, 12, 33, 30, 42, 12, 38, 40]},
+  {"gruppe": "gewachsen", "name": "Gemeinschaft und digitales Ehrenamt", "kurz": "Gemeinschaft, digitales Ehrenamt", "anker": "digitales-ehrenamt", "icon": "heart", "akzent": false, "text": "Viele Lösungen für das Gemeinwesen entstehen in der Freizeit von Menschen, die etwas verbessern möchten.", "runden": 107, "hinweis": "", "neu": false, "anteile": [29, 33, 47, 19, 22, 24, 23, 46, 52, 50, 17, 25, 38, 7]},
+  {"gruppe": "gewachsen", "name": "Demokratie und Zusammenhalt", "kurz": "Demokratie und Zusammenhalt", "anker": "demokratie", "icon": "scale", "akzent": false, "text": "Offenheit ist kein Selbstzweck. Sie dient einem Gemeinwesen, in dem Menschen sich gehört fühlen.", "runden": 66, "hinweis": "", "neu": false, "anteile": [14, 47, 12, 12, 17, 4, 13, 25, 15, 20, 8, 50, 33, 20]},
+  {"gruppe": "gewachsen", "name": "KI im Gemeinwohl", "kurz": "KI im Gemeinwohl", "anker": "ki", "icon": "sparkles", "akzent": true, "text": "Auch für künstliche Intelligenz gilt: Sie sollte nachvollziehbar sein und demokratischen Regeln folgen.", "runden": 11, "hinweis": "seit 2023 jedes Jahr", "neu": true, "anteile": [0, 0, 0, 4, 2, 0, 0, 0, 0, 0, 8, 12, 8, 20]},
+  {"gruppe": "weitere", "kurz": "Klima, Umwelt, Energie", "neu": false, "anteile": [14, 73, 9, 15, 9, 10, 40, 21, 12, 40, 42, 8, 12, 13]},
+  {"gruppe": "weitere", "kurz": "Smart City, Sensorik", "neu": false, "anteile": [0, 0, 3, 0, 39, 12, 13, 17, 21, 10, 17, 4, 0, 0]},
+  {"gruppe": "weitere", "kurz": "Soziales, Inklusion", "neu": false, "anteile": [0, 20, 28, 4, 4, 10, 10, 8, 3, 0, 8, 33, 25, 7]},
+  {"gruppe": "weitere", "kurz": "Mobilität", "neu": false, "anteile": [0, 7, 6, 35, 4, 8, 20, 4, 6, 10, 0, 4, 12, 7]},
+  {"gruppe": "weitere", "kurz": "Bildung", "neu": false, "anteile": [0, 7, 12, 0, 9, 16, 10, 8, 3, 30, 8, 17, 0, 0]},
+  {"gruppe": "weitere", "kurz": "Medien, Journalismus", "neu": false, "anteile": [0, 0, 0, 8, 0, 6, 0, 4, 3, 10, 0, 17, 12, 0]}
+ ],
+ "gruppen": {"kern": "Kernfelder", "gewachsen": "Gewachsene Felder", "weitere": "Weitere Themen"},
+ "laufband": [
+  "Bürgerräte im Austausch",
+  "talfahrt.app: ÖPNV-Daten in Wuppertal",
+  "Freie Texte der Kommunen für transparente KI",
+  "Coopcloud, Genossenschaft, Commons",
+  "Menschen ins Fediverse bewegen",
+  "Kommunale Finanzen und Steuergerechtigkeit",
+  "Generative KI und die Commons"
+ ]
+}

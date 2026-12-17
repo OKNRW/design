@@ -20,7 +20,6 @@ border-control	#4f6672	bg-base	#ffffff	6,04:1	3,00:1	erfüllt	ja
 border-control	#4f6672	bg-mint	#dff1d9	5,10:1	3,00:1	erfüllt	ja	
 border-focus	#1a1a1a	bg-mint	#dff1d9	14,69:1	3,00:1	erfüllt	ja	
 text-primary	#1a1a1a	mint-300	#bfe0b5	12,05:1	4,50:1	erfüllt	ja	dunkelster Punkt von verlauf-kachel-hover
-mint-100	#dff1d9	neutral-900	#1a1a1a	14,69:1	4,50:1	erfüllt	ja	Icon-Fläche auf dunkler Kachel
 action-primary	#3aaa35	bg-mint	#dff1d9	2,54:1	3,00:1	nicht erfüllt	nein	Buttonfläche auf Mint; zulässig, weil die Beschriftung den Button erkennbar macht
 text-primary	#1a1a1a	mint-100	#dff1d9	14,69:1	4,50:1	erfüllt	ja	Themenverlauf, Stufe 1 (Stufe 0: text-secondary auf bg-base, oben)
 text-primary	#1a1a1a	mint-300	#bfe0b5	12,05:1	4,50:1	erfüllt	ja	Themenverlauf, Stufe 2

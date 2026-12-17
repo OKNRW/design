@@ -74,7 +74,7 @@ Interaktion wird durch kurze, gleichmäßige Bewegung sichtbar. Werte als CSS-Va
 
 ## Ikonografie
 
-Lucide (ISC-Lizenz): Strich 2 px, runde Enden, 24-px-Raster. Icons übernehmen die Textfarbe. Ohne Text brauchen sie ein `aria-label`. Siehe Asset-Gruppe Icons.
+Lucide (ISC-Lizenz): Strich 2 px, runde Enden, 24-px-Raster. Icons übernehmen die Textfarbe. Ohne Text brauchen sie ein `aria-label`. Siehe Asset-Gruppe Icons. In BeBuilder kommen Symbole über die Klasse `ok-icon-<Name>` (Entscheidung 53).
 
 ## Bildsprache
 
@@ -99,7 +99,7 @@ Die Komponenten sind HTML mit Klassen aus `css/oknrw-components.css` (Präfix `o
 - **Navigation:** Kopfbereich (mit Sprunglink und Primäraktion), Mobiles Menü, Brotkrumen, Fußbereich
 - **Sektionen:** Hero, Sektionsfläche, Punktfeld, Laufband, Newsletter, Matrixblock, Partnerleiste
 
-Jede Vorschau zeigt die Zustände Normal, Hover, Fokus, Fehler und Deaktiviert, soweit sie vorkommen. Für den Einsatz in WordPress wird `dist/oknrw.css` (oder die drei Einzeldateien) im Child-Theme geladen, `js/oknrw.js` im Footer.
+Jede Vorschau zeigt die Zustände Normal, Hover, Fokus, Fehler und Deaktiviert, soweit sie vorkommen. Für den Einsatz in WordPress wird `dist/oknrw.css` (oder die drei Einzeldateien) im Child-Theme geladen, `js/oknrw.js` im Footer. In BeBuilder tragen Elemente Brückenklassen `ok-bb-…`, Datenbausteine sind Shortcodes; die Zuordnung steht in `docs/bebuilder.md` (Entscheidung 52).
 
 ## Offene Punkte
 

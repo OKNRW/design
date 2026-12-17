@@ -1,5 +1,5 @@
 // Baut das WordPress-Child-Theme nach build/oknrw-child/ und, falls `zip` vorhanden ist,
-// build/oknrw-child-<version>.zip. Quelle: wordpress/oknrw-child/ plus dist/, js/, fonts/, muster/, assets/grafiken/.
+// build/oknrw-child-<version>.zip. Quelle: wordpress/oknrw-child/ plus dist/, js/, fonts/, muster/, assets/grafiken/, assets/icons/.
 // Setzt voraus, dass dist/ aktuell ist (npm run build).
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -24,6 +24,8 @@ cpSync('fonts', `${out}/assets/fonts`, { recursive: true });
 cpSync('muster', `${out}/assets/muster`, { recursive: true });
 // Flache Grafiken der Startseite, in BeBuilder über den Theme-Pfad einbinden.
 cpSync('assets/grafiken', `${out}/assets/grafiken`, { recursive: true });
+// Lucide-Symbole: Klassen ok-icon-<name> (css/oknrw-betheme.css) und Shortcodes (inc/bausteine.php) nutzen sie.
+cpSync('assets/icons', `${out}/assets/icons`, { recursive: true });
 cpSync('LICENSE', `${out}/LICENSE`);
 
 const style = `${out}/style.css`;

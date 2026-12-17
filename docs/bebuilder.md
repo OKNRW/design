@@ -1,0 +1,70 @@
+# Seitenbau in BeBuilder (ab Version 0.5)
+
+Seiten auf oknrw.de entstehen mit nativen BeBuilder-Elementen. Die Gestaltung kommt aus Klassen, nicht aus Feldern für Farbe, Schrift oder Abstand (Entscheidung 52). Die Datenbausteine der Barcamp-Auswertung sind Shortcodes. HTML-Elemente bleiben die Ausnahme.
+
+Die Brücke steht in `wordpress/oknrw-child/css/oknrw-betheme.css`, Teil 3. Die Shortcodes stehen in `wordpress/oknrw-child/inc/bausteine.php`, ihre Zahlen in `wordpress/oknrw-child/daten/barcamp-auswertung.json`.
+
+## Wo die Klassen hingehören
+
+- **Bereich** (Section), Feld „Class“: die Sektionsklassen des Designsystems. Die Felder für Innenabstand bleiben leer.
+- **Wrap**, Feld „Class“: nur `ok-bb-mitte`, wenn der Wrap senkrecht mittig stehen soll.
+- **Element**, Feld „Custom classes“: Brückenklassen mit `ok-bb-`. Betheme setzt diese Klassen an das äußere `.mcb-column`. Die Komponentenklassen (`ok-tile`, `ok-btn` …) würden dort doppelt wirken, deshalb tragen Elemente eigene Namen. Eine Klasse genügt: `ok-bb-tile--weiss` bringt die Grundform `ok-bb-tile` mit.
+
+## Bereiche
+
+| Wirkung | Klassen am Bereich |
+| --- | --- |
+| Weiß, 96 px oben und unten | `ok-section` |
+| Verlaufsfläche Weiß → Mint | `ok-section ok-section--flaeche` |
+| Hero mit Verlauf | `ok-section ok-section--hero` |
+| Abschluss am Seitenende | `ok-section ok-section--flaeche ok-section--abschluss` |
+| Knapper Abstand (48 px) | zusätzlich `ok-section--knapp` |
+| Punktfeld Mint (Hero, Abschluss) | zusätzlich `ok-bb-punktfeld` |
+| Punktfeld leicht weiß (auf Flächen) | zusätzlich `ok-bb-punktfeld--weiss` |
+| Volle Breite (Laufband, Bildband) | keine ok-Klasse, Feld „Style“: `full-width` |
+
+Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; der Bereich gleicht das aus.
+
+## Elemente
+
+| Baustein im Designsystem | BeBuilder-Element | Klasse(n) | Hinweise |
+| --- | --- | --- | --- |
+| Kicker | Column | `ok-bb-kicker`, `ok-bb-kicker--akzent` (rot, einmal je Bildschirm), `ok-bb-kicker--sub` (Ring) | Text als ein Absatz |
+| Einleitung | Column | `ok-bb-lead` | höchstens 720 px breit |
+| Fließtext, schmal | Column | `ok-bb-schmal` | höchstens 720 px breit |
+| Überschrift | Heading | `ok-bb-display` (nur Hero), `ok-bb-h1`, `ok-bb-h2`, `ok-bb-h3` | Größe nach Klasse, Tag nach Gliederung wählen |
+| Button primär | Button | `ok-bb-btn--primary` | `ok-bb-pfeil` ergänzt den Pfeil |
+| Button sekundär | Button | `ok-bb-btn--secondary` | mit `ok-icon-calendar-plus` z. B. „Termin speichern“ |
+| Buttons nebeneinander | Button | zusätzlich `ok-bb-zeile` | an jedem Button der Reihe |
+| Foto, entsättigt | Image | `ok-bb-foto` | Feld „Caption“ wird zur Pille; `ok-bb-foto--oben` setzt sie nach oben |
+| Foto in Punktfassung | Image | `ok-bb-foto--punkt` | Seitenverhältnis: `ok-bb-format-1-1`, `-4-3`, `-3-2`, `-16-9` |
+| Bildband | Image | `ok-bb-foto--band` | im Bereich mit Stil `full-width` |
+| Grafik | Image | `ok-bb-grafik` | flache Grafik, durchsichtiger Grund |
+| Kachel mit Link | Icon Box | `ok-bb-tile` oder `ok-bb-tile--weiss` (auf Flächen) | Feld „Link“ macht die ganze Kachel klickbar; Symbol über `ok-icon-…` |
+| Kanal | Icon Box | `ok-bb-kanal` | ohne Feld „Link“; Links stehen im Text und bekommen einen Pfeil |
+| Partnerlogo | Feature Box | `ok-bb-partner` | Logos unverändert; mobil Breite 1/2 wählen |
+| Checkliste | Column | `ok-bb-checkliste` | Liste `<ul>`, je Punkt `<strong>Stichwort.</strong> Satz` |
+| Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
+| Beiträge | Blog | `ok-bb-beitraege` | Stil „Grid“ |
+| Shortcode über volle Breite | Plain Text | `ok-bb-vollbreit` | z. B. Laufband |
+
+Gleich hohe Kacheln, Kanäle, Partner und Stimmen in einer Reihe stellt die Brücke selbst her.
+
+## Symbole
+
+Klasse `ok-icon-<Name>` an Icon Box oder Button, Name wie auf lucide.dev, z. B. `ok-icon-book-open`. Im Feld „Icon“ muss irgendein Betheme-Symbol gewählt sein, damit Betheme den Platz ausgibt; die Brücke ersetzt es durch das Lucide-Symbol (Entscheidung 53). Verfügbar sind die Dateien in `assets/icons/`. Ein weiteres Symbol: SVG aus Lucide 0.400.0 dort ablegen und in Teil 3.15 der Brücke eine Zeile `.ok-icon-<Name> { --ok-icon: url(../assets/icons/<Name>.svg); }` ergänzen.
+
+## Shortcodes
+
+In ein Element „Plain Text“ mit eingeschaltetem Shortcode-Parser setzen. Die Ausgabe entspricht dem Markup in `examples/startseite.html`.
+
+| Shortcode | Ausgabe | Attribute |
+| --- | --- | --- |
+| `[ok_kennzahlen]` | vier Kennzahlen mit Grafik | keine |
+| `[ok_laufband]` | Laufband mit Stopp-Button | keine; im Bereich `full-width` mit `ok-bb-vollbreit` |
+| `[ok_themenfelder]` | Themenkacheln mit Anteilsbalken | `gruppe="kern"`, `"gewachsen"` oder `"alle"`; `link="/themen/"` (Anker je Thema); `ebene="3"` |
+| `[ok_themenverlauf]` | Tabelle 2013 bis 2026 | keine |
+| `[ok_chronik]` | Mottos der Barcamps | keine |
+| `[ok_kalenderblatt datum="2027-11-20" notiz="Ort und Anmeldung folgen"]` | Kalenderblatt mit Notiz | `datum` (JJJJ-MM-TT), `kicker`, `notiz`; das Datum gehört zusätzlich in den Text |
+
+Neue Jahre oder Themen kommen in `daten/barcamp-auswertung.json`; die Seiten bleiben unverändert.

@@ -1,6 +1,6 @@
 # OKNRW Designsystem
 
-Designsystem von Offene Kommunen.NRW Institut e.V. für Website, Webanwendungen und Kommunikationsmaterial. Version 0.4.0 (Entwurf), Stand 2026-12-17. Gestaltung: Damian Paderta.
+Designsystem von Offene Kommunen.NRW Institut e.V. für Website, Webanwendungen und Kommunikationsmaterial. Version 0.5.0 (Entwurf), Stand 2026-12-17. Gestaltung: Damian Paderta.
 
 Enthalten sind Design-Tokens im W3C-Format (DTCG), daraus erzeugte CSS-Variablen, CSS-Komponenten mit Vorschauseiten, ein kleines Skript für Interaktionen, Schriften, Logos, Icons, Richtlinien und Protokolle.
 
@@ -36,13 +36,13 @@ css/                    oknrw-components.css (Komponenten), oknrw-fonts.css
 js/oknrw.js             Spotlight, Magnet-Button, Laufband, mobiles Menü, Themenverlauf
 components/             je Komponente .html (Vorschau) und .md (Richtlinien)
 examples/               startseite.html (Startseite nach dem Mockup vom 17.12.2026), Kalenderdatei
-docs/                   leitfaden.md, entscheidungen.tsv, kontrastprotokoll.tsv, offene-punkte.md
+docs/                   leitfaden.md, bebuilder.md, entscheidungen.tsv, kontrastprotokoll.tsv, offene-punkte.md
 assets/                 logos/, icons/ (Lucide), grafiken/ (flache Grafiken)
 muster/                 Punktfelder als SVG (Hintergrund, von der CSS geladen)
 fonts/                  Poppins, Open Sans (woff2, Latin)
 scripts/                build-css.mjs, check-contrast.mjs, build-theme.mjs
 werkzeug/bildstil/      Punktstil für Fotos und flache Grafiken (Python, siehe README.md dort)
-wordpress/oknrw-child/  Child-Theme für Betheme (siehe dortige README.md)
+wordpress/oknrw-child/  Child-Theme für Betheme mit Brücke für BeBuilder und Shortcodes (siehe dortige README.md, docs/bebuilder.md)
 CLAUDE.md               Arbeitsregeln für Claude Code
 ```
 
