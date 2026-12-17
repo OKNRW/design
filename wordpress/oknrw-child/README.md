@@ -23,7 +23,7 @@ functions.php           lädt nach Betheme: assets/css/oknrw.css, css/oknrw-beth
                         assets/js/oknrw.js (Footer, defer); entfernt Betheme-Schriften und Google Fonts
 css/oknrw-betheme.css   Brücke: Betheme-Ausgabe auf var(--ok-…) umstellen
 inc/update.php          Aktualisierung aus GitHub-Releases
-assets/                 beim Build erzeugt aus dist/, js/, fonts/ – nicht im Repository
+assets/                 beim Build erzeugt aus dist/, js/, fonts/, muster/, assets/grafiken/ – nicht im Repository
 ```
 
 ## Aktualisierungen

@@ -22,3 +22,9 @@ border-focus	#1a1a1a	bg-mint	#dff1d9	14,69:1	3,00:1	erfüllt	ja
 text-primary	#1a1a1a	mint-300	#bfe0b5	12,05:1	4,50:1	erfüllt	ja	dunkelster Punkt von verlauf-kachel-hover
 mint-100	#dff1d9	neutral-900	#1a1a1a	14,69:1	4,50:1	erfüllt	ja	Icon-Fläche auf dunkler Kachel
 action-primary	#3aaa35	bg-mint	#dff1d9	2,54:1	3,00:1	nicht erfüllt	nein	Buttonfläche auf Mint; zulässig, weil die Beschriftung den Button erkennbar macht
+text-primary	#1a1a1a	mint-100	#dff1d9	14,69:1	4,50:1	erfüllt	ja	Themenverlauf, Stufe 1 (Stufe 0: text-secondary auf bg-base, oben)
+text-primary	#1a1a1a	mint-300	#bfe0b5	12,05:1	4,50:1	erfüllt	ja	Themenverlauf, Stufe 2
+text-primary	#1a1a1a	gruen-400	#5bbc56	7,27:1	4,50:1	erfüllt	ja	Themenverlauf, Stufe 3
+text-on-dark	#ffffff	gruen-700	#287a25	5,38:1	4,50:1	erfüllt	ja	Themenverlauf, Stufe 4
+text-on-dark	#ffffff	text-highlight	#c20e1a	6,23:1	4,50:1	erfüllt	ja	Markierter Tag im Kalenderblatt
+text-highlight	#c20e1a	mint-100	#dff1d9	5,26:1	3,00:1	erfüllt	ja	Rotes Symbol oder roter Punkt auf Mint (Grafik, 3:1)

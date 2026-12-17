@@ -20,3 +20,13 @@
 - [ ] Beitragsbilder werden in der Übersicht auf 960 × 750 beschnitten; Bildformat der Blog-Liste auf 16:9 stellen.
 - [ ] Buttontexte in Satzschreibung und mit Bezug: „Mehr erfahren“, „Mehr laden“, „mehr“ → „Beitrag lesen“.
 - [ ] Mint-Hintergrund #ecf4e7 aus BeBuilder-Feldern durch die Klasse bzw. `--ok-bg-mint` ersetzen.
+
+## Aus der Übernahme der Startseite (Version 0.4, 2026-12-17)
+
+- [ ] Fotos für die Startseite in Punktfassung erzeugen (Hero, Barcamp, drei Schritte, Mitwirkung) und das Gruppenfoto für das Band auswählen; Einwilligungen und Bildnachweise klären. Die Fotos gehören in die Mediathek, nicht in dieses Repository.
+- [ ] Drei Zitate für „Stimmen aus dem Barcamp“ mit schriftlicher Freigabe einholen.
+- [ ] Erläuterungen zum Themenverlauf (Offene Daten als Konstante, Souveränität als Wachstumsfeld, KI als neues Thema, Methode) auf der Seite des Wissensarchivs unterbringen.
+- [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, dann die Kalenderdatei (`examples/oknrw-barcamp-2027.ics`) um `LOCATION` erweitern und in die Mediathek laden.
+- [ ] Platzhalter der Startseite füllen: Mitgliedsbeitrag, Spendenweg, Anschrift, Partnerlogos, Zeitraum Arbeitskreis Open Government.
+- [ ] `ok-tile--dark` mit Version 0.5 entfernen (Entscheidung 47).
+- [ ] Startseite als BeBuilder-Entwurf aufbauen (Repository OKNRW/oknrw-website).

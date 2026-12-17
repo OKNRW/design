@@ -1,4 +1,4 @@
-/* OKNRW Designsystem: Verhalten für Spotlight, Magnet-Buttons, Laufband und mobiles Menü. Ohne Abhängigkeiten. */
+/* OKNRW Designsystem: Verhalten für Spotlight, Magnet-Buttons, Laufband, mobiles Menü und Themenverlauf. Ohne Abhängigkeiten. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function spot(el) {
@@ -43,12 +43,44 @@
       if (e.key === 'Escape' && panel.classList.contains('is-open')) { panel.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
     });
   }
+  // Themenverlauf: Anzeige von Jahr, Thema, Wert und Fallzahl beim Zeigen auf ein Feld; Umschalter für weitere Themen.
+  // Ohne Skript bleiben alle Zeilen sichtbar und der Umschalter verborgen.
+  function verlauf(el) {
+    var anzeige = el.querySelector('.ok-verlauf__anzeige');
+    var tabelle = el.querySelector('table');
+    var btn = el.querySelector('[data-ok-verlauf-weitere]');
+    if (btn) {
+      el.classList.add('is-kompakt');
+      btn.hidden = false;
+      btn.setAttribute('aria-expanded', 'false');
+      btn.addEventListener('click', function () {
+        var kompakt = el.classList.toggle('is-kompakt');
+        btn.setAttribute('aria-expanded', kompakt ? 'false' : 'true');
+        btn.textContent = kompakt ? 'Weitere Themen zeigen' : 'Weitere Themen ausblenden';
+      });
+    }
+    if (!anzeige || !tabelle || !tabelle.tHead) return;
+    var kopf = tabelle.tHead.rows[0].cells;
+    var n = tabelle.querySelector('.ok-verlauf__n');
+    tabelle.addEventListener('pointerover', function (e) {
+      var td = e.target.closest ? e.target.closest('td.ok-verlauf__wert') : null;
+      if (!td) return;
+      var i = td.cellIndex;
+      var th = td.parentNode.cells[0];
+      var thema = (th.getAttribute('data-thema') || th.firstChild.textContent).trim();
+      var text = kopf[i].textContent.trim() + ', ' + thema + ': ' + td.textContent.trim() + ' Prozent';
+      if (n && n.cells[i]) text += ' von ' + n.cells[i].textContent.trim() + ' Runden';
+      anzeige.textContent = text;
+      anzeige.classList.add('is-wert');
+    });
+  }
   function init(root) {
     root = root || document;
     root.querySelectorAll('.ok-spot:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); spot(el); });
     root.querySelectorAll('.ok-magnet:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); magnet(el); });
     root.querySelectorAll('[data-ok-menu]:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); menu(el); });
     root.querySelectorAll('.ok-marquee:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); marquee(el); });
+    root.querySelectorAll('.ok-verlauf:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); verlauf(el); });
   }
   window.OKNRW = window.OKNRW || {};
   window.OKNRW.init = init;

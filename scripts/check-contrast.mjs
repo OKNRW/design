@@ -22,6 +22,12 @@ const pairs = [
   ['text-primary', 'mint-300', 4.5, true, 'dunkelster Punkt von verlauf-kachel-hover'],
   ['mint-100', 'neutral-900', 4.5, true, 'Icon-Fläche auf dunkler Kachel'],
   ['action-primary', 'bg-mint', 3, false, 'Buttonfläche auf Mint; zulässig, weil die Beschriftung den Button erkennbar macht'],
+  // v0.4: Themenverlauf (fünf Stufen mit Zahl im Feld), Kalenderblatt, Rotakzent
+  ['text-primary', 'mint-100', 4.5, true, 'Themenverlauf, Stufe 1 (Stufe 0: text-secondary auf bg-base, oben)'],
+  ['text-primary', 'mint-300', 4.5, true, 'Themenverlauf, Stufe 2'], ['text-primary', 'gruen-400', 4.5, true, 'Themenverlauf, Stufe 3'],
+  ['text-on-dark', 'gruen-700', 4.5, true, 'Themenverlauf, Stufe 4'],
+  ['text-on-dark', 'text-highlight', 4.5, true, 'Markierter Tag im Kalenderblatt'],
+  ['text-highlight', 'mint-100', 3, true, 'Rotes Symbol oder roter Punkt auf Mint (Grafik, 3:1)'],
 ];
 const fmt = (n) => n.toFixed(2).replace('.', ',') + ':1';
 let fail = 0;
