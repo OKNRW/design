@@ -68,28 +68,62 @@ add_filter('wp_resource_hints', function ($urls) {
 
 /**
  * Deutsche Bedienbeschriftungen für Screenreader.
- * Betheme und WPML geben einige Beschriftungen nur auf Englisch aus (aria-label, Suchhinweis).
- * Ersetzt genau diese Texte, wenn sie über die Übersetzungsfunktionen laufen.
+ * Betheme gibt einige aria-label nur auf Englisch aus. Übersetzbare Texte (laut betheme.pot)
+ * werden über gettext ersetzt, und nur dann, wenn keine Übersetzung vorliegt.
  */
 function oknrw_child_beschriftungen() {
 	return array(
-		'Toggle submenu'                          => 'Untermenü öffnen',
-		'mobile menu'                             => 'Menü',
-		'menu close icon'                         => 'Menü schließen',
-		'Back to top icon'                        => 'Nach oben',
-		'Mastodon icon'                           => 'Mastodon',
-		'RSS icon'                                => 'RSS-Feed',
-		'Facebook icon'                           => 'Facebook',
-		'LinkedIn icon'                           => 'LinkedIn',
-		'See all results'                         => 'Alle Ergebnisse anzeigen',
-		'No translations available for this page' => 'Für diese Seite gibt es keine Übersetzung',
+		'Toggle submenu'    => 'Untermenü öffnen',
+		'mobile menu'       => 'Menü',
+		'responsive menu'   => 'Menü',
+		'menu close icon'   => 'Menü schließen',
+		'close menu'        => 'Menü schließen',
+		'Main menu'         => 'Hauptmenü',
+		'main menu'         => 'Hauptmenü',
+		'extras menu'       => 'Zusatzmenü',
+		'language menu'     => 'Sprachauswahl',
+		'search icon'       => 'Suche öffnen',
+		'search submit icon'=> 'Suchen',
+		'Search'            => 'Suchen',
+		'Close'             => 'Schließen',
+		'RSS icon'          => 'RSS-Feed',
+		'See all results'   => 'Alle Ergebnisse anzeigen',
 	);
 }
 
-add_filter('gettext', function ($translation, $text) {
+add_filter('gettext', function ($translation, $text, $domain) {
 	static $map = null;
 	if (null === $map) {
 		$map = oknrw_child_beschriftungen();
 	}
-	return isset($map[$text]) ? $map[$text] : $translation;
-}, 20, 2);
+	if ($translation === $text && isset($map[$text])) {
+		return $map[$text];
+	}
+	return $translation;
+}, 20, 3);
+
+/**
+ * Beschriftungen, die Betheme fest auf Englisch ausgibt (nicht übersetzbar):
+ * „Mastodon icon“, „Facebook icon“ usw. an den Social-Icons und „Back to top icon“.
+ * Kleines Skript nach oknrw.js; ohne JavaScript bleibt die englische Beschriftung stehen.
+ */
+add_action('wp_enqueue_scripts', function () {
+	$js = <<<'JS'
+(function () {
+	function beschriften() {
+		document.querySelectorAll('.social a[aria-label$=" icon"]').forEach(function (a) {
+			a.setAttribute('aria-label', a.getAttribute('aria-label').replace(/ icon$/, ''));
+		});
+		document.querySelectorAll('[aria-label="Back to top icon"]').forEach(function (a) {
+			a.setAttribute('aria-label', 'Nach oben');
+		});
+	}
+	if (document.readyState !== 'loading') {
+		beschriften();
+	} else {
+		document.addEventListener('DOMContentLoaded', beschriften);
+	}
+})();
+JS;
+	wp_add_inline_script('oknrw', $js);
+}, 100);
