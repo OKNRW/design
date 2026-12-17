@@ -352,6 +352,31 @@ def feld_ki():
     return s + "</svg>\n"
 
 
+def gruppe(x, y, r, fill=GRUEN, rand=INK):
+    """Drei Personensymbole in einem Kreis: der Verein als Gemeinschaft."""
+    s = knoten(x, y, r, fill, rand)
+    for dx, dy, k in ((-0.36, 0.06, 0.8), (0.36, 0.06, 0.8), (0, -0.04, 1.0)):
+        cx, cy, q = x + dx * r, y + dy * r, 0.5 * k * r
+        s += f'<circle cx="{f(cx)}" cy="{f(cy - 0.34 * q)}" r="{f(0.3 * q)}" fill="{INK}"/>\n'
+        s += (f'<path d="M{f(cx - 0.52 * q)} {f(cy + 0.62 * q)}A{f(0.52 * q)} {f(0.5 * q)} 0 0 1 '
+              f'{f(cx + 0.52 * q)} {f(cy + 0.62 * q)}Z" fill="{INK}" stroke="{fill}" stroke-width="2"/>\n')
+    return s
+
+
+def institut():
+    """Institutsseite: der Verein verbindet Verwaltung, Wissenschaft, Austausch und Veröffentlichungen."""
+    W, H = 480, 360
+    M = (240, 186)
+    A, B, C, D = (84, 96), (396, 96), (110, 296), (370, 296)
+    s = netz(W, H, M, [A, B, C, D], [((84, 96), (36, 200)), ((396, 96), (444, 200))])
+    s += rathaus(*A, 46)
+    s += buch(*B, 44)
+    s += sprechblase(*C, 40, WEISS, ROT)
+    s += dokument(*D, 40)
+    s += gruppe(*M, 68)
+    return s + "</svg>\n"
+
+
 FELDER = {
     "feld-offene-verwaltung": feld_offene_verwaltung,
     "feld-offene-daten": feld_offene_daten,
@@ -369,6 +394,7 @@ if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "assets/grafiken"
     open(f"{out}/anliegen.svg", "w").write(anliegen_reduziert())
     open(f"{out}/grundsaetze.svg", "w").write(tisch_reduziert())
+    open(f"{out}/institut.svg", "w").write(institut())
     for name, motiv in FELDER.items():
         open(f"{out}/{name}.svg", "w").write(motiv())
     print("ok")

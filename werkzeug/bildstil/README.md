@@ -22,7 +22,7 @@ python3 werkzeug/bildstil/punktfoto.py quelle.jpg ziel.webp 2200 1650 1100 0.08 
 
 ## Flache Grafiken
 
-`grafik.py` erzeugt die reduzierten Grafiken in `assets/grafiken/` (Anliegen, Grundsätze, ab 0.6 die acht Themenfelder `feld-<Anker>.svg`): schwarze Konturen, Grün und Weiß, durchsichtiger Hintergrund, höchstens ein Knoten mit roter Kontur.
+`grafik.py` erzeugt die reduzierten Grafiken in `assets/grafiken/` (Anliegen, Grundsätze, ab 0.6 die acht Themenfelder `feld-<Anker>.svg`, ab 0.7 `institut.svg`): schwarze Konturen, Grün und Weiß, durchsichtiger Hintergrund, höchstens ein Knoten mit roter Kontur.
 
 ```bash
 python3 werkzeug/bildstil/grafik.py assets/grafiken
