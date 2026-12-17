@@ -1,6 +1,6 @@
 # OKNRW Designsystem
 
-Designsystem von Offene Kommunen.NRW Institut e.V. für Website, Webanwendungen und Kommunikationsmaterial. Version 0.5.0 (Entwurf), Stand 2026-12-17. Gestaltung: Damian Paderta.
+Designsystem von Offene Kommunen.NRW Institut e.V. für Website, Webanwendungen und Kommunikationsmaterial. Version 0.6.0 (Entwurf), Stand 2026-12-17. Gestaltung: Damian Paderta.
 
 Enthalten sind Design-Tokens im W3C-Format (DTCG), daraus erzeugte CSS-Variablen, CSS-Komponenten mit Vorschauseiten, ein kleines Skript für Interaktionen, Schriften, Logos, Icons, Richtlinien und Protokolle.
 
@@ -35,7 +35,7 @@ dist/                   erzeugt: oknrw-tokens.css, oknrw-tokens.json, oknrw.css
 css/                    oknrw-components.css (Komponenten), oknrw-fonts.css
 js/oknrw.js             Spotlight, Magnet-Button, Laufband, mobiles Menü, Themenverlauf
 components/             je Komponente .html (Vorschau) und .md (Richtlinien)
-examples/               startseite.html (Startseite nach dem Mockup vom 17.12.2026), Kalenderdatei
+examples/               startseite.html (Startseite nach dem Mockup vom 17.12.2026), themen.html (Themenseite, acht Felder), Kalenderdatei
 docs/                   leitfaden.md, bebuilder.md, entscheidungen.tsv, kontrastprotokoll.tsv, offene-punkte.md
 assets/                 logos/, icons/ (Lucide), grafiken/ (flache Grafiken)
 muster/                 Punktfelder als SVG (Hintergrund, von der CSS geladen)

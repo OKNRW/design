@@ -43,6 +43,7 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Kachel mit Link | Icon Box | `ok-bb-tile` oder `ok-bb-tile--weiss` (auf Flächen) | Feld „Link“ macht die ganze Kachel klickbar; Symbol über `ok-icon-…` |
 | Kanal | Icon Box | `ok-bb-kanal` | ohne Feld „Link“; Links stehen im Text und bekommen einen Pfeil |
 | Partnerlogo | Feature Box | `ok-bb-partner` | Logos unverändert; mobil Breite 1/2 wählen |
+| Linkliste | Column | `ok-bb-linkliste` | Liste `<ul>` mit Pfeil-Links (`ok-link ok-link--arrow`), höchstens vier |
 | Checkliste | Column | `ok-bb-checkliste` | Liste `<ul>`, je Punkt `<strong>Stichwort.</strong> Satz` |
 | Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
 | Beiträge | Blog | `ok-bb-beitraege` | Stil „Grid“ |
@@ -62,9 +63,25 @@ In ein Element „Plain Text“ mit eingeschaltetem Shortcode-Parser setzen. Die
 | --- | --- | --- |
 | `[ok_kennzahlen]` | vier Kennzahlen mit Grafik | keine |
 | `[ok_laufband]` | Laufband mit Stopp-Button | keine; im Bereich `full-width` mit `ok-bb-vollbreit` |
-| `[ok_themenfelder]` | Themenkacheln mit Anteilsbalken | `gruppe="kern"`, `"gewachsen"` oder `"alle"`; `link="/themen/"` (Anker je Thema); `ebene="3"` |
+| `[ok_themenfelder]` | Themenkacheln mit Anteilsbalken | `gruppe="kern"`, `"gewachsen"` oder `"alle"`; `link="/themen/"` (Anker je Thema; `link=""` springt auf derselben Seite zum Anker); `ebene="3"` |
 | `[ok_themenverlauf]` | Tabelle 2013 bis 2026 | keine |
+| `[ok_feldverlauf thema="offene-daten"]` | Säulen je Jahr für ein Feld, mit Zahl der Runden | `thema` = Anker des Felds (siehe unten) |
 | `[ok_chronik]` | Mottos der Barcamps | keine |
 | `[ok_kalenderblatt datum="2027-11-20" notiz="Ort und Anmeldung folgen"]` | Kalenderblatt mit Notiz | `datum` (JJJJ-MM-TT), `kicker`, `notiz`; das Datum gehört zusätzlich in den Text |
 
 Neue Jahre oder Themen kommen in `daten/barcamp-auswertung.json`; die Seiten bleiben unverändert.
+
+## Themenseite (ab 0.6)
+
+Vorlage: `examples/themen.html`. Je Feld ein Bereich mit Bereichs-ID = Anker, Weiß und Fläche im Wechsel; links Kicker, Überschrift h2, Text und `ok-bb-linkliste`, rechts Image `ok-bb-grafik` mit `assets/grafiken/feld-<Anker>.svg` und Plain Text `[ok_feldverlauf thema="<Anker>"]`. Überblick oben mit `[ok_themenfelder link=""]`.
+
+| Feld | Anker | Grafik |
+| --- | --- | --- |
+| Offene Verwaltung und Transparenz | `offene-verwaltung` | `feld-offene-verwaltung.svg` |
+| Offene Daten und Standards | `offene-daten` | `feld-offene-daten.svg` |
+| Beteiligung | `beteiligung` | `feld-beteiligung.svg` |
+| Kommunale Verwaltungsentwicklung | `verwaltungsentwicklung` | `feld-verwaltungsentwicklung.svg` |
+| Digitale Souveränität, freie Software und Gemeingüter | `digitale-souveraenitaet` | `feld-digitale-souveraenitaet.svg` |
+| Gemeinschaft und digitales Ehrenamt | `digitales-ehrenamt` | `feld-digitales-ehrenamt.svg` |
+| Demokratie und Zusammenhalt | `demokratie` | `feld-demokratie.svg` |
+| KI im Gemeinwohl | `ki` | `feld-ki.svg` |

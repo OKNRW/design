@@ -472,3 +472,32 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 /* Bento mit zwei Spalten neben einem Text, z. B. Sammelbände des Science Track; --wide füllt eine ganze Zeile */
 .ok-bento--zwei{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
 @media (max-width:720px){.ok-bento--zwei{grid-template-columns:1fr}}
+
+/* ---------- v0.6 (Entscheidungen 55 bis 57) ---------- */
+
+/* Linkliste: weiterführende Pfeil-Links untereinander, z. B. unter einem Feldtext */
+.ok-linkliste{display:grid;justify-items:start;gap:var(--ok-space-2);margin:var(--ok-space-6) 0 0;padding:0;list-style:none}
+
+/* Feldverlauf: Anteil der Gesprächsrunden eines Themenfelds je Jahr als Säulen.
+   Gemeinsame Skala für alle Felder; Zahlen stehen für Screenreader als Tabelle daneben, beim Zeigen als Hinweis über der Säule. */
+.ok-feldverlauf{margin:0;max-width:560px}
+.ok-feldverlauf__zahl{margin:0 0 var(--ok-space-6);color:var(--ok-text-secondary)}
+.ok-feldverlauf__zahl strong{display:block;padding-top:var(--ok-space-4);border-top:2px solid var(--ok-text-primary);font:600 44px/1.1 var(--ok-font-headline);letter-spacing:-.02em;color:var(--ok-text-primary)}
+.ok-feldverlauf__diagramm{position:relative;padding-top:var(--ok-space-8)}
+.ok-feldverlauf__skala{position:absolute;top:0;left:0;font-size:var(--ok-font-size-klein);line-height:1;color:var(--ok-text-secondary)}
+.ok-feldverlauf__saeulen{display:grid;grid-template-columns:repeat(var(--n,14),minmax(0,1fr));gap:3px;align-items:end;height:120px;margin:0;padding:0;list-style:none;border-bottom:2px solid var(--ok-text-primary);background:linear-gradient(var(--ok-border-subtle),var(--ok-border-subtle)) top/100% 1px no-repeat}
+.ok-feldverlauf__saeulen li{position:relative;height:var(--wert);min-height:2px;border-radius:4px 4px 0 0;background:var(--ok-text-success);transform-origin:bottom}
+.ok-feldverlauf__saeulen li.is-null{background:var(--ok-border-subtle)}
+.ok-feldverlauf__saeulen li:hover,.ok-feldverlauf__saeulen li.is-hover{background:var(--ok-text-primary)}
+.ok-feldverlauf__max{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:6px;font-size:var(--ok-font-size-klein);font-weight:700;line-height:1;white-space:nowrap;color:var(--ok-text-primary)}
+.ok-feldverlauf__saeulen li::after{content:attr(data-wert);position:absolute;bottom:calc(100% + 8px);left:50%;z-index:1;transform:translateX(-50%);padding:6px 10px;border-radius:var(--ok-radius-base);background:var(--ok-bg-base);box-shadow:var(--ok-shadow-menu);font-size:var(--ok-font-size-klein);line-height:1.2;white-space:nowrap;color:var(--ok-text-primary);opacity:0;pointer-events:none;transition:opacity var(--ok-dur-base) var(--ok-ease)}
+.ok-feldverlauf__saeulen li:nth-child(-n+3)::after{left:0;transform:none}
+.ok-feldverlauf__saeulen li:nth-last-child(-n+3)::after{left:auto;right:0;transform:none}
+.ok-feldverlauf__saeulen li:hover::after,.ok-feldverlauf__saeulen li.is-hover::after{opacity:1}
+.ok-feldverlauf__saeulen:hover .ok-feldverlauf__max{opacity:0}
+.ok-feldverlauf__achse{display:flex;justify-content:space-between;margin-top:var(--ok-space-2);font-size:var(--ok-font-size-klein);color:var(--ok-text-secondary)}
+.ok-feldverlauf__text{margin:var(--ok-space-3) 0 0;font-size:var(--ok-font-size-klein);color:var(--ok-text-secondary)}
+@supports (animation-timeline:view()){
+  .ok-feldverlauf__saeulen li{animation:ok-hoch linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+@media (prefers-reduced-motion:reduce){.ok-feldverlauf__saeulen li{animation:none !important;transform:none !important}.ok-feldverlauf__saeulen li::after{transition:none}}

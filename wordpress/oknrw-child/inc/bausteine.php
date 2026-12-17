@@ -11,6 +11,7 @@
  *   [ok_laufband]
  *   [ok_themenfelder gruppe="kern|gewachsen|alle" link="/themen/" ebene="3"]
  *   [ok_themenverlauf]
+ *   [ok_feldverlauf thema="offene-daten"]
  *   [ok_chronik]
  *   [ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="Ort und Anmeldung folgen"]
  *
@@ -195,6 +196,72 @@ function oknrw_sc_themenverlauf() {
 	return $o;
 }
 add_shortcode( 'ok_themenverlauf', 'oknrw_sc_themenverlauf' );
+
+/* ---- [ok_feldverlauf]: Säulen je Jahr für ein Themenfeld; gemeinsame Skala, Werte zusätzlich als Tabelle ---- */
+function oknrw_sc_feldverlauf( $atts ) {
+	$a = shortcode_atts( array( 'thema' => '' ), $atts, 'ok_feldverlauf' );
+	$d = oknrw_daten();
+	if ( empty( $d['jahre'] ) || empty( $d['themen'] ) ) {
+		return oknrw_ohne_daten( 'ok_feldverlauf' );
+	}
+	$feld  = null;
+	$hoch  = 0;
+	foreach ( $d['themen'] as $t ) {
+		if ( empty( $t['anker'] ) ) {
+			continue;
+		}
+		$hoch = max( $hoch, max( $t['anteile'] ) );
+		if ( $t['anker'] === $a['thema'] ) {
+			$feld = $t;
+		}
+	}
+	if ( null === $feld ) {
+		return '<!-- ok_feldverlauf: Thema „' . esc_html( $a['thema'] ) . '“ nicht gefunden -->';
+	}
+	$skala  = max( 10, (int) ( ceil( $hoch / 10 ) * 10 ) );
+	$jahre  = $d['jahre'];
+	$gesamt = (int) $d['runden_gesamt'];
+	$erstes = (int) $jahre[0]['jahr'];
+	$letztes = (int) $jahre[ count( $jahre ) - 1 ]['jahr'];
+	$max_i  = 0;
+	foreach ( $feld['anteile'] as $i => $wert ) {
+		if ( $wert > $feld['anteile'][ $max_i ] ) {
+			$max_i = $i;
+		}
+	}
+	$saeulen = '';
+	$zeilen  = '';
+	foreach ( $feld['anteile'] as $i => $wert ) {
+		$jahr   = (int) $jahre[ $i ]['jahr'];
+		$runden = (int) $jahre[ $i ]['runden'];
+		$klasse = array();
+		if ( 0 === (int) $wert ) {
+			$klasse[] = 'is-null';
+		}
+		if ( $i === $max_i ) {
+			$klasse[] = 'is-max';
+		}
+		$saeulen .= '<li' . ( $klasse ? ' class="' . implode( ' ', $klasse ) . '"' : '' )
+			. ' style="--wert:' . oknrw_zahl( $wert / $skala * 100 ) . '%"'
+			. ' data-wert="' . esc_attr( $jahr . ': ' . (int) $wert . ' % der ' . $runden . ' Runden' ) . '">'
+			. ( $i === $max_i ? '<b class="ok-feldverlauf__max">' . (int) $wert . ' %</b>' : '' ) . '</li>';
+		$zeilen  .= '<tr><th scope="row">' . $jahr . '</th><td>' . (int) $wert . '</td><td>' . $runden . '</td></tr>';
+	}
+	$max_jahr   = (int) $jahre[ $max_i ]['jahr'];
+	$max_runden = (int) $jahre[ $max_i ]['runden'];
+	$name       = wp_strip_all_tags( str_replace( "\u{00AD}", '', $feld['name'] ) );
+	$o  = '<figure class="ok-feldverlauf">';
+	$o .= '<p class="ok-feldverlauf__zahl"><strong>' . (int) $feld['runden'] . '</strong>von ' . $gesamt . ' Gesprächsrunden, ' . $erstes . ' bis ' . $letztes . '</p>';
+	$o .= '<div class="ok-feldverlauf__diagramm" aria-hidden="true"><span class="ok-feldverlauf__skala">' . $skala . ' %</span>';
+	$o .= '<ol class="ok-feldverlauf__saeulen" style="--n:' . count( $feld['anteile'] ) . '">' . $saeulen . '</ol>';
+	$o .= '<div class="ok-feldverlauf__achse"><span>' . $erstes . '</span><span>' . $letztes . '</span></div></div>';
+	$o .= '<figcaption class="ok-feldverlauf__text">Anteil der Runden je Jahr. Höchster Anteil ' . $max_jahr . ': ' . (int) $feld['anteile'][ $max_i ] . ' Prozent der ' . $max_runden . ' Runden.</figcaption>';
+	$o .= '<div class="ok-sr"><table><caption>' . esc_html( $name ) . ': Anteil der Gesprächsrunden je Jahr</caption>'
+		. '<thead><tr><th scope="col">Jahr</th><th scope="col">Anteil in Prozent</th><th scope="col">Runden insgesamt</th></tr></thead>'
+		. '<tbody>' . $zeilen . '</tbody></table></div>';
+	return $o . '</figure>';
+}
+add_shortcode( 'ok_feldverlauf', 'oknrw_sc_feldverlauf' );
 
 /* ---- [ok_chronik]: Barcamp-Mottos auf einer Linie; das jüngste Jahr ist hervorgehoben ---- */
 function oknrw_sc_chronik() {

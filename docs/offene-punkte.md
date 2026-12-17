@@ -36,3 +36,9 @@
 - [ ] Startseite und Open Government nativ neu bauen (Entscheidung 52), danach im BeBuilder öffnen und speichern und die Brücke an der Vorschau prüfen.
 - [ ] Ausgabe von „Plain Text“ mit Shortcode-Parser und von „Caption“ am Image-Element an einer echten Seite prüfen; beide sind bisher nur angenommen.
 - [ ] Themenseite nach den Themenfeldern aufbauen; die Anker der Kacheln (`/themen/#offene-daten` …) dort setzen.
+
+## Themenseite (Version 0.6)
+
+- [ ] Ort der Barcamp-Protokolle klären (Wissensarchiv); bis dahin Platzhalter `[Ort der Protokolle ergänzen]` im Abschnitt Themenverlauf.
+- [ ] Themenseite als BeBuilder-Entwurf nach `examples/themen.html` bauen und die bestehende Seite /themen/ (mit Platzhaltertext unter „Angebote“) ablösen.
+- [ ] Ausgabe von `[ok_feldverlauf]` und `ok-bb-linkliste` an der echten Vorschau prüfen.

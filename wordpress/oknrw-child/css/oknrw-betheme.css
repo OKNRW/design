@@ -1240,3 +1240,15 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
 .ok-icon-users-round { --ok-icon: url(../assets/icons/users-round.svg); }
 .ok-icon-vote { --ok-icon: url(../assets/icons/vote.svg); }
 .ok-icon-x { --ok-icon: url(../assets/icons/x.svg); }
+
+/* 3.16 Linkliste (ok-bb-linkliste, Version 0.6): Liste von Pfeil-Links in einer Column */
+.mcb-column.ok-bb-linkliste .column_attr > ul {
+  display: grid;
+  justify-items: start;
+  gap: var(--ok-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mcb-column.ok-bb-linkliste .column_attr > ul > li { margin: 0; padding: 0; }
+.mcb-column.ok-bb-linkliste .column_attr > ul > li::before { content: none; }
