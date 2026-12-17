@@ -44,6 +44,7 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Kanal | Icon Box | `ok-bb-kanal` | ohne Feld „Link“; Links stehen im Text und bekommen einen Pfeil |
 | Partnerlogo | Feature Box | `ok-bb-partner` | Logos unverändert; mobil Breite 1/2 wählen |
 | Linkliste | Column | `ok-bb-linkliste` | Liste `<ul>` mit Pfeil-Links (`ok-link ok-link--arrow`), höchstens vier |
+| Personenkarte | Our Team | `ok-bb-person` | Stil „vertikal“; Foto aus der Mediathek (Alternativtext leer, der Name steht darunter); Felder E-Mail, LinkedIn, Website werden Symbol-Buttons |
 | Checkliste | Column | `ok-bb-checkliste` | Liste `<ul>`, je Punkt `<strong>Stichwort.</strong> Satz` |
 | Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
 | Beiträge | Blog | `ok-bb-beitraege` | Stil „Grid“ |
@@ -85,3 +86,17 @@ Vorlage: `examples/themen.html`. Je Feld ein Bereich mit Bereichs-ID = Anker, We
 | Gemeinschaft und digitales Ehrenamt | `digitales-ehrenamt` | `feld-digitales-ehrenamt.svg` |
 | Demokratie und Zusammenhalt | `demokratie` | `feld-demokratie.svg` |
 | KI im Gemeinwohl | `ki` | `feld-ki.svg` |
+
+## Institutsseite (ab 0.7)
+
+Vorlage: `examples/institut.html`. Personenkarten als Element „Our Team“ mit `ok-bb-person`, im Vorstand Breite 1/5, im Team 1/6, auf Tablets 1/3 und mobil 1/2. Die sieben Ziele als Icon Box `ok-bb-tile` ohne Link (Breite 1/4), Barcamp und Manifest als Icon Box `ok-bb-tile--weiss` mit Link. Grafik im Leitbild: `assets/grafiken/institut.svg`.
+
+| Ziel | Symbol |
+| --- | --- |
+| Forschung | `ok-icon-file-search` |
+| Bildung | `ok-icon-graduation-cap` |
+| Publikationen | `ok-icon-newspaper` |
+| Kooperationen | `ok-icon-handshake` |
+| Gremienarbeit | `ok-icon-landmark` |
+| Wissensarchiv | `ok-icon-archive` |
+| Beratung und Förderung | `ok-icon-lightbulb` |

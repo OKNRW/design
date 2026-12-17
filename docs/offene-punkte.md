@@ -42,3 +42,12 @@
 - [ ] Ort der Barcamp-Protokolle klären (Wissensarchiv); bis dahin Platzhalter `[Ort der Protokolle ergänzen]` im Abschnitt Themenverlauf.
 - [ ] Themenseite als BeBuilder-Entwurf nach `examples/themen.html` bauen und die bestehende Seite /themen/ (mit Platzhaltertext unter „Angebote“) ablösen.
 - [ ] Ausgabe von `[ok_feldverlauf]` und `ok-bb-linkliste` an der echten Vorschau prüfen.
+
+## Institutsseite (Version 0.7)
+
+- [ ] Gründungsjahr des Barcamps klären: Die bisherige Seite nennt 2011, die Chronik der Barcamp-Mottos beginnt 2013.
+- [ ] Mitgliedschaft: Beitrag, Ablauf und Ziel für „Mitglied werden“ ergänzen; bis dahin führt der Abschluss zum Kontakt.
+- [ ] Alternativtexte der Porträts in der Mediathek prüfen: Einige enthalten den Dateinamen. Leer lassen genügt, weil der Name unter dem Foto steht.
+- [ ] Die Beschriftungen der Kontaktsymbole im Element „Our Team“ setzt Betheme auf Englisch („mail“, „linkedin“, „vcard“). Prüfen, ob sich das ändern lässt.
+- [ ] Ausgabe von `ok-bb-person` an der echten Vorschau prüfen.
+

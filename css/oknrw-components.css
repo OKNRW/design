@@ -501,3 +501,19 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
   .ok-feldverlauf__saeulen li{animation:ok-hoch linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
 }
 @media (prefers-reduced-motion:reduce){.ok-feldverlauf__saeulen li{animation:none !important;transform:none !important}.ok-feldverlauf__saeulen li::after{transition:none}}
+
+/* ---------- v0.7 (Entscheidungen 58 und 59) ---------- */
+/* Personenkarte: Foto hell in Graustufen wie das Gruppenfoto (ok-foto--band), darunter Name, Rolle und
+   Kontaktsymbole als runde Symbol-Buttons (ok-btn--icon). .ok-personen ordnet die Karten im Raster an,
+   mobil zwei nebeneinander. Ohne Foto steht ok-foto__platzhalter im Bildrahmen. */
+.ok-personen{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:var(--ok-space-8) var(--ok-space-6);margin:0;padding:0;list-style:none}
+.ok-person{display:flex;flex-direction:column;min-width:0;margin:0}
+.ok-person__foto{position:relative;margin:0 0 var(--ok-space-4);aspect-ratio:1;overflow:hidden;border-radius:var(--ok-radius-lg);background:var(--ok-bg-mint)}
+.ok-person__foto img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(1.16) contrast(.9);transition:transform var(--ok-dur-slow) var(--ok-ease)}
+.ok-person__foto .ok-foto__platzhalter{min-height:0;height:100%}
+.ok-person:hover .ok-person__foto img,.ok-person.is-hover .ok-person__foto img{transform:scale(1.04)}
+.ok-person__name{margin:0;font-family:var(--ok-font-headline);font-weight:600;font-size:22px;line-height:1.3;color:var(--ok-text-primary);overflow-wrap:anywhere}
+.ok-person__rolle{margin:var(--ok-space-1) 0 0;font-size:var(--ok-font-size-klein);line-height:1.5;color:var(--ok-text-secondary)}
+.ok-person__links{display:flex;flex-wrap:wrap;gap:var(--ok-space-1);margin:var(--ok-space-2) 0 0 calc(-1 * var(--ok-space-3));padding:0;list-style:none}
+.ok-person__links .ok-btn--icon:hover,.ok-person__links .ok-btn--icon.is-hover{background:var(--ok-bg-subtle)}
+@media (prefers-reduced-motion:reduce){.ok-person__foto img,.ok-person:hover .ok-person__foto img,.ok-person.is-hover .ok-person__foto img{transition:none;transform:none}}
