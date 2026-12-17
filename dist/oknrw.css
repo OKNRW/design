@@ -359,10 +359,6 @@ body{margin:0;font-family:var(--ok-font-body);font-size:18px;line-height:1.6;col
 .ok-tile__more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .ok-tile__more .ok-icon{width:18px;height:18px;transition:transform var(--ok-dur-base) var(--ok-ease)}
 .ok-tile:hover .ok-tile__more .ok-icon,.ok-tile.is-hover .ok-tile__more .ok-icon{transform:translate(2px,-2px)}
-.ok-tile--dark{background:var(--ok-neutral-900);border-color:var(--ok-neutral-900);color:var(--ok-text-on-dark)}
-.ok-tile--dark:hover,.ok-tile--dark.is-hover{background:var(--ok-neutral-900);border-color:var(--ok-neutral-900)}
-.ok-tile--dark .ok-tile__icon{background:var(--ok-mint-100);color:var(--ok-neutral-900)}
-.ok-tile--dark .ok-spot::before,.ok-tile--dark.ok-spot::before{background:radial-gradient(420px circle at var(--mx) var(--my),rgba(91,188,86,.28),transparent 45%)}
 
 @media (max-width:720px){.ok-section--hero .ok-hero{grid-template-columns:1fr}.ok-event{grid-template-columns:64px 1fr;gap:var(--ok-space-4);padding:var(--ok-space-4)}.ok-event__day{font-size:28px}.ok-bento{grid-template-columns:1fr}.ok-tile--xl,.ok-tile--wide{grid-column:auto;grid-row:auto}.ok-hero__pattern{width:100%;opacity:.6}.ok-marquee__list li{font-size:18px}}
 @media (prefers-reduced-motion:reduce){.ok-reveal{animation:none !important;opacity:1;transform:none}.ok-marquee__track{animation:none}.ok-marquee__list[aria-hidden]{display:none}.ok-marquee__viewport{-webkit-mask-image:none;mask-image:none}.ok-marquee__track{width:auto}.ok-marquee__list{flex-wrap:wrap;gap:var(--ok-space-4) var(--ok-space-8);padding:var(--ok-space-4) var(--ok-space-16) var(--ok-space-4) var(--ok-space-6)}.ok-marquee__toggle{display:none}.ok-hero__pattern .trace{animation:none}.ok-btn.ok-magnet:hover{transform:none}.ok-tile:hover,.ok-tile:hover .ok-tile__icon{transform:none}}
@@ -572,3 +568,9 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 @media (max-width:720px){.ok-tile{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;column-gap:var(--ok-space-4);row-gap:var(--ok-space-3);padding:var(--ok-space-6) var(--ok-space-4)}.ok-tile>*{grid-column:1 / -1}.ok-tile>.ok-tile__icon{grid-column:1;width:44px;height:44px}.ok-tile>.ok-tile__title{grid-column:2}}
 
 @media (prefers-reduced-motion:reduce){.ok-anteil i,.ok-chronik li::after,.ok-kennzahl__grafik--saeulen i{animation:none !important;transform:none !important}.ok-foto img,.ok-foto:hover img,.ok-foto.is-hover img{transition:none;transform:none}.ok-beitraege__titel a{transition:none}.ok-notiz,.ok-notiz:hover,.ok-notiz.is-hover{transition:none;transform:none;box-shadow:none}.ok-gedanke::before{transition:none}}
+
+/* ---------- v0.5 (Entscheidungen 52 bis 54) ---------- */
+
+/* Bento mit zwei Spalten neben einem Text, z. B. Sammelbände des Science Track; --wide füllt eine ganze Zeile */
+.ok-bento--zwei{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
+@media (max-width:720px){.ok-bento--zwei{grid-template-columns:1fr}}

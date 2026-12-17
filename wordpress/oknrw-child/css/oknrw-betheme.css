@@ -417,3 +417,826 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
   --cmplz_button_settings_text_color: var(--ok-text-primary);
   --cmplz_slider_active_color: var(--ok-text-link);
 }
+
+/* ---- Teil 3: BeBuilder-Elemente mit ok-Klassen (Designsystem 0.5, Entscheidungen 52 bis 54) ----
+   Bereiche (Feld „Class“) tragen die Sektionsklassen des Designsystems: ok-section, ok-section--flaeche,
+   ok-section--hero, ok-section--abschluss, ok-section--knapp, dazu ok-bb-punktfeld oder ok-bb-punktfeld--weiss.
+   Elemente (Feld „Custom classes“) tragen Brückenklassen ok-bb-…: Betheme setzt Element-Klassen an das äußere
+   .mcb-column, an dem die Komponentenklassen Flächen und Abstände doppelt setzen würden. Eine Klasse genügt,
+   Abwandlungen (z. B. ok-bb-tile--weiss) bringen die Grundform mit. Symbole: ok-icon-<Lucide-Name>.
+   Zuordnung Baustein → Element: docs/bebuilder.md. Selektoren geprüft an der Ausgabe von oknrw.de (Stand 2026-12-17). */
+
+/* 3.1 Bereiche. Einheitlicher Elementabstand von 24 px; der Bereich gleicht ihn unten aus (96 px wie .ok-section). */
+.section.ok-section {
+  --mfn-column-gap-bottom: var(--ok-space-6);
+  padding-bottom: calc(var(--ok-space-24) - var(--ok-space-6));
+}
+.section.ok-section--knapp {
+  padding-top: var(--ok-space-12);
+  padding-bottom: calc(var(--ok-space-12) - var(--ok-space-6));
+}
+.section.ok-bb-punktfeld::before,
+.section.ok-bb-punktfeld--weiss::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(../assets/muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;
+  pointer-events: none;
+}
+.section.ok-bb-punktfeld--weiss::before {
+  background: url(../assets/muster/punktfeld-weiss.svg) right -80px top 18% / 1100px auto no-repeat;
+}
+.section.ok-bb-punktfeld > .section_wrapper,
+.section.ok-bb-punktfeld--weiss > .section_wrapper {
+  z-index: 1;
+}
+/* Wrap senkrecht mittig neben einem höheren Nachbarn (z. B. Text neben Foto). */
+.mcb-wrap.ok-bb-mitte {
+  align-self: center;
+}
+/* Element ohne Rand, z. B. Laufband oder Bildband in einem Bereich mit Stil „Full width“. */
+.mcb-column.ok-bb-vollbreit > .mcb-column-inner {
+  margin: 0;
+}
+@media (max-width: 960px) {
+  .section.ok-bb-punktfeld::before {
+    background-size: 1000px auto;
+    background-position: right bottom;
+  }
+  .section.ok-bb-punktfeld--weiss::before {
+    background-size: 760px auto;
+    background-position: right -60px top 40px;
+  }
+}
+@media (max-width: 720px) {
+  .section.ok-section {
+    padding-bottom: calc(var(--ok-space-12) - var(--ok-space-6));
+  }
+}
+
+/* 3.2 Text: Kicker, Einleitung, schmale Spalte (Element „Column“). */
+.mcb-column:is(.ok-bb-kicker, .ok-bb-kicker--akzent, .ok-bb-kicker--sub) > .mcb-column-inner {
+  margin-bottom: var(--ok-space-3);
+}
+.mcb-column:is(.ok-bb-kicker, .ok-bb-kicker--akzent, .ok-bb-kicker--sub) .column_attr {
+  display: flex;
+  align-items: center;
+  gap: var(--ok-space-2);
+  font: var(--ok-font-weight-bold) var(--ok-font-size-label) / var(--ok-line-height-label) var(--ok-font-body);
+  color: var(--ok-text-secondary);
+}
+.mcb-column:is(.ok-bb-kicker, .ok-bb-kicker--akzent, .ok-bb-kicker--sub) .column_attr::before {
+  content: "";
+  display: block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  visibility: visible;
+  border-radius: var(--ok-radius-full);
+  background: var(--ok-brand-gruen);
+}
+.mcb-column:is(.ok-bb-kicker, .ok-bb-kicker--akzent, .ok-bb-kicker--sub) .column_attr::after {
+  content: none;
+}
+.mcb-column:is(.ok-bb-kicker, .ok-bb-kicker--akzent, .ok-bb-kicker--sub) .column_attr > * {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+.mcb-column.ok-bb-kicker--akzent .column_attr::before {
+  background: var(--ok-text-highlight);
+}
+.mcb-column.ok-bb-kicker--sub .column_attr::before {
+  background: none;
+  box-shadow: inset 0 0 0 2px var(--ok-text-success);
+}
+.mcb-column.ok-bb-lead .column_attr,
+.mcb-column.ok-bb-lead .column_attr p {
+  font-size: var(--ok-font-size-lead);
+  line-height: var(--ok-line-height-lead);
+}
+.mcb-column:is(.ok-bb-lead, .ok-bb-schmal) .column_attr {
+  max-width: var(--ok-breite-text);
+}
+.mcb-column:is(.ok-bb-lead, .ok-bb-schmal) .column_attr > :last-child {
+  margin-bottom: 0;
+}
+
+/* 3.3 Überschriften (Element „Heading“): Größe nach Stufe, unabhängig vom gewählten Tag. */
+.mcb-column:is(.ok-bb-display, .ok-bb-h1, .ok-bb-h2, .ok-bb-h3) .title {
+  margin: 0;
+  font-family: var(--ok-font-headline);
+  font-weight: var(--ok-font-weight-semibold);
+  color: var(--ok-text-primary);
+  text-wrap: balance;
+}
+.mcb-column.ok-bb-display .title {
+  font-size: var(--ok-font-size-display);
+  line-height: var(--ok-line-height-display);
+  letter-spacing: var(--ok-tracking-display);
+}
+.mcb-column.ok-bb-h1 .title {
+  font-size: var(--ok-font-size-h1);
+  line-height: var(--ok-line-height-h1);
+  letter-spacing: var(--ok-tracking-h1);
+}
+.mcb-column.ok-bb-h2 .title {
+  font-size: var(--ok-font-size-h2);
+  line-height: var(--ok-line-height-h2);
+  letter-spacing: var(--ok-tracking-h2);
+}
+.mcb-column.ok-bb-h3 .title {
+  font-size: var(--ok-font-size-h3);
+  line-height: var(--ok-line-height-h3);
+  letter-spacing: var(--ok-tracking-h3);
+}
+@media (max-width: 720px) {
+  .mcb-column.ok-bb-display .title {
+    font-size: 36px;
+  }
+}
+
+/* 3.4 Buttons (Element „Button“). ok-bb-zeile stellt mehrere Buttons nebeneinander. */
+.mcb-column:is(.ok-bb-btn--primary, .ok-bb-btn--secondary) a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ok-space-2);
+  min-height: var(--ok-ziel-min);
+  margin: 0;
+  padding: 10px 22px;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  border-radius: var(--ok-radius-base);
+  box-shadow: none;
+  font: var(--ok-font-weight-bold) var(--ok-font-size-fliesstext) / 1.2 var(--ok-font-body);
+  text-decoration: none;
+  transition: background-color var(--ok-dur-base) var(--ok-ease), border-color var(--ok-dur-base) var(--ok-ease), transform var(--ok-dur-base) var(--ok-ease), box-shadow var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column:is(.ok-bb-btn--primary, .ok-bb-btn--secondary) a.button :is(.button_label, .button_icon) {
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+}
+.mcb-column.ok-bb-btn--primary a.button {
+  background: var(--ok-action-primary);
+  border-color: var(--ok-action-primary);
+  color: var(--ok-text-on-action);
+}
+.mcb-column.ok-bb-btn--primary a.button:hover {
+  background: var(--ok-action-primary-hover);
+  border-color: var(--ok-action-primary-hover);
+  color: var(--ok-text-on-action);
+  transform: translateY(var(--ok-lift));
+  box-shadow: var(--ok-shadow-hover);
+}
+.mcb-column.ok-bb-btn--secondary a.button {
+  background: var(--ok-bg-base);
+  border-color: var(--ok-text-primary);
+  color: var(--ok-text-primary);
+}
+.mcb-column.ok-bb-btn--secondary a.button:hover {
+  background: var(--ok-bg-mint);
+  color: var(--ok-text-primary);
+  transform: translateY(var(--ok-lift));
+  box-shadow: var(--ok-shadow-hover);
+}
+/* Pfeil nach dem Text, gleitet beim Hover (wie .ok-btn mit arrow-right). display: block gegen
+   Betheme „.no-hover-tablet a.button:after { display: none }“ auf Tablet und Handy. */
+.mcb-column.ok-bb-pfeil a.button::after {
+  content: "";
+  display: block;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  -webkit-mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
+  mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
+  transition: transform var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column.ok-bb-pfeil a.button:hover::after {
+  transform: translateX(3px);
+}
+.mcb-wrap-inner > .mcb-column.ok-bb-zeile {
+  width: auto;
+}
+
+/* 3.5 Fotos und Grafiken (Element „Image“). Feld „Caption“ wird zur Pille unten links. */
+.mcb-column:is(.ok-bb-foto, .ok-bb-foto--punkt, .ok-bb-foto--band) .image_frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-bg-mint);
+  isolation: isolate;
+}
+.mcb-column:is(.ok-bb-foto, .ok-bb-foto--punkt, .ok-bb-foto--band) .image_wrapper {
+  height: 100%;
+  border: 0;
+}
+.mcb-column:is(.ok-bb-foto, .ok-bb-foto--punkt, .ok-bb-foto--band) .image_wrapper img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(.38) contrast(1.06) brightness(1.04);
+  transition: transform var(--ok-dur-slow) var(--ok-ease);
+}
+.mcb-column:is(.ok-bb-foto, .ok-bb-foto--punkt) .image_frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--ok-mint-300);
+  mix-blend-mode: multiply;
+  opacity: .4;
+  pointer-events: none;
+}
+.mcb-column:is(.ok-bb-foto, .ok-bb-foto--punkt) .image_frame:hover img {
+  transform: scale(1.04);
+}
+.mcb-column:is(.ok-bb-foto, .ok-bb-foto--punkt, .ok-bb-foto--band) .wp-caption-text {
+  position: absolute;
+  left: var(--ok-space-3);
+  bottom: var(--ok-space-3);
+  z-index: 1;
+  width: auto;
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
+  margin: 0;
+  padding: var(--ok-space-1) 10px;
+  border-radius: var(--ok-radius-base);
+  background: var(--ok-bg-base);
+  font-size: var(--ok-font-size-klein);
+  line-height: 1.4;
+  color: var(--ok-text-primary);
+  text-align: left;
+}
+.mcb-column.ok-bb-foto--oben .wp-caption-text {
+  top: var(--ok-space-3);
+  bottom: auto;
+}
+/* Punktbilder (Variante A): keine Filter, feiner Rahmen statt Schleier. */
+.mcb-column.ok-bb-foto--punkt .image_frame {
+  background: var(--ok-bg-base);
+}
+.mcb-column.ok-bb-foto--punkt .image_wrapper img {
+  filter: none;
+}
+.mcb-column.ok-bb-foto--punkt .image_frame::after {
+  background: none;
+  mix-blend-mode: normal;
+  opacity: 1;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--ok-border-subtle);
+}
+/* Bildband: volle Breite (Bereich „Full width“), hell in Schwarz-Weiß. */
+.mcb-column.ok-bb-foto--band > .mcb-column-inner {
+  margin: 0;
+}
+.mcb-column.ok-bb-foto--band .image_frame {
+  border-radius: 0;
+}
+.mcb-column.ok-bb-foto--band .image_wrapper {
+  height: clamp(300px, 40vw, 540px);
+}
+.mcb-column.ok-bb-foto--band .image_wrapper img {
+  object-position: 50% 40%;
+  filter: grayscale(1) brightness(1.16) contrast(.9);
+}
+.mcb-column.ok-bb-foto--band .wp-caption-text {
+  left: max(var(--ok-space-4), calc((100% - var(--ok-breite-inhalt)) / 2));
+}
+/* Seitenverhältnis, falls das Bild selbst ein anderes hat. */
+.mcb-column.ok-bb-format-1-1 .image_wrapper { aspect-ratio: 1 / 1; }
+.mcb-column.ok-bb-format-4-3 .image_wrapper { aspect-ratio: 4 / 3; }
+.mcb-column.ok-bb-format-3-2 .image_wrapper { aspect-ratio: 3 / 2; }
+.mcb-column.ok-bb-format-16-9 .image_wrapper { aspect-ratio: 16 / 9; }
+/* Flache Grafik auf durchsichtigem Grund: ohne Rahmen, Fläche und Hover. */
+.mcb-column.ok-bb-grafik .image_frame,
+.mcb-column.ok-bb-grafik .image_wrapper {
+  margin: 0;
+  border: 0;
+  background: none;
+}
+.mcb-column.ok-bb-grafik .image_wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 3.6 Gleich hohe Elemente in einer Reihe: Kacheln, Kanäle, Partner, Stimmen. */
+.mcb-wrap-inner:has(> .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal, .ok-bb-partner, .ok-bb-stimme)) {
+  align-items: stretch;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal, .ok-bb-partner, .ok-bb-stimme) {
+  display: flex;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal, .ok-bb-partner, .ok-bb-stimme) > .mcb-column-inner {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal, .ok-bb-partner, .ok-bb-stimme) > .mcb-column-inner > * {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 3.7 Kachel (Element „Icon Box“ mit Link): Verlaufsfläche, Symbol im Kreis, Pfeil unten. */
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ok-space-3);
+  min-height: 0;
+  margin: 0;
+  padding: var(--ok-space-6);
+  box-sizing: border-box;
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-verlauf-kachel);
+  color: var(--ok-text-primary);
+  text-align: left;
+  overflow: hidden;
+  transition: transform var(--ok-dur-slow) var(--ok-ease), box-shadow var(--ok-dur-slow) var(--ok-ease), border-color var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box > a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ok-space-3);
+  flex: 1;
+  align-self: stretch;
+  color: inherit;
+  text-decoration: none;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box > a:focus-visible {
+  outline: none;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box:has(> a:focus-visible) {
+  outline: 2px solid var(--ok-border-focus);
+  outline-offset: 3px;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box > a::after {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: auto;
+  background: currentColor;
+  -webkit-mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
+  mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
+  transition: transform var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box:has(> a):hover {
+  transform: translateY(var(--ok-lift-card));
+  box-shadow: var(--ok-shadow-hover);
+  background: var(--ok-verlauf-kachel-hover);
+  border-color: var(--ok-mint-300);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box:hover > a::after {
+  transform: translateX(3px);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .icon_wrapper {
+  position: static;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: var(--ok-radius-full);
+  background: var(--ok-bg-base);
+  box-shadow: none;
+  color: var(--ok-text-primary);
+  font-size: 24px;
+  line-height: 1;
+  transition: transform var(--ok-dur-slow) var(--ok-ease);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .icon_wrapper::before {
+  display: none;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .icon_box:hover .icon_wrapper {
+  transform: none;
+  background: var(--ok-bg-base);
+  color: var(--ok-text-primary);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box:has(> a):hover .icon_wrapper {
+  transform: rotate(-8deg) scale(1.06);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .icon_wrapper i {
+  top: 0;
+  color: inherit;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ok-space-3);
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc_wrapper .title {
+  margin: 0;
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-h4) / var(--ok-line-height-h3) var(--ok-font-headline);
+  letter-spacing: -.01em;
+  color: var(--ok-text-primary);
+  text-wrap: balance;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc_wrapper .title::before {
+  content: none;
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc,
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc p {
+  margin: 0;
+  color: var(--ok-text-primary);
+}
+.mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc p + p {
+  margin-top: var(--ok-space-3);
+}
+/* Weiße Kachel auf Mint- oder Verlaufsflächen. */
+.mcb-column.ok-bb-tile--weiss .icon_box,
+.mcb-column.ok-bb-tile--weiss .icon_box:has(> a):hover {
+  background: var(--ok-bg-base);
+}
+.mcb-column.ok-bb-tile--weiss .icon_wrapper,
+.mcb-column.ok-bb-tile--weiss .icon_box:hover .icon_wrapper {
+  background: var(--ok-bg-mint);
+}
+
+/* 3.8 Kanal (Element „Icon Box“ ohne eigenen Link): Mint-Fläche, Links im Text als Pfeil-Links. */
+.mcb-column.ok-bb-kanal .icon_box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ok-space-3);
+  min-height: 0;
+  margin: 0;
+  padding: var(--ok-space-6);
+  box-sizing: border-box;
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-bg-mint);
+  text-align: left;
+}
+.mcb-column.ok-bb-kanal .icon_wrapper {
+  width: 48px;
+  height: 48px;
+}
+.mcb-column.ok-bb-kanal .desc_wrapper,
+.mcb-column.ok-bb-kanal .desc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ok-space-3);
+  flex: 1;
+  align-self: stretch;
+}
+.mcb-column.ok-bb-kanal .desc > :last-child {
+  margin-top: auto;
+  padding-top: var(--ok-space-2);
+}
+.mcb-column.ok-bb-kanal .desc a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ok-space-1);
+  font-weight: var(--ok-font-weight-bold);
+}
+.mcb-column.ok-bb-kanal .desc a::after {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  -webkit-mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
+  mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
+  transition: transform var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column.ok-bb-kanal .desc a:hover::after {
+  transform: translateX(3px);
+}
+
+/* 3.9 Kacheln mobil: Symbol neben dem Titel (wie .ok-tile). */
+@media (max-width: 720px) {
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box,
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box > a {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: center;
+    column-gap: var(--ok-space-4);
+    row-gap: var(--ok-space-3);
+  }
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box {
+    padding: var(--ok-space-6) var(--ok-space-4);
+  }
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box > a,
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_box > a::after,
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .desc {
+    grid-column: 1 / -1;
+  }
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .desc_wrapper {
+    display: contents;
+  }
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .icon_wrapper {
+    grid-column: 1;
+    width: 44px;
+    height: 44px;
+  }
+  .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss) .desc_wrapper .title {
+    grid-column: 2;
+  }
+}
+
+/* 3.10 Partnerlogo (Element „Feature Box“ wie auf /institut/partner/): weiße Fläche mit feinem Rahmen.
+   Logos bleiben unverändert, nur ihre Größe wird begrenzt. */
+.mcb-column.ok-bb-partner .feature_box,
+.mcb-column.ok-bb-partner .feature_box_wrapper {
+  height: 100%;
+  margin: 0;
+}
+.mcb-column.ok-bb-partner .feature_box_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88px;
+  padding: var(--ok-space-3) var(--ok-space-4);
+  box-sizing: border-box;
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-bg-base);
+  transition: border-color var(--ok-dur-base) var(--ok-ease), transform var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column.ok-bb-partner .feature_box_wrapper:hover {
+  border-color: var(--ok-border-control);
+  transform: translateY(var(--ok-lift));
+}
+.mcb-column.ok-bb-partner .photo_wrapper {
+  width: auto;
+}
+.mcb-column.ok-bb-partner .photo_wrapper img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 64px;
+}
+.mcb-column.ok-bb-partner .desc_wrapper:empty {
+  display: none;
+}
+
+/* 3.11 Checkliste (Element „Column“ mit Liste): Häkchen in zwei Spalten. */
+.mcb-column.ok-bb-checkliste .column_attr ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ok-space-8) var(--ok-space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mcb-column.ok-bb-checkliste .column_attr li {
+  display: flex;
+  gap: var(--ok-space-3);
+  margin: 0;
+}
+.mcb-column.ok-bb-checkliste .column_attr li::before {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: var(--ok-space-1);
+  background: var(--ok-text-success);
+  -webkit-mask: url(../assets/icons/check.svg) center / contain no-repeat;
+  mask: url(../assets/icons/check.svg) center / contain no-repeat;
+}
+@media (max-width: 720px) {
+  .mcb-column.ok-bb-checkliste .column_attr ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 3.12 Stimme (Element „Column“ mit Zitat und Zeile darunter): Karte mit grüner Oberkante. */
+.mcb-column.ok-bb-stimme .column_attr {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ok-space-6);
+  padding: var(--ok-space-6);
+  box-sizing: border-box;
+  border: 1px solid var(--ok-border-subtle);
+  border-top: 4px solid var(--ok-brand-gruen);
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-bg-base);
+}
+.mcb-column.ok-bb-stimme .column_attr::before,
+.mcb-column.ok-bb-stimme .column_attr::after {
+  content: none;
+}
+.mcb-column.ok-bb-stimme blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ok-font-weight-medium) var(--ok-font-size-h4) / 1.4 var(--ok-font-headline);
+  color: var(--ok-text-primary);
+}
+.mcb-column.ok-bb-stimme blockquote p {
+  margin: 0;
+  font: inherit;
+}
+.mcb-column.ok-bb-stimme .column_attr > p {
+  margin: auto 0 0;
+  font-size: var(--ok-font-size-klein);
+  line-height: var(--ok-line-height-klein);
+  color: var(--ok-text-secondary);
+}
+.mcb-column.ok-bb-stimme .column_attr > p strong {
+  color: var(--ok-text-primary);
+}
+
+/* 3.13 Beiträge (Element „Blog“, Stil Grid): Karten wie .ok-card. Ohne Hebebewegung, weil Isotope
+   die Karten absolut setzt; „Do you like it?“ und die Bild-Symbole entfallen. */
+.mcb-column.ok-bb-beitraege .post-item {
+  overflow: hidden;
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-bg-base);
+  transition: box-shadow var(--ok-dur-slow) var(--ok-ease), border-color var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column.ok-bb-beitraege .post-item:hover {
+  box-shadow: var(--ok-shadow-hover);
+  border-color: var(--ok-mint-300);
+}
+.mcb-column.ok-bb-beitraege .post-item .image_frame {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.mcb-column.ok-bb-beitraege .post-item .image_wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 600ms var(--ok-ease);
+}
+.mcb-column.ok-bb-beitraege .post-item:hover .image_wrapper img {
+  transform: scale(1.04);
+}
+.mcb-column.ok-bb-beitraege .post-item .image_wrapper .mask,
+.mcb-column.ok-bb-beitraege .post-item .image_links,
+.mcb-column.ok-bb-beitraege .post-item .button-love {
+  display: none;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-desc-wrapper {
+  padding: var(--ok-space-6);
+}
+.mcb-column.ok-bb-beitraege .post-item .post-desc {
+  padding: 0;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-meta {
+  margin-bottom: var(--ok-space-2);
+  font-size: var(--ok-font-size-klein);
+  color: var(--ok-text-secondary);
+}
+.mcb-column.ok-bb-beitraege .post-item .entry-title {
+  margin: 0 0 var(--ok-space-3);
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-h4) / var(--ok-line-height-h4) var(--ok-font-headline);
+  text-wrap: balance;
+}
+.mcb-column.ok-bb-beitraege .post-item .entry-title a {
+  color: var(--ok-text-primary);
+  text-decoration: none;
+  background-image: linear-gradient(var(--ok-brand-gruen), var(--ok-brand-gruen));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 3px;
+  transition: background-size var(--ok-dur-slow) var(--ok-ease);
+}
+.mcb-column.ok-bb-beitraege .post-item:hover .entry-title a {
+  background-size: 100% 3px;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-footer {
+  margin: var(--ok-space-4) 0 0;
+  padding: 0;
+  background: none;
+  line-height: 1.4;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-links {
+  float: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-links i {
+  display: none;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-more {
+  font-weight: var(--ok-font-weight-bold);
+}
+
+/* 3.14 Weniger Bewegung: keine Hebe-, Dreh- und Zoombewegungen der Brückenklassen. */
+@media (prefers-reduced-motion: reduce) {
+  .mcb-column[class*="ok-bb-"] :is(.icon_box, .icon_wrapper, .feature_box_wrapper, a.button, img),
+  .mcb-column[class*="ok-bb-"] :is(.icon_box, .icon_wrapper, .feature_box_wrapper, a.button, img):hover,
+  .mcb-column[class*="ok-bb-"] .icon_box:hover :is(.icon_wrapper, img),
+  .mcb-column[class*="ok-bb-"] :is(.image_frame, .post-item):hover img,
+  .mcb-column[class*="ok-bb-"] :is(a.button, .icon_box > a, .desc a)::after,
+  .mcb-column[class*="ok-bb-"] :is(a.button, .icon_box > a, .desc a):hover::after,
+  .mcb-column[class*="ok-bb-"] .icon_box:hover > a::after {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* 3.15 Symbole aus Lucide: Klasse ok-icon-<Name> an Icon Box oder Button. Betheme verlangt im Feld „Icon“
+   irgendein Symbol, damit es den Platz ausgibt; die Brücke blendet die Schriftglyphe aus und zeichnet
+   das Lucide-Symbol als Maske in der Textfarbe. Dateien: assets/icons/ (Lucide 0.400.0, ISC). */
+.mcb-column[class*="ok-icon-"] :is(.icon_wrapper, .button_icon) i {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  -webkit-mask: var(--ok-icon) center / contain no-repeat;
+  mask: var(--ok-icon) center / contain no-repeat;
+}
+.mcb-column[class*="ok-icon-"] .button_icon i {
+  width: 20px;
+  height: 20px;
+}
+.mcb-column[class*="ok-icon-"] :is(.icon_wrapper, .button_icon) i::before {
+  content: none;
+}
+.ok-icon-archive { --ok-icon: url(../assets/icons/archive.svg); }
+.ok-icon-arrow-right { --ok-icon: url(../assets/icons/arrow-right.svg); }
+.ok-icon-arrow-up-right { --ok-icon: url(../assets/icons/arrow-up-right.svg); }
+.ok-icon-at-sign { --ok-icon: url(../assets/icons/at-sign.svg); }
+.ok-icon-book-marked { --ok-icon: url(../assets/icons/book-marked.svg); }
+.ok-icon-book-open { --ok-icon: url(../assets/icons/book-open.svg); }
+.ok-icon-building-2 { --ok-icon: url(../assets/icons/building-2.svg); }
+.ok-icon-calendar { --ok-icon: url(../assets/icons/calendar.svg); }
+.ok-icon-calendar-plus { --ok-icon: url(../assets/icons/calendar-plus.svg); }
+.ok-icon-check { --ok-icon: url(../assets/icons/check.svg); }
+.ok-icon-chevron-down { --ok-icon: url(../assets/icons/chevron-down.svg); }
+.ok-icon-chevron-right { --ok-icon: url(../assets/icons/chevron-right.svg); }
+.ok-icon-circle-check { --ok-icon: url(../assets/icons/circle-check.svg); }
+.ok-icon-clipboard-list { --ok-icon: url(../assets/icons/clipboard-list.svg); }
+.ok-icon-code { --ok-icon: url(../assets/icons/code.svg); }
+.ok-icon-database { --ok-icon: url(../assets/icons/database.svg); }
+.ok-icon-download { --ok-icon: url(../assets/icons/download.svg); }
+.ok-icon-euro { --ok-icon: url(../assets/icons/euro.svg); }
+.ok-icon-external-link { --ok-icon: url(../assets/icons/external-link.svg); }
+.ok-icon-eye { --ok-icon: url(../assets/icons/eye.svg); }
+.ok-icon-facebook { --ok-icon: url(../assets/icons/facebook.svg); }
+.ok-icon-file-code-2 { --ok-icon: url(../assets/icons/file-code-2.svg); }
+.ok-icon-file-search { --ok-icon: url(../assets/icons/file-search.svg); }
+.ok-icon-file-text { --ok-icon: url(../assets/icons/file-text.svg); }
+.ok-icon-folder-open { --ok-icon: url(../assets/icons/folder-open.svg); }
+.ok-icon-github { --ok-icon: url(../assets/icons/github.svg); }
+.ok-icon-globe { --ok-icon: url(../assets/icons/globe.svg); }
+.ok-icon-graduation-cap { --ok-icon: url(../assets/icons/graduation-cap.svg); }
+.ok-icon-hand-heart { --ok-icon: url(../assets/icons/hand-heart.svg); }
+.ok-icon-handshake { --ok-icon: url(../assets/icons/handshake.svg); }
+.ok-icon-heart { --ok-icon: url(../assets/icons/heart.svg); }
+.ok-icon-info { --ok-icon: url(../assets/icons/info.svg); }
+.ok-icon-landmark { --ok-icon: url(../assets/icons/landmark.svg); }
+.ok-icon-leaf { --ok-icon: url(../assets/icons/leaf.svg); }
+.ok-icon-library { --ok-icon: url(../assets/icons/library.svg); }
+.ok-icon-lightbulb { --ok-icon: url(../assets/icons/lightbulb.svg); }
+.ok-icon-linkedin { --ok-icon: url(../assets/icons/linkedin.svg); }
+.ok-icon-lock-open { --ok-icon: url(../assets/icons/lock-open.svg); }
+.ok-icon-mail { --ok-icon: url(../assets/icons/mail.svg); }
+.ok-icon-map { --ok-icon: url(../assets/icons/map.svg); }
+.ok-icon-map-pin { --ok-icon: url(../assets/icons/map-pin.svg); }
+.ok-icon-megaphone { --ok-icon: url(../assets/icons/megaphone.svg); }
+.ok-icon-menu { --ok-icon: url(../assets/icons/menu.svg); }
+.ok-icon-message-circle { --ok-icon: url(../assets/icons/message-circle.svg); }
+.ok-icon-messages-square { --ok-icon: url(../assets/icons/messages-square.svg); }
+.ok-icon-mic { --ok-icon: url(../assets/icons/mic.svg); }
+.ok-icon-network { --ok-icon: url(../assets/icons/network.svg); }
+.ok-icon-newspaper { --ok-icon: url(../assets/icons/newspaper.svg); }
+.ok-icon-notebook-pen { --ok-icon: url(../assets/icons/notebook-pen.svg); }
+.ok-icon-pause { --ok-icon: url(../assets/icons/pause.svg); }
+.ok-icon-pen-line { --ok-icon: url(../assets/icons/pen-line.svg); }
+.ok-icon-phone { --ok-icon: url(../assets/icons/phone.svg); }
+.ok-icon-play { --ok-icon: url(../assets/icons/play.svg); }
+.ok-icon-presentation { --ok-icon: url(../assets/icons/presentation.svg); }
+.ok-icon-receipt { --ok-icon: url(../assets/icons/receipt.svg); }
+.ok-icon-rss { --ok-icon: url(../assets/icons/rss.svg); }
+.ok-icon-scale { --ok-icon: url(../assets/icons/scale.svg); }
+.ok-icon-school { --ok-icon: url(../assets/icons/school.svg); }
+.ok-icon-scroll-text { --ok-icon: url(../assets/icons/scroll-text.svg); }
+.ok-icon-search { --ok-icon: url(../assets/icons/search.svg); }
+.ok-icon-shield-check { --ok-icon: url(../assets/icons/shield-check.svg); }
+.ok-icon-sparkles { --ok-icon: url(../assets/icons/sparkles.svg); }
+.ok-icon-tent { --ok-icon: url(../assets/icons/tent.svg); }
+.ok-icon-triangle-alert { --ok-icon: url(../assets/icons/triangle-alert.svg); }
+.ok-icon-users { --ok-icon: url(../assets/icons/users.svg); }
+.ok-icon-users-round { --ok-icon: url(../assets/icons/users-round.svg); }
+.ok-icon-vote { --ok-icon: url(../assets/icons/vote.svg); }
+.ok-icon-x { --ok-icon: url(../assets/icons/x.svg); }

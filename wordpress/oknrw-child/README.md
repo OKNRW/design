@@ -21,9 +21,15 @@ In WordPress unter Design → Themes → Theme hinzufügen → Theme hochladen d
 style.css               Theme-Kopf; Version wird beim Build gesetzt
 functions.php           lädt nach Betheme: assets/css/oknrw.css, css/oknrw-betheme.css,
                         assets/js/oknrw.js (Footer, defer); entfernt Betheme-Schriften und Google Fonts
-css/oknrw-betheme.css   Brücke: Betheme-Ausgabe auf var(--ok-…) umstellen
+css/oknrw-betheme.css   Brücke: Betheme-Ausgabe auf var(--ok-…) umstellen (Teil 1 und 2),
+                        Klassen ok-bb-… und ok-icon-… für BeBuilder-Elemente (Teil 3, ab 0.5)
 inc/update.php          Aktualisierung aus GitHub-Releases
-assets/                 beim Build erzeugt aus dist/, js/, fonts/, muster/, assets/grafiken/ – nicht im Repository
+inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf,
+                        ok_chronik, ok_kalenderblatt (ab 0.5)
+daten/                  barcamp-auswertung.json: Zahlen für die Shortcodes
+assets/                 beim Build erzeugt aus dist/, js/, fonts/, muster/, assets/grafiken/, assets/icons/ – nicht im Repository
+
+Welche Klasse an welches BeBuilder-Element gehört: docs/bebuilder.md.
 ```
 
 ## Aktualisierungen
