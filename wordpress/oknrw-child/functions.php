@@ -65,3 +65,31 @@ add_filter('wp_resource_hints', function ($urls) {
 		return strpos($href, 'fonts.googleapis.com') === false && strpos($href, 'fonts.gstatic.com') === false;
 	}));
 }, 100);
+
+/**
+ * Deutsche Bedienbeschriftungen für Screenreader.
+ * Betheme und WPML geben einige Beschriftungen nur auf Englisch aus (aria-label, Suchhinweis).
+ * Ersetzt genau diese Texte, wenn sie über die Übersetzungsfunktionen laufen.
+ */
+function oknrw_child_beschriftungen() {
+	return array(
+		'Toggle submenu'                          => 'Untermenü öffnen',
+		'mobile menu'                             => 'Menü',
+		'menu close icon'                         => 'Menü schließen',
+		'Back to top icon'                        => 'Nach oben',
+		'Mastodon icon'                           => 'Mastodon',
+		'RSS icon'                                => 'RSS-Feed',
+		'Facebook icon'                           => 'Facebook',
+		'LinkedIn icon'                           => 'LinkedIn',
+		'See all results'                         => 'Alle Ergebnisse anzeigen',
+		'No translations available for this page' => 'Für diese Seite gibt es keine Übersetzung',
+	);
+}
+
+add_filter('gettext', function ($translation, $text) {
+	static $map = null;
+	if (null === $map) {
+		$map = oknrw_child_beschriftungen();
+	}
+	return isset($map[$text]) ? $map[$text] : $translation;
+}, 20, 2);

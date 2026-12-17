@@ -9,3 +9,14 @@
 - [ ] WordPress-Child-Theme auf oknrw.de einsetzen (Entscheidungen 24, 31–36): Umstellung nach `wordpress/oknrw-child/README.md`, Namen der Theme-Optionen eintragen, Buttons, Formulare und Untermenüs auf der Live-Seite prüfen.
 - [ ] Freies Symbol für Mastodon festlegen (Lucide enthält keines).
 - [ ] Tokens in Penpot übernehmen (Entscheidung 22).
+
+## Aus der UX-Prüfung vom 2026-12-17 (Inhalte in BeBuilder, nicht im Theme)
+
+- [ ] Hero der Startseite: Barcamp vom 21. November ist vorbei; Inhalt austauschen.
+- [ ] Button „Sessionplan“ ist rot; als CTA nur Grün (Farbregeln).
+- [ ] Startseite hat vier H1 („AKTUELL“, „Newsletter“, „Matrix“ als H2 setzen) und zwei `main`-Bereiche.
+- [ ] Links ohne zugänglichen Namen: Beitragsbilder der Startseite, Logo „Transparente Zivilgesellschaft“ (Alternativtext), Login-Symbol „➜]“ im Hauptmenü (entfernen oder beschriften).
+- [ ] Unsichtbarer Mastodon-Link (`rel="me"`) ist das erste Tastaturziel; besser als `<link rel="me">` im Kopf ausgeben.
+- [ ] Beitragsbilder werden in der Übersicht auf 960 × 750 beschnitten; Bildformat der Blog-Liste auf 16:9 stellen.
+- [ ] Buttontexte in Satzschreibung und mit Bezug: „Mehr erfahren“, „Mehr laden“, „mehr“ → „Beitrag lesen“.
+- [ ] Mint-Hintergrund #ecf4e7 aus BeBuilder-Feldern durch die Klasse bzw. `--ok-bg-mint` ersetzen.
