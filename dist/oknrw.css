@@ -644,3 +644,16 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 .ok-aufklapper__inhalt li+li{margin-top:var(--ok-space-2)}
 .ok-aufklapper__inhalt li::marker{color:var(--ok-text-secondary)}
 @media (prefers-reduced-motion:reduce){.ok-aufklapper__kopf,.ok-aufklapper__zeichen{transition:none}}
+
+/* ---- v0.10 (Entscheidung 66): Checkliste einspaltig und nummeriert, Badge-Gruppe ---- */
+/* Checkliste in einer Spalte, z. B. in einer halben Breite neben einer zweiten Liste. */
+.ok-checkliste--eine{grid-template-columns:1fr}
+/* Nummerierte Checkliste (ol): Zahl im Ring in text-success statt Häkchen, für Regeln und Reihenfolgen. */
+ol.ok-checkliste{counter-reset:ok-nummer}
+ol.ok-checkliste>li{counter-increment:ok-nummer}
+ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:28px;height:28px;border:2px solid var(--ok-text-success);border-radius:var(--ok-radius-full);font:700 var(--ok-font-size-klein)/1 var(--ok-font-body);color:var(--ok-text-primary)}
+/* Badge-Gruppe: mehrere Badges als Liste, z. B. Zielgruppen. Nicht klickbar. */
+.ok-badges{display:flex;flex-wrap:wrap;gap:var(--ok-space-2);margin:0;padding:0;list-style:none}
+.ok-badges>li{margin:0;max-width:100%}
+/* In der Gruppe darf ein langer Eintrag umbrechen; gleiche Höhe wie ein einzelnes Badge. */
+.ok-badges>.ok-badge{white-space:normal;line-height:1.3;padding-block:5px}

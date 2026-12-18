@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offene Kommunen.NRW – Barcamp (Beispiel, Version 0.10)</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+</head>
+<body>
+<!-- Beispiel der Barcamp-Seite, abgestimmt am 18.12.2026: Ablauf in drei Schritten, Grundsätze und Regeln, Zielgruppen, Kennzahlen und Laufband mit Titeln von Gesprächsrunden, Abschluss mit dem Termin 2027 (Entscheidungen 65 und 66). Texte von oknrw.de/oknrw-barcamp/ übernommen. Keine Fotos von Menschen in diesem Repository, nur Platzhalter. -->
+<a class="ok-skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="ok-header">
+ <a class="ok-header__logo" href="#"><img src="../assets/logos/oknrw-logo-rechteck-eng.png" alt="Offene Kommunen.NRW – zur Startseite" width="1042" height="163"></a>
+ <nav class="ok-nav" aria-label="Hauptmenü"><a href="#ueber">Über uns</a><a href="#themen">Themenfelder</a><a href="#barcamp">Barcamp</a><a href="#verlauf">Wissensarchiv</a><a href="#aktuelles">Stellungnahmen</a></nav>
+ <a class="ok-btn ok-btn--primary ok-header__cta" href="#mitmachen">Mitmachen</a>
+ <button class="ok-btn ok-btn--icon ok-header__menu" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menue" data-ok-menu><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
+ <nav class="ok-header__panel ok-mobile__panel" id="menue" aria-label="Hauptmenü mobil"><ul><li><a href="#ueber">Über uns <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#themen">Themenfelder <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#barcamp">Barcamp <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#verlauf">Wissensarchiv <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#aktuelles">Stellungnahmen <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li></ul><a class="ok-btn ok-btn--primary" href="#mitmachen">Mitmachen</a></nav>
+</header>
+<main id="inhalt">
+
+<!-- Seitenkopf mit Foto der Sessionwand -->
+<section class="ok-section ok-section--hero" aria-labelledby="barcamp-t">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-section__inner ok-split">
+  <div>
+   <p class="ok-kicker">Format</p>
+   <h1 id="barcamp-t" class="ok-h1">Das OKNRW-Barcamp</h1>
+   <p class="ok-lead" style="max-width:560px">Ein Barcamp ist ein offenes Veranstaltungsformat. Die Teilnehmenden gestalten das Programm gemeinsam vor Ort. Anders als bei klassischen Konferenzen gibt es keine vorab festgelegten Vorträge: Alle Beteiligten entwickeln die Inhalte selbst.</p>
+   <div class="ok-row" style="margin-top:var(--ok-space-8)"><a class="ok-btn ok-btn--primary" href="#termin">Zum nächsten Termin<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a><a class="ok-btn ok-btn--secondary" href="https://oknrw.de/veranstaltungen/">Alle Barcamps</a></div>
+  </div>
+  <figure class="ok-foto ok-foto--oben" style="aspect-ratio:4/3"><div class="ok-foto__platzhalter">[Foto vom Barcamp 2026, entsättigt: Themenkarten an der Sessionwand]</div><figcaption>Sessionwand beim Barcamp 2026</figcaption></figure>
+ </div>
+</section>
+
+<!-- Ablauf in drei Schritten -->
+<section id="ablauf" class="ok-section" aria-labelledby="ablauf-t">
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Ablauf</p>
+  <h2 id="ablauf-t" class="ok-h2">Vom Vorschlag zur Session</h2>
+  <p style="margin:var(--ok-space-4) 0 0;max-width:var(--ok-breite-text)">Das Format beruht auf der Idee, dass Wissen durch gemeinsames Lernen und Austausch entsteht. Alle sind zugleich Lernende und Lehrende.</p>
+  <ol class="ok-grid ok-liste-schritte"><li class="ok-reveal"><div><span class="ok-badge ok-badge--outline">Schritt 1</span><h3 class="ok-h4">Sessionplanung</h3><p>Zu Beginn treffen sich alle zur gemeinsamen Sessionplanung. Wer möchte, schlägt ein Thema vor: eine Erfahrung, eine Frage oder ein Projekt. Gemeinsam wird entschieden, wann und wo welches Thema besprochen wird.</p></div></li><li class="ok-reveal"><div><span class="ok-badge ok-badge--outline">Schritt 2</span><h3 class="ok-h4">Sessions</h3><p>Eine Session dauert etwa 45 Minuten. Sie bietet Raum für einen Vortrag, eine Diskussion oder einen praktischen Workshop.</p></div></li><li class="ok-reveal"><div><span class="ok-badge ok-badge--outline">Schritt 3</span><h3 class="ok-h4">Dokumentation</h3><p>Wichtige Erkenntnisse werden festgehalten. So profitieren alle davon, auch nach der Veranstaltung.</p></div></li></ol>
+ </div>
+</section>
+
+<!-- Grundsätze und Regeln -->
+<section id="grundsaetze" class="ok-section ok-section--flaeche" aria-labelledby="grundsaetze-t">
+ <div class="ok-punktfeld ok-punktfeld--weiss" aria-hidden="true"></div>
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Miteinander</p>
+  <h2 id="grundsaetze-t" class="ok-h2" style="margin-bottom:var(--ok-space-12)">Grundsätze und Regeln</h2>
+  <div class="ok-split" style="align-items:start">
+   <div><h3 class="ok-h3" style="margin:0 0 var(--ok-space-6)">Grundsätze</h3><ul class="ok-checkliste ok-checkliste--eine"><li><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Duzen als Standard.</strong> Alle sprechen sich mit Du an. Das schafft Augenhöhe und baut Hierarchien ab.</span></li><li><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Wechseln ist erwünscht.</strong> Das Gesetz der zwei Füße erlaubt es, eine Session zu verlassen und zu einer anderen zu wechseln, wenn man dort mehr lernen kann.</span></li><li><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Geteilte Verantwortung.</strong> Wer eine Session vorschlägt, achtet darauf, dass verschiedene Stimmen gehört werden und das Gespräch produktiv bleibt.</span></li></ul></div>
+   <div><h3 class="ok-h3" style="margin:0 0 var(--ok-space-6)">Barcamp-Regeln</h3><ol class="ok-checkliste ok-checkliste--eine"><li><span><strong>Du redest über das Barcamp.</strong> Teile deine Erfahrungen mit anderen, online und offline.</span></li><li><span><strong>Wenn du etwas beitragen willst, mach eine Session.</strong> Jede Idee und jede Frage ist wertvoll.</span></li><li><span><strong>Keine Zuschauenden, nur Teilnehmende.</strong> Alle sind aktiv beteiligt.</span></li><li><span><strong>So viele Sessions wie nötig laufen gleichzeitig.</strong> Die Vielfalt der Themen hat Vorrang.</span></li><li><span><strong>Hab Spaß.</strong> Die Freude am Lernen und am Austausch steht im Mittelpunkt.</span></li></ol></div>
+  </div>
+ </div>
+</section>
+
+<!-- Teilnehmende -->
+<section id="teilnehmende" class="ok-section" aria-labelledby="teilnehmende-t">
+ <div class="ok-section__inner ok-split">
+  <div>
+   <p class="ok-kicker">Teilnehmende</p>
+   <h2 id="teilnehmende-t" class="ok-h2">Offen für alle</h2>
+   <p style="margin:var(--ok-space-4) 0 0">Das Format trägt Themen bewusst in die Breite und spricht unterschiedliche Gruppen an:</p>
+   <ul class="ok-badges" aria-label="Zielgruppen" style="margin-top:var(--ok-space-4)"><li class="ok-badge">Interessierte Bürger*innen</li><li class="ok-badge">Kommunalpolitiker*innen</li><li class="ok-badge">Verwaltungsmitarbeiter*innen</li><li class="ok-badge">Wissenschaftler*innen</li><li class="ok-badge">Unternehmer*innen</li><li class="ok-badge">Open Knowledge Labs</li><li class="ok-badge">digital Engagierte</li><li class="ok-badge">Datenjournalist*innen</li><li class="ok-badge">Lehrende, Studierende und Schüler*innen</li></ul>
+   <p style="margin:var(--ok-space-4) 0 0">Und alle, die sich für Beteiligung, Engagement und Transparenz in Kommunen interessieren.</p>
+   <p style="margin:var(--ok-space-6) 0 0">Du musst keine Expertin oder Experte sein, um teilzunehmen oder eine Session anzubieten. <span class="ok-akzent-linie">Gerade Neulinge sind herzlich willkommen.</span> Auch Fragen und persönliche Erfahrungen tragen zum Gelingen bei.</p>
+  </div>
+  <figure class="ok-foto ok-foto--oben" style="aspect-ratio:4/3"><div class="ok-foto__platzhalter">[Foto vom Barcamp 2026, entsättigt: Gesprächsrunde im Seminarraum]</div><figcaption>Session beim Barcamp 2026</figcaption></figure>
+ </div>
+</section>
+
+<!-- Sessionthemen: Kennzahlen und Laufband -->
+<section id="themen" class="ok-section ok-section--flaeche" aria-labelledby="themen-t">
+ <div class="ok-punktfeld ok-punktfeld--weiss" aria-hidden="true"></div>
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Sessionthemen</p>
+  <h2 id="themen-t" class="ok-h2">Gesprächsrunden seit 2013</h2>
+  <p style="margin:var(--ok-space-4) 0 var(--ok-space-12);max-width:var(--ok-breite-text)">Die Themen bringen die Teilnehmenden selbst mit. Das Band zeigt Titel von Gesprächsrunden der letzten Barcamps.</p>
+  <ul class="ok-kennzahlen">
+<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-leer"></i><i class="is-leer"></i><i></i><i></i><i></i><i></i><i></i></span><strong>seit 2013</strong>Barcamps in Wuppertal, 2020 und 2021 online</li>
+<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--raster" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><strong>16</strong>Veranstaltungen ausgewertet</li>
+<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--saeulen" aria-hidden="true"><i style="height:14%"></i><i style="height:29%"></i><i style="height:63%"></i><i style="height:51%"></i><i style="height:90%"></i><i style="height:100%"></i><i style="height:59%"></i><i style="height:47%"></i><i style="height:65%"></i><i style="height:20%"></i><i style="height:24%"></i><i style="height:47%"></i><i style="height:47%"></i><i style="height:29%"></i></span><strong>349</strong>Gesprächsrunden dokumentiert, 2013 bis 2026</li>
+<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true"><svg viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle class="ok-kennzahl__ring" cx="22" cy="22" r="18"/><circle class="ok-kennzahl__ring ok-kennzahl__ring--wert" cx="22" cy="22" r="18" stroke-dasharray="84.8 113.1" transform="rotate(-90 22 22)"/></svg></span><strong>45</strong>Minuten dauert eine Gesprächsrunde</li>
+</ul>
+  <p style="margin:var(--ok-space-8) 0 0"><a class="ok-link ok-link--arrow" href="https://oknrw.de/themen/">Themenfelder ansehen<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></p>
+ </div>
+</section>
+
+<!-- Laufband mit Titeln von Gesprächsrunden -->
+<div class="ok-marquee" role="region" aria-label="Gesprächsrunden der letzten Barcamps"><div class="ok-marquee__viewport"><div class="ok-marquee__track"><ul class="ok-marquee__list"><li>Bürgerräte im Austausch</li><li>talfahrt.app: ÖPNV-Daten in Wuppertal</li><li>Freie Texte der Kommunen für transparente KI</li><li>Coopcloud, Genossenschaft, Commons</li><li>Menschen ins Fediverse bewegen</li><li>Kommunale Finanzen und Steuergerechtigkeit</li><li>Generative KI und die Commons</li></ul><ul class="ok-marquee__list" aria-hidden="true"><li>Bürgerräte im Austausch</li><li>talfahrt.app: ÖPNV-Daten in Wuppertal</li><li>Freie Texte der Kommunen für transparente KI</li><li>Coopcloud, Genossenschaft, Commons</li><li>Menschen ins Fediverse bewegen</li><li>Kommunale Finanzen und Steuergerechtigkeit</li><li>Generative KI und die Commons</li></ul></div></div><button class="ok-btn ok-btn--icon ok-marquee__toggle" type="button" aria-label="Laufband anhalten" aria-pressed="false"><svg aria-hidden="true" focusable="false" class="ok-icon ok-pause" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg><svg aria-hidden="true" focusable="false" class="ok-icon ok-play" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg></button></div>
+
+<!-- Abschluss: nächster Termin -->
+<section id="termin" class="ok-section ok-section--flaeche ok-section--abschluss" aria-labelledby="termin-t">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-section__inner ok-split">
+  <div>
+   <p class="ok-kicker">Nächstes Barcamp</p>
+   <h2 id="termin-t" class="ok-h2">Samstag, 20. November 2027</h2>
+   <p class="ok-lead" style="margin:var(--ok-space-4) 0 0;max-width:560px">Ort und Anmeldung folgen. Neuigkeiten kündigen wir im Newsletter und im Matrix-Raum an.</p>
+   <div class="ok-row" style="margin-top:var(--ok-space-8)"><a class="ok-btn ok-btn--primary" href="https://oknrw.de/newsletter/">Newsletter abonnieren<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a><a class="ok-btn ok-btn--secondary" href="oknrw-barcamp-2027.ics" download><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/> <path d="M16 2v4"/> <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"/> <path d="M3 10h18"/> <path d="M16 19h6"/> <path d="M19 16v6"/></svg>Termin speichern</a></div>
+   <p class="ok-small" style="margin:var(--ok-space-3) 0 0">Kalenderdatei im iCal-Format (.ics), ganztägig am 20. November 2027.</p>
+  </div>
+  <div class="ok-collage"><div class="ok-kalender" aria-hidden="true"><div class="ok-kalender__tag"><span class="ok-kalender__zahl">20</span><span>November 2027</span><span class="ok-small">Samstag</span></div><div class="ok-kalender__monat"><b>Mo</b><b>Di</b><b>Mi</b><b>Do</b><b>Fr</b><b>Sa</b><b>So</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-tag">20</i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="ok-notiz"><span class="ok-small ok-notiz__kicker">Save the Date</span><b class="ok-notiz__titel">Ort und Anmeldung folgen</b></div></div>
+ </div>
+</section>
+
+</main>
+
+<footer class="ok-footer">
+ <div class="ok-footer__cols">
+  <div><h2>Themen</h2><ul><li><a href="#themen">Themenfelder</a></li><li><a href="#verlauf">Wissensarchiv</a></li><li><a href="#">Glossar</a></li></ul></div>
+  <div><h2>Projekte</h2><ul><li><a href="https://oknrw.de/oknrw-barcamp/">OKNRW-Barcamp</a></li><li><a href="https://oknrw.de/o-mat-nrw/">O-MAT.NRW</a></li><li><a href="https://oknrw.de/science-tracks-sammelbaende/">Science-Tracks Sammelbände</a></li><li><a href="https://oknrw.de/open-government-manifest-nrw/">Open Government Manifest NRW</a></li></ul></div>
+  <div><h2>Verein</h2><ul><li><a href="#">Satzung</a></li><li><a href="#">Transparenz</a></li><li><a href="#">Kontakt</a></li><li><a href="#">Impressum</a></li><li><a href="#">Datenschutz</a></li></ul></div>
+  <div class="ok-footer__social"><h2>Folgen</h2><ul><li><a href="https://oknrw.de/newsletter/"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Newsletter</a></li><li><a href="https://matrix.to/#/#oknrw-barcamp:matrix.org"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>Matrix</a></li><li><a href="https://nrw.social/@offenekommunen">Fediverse</a></li><li><a href="https://oknrw.de/feed/"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>RSS-Feed</a></li></ul></div>
+ </div>
+ <div class="ok-footer__base"><span>Offene Kommunen.NRW Institut e.V. · [Anschrift ergänzen]</span><span>Inhalte, soweit nicht anders angegeben, unter [Lizenz bestätigen]</span><a class="ok-footer__hoch" href="#inhalt">Nach oben<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></div>
+</footer>
+<script src="../js/oknrw.js"></script>
+</body>
+</html>

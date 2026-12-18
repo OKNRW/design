@@ -1000,14 +1000,18 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
   padding: 0;
   list-style: none;
 }
+/* Symbol absolut links statt Flexbox: sonst würden <strong> und der folgende Text zu getrennten Spalten. */
 .mcb-column.ok-bb-checkliste .column_attr li {
-  display: flex;
-  gap: var(--ok-space-3);
+  position: relative;
+  display: block;
   margin: 0;
+  padding-left: calc(20px + var(--ok-space-3));
 }
 .mcb-column.ok-bb-checkliste .column_attr li::before {
   content: "";
-  flex: none;
+  position: absolute;
+  left: 0;
+  top: 0;
   width: 20px;
   height: 20px;
   margin-top: var(--ok-space-1);
@@ -1499,4 +1503,69 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
     transition: none;
     transform: none;
   }
+}
+
+/* 3.20 Checkliste einspaltig und nummeriert, Badge-Gruppe (Version 0.10, Entscheidung 66).
+   ok-bb-checkliste--eine zusätzlich zu ok-bb-checkliste: eine Spalte, z. B. in einem Wrap 1/2.
+   Eine nummerierte Liste (ol) in ok-bb-checkliste bekommt Zahlen im Ring statt Häkchen.
+   ok-bb-badges: Element „Column“ mit einer Liste (ul); jeder Eintrag wird zum Badge. */
+.mcb-column.ok-bb-checkliste .column_attr ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ok-space-8) var(--ok-space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: ok-nummer;
+}
+.mcb-column.ok-bb-checkliste .column_attr ol li {
+  padding-left: calc(28px + var(--ok-space-3));
+  counter-increment: ok-nummer;
+}
+.mcb-column.ok-bb-checkliste .column_attr ol li::before {
+  content: counter(ok-nummer);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 28px;
+  height: 28px;
+  margin-top: -2px;
+  border: 2px solid var(--ok-text-success);
+  border-radius: var(--ok-radius-full);
+  background: none;
+  -webkit-mask: none;
+  mask: none;
+  font: 700 var(--ok-font-size-klein) / 1 var(--ok-font-body);
+  color: var(--ok-text-primary);
+}
+.mcb-column.ok-bb-checkliste.ok-bb-checkliste--eine .column_attr :is(ul, ol) {
+  grid-template-columns: 1fr;
+}
+@media (max-width: 720px) {
+  .mcb-column.ok-bb-checkliste .column_attr ol {
+    grid-template-columns: 1fr;
+  }
+}
+.mcb-column.ok-bb-badges .column_attr ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ok-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mcb-column.ok-bb-badges .column_attr li {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  margin: 0;
+  padding: 5px 12px;
+  border-radius: var(--ok-radius-full);
+  background: var(--ok-bg-subtle);
+  color: var(--ok-text-primary);
+  font: 700 14px / 1.3 var(--ok-font-body);
+}
+.mcb-column.ok-bb-badges .column_attr li::before {
+  content: none;
 }
