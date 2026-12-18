@@ -1102,6 +1102,14 @@ body:has(.mcb-section.ok-section--hero) #Subheader {
   border-radius: inherit;
   box-shadow: inset 0 0 0 1px var(--ok-border-subtle);
 }
+/* Artworks der Barcamps (Keyvisuals, ab 0.12.2, Entscheidung 70): zusammen mit ok-bb-foto.
+   Farben bleiben unverändert, kein Filter und kein Mint-Schleier; der Bildzoom beim Hover bleibt. */
+.mcb-column.ok-bb-foto--artwork .image_wrapper img {
+  filter: none;
+}
+.mcb-column.ok-bb-foto--artwork .image_frame::after {
+  display: none;
+}
 /* Bildband: volle Breite (Bereich „Full width“), hell in Schwarz-Weiß. */
 .mcb-column.ok-bb-foto--band > .mcb-column-inner {
   margin: 0;

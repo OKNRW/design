@@ -39,6 +39,7 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Foto, entsättigt | Image | `ok-bb-foto` | Feld „Caption“ wird zur Pille; `ok-bb-foto--oben` setzt sie nach oben |
 | Foto in Punktfassung | Image | `ok-bb-foto--punkt` | Seitenverhältnis: `ok-bb-format-1-1`, `-4-3`, `-3-2`, `-16-9` |
 | Bildband | Image | `ok-bb-foto--band` | im Bereich mit Stil `full-width` |
+| Artwork eines Barcamps | Image | `ok-bb-foto ok-bb-foto--artwork` | Keyvisual in Originalfarben, ohne Filter und Schleier (ab 0.12.2), z. B. in Veranstaltungskarten |
 | Grafik | Image | `ok-bb-grafik` | flache Grafik, durchsichtiger Grund |
 | Kachel mit Link | Icon Box | `ok-bb-tile` oder `ok-bb-tile--weiss` (auf Flächen) | Feld „Link“ macht die ganze Kachel klickbar; Symbol über `ok-icon-…` |
 | Kanal | Icon Box | `ok-bb-kanal` | ohne Feld „Link“; Links stehen im Text und bekommen einen Pfeil |
