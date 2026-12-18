@@ -13,4 +13,6 @@ Vorschau auf einen Blogbeitrag in Listen und auf der Startseite.
 
 In BeBuilder (ab 0.9): Wrap mit der Klasse `ok-bb-karte`; darin Image (`ok-bb-foto`), Column `ok-bb-meta`, Heading und eine Column mit genau einem Pfeil-Link, der die ganze Karte klickbar macht.
 
-Klassen: `ok-card`, `ok-card__media`, `__body`, `__meta`, `__title`, `__text`, `__foot`.
+Querkarte (ab 0.11, Entscheidung 68): `ok-card--quer` stellt den neuesten Beitrag über die volle Breite, Bild links (7 Teile), Text rechts (5 Teile), Titel eine Stufe größer (`h3`). Unter 768 px wie eine normale Karte. Darunter folgen die übrigen Beiträge im `ok-grid`. In BeBuilder: Element Blog mit den Klassen `ok-bb-beitraege ok-bb-beitraege--hervor` (Stil Grid); die Brücke macht den ersten Beitrag zur Querkarte, blendet „mehr“ aus und macht die ganze Karte klickbar.
+
+Klassen: `ok-card`, `ok-card--quer`, `ok-card__media`, `__body`, `__meta`, `__title`, `__text`, `__foot`.

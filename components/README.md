@@ -12,7 +12,8 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Grundelemente | [Kicker](Kicker.md) · [Vorschau](Kicker.html) | Einordnung über einer Überschrift, mit grünem Punkt |
 | Grundelemente | [Meldung](Meldung.md) · [Vorschau](Meldung.html) | Hinweis-, Erfolgs- und Fehlermeldung |
 | Inhaltsbausteine | [Anteilsbalken](Anteilsbalken.md) · [Vorschau](Anteilsbalken.html) | Anteil an einer Gesamtzahl, z. B. in Themenkacheln |
-| Inhaltsbausteine | [Beitragskarte](Beitragskarte.md) · [Vorschau](Beitragskarte.html) | Beitrag mit Bild, Kategorie, Datum und Anreißer |
+| Inhaltsbausteine | [Artikel](Artikel.md) · [Vorschau](Artikel.html) | Lesespalte für einen Blogbeitrag mit Autorenzeile |
+| Inhaltsbausteine | [Beitragskarte](Beitragskarte.md) · [Vorschau](Beitragskarte.html) | Beitrag mit Bild, Kategorie, Datum und Anreißer; Querkarte für den neuesten Beitrag |
 | Inhaltsbausteine | [Beitragsliste](Beitragsliste.md) · [Vorschau](Beitragsliste.html) | Hauptbeitrag als Karte und drei weitere als Liste |
 | Inhaltsbausteine | [Checkliste](Checkliste.md) · [Vorschau](Checkliste.html) | Grundsätze mit Häkchen in zwei Spalten |
 | Inhaltsbausteine | [Chronik](Chronik.md) · [Vorschau](Chronik.html) | Stationen über die Jahre auf einer wachsenden Linie |

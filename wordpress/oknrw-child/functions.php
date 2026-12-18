@@ -17,6 +17,9 @@ require_once __DIR__ . '/inc/update.php';
 // Datenbausteine als Shortcodes für BeBuilder (Kennzahlen, Laufband, Themenfelder, Themenverlauf, Chronik, Kalenderblatt).
 require_once __DIR__ . '/inc/bausteine.php';
 
+// Abschluss unter Blogbeiträgen: Autorenzeile, weitere Beiträge, Newsletter (Version 0.11).
+require_once __DIR__ . '/inc/beitrag.php';
+
 /**
  * Designsystem nach Betheme laden, damit die Brücken-Datei bei gleicher Spezifität gewinnt.
  * Betheme-Handles (be.min.css, static.css) werden nur als Abhängigkeit gesetzt, wenn sie

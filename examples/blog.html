@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offene Kommunen.NRW – Blog (Beispiel, Version 0.11)</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+</head>
+<body>
+<!-- Beispiel der Blog-Übersicht, abgestimmt am 18.12.2026 („Karten und Lesespalte“, Entscheidungen 67 und 68): Seitenkopf, der neueste Beitrag als Querkarte, danach Beitragskarten in drei Spalten, Abschluss mit Newsletter und Matrix. Titel und Anreißer von oknrw.de/blog/. Bilder als Platzhalter. -->
+<a class="ok-skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="ok-header">
+ <a class="ok-header__logo" href="#"><img src="../assets/logos/oknrw-logo-rechteck-eng.png" alt="Offene Kommunen.NRW – zur Startseite" width="1042" height="163"></a>
+ <nav class="ok-nav" aria-label="Hauptmenü"><a href="#ueber">Über uns</a><a href="#themen">Themenfelder</a><a href="#barcamp">Barcamp</a><a href="#verlauf">Wissensarchiv</a><a href="#aktuelles">Stellungnahmen</a></nav>
+ <a class="ok-btn ok-btn--primary ok-header__cta" href="#mitmachen">Mitmachen</a>
+ <button class="ok-btn ok-btn--icon ok-header__menu" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menue" data-ok-menu><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
+ <nav class="ok-header__panel ok-mobile__panel" id="menue" aria-label="Hauptmenü mobil"><ul><li><a href="#ueber">Über uns <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#themen">Themenfelder <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#barcamp">Barcamp <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#verlauf">Wissensarchiv <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#aktuelles">Stellungnahmen <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li></ul><a class="ok-btn ok-btn--primary" href="#mitmachen">Mitmachen</a></nav>
+</header>
+<main id="inhalt">
+
+<!-- Seitenkopf -->
+<section class="ok-section ok-section--hero" aria-labelledby="blog-t">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Aktuelles</p>
+  <h1 id="blog-t" class="ok-h1">Blog</h1>
+  <p class="ok-lead" style="max-width:var(--ok-breite-text)">Berichte, Stellungnahmen und Hinweise aus unserer Arbeit, vom Barcamp und von Initiativen, die wir unterstützen.</p>
+ </div>
+</section>
+
+<!-- Beiträge: der neueste quer, danach drei Spalten. In BeBuilder: Element Blog mit ok-bb-beitraege ok-bb-beitraege--hervor -->
+<section class="ok-section ok-section--knapp" aria-label="Beiträge">
+ <div class="ok-section__inner">
+  <article class="ok-card ok-card--quer"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Wahlurne mit Stimmzettel und Lupe]</div></div><div class="ok-card__body"><div class="ok-card__meta"><time datetime="2026-12-17">17. Dezember 2026</time></div><h3 class="ok-card__title"><a href="#">Wahlbeobachtung in NRW: Wir unterstützen die Plattform Wahlen</a></h3><p class="ok-card__text">Am 25. April 2027 wählt Nordrhein-Westfalen einen neuen Landtag. Die Plattform Wahlen organisiert dafür eine unparteiische, zivilgesellschaftliche Wahlbeobachtung nach internationalen Standards.</p></div></article>
+  <div class="ok-grid">
+   <article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Netzwerk aus verbundenen Personen]</div></div><div class="ok-card__body"><div class="ok-card__meta"><time datetime="2026-12-11">11. Dezember 2026</time></div><h3 class="ok-card__title"><a href="#">Demokratie verbindet: Warum wir Teil des landesweiten Bündnisses sind</a></h3><p class="ok-card__text">In Nordrhein-Westfalen engagieren sich viele lokale Initiativen für Demokratie und Zusammenhalt. Das Bündnis „Demokratie verbindet“ gibt ihnen einen gemeinsamen Ort.</p></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Menschen stehen im Kreis]</div></div><div class="ok-card__body"><div class="ok-card__meta"><time datetime="2026-09-22">22. September 2026</time></div><h3 class="ok-card__title"><a href="#">Open Source Board in Dortmund gegründet</a></h3><p class="ok-card__text">Am 18. September ist in Dortmund im Rahmen der Digitalen Woche Dortmund (DiWiDo) das Open Source Board gegründet worden.</p></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Dokument mit der Aufschrift IFG]</div></div><div class="ok-card__body"><div class="ok-card__meta"><time datetime="2026-07-08">8. Juli 2026</time></div><h3 class="ok-card__title"><a href="#">Nein zur IFG-Reform: Ein offener Staat braucht das Informationsfreiheitsgesetz</a></h3><p class="ok-card__text">Die Spitzen von SPD, CDU und CSU haben beschlossen, das Informationsfreiheitsgesetz (IFG) des Bundes grundlegend zu beschneiden. Wir lehnen diese Pläne ab.</p></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Hände halten ein Banner]</div></div><div class="ok-card__body"><div class="ok-card__meta"><time datetime="2026-03-30">30. März 2026</time></div><h3 class="ok-card__title"><a href="#">Nein zum radikalen Umbau der Demokratieförderung</a></h3><p class="ok-card__text">Der Offene Brief des Vereins „Zukunft Demokratie“ trägt inzwischen mehr als 1.000 Unterschriften, von Wohlfahrtsverbänden über Hochschulen bis zu lokalen Initiativen.</p></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Aufgeschlagenes Buch]</div></div><div class="ok-card__body"><div class="ok-card__meta"><span class="ok-badge">Sammelband</span><time datetime="2026-02-12">12. Februar 2026</time></div><h3 class="ok-card__title"><a href="#">OKNRW Barcamp 2025: Science-Track-Sammelband</a></h3><p class="ok-card__text">Der Sammelband „Science-Track 2025“ dokumentiert die wissenschaftlichen Erkenntnisse, Debatten und Praxisprojekte des OKNRW-Barcamps 2025.</p></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Beitragsbild 16:9: Sessionwand mit Themenkarten]</div></div><div class="ok-card__body"><div class="ok-card__meta"><time datetime="2026-02-02">2. Februar 2026</time></div><h3 class="ok-card__title"><a href="#">Rückblende OKNRW-Barcamp 2025</a></h3><p class="ok-card__text">Am 22. November 2025 fand unser Barcamp in Wuppertal statt, unter dem Motto „Dis/connected: Was trennt uns, was verbindet uns“.</p></div></article>
+  </div>
+  <p style="margin:var(--ok-space-8) 0 0;text-align:center"><a class="ok-btn ok-btn--secondary" href="#">Weitere Beiträge laden</a></p>
+ </div>
+</section>
+
+<!-- Abschluss: Newsletter und Matrix -->
+<section class="ok-section ok-section--flaeche ok-section--abschluss" aria-labelledby="blog-abschluss-t">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Auf dem Laufenden bleiben</p>
+  <h2 id="blog-abschluss-t" class="ok-h2">Neue Beiträge per E-Mail</h2>
+  <p class="ok-lead" style="margin:var(--ok-space-4) 0 0;max-width:560px">Neue Beiträge und Termine kündigen wir im Newsletter an. Austausch gibt es im Matrix-Raum des Barcamps.</p>
+  <div class="ok-row" style="margin-top:var(--ok-space-8)"><a class="ok-btn ok-btn--primary" href="https://oknrw.de/newsletter/">Newsletter abonnieren<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a><a class="ok-btn ok-btn--secondary" href="https://matrix.to/#/#oknrw-barcamp:matrix.org">Matrix beitreten</a></div>
+ </div>
+</section>
+
+</main>
+
+<footer class="ok-footer">
+ <div class="ok-footer__cols">
+  <div><h2>Themen</h2><ul><li><a href="#themen">Themenfelder</a></li><li><a href="#verlauf">Wissensarchiv</a></li><li><a href="#">Glossar</a></li></ul></div>
+  <div><h2>Projekte</h2><ul><li><a href="https://oknrw.de/oknrw-barcamp/">OKNRW-Barcamp</a></li><li><a href="https://oknrw.de/o-mat-nrw/">O-MAT.NRW</a></li><li><a href="https://oknrw.de/science-tracks-sammelbaende/">Science-Tracks Sammelbände</a></li><li><a href="https://oknrw.de/open-government-manifest-nrw/">Open Government Manifest NRW</a></li></ul></div>
+  <div><h2>Verein</h2><ul><li><a href="#">Satzung</a></li><li><a href="#">Transparenz</a></li><li><a href="#">Kontakt</a></li><li><a href="#">Impressum</a></li><li><a href="#">Datenschutz</a></li></ul></div>
+  <div class="ok-footer__social"><h2>Folgen</h2><ul><li><a href="https://oknrw.de/newsletter/"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Newsletter</a></li><li><a href="https://matrix.to/#/#oknrw-barcamp:matrix.org"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>Matrix</a></li><li><a href="https://nrw.social/@offenekommunen">Fediverse</a></li><li><a href="https://oknrw.de/feed/"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>RSS-Feed</a></li></ul></div>
+ </div>
+ <div class="ok-footer__base"><span>Offene Kommunen.NRW Institut e.V. · [Anschrift ergänzen]</span><span>Inhalte, soweit nicht anders angegeben, unter [Lizenz bestätigen]</span><a class="ok-footer__hoch" href="#inhalt">Nach oben<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></div>
+</footer>
+<script src="../js/oknrw.js"></script>
+</body>
+</html>

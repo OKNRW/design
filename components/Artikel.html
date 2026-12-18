@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artikel – OKNRW Designsystem</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+<style>body{background:var(--ok-bg-base)}</style>
+</head>
+<body>
+<div class="ok-stage" style="display:block"><span class="ok-cap">Lesespalte mit Kopf, Bild, Text und Autorenzeile</span>
+<article class="ok-artikel">
+ <header class="ok-artikel__kopf">
+  <h1 class="ok-artikel__titel">[Titel des Beitrags in einer bis drei Zeilen]</h1>
+  <p class="ok-artikel__meta"><span class="ok-badge">Sammelband</span><time datetime="2026-12-17">17. Dezember 2026</time></p>
+ </header>
+ <figure class="ok-artikel__bild"><div class="ok-foto__platzhalter">[Beitragsbild 16:9]</div></figure>
+ <div class="ok-artikel__text">
+<p>Der erste Absatz führt in das Thema ein. Die Zeilenlänge bleibt mit höchstens 720 px gut lesbar, der Zeilenabstand beträgt das 1,7-Fache der Schriftgröße.</p>
+<p>Ein <a href="#">Link im Text</a> ist unterstrichen und trägt die Linkfarbe; beim Überfahren wird die Linie kräftiger.</p>
+<h2>Zwischenüberschrift zweiter Ordnung</h2>
+<p>Zwischenüberschriften gliedern längere Beiträge. Sie stehen in Poppins und haben oben mehr Abstand als unten, damit sie zum folgenden Absatz gehören.</p>
+<ul><li>Aufzählungen erhalten etwas Einzug.</li><li>Die Punkte stehen in der zweiten Textfarbe.</li><li>Zwischen den Einträgen liegen 8 px.</li></ul>
+<h3>Zwischenüberschrift dritter Ordnung</h3>
+<ol><li>Nummerierte Listen funktionieren ebenso.</li><li>Die Zahlen stehen in der zweiten Textfarbe.</li></ol>
+<blockquote><p>„[Zitat aus dem Beitrag]“</p><p>[Quelle]</p></blockquote>
+<p>Der letzte Absatz schließt den Beitrag ab.</p>
+ </div>
+ <div class="ok-autor"><span class="ok-autor__bild" aria-hidden="true"></span><div><p class="ok-autor__name"><a href="#">[Name]</a></p><p class="ok-autor__text">[Kurzbeschreibung aus dem Profil]</p></div></div>
+</article>
+</div>
+<div class="ok-stage ok-stage--mint" style="display:block"><span class="ok-cap">Fokus am Link im Text (.is-focus)</span>
+<div class="ok-artikel"><div class="ok-artikel__text"><p>Ein <a class="is-focus" href="#">Link im Text</a> mit sichtbarem Fokusrahmen.</p></div></div>
+</div>
+<script src="../js/oknrw.js"></script>
+</body>
+</html>

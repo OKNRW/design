@@ -52,6 +52,7 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Badge-Gruppe | Column | `ok-bb-badges` | Liste `<ul>`, jeder Eintrag wird zum Badge, z. B. Zielgruppen |
 | Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
 | Beiträge | Blog | `ok-bb-beitraege` | Stil „Grid“ |
+| Beiträge mit Hauptbeitrag | Blog | zusätzlich `ok-bb-beitraege--hervor` | Stil „Grid“, drei Spalten; der neueste Beitrag steht auf der ersten Seite quer über die volle Breite, „mehr“ entfällt, die ganze Karte ist klickbar |
 | Karte (wie Beitragskarte) | Wrap | `ok-bb-karte` am Wrap | darin Image `ok-bb-foto`, Column `ok-bb-meta`, Heading h3, Column mit genau einem Pfeil-Link; die Karte ist als Ganzes klickbar |
 | Metazeile | Column | `ok-bb-meta` | Datum und Ort, 14 px gedämpft |
 | Shortcode über volle Breite | Plain Text | `ok-bb-vollbreit` | z. B. Laufband |
@@ -131,3 +132,11 @@ Vorlage: `examples/veranstaltungen.html`. Seitenkopf mit `[ok_kalenderblatt datu
 ## Barcamp-Seite (ab 0.10)
 
 Vorlage: `examples/barcamp.html`. Seitenkopf mit Foto `ok-bb-foto ok-bb-format-4-3 ok-bb-foto--oben` neben dem Text. Ablauf als drei Wraps 1/3 mit Badge „Schritt n“, Heading h3 und Text, ohne Fotos (die Startseite zeigt die Schritte schon mit Fotos). Grundsätze und Regeln als zwei Wraps 1/2 mit je einer Column `ok-bb-checkliste ok-bb-checkliste--eine`, die Regeln als `<ol>`. Zielgruppen als Column `ok-bb-badges`. Sessionthemen mit `[ok_kennzahlen]` auf einer Sektionsfläche, danach `[ok_laufband]` über die volle Breite. Abschluss mit `[ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="Ort und Anmeldung folgen"]`.
+
+## Blog und Beitragsansicht (ab 0.11)
+
+Vorlagen: `examples/blog.html` und `examples/beitrag.html` (Entscheidungen 67 und 68).
+
+- **Übersicht /blog/** als BeBuilder-Entwurf: Seitenkopf mit Kicker, H1 „Blog“ und Einleitung; Element Blog im Stil „Grid“ mit drei Spalten, `ok-bb-beitraege ok-bb-beitraege--hervor`, ohne Filter, mit „Mehr laden“; Abschluss mit Newsletter und Matrix.
+- **Einzelbeitrag** ohne BeBuilder: Betheme gibt Beiträge mit seiner Vorlage aus. Teil 4 der Brücke stellt sie auf die Lesespalte der Komponente Artikel um (keine Seitenleiste, 720 px). `inc/beitrag.php` hängt Autorenzeile, drei weitere Beiträge und den Abschluss an den Inhalt an. Die Änderung gilt für alle Beiträge, sobald das Child-Theme 0.11 aktiv ist.
+- Beitragsbilder in Übersichten kommen ungeschnitten (Größe „large“ statt 960 × 750 mit Beschnitt); das Seitenverhältnis 16:9 setzt Teil 3.13.
