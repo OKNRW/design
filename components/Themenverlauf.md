@@ -13,4 +13,4 @@ Zeigt als Tabelle, welche Themen in welchem Jahr wie häufig vorkamen.
 
 Tokens: `bg-base`, `mint-100`, `mint-300`, `gruen-400`, `gruen-700`, `text-primary`, `text-secondary`, `text-on-dark`, `border-subtle`, `border-focus`, `radius-lg`, `space-2` bis `space-6`.
 
-Klassen: `ok-verlauf`, `__anzeige` (`is-wert`), `__rahmen`, `__tabelle`, `__n`, `__gruppe`, `__wert` plus `--0` bis `--4`, `__weitere`, `__legende`, `__farbe`; `is-kompakt` setzt das Skript.
+Klassen: `ok-verlauf`, `__anzeige` (`is-wert`), `__rahmen`, `__tabelle`, `__n`, `__gruppe`, `__wert` plus `--0` bis `--4`, `__weitere`, `__legende`, `__farbe`, `__aktion` (Absatz mit dem Button „Weitere Themen zeigen“, 24 px Abstand zur Legende); `is-kompakt` setzt das Skript.
