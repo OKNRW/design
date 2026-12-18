@@ -1569,3 +1569,237 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
 .mcb-column.ok-bb-badges .column_attr li::before {
   content: none;
 }
+
+/* 3.21 Beiträge als Karten mit Hauptbeitrag (Version 0.11, Entscheidung 68).
+   Für alle ok-bb-beitraege: Der Titel-Link spannt sich über die Karte wie bei .ok-card;
+   der Link „mehr“ ohne Ziel im Namen entfällt. Dazu ein Fokusrahmen um die Karte.
+   ok-bb-beitraege--hervor (Blog-Element, Stil Grid, drei Spalten): Raster per CSS Grid statt
+   Isotope-Positionen; der neueste Beitrag steht auf der ersten Seite quer über die volle Breite. */
+.mcb-column.ok-bb-beitraege .post-item {
+  position: relative;
+}
+.mcb-column.ok-bb-beitraege .post-item .entry-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.mcb-column.ok-bb-beitraege .post-item .entry-title a:focus-visible {
+  outline: none;
+}
+.mcb-column.ok-bb-beitraege .post-item .entry-title {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.mcb-column.ok-bb-beitraege .post-item:focus-within {
+  outline: 2px solid var(--ok-border-focus);
+  outline-offset: 3px;
+}
+.mcb-column.ok-bb-beitraege .post-item .post-footer {
+  display: none;
+}
+/* Anreißer höchstens vier Zeilen. */
+.mcb-column.ok-bb-beitraege .post-item .post-excerpt {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+.mcb-column.ok-bb-beitraege--hervor .posts_group {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--ok-space-6);
+  height: auto !important;
+}
+.mcb-column.ok-bb-beitraege--hervor .posts_group::before,
+.mcb-column.ok-bb-beitraege--hervor .posts_group::after {
+  content: none;
+}
+.mcb-column.ok-bb-beitraege--hervor .posts_group .post-item {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  float: none;
+  width: auto !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+.mcb-column.ok-bb-beitraege--hervor .post-item .date_label {
+  display: none;
+}
+body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: center;
+}
+/* Die Clearfix-Pseudoelemente von .post-item würden sonst die erste Rasterzelle belegen. */
+.mcb-column.ok-bb-beitraege--hervor .post-item::before,
+.mcb-column.ok-bb-beitraege--hervor .post-item::after {
+  content: none;
+}
+body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child .post-desc-wrapper {
+  padding: var(--ok-space-8);
+}
+body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child .entry-title {
+  font-size: var(--ok-font-size-h3);
+  line-height: 1.25;
+}
+@media (max-width: 1023px) {
+  .mcb-column.ok-bb-beitraege--hervor .posts_group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .mcb-column.ok-bb-beitraege--hervor .posts_group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child {
+    display: block;
+  }
+  body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child .post-desc-wrapper {
+    padding: var(--ok-space-6);
+  }
+  body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child .entry-title {
+    font-size: var(--ok-font-size-h4);
+  }
+}
+
+/* ---- Teil 4: Beitragsansicht (Version 0.11, Entscheidung 68) ----
+   Einzelbeiträge nutzen die Vorlage von Betheme. Die Brücke stellt sie auf die Lesespalte
+   der Komponente Artikel (.ok-artikel) um. Den Abschluss mit Autorenzeile, weiteren Beiträgen
+   und Newsletter ergänzt inc/beitrag.php am Ende des Inhalts. */
+
+/* 4.1 Keine leere Seitenleiste: Inhalt über die volle Breite. */
+body.single-post .mcb-sidebar {
+  display: none;
+}
+body.single-post .sections_group {
+  float: none;
+  width: 100%;
+}
+
+/* 4.2 Lesespalte: Titel, Datum, Bild und Text höchstens 720 px breit und mittig.
+   Mit #Content, weil Betheme .with_aside #Content .section_wrapper setzt. */
+body.single-post #Subheader .column,
+body.single-post #Content .section-post-header .section_wrapper,
+body.single-post #Content .the_content .section_wrapper {
+  float: none;
+  width: auto;
+  max-width: min(var(--ok-breite-text), calc(100% - 48px));
+  margin-inline: auto;
+}
+/* Der Seitenkopf hat links 15 px Innenabstand und einen eigenen Container; ohne beides
+   steht der Titel genau über dem Text. */
+body.single-post #Subheader {
+  padding-inline: 0;
+}
+body.single-post #Subheader .container {
+  max-width: none;
+  width: auto;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+/* Betheme setzt die Textspalte auf 98 % und rückt Bild und Kopf mit Spaltenabständen ein. */
+body.single-post #Content .the_content_wrapper {
+  width: 100%;
+  padding-inline: 0;
+}
+body.single-post #Content :is(.post-header, .single-photo-wrapper) .mcb-column-inner {
+  margin-inline: 0;
+}
+/* Mobil setzt Betheme .content_wrapper .section_wrapper { max-width: 550px !important } ohne
+   Seitenabstand; deshalb hier ebenfalls !important, mit 24 px je Seite. */
+@media (max-width: 767px) {
+  body.single-post #Content .section-post-header .section_wrapper,
+  body.single-post #Content .the_content .section_wrapper {
+    max-width: calc(100% - 48px) !important;
+  }
+}
+body.single-post #Subheader .title {
+  font: 600 var(--ok-font-size-h1) / 1.12 var(--ok-font-headline);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+@media (max-width: 767px) {
+  body.single-post #Subheader .title {
+    font-size: var(--ok-font-size-h2);
+  }
+}
+body.single-post .section-post-header .post-meta {
+  margin: 0 0 var(--ok-space-6);
+  font-size: var(--ok-font-size-klein);
+  color: var(--ok-text-secondary);
+}
+body.single-post .section-post-header .post-meta .date,
+body.single-post .section-post-header .post-meta .date i {
+  color: var(--ok-text-secondary);
+}
+body.single-post .single-photo-wrapper .image_frame {
+  margin: 0 0 var(--ok-space-12);
+  overflow: hidden;
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
+}
+body.single-post .single-photo-wrapper .image_wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 4.3 Text wie .ok-artikel__text. Nur direkte Kinder, damit der Abschluss unberührt bleibt. */
+body.single-post .the_content_wrapper > * {
+  margin: 0 0 var(--ok-space-6);
+}
+body.single-post .the_content_wrapper > p {
+  line-height: 1.7;
+}
+body.single-post .the_content_wrapper > h2 {
+  margin: var(--ok-space-12) 0 var(--ok-space-4);
+  font: 600 var(--ok-font-size-h3) / 1.25 var(--ok-font-headline);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+body.single-post .the_content_wrapper > h3 {
+  margin: var(--ok-space-8) 0 var(--ok-space-3);
+  font: 600 var(--ok-font-size-h4) / 1.3 var(--ok-font-headline);
+  text-wrap: balance;
+}
+body.single-post .the_content_wrapper > :is(ul, ol) {
+  padding-left: 1.25em;
+}
+body.single-post .the_content_wrapper > :is(ul, ol) li + li {
+  margin-top: var(--ok-space-2);
+}
+body.single-post .the_content_wrapper > blockquote {
+  margin-inline: 0;
+  padding: var(--ok-space-6);
+  border-left: 4px solid var(--ok-brand-gruen);
+  border-radius: 0 var(--ok-radius-lg) var(--ok-radius-lg) 0;
+  background: var(--ok-bg-mint);
+}
+
+/* 4.4 Leere Bereiche von Betheme ausblenden; die Autorenzeile kommt aus inc/beitrag.php. */
+body.single-post .section-post-footer:not(:has(a)),
+body.single-post .section-post-related:not(:has(.post-related)),
+body.single-post.ok-mit-abschluss .section-post-about {
+  display: none;
+}
+
+/* 4.5 Abschluss: volle Breite unter der Lesespalte (#Wrapper schneidet waagerecht ab). */
+body.single-post .the_content_wrapper > .ok-beitrag-abschluss {
+  width: 100vw;
+  margin: var(--ok-space-16) 0 0 calc(50% - 50vw);
+}
+body.single-post .the_content_wrapper > .ok-beitrag-abschluss .ok-autor {
+  max-width: var(--ok-breite-text);
+  margin: 0 auto var(--ok-space-12);
+  padding-inline: 0;
+}
+@media (max-width: 767px) {
+  body.single-post .the_content_wrapper > .ok-beitrag-abschluss .ok-autor {
+    max-width: calc(100% - 48px);
+  }
+}

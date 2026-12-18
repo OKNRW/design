@@ -17,7 +17,7 @@
 - [ ] Startseite hat vier H1 („AKTUELL“, „Newsletter“, „Matrix“ als H2 setzen) und zwei `main`-Bereiche.
 - [ ] Links ohne zugänglichen Namen: Beitragsbilder der Startseite, Logo „Transparente Zivilgesellschaft“ (Alternativtext), Login-Symbol „➜]“ im Hauptmenü (entfernen oder beschriften).
 - [ ] Unsichtbarer Mastodon-Link (`rel="me"`) ist das erste Tastaturziel; besser als `<link rel="me">` im Kopf ausgeben.
-- [ ] Beitragsbilder werden in der Übersicht auf 960 × 750 beschnitten; Bildformat der Blog-Liste auf 16:9 stellen.
+- [ ] Beitragsbilder werden in der Übersicht auf 960 × 750 beschnitten; Bildformat der Blog-Liste auf 16:9 stellen. Vermerk 2026-12-18: ab Child-Theme 0.11 über `inc/beitrag.php` gelöst, an der echten Seite prüfen.
 - [ ] Buttontexte in Satzschreibung und mit Bezug: „Mehr erfahren“, „Mehr laden“, „mehr“ → „Beitrag lesen“.
 - [ ] Mint-Hintergrund #ecf4e7 aus BeBuilder-Feldern durch die Klasse bzw. `--ok-bg-mint` ersetzen.
 
@@ -72,3 +72,11 @@
 - [ ] Fotos bestätigen: Sessionwand und Gesprächsrunde vom Barcamp 2026 aus der Mediathek. Die bisherigen Bilder der Seite (Barcamp-Logo, zwei Fotos von 2018) haben keinen Alternativtext.
 - [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststehen.
 - [ ] Ausgabe von `ok-bb-checkliste--eine`, der nummerierten Liste und `ok-bb-badges` an der echten Vorschau prüfen.
+
+## Blog und Beitragsansicht (Version 0.11)
+
+- [ ] Nach dem Theme-Update einen Beitrag ansehen: Lesespalte, Autorenzeile, weitere Beiträge und Abschluss; prüfen, dass der Autorenkasten von Betheme nicht doppelt erscheint.
+- [ ] Bildbeschnitt prüfen: Übersicht und Startseite (Aktuelles) zeigen Beitragsbilder vollständig in 16:9. Ältere Beiträge ohne 16:9-Bild werden mittig beschnitten.
+- [ ] Profiltexte der Autorinnen und Autoren in WordPress ergänzen (Biografische Angaben); ohne Text bleibt nur der Name.
+- [ ] „Mehr laden“ des Elements Blog mit dem Raster `ok-bb-beitraege--hervor` an der echten Vorschau prüfen (nachgeladene Karten).
+- [ ] Übersicht als BeBuilder-Entwurf bauen (Bauplan in OKNRW/oknrw-website, `inhalte/seiten/bauplan-blog-0.11.md`).
