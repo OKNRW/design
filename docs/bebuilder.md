@@ -74,7 +74,7 @@ In ein Element „Plain Text“ mit eingeschaltetem Shortcode-Parser setzen. Die
 | `[ok_laufband]` | Laufband mit Stopp-Button | keine; im Bereich `full-width` mit `ok-bb-vollbreit` |
 | `[ok_themenfelder]` | Themenkacheln mit Anteilsbalken | `gruppe="kern"`, `"gewachsen"` oder `"alle"`; `link="/themen/"` (Anker je Thema; `link=""` springt auf derselben Seite zum Anker); `ebene="3"` |
 | `[ok_themenverlauf]` | Tabelle 2013 bis 2026 | keine |
-| `[ok_feldverlauf thema="offene-daten"]` | Säulen je Jahr für ein Feld, mit Zahl der Runden | `thema` = Anker des Felds (siehe unten) |
+| `[ok_feldverlauf thema="offene-daten"]` | Säulen je Jahr für ein Feld, mit Zahl der Sessions | `thema` = Anker des Felds (siehe unten) |
 | `[ok_chronik]` | Mottos der Barcamps | `von`, `bis` (Jahre), `links="1"` (Motto verlinkt auf die Seite des Jahres); endet die Reihe vor dem jüngsten Jahr, entfällt der rote Punkt |
 | `[ok_kalenderblatt datum="2027-11-20" notiz="VHS Wuppertal, Anmeldung folgt"]` | Kalenderblatt mit Notiz | `datum` (JJJJ-MM-TT), `kicker`, `notiz`; das Datum gehört zusätzlich in den Text |
 

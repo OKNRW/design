@@ -4,7 +4,7 @@ Zeigt als Tabelle, welche Themen in welchem Jahr wie häufig vorkamen.
 
 - Echte Tabelle (`table`, `caption`, `th scope`); Jahre als Spalten, Themen als Zeilen, gruppiert mit `tbody` und einer Gruppenzeile. Die erste Spalte bleibt beim waagerechten Scrollen stehen.
 - Jedes Feld zeigt die Zahl. Fünf Stufen ergänzen sie: 0 (`bg-base` mit Rahmen, Zahl in `text-secondary`), 1 bis 14 (`mint-100`), 15 bis 29 (`mint-300`), 30 bis 44 (`gruen-400`), ab 45 (`gruen-700`, Zahl weiß). Alle Paare sind im Kontrastprotokoll.
-- Eine Legende nennt die Stufen. Zeile „Runden (n)“ nennt die Fallzahl; Jahre mit weniger als 15 Runden kursiv.
+- Eine Legende nennt die Stufen. Zeile „Sessions (n)“ nennt die Fallzahl; Jahre mit weniger als 15 Sessions kursiv.
 - Mit `oknrw.js`: Anzeige über der Tabelle (Jahr, Thema, Wert und Fallzahl beim Zeigen auf ein Feld) und der Button „Weitere Themen zeigen“ für das `tbody` mit `ok-verlauf__weitere`. Ohne Skript sind alle Zeilen sichtbar und der Button bleibt verborgen.
 - Neue Themen bekommen `ok-neu` hinter dem Namen (Rotakzent).
 - Der Rahmen ist fokussierbar (`tabindex="0"`, `role="region"`), damit die Tabelle per Tastatur scrollt. Fokus: 2 px `border-focus`.

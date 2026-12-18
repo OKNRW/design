@@ -1250,6 +1250,14 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
 .mcb-column.ok-bb-foto--band .wp-caption-text {
   left: max(var(--ok-space-4), calc((100% - var(--ok-breite-inhalt)) / 2));
 }
+/* Bildband als Punktbild (ab 0.17.1, Entscheidung 81): zusammen mit ok-bb-foto--punkt. Grüne Punkte auf Weiß,
+   kein Graufilter; ohne Rahmenlinie, weil das Band über die volle Breite läuft. */
+.mcb-column.ok-bb-foto--band.ok-bb-foto--punkt .image_wrapper img {
+  filter: none;
+}
+.mcb-column.ok-bb-foto--band.ok-bb-foto--punkt .image_frame::after {
+  box-shadow: none;
+}
 /* Seitenverhältnis, falls das Bild selbst ein anderes hat. */
 .mcb-column.ok-bb-format-1-1 .image_wrapper { aspect-ratio: 1 / 1; }
 .mcb-column.ok-bb-format-4-3 .image_wrapper { aspect-ratio: 4 / 3; }
@@ -1262,10 +1270,13 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   border: 0;
   background: none;
 }
+/* Höchstens 420 px breit (ab 0.17.1, Damian 18.12.2026: Grafik neben dem Text wirkte zu groß), mittig in der Spalte. */
 .mcb-column.ok-bb-grafik .image_wrapper img {
   display: block;
   width: 100%;
+  max-width: 420px;
   height: auto;
+  margin-inline: auto;
 }
 
 /* 3.6 Gleich hohe Elemente in einer Reihe: Kacheln, Kanäle, Partner, Stimmen. */

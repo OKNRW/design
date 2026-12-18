@@ -90,6 +90,11 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Sessions, Bildband als Punktbild (Version 0.17.1)
+
+- [ ] Nach dem Theme-Update auf /themen/, /oknrw-barcamp/ und /wissensarchiv/ prüfen, dass Kennzahlen, Themenfelder, Themenverlauf und Chronik „Sessions“ zeigen.
+- [ ] Bildband der Startseite (Punktbild, Medium 7118) in der Vorschau ansehen: Ausschnitt bei 40 % Höhe, Bildunterschrift lesbar.
+
 ## Kopf und Fuß ohne Kante (Version 0.17)
 
 - [ ] Nach dem Theme-Update an /kontakt/, /newsletter/ und einem Beitrag bei Desktop, Tablet (um 1100 px) und Handy ansehen: kein weißer Streifen über dem Seitenkopf, kein Absatz vor dem Fuß.
