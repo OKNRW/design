@@ -100,14 +100,16 @@ html,
 }
 /* Zwischen 768 und 1239 px bricht das Menü in eine zweite Zeile. Die Kopf-Karte ist bei
    header-modern absolut gesetzt und würde dann den Seitentitel überdecken. In diesem Bereich
-   nimmt sie deshalb ihren Platz im Fluss ein (61 px Abstand wie bei Betheme), der Inhalt rückt nach.
+   nimmt sie deshalb ihren Platz im Fluss ein, der Inhalt rückt nach. Abstand oben und unten 24 px
+   (ab Version 0.12; vorher 61 px wie bei Betheme, siehe 2.10).
    flow-root hält die Floats der Karte zusammen; sonst schieben sie den Hero (negativer Abstand) zur Seite. */
 @media only screen and (min-width: 768px) and (max-width: 1239px) {
   #Header #Top_bar:not(.is-sticky) {
     display: flow-root;
     position: relative;
     top: auto;
-    margin-top: 61px;
+    margin-top: var(--ok-space-6);
+    margin-bottom: var(--ok-space-6);
   }
 }
 
@@ -165,13 +167,17 @@ a.button_theme,
   background: var(--ok-bg-base);
 }
 
-/* Mobiles Menü */
+/* Mobiles Menü: Menü-Button rund und weiß mit dunklem Rahmen (ab Version 0.12, Form und Lage in 2.10). */
 #Top_bar .responsive-menu-toggle {
-  background: var(--ok-action-primary);
-  color: var(--ok-text-on-action);
+  background: var(--ok-bg-base);
+  color: var(--ok-text-primary);
 }
 #Side_slide,
 #Side_slide a:not(.button),
+#Side_slide #menu > ul > li:is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a {
+  color: var(--ok-text-primary);
+  box-shadow: inset 4px 0 0 var(--ok-brand-gruen);
+}
 #Side_slide #menu ul li.submenu .menu-toggle {
   color: var(--ok-text-primary);
 }
@@ -416,6 +422,407 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
   --cmplz_button_settings_border_color: var(--ok-border-control);
   --cmplz_button_settings_text_color: var(--ok-text-primary);
   --cmplz_slider_active_color: var(--ok-text-link);
+}
+
+/* 2.10 Menüleiste als schwebende Karte (Version 0.12, Entscheidung 69).
+   Oben steht der Kopf als weiße Karte mit feinem Rahmen; die Menüpunkte sind Pillen in Poppins, rechts steht
+   der Button „Mitmachen“. Nach dem Herunterscrollen erscheint der Kopf als kompakte, leicht durchscheinende
+   Pille oben in der Mitte, mobil als Leiste über die Breite. Die Klasse ok-kopf-schwebt an html setzt
+   js/oknrw.js (Funktion kopf; data-ok-kopf an #Top_bar setzt functions.php). Ohne Skript bleibt die Karte oben.
+   Menüpunkt „Mitmachen“, Schreibweise der Menüpunkte und Wegfall des Login-Punkts: inc/kopf.php.
+   Betheme 29.0.6.1 (geprüft an oknrw.de, Stand 2026-12-18): Menü ab 1008 px in der Karte, bis 1239 px in einer
+   zweiten Zeile; darunter Menü-Button und Seitenmenü #Side_slide. Unter 768 px ist #Top_bar selbst die Karte. */
+
+/* Abstände: Karte 24 px unter dem oberen Rand (vorher 61 px), Inhalt 24 px unter der Karte.
+   flow-root: Der Kopf hält den Abstand der Karte selbst, damit nichts springt, wenn sie schwebt. */
+#Header {
+  display: flow-root;
+}
+#Header .top_bar_left {
+  border-radius: var(--ok-radius-lg);
+}
+@media only screen and (min-width: 1240px) {
+  #Header #Top_bar:not(.is-sticky) {
+    top: var(--ok-space-6);
+  }
+  #Header_wrapper #Header {
+    min-height: 141px; /* 24 + Karte 93 + 24 */
+  }
+  /* Menü rechts in der Karte, Mitmachen an der rechten Kante. */
+  #Header #Top_bar:not(.is-sticky) .menu_wrapper {
+    float: right;
+    margin-right: var(--ok-space-3);
+  }
+}
+/* 1008 bis 1239 px: Menü in der zweiten Zeile, eingerückt wie die Schrift des Logos. */
+@media only screen and (min-width: 1008px) and (max-width: 1239px) {
+  #Header #Top_bar .menu_wrapper {
+    padding-left: var(--ok-space-4);
+  }
+}
+
+/* Menüpunkte als Pillen (ab 1008 px). Hover Dunkelmint; aktive Seite Mint mit grünem Balken,
+   damit sie nicht nur an der Farbe zu erkennen ist. Betheme (menu-highlight) setzt Abstände,
+   Zeilenhöhe und Hintergrund mit hoher Spezifität; #Header davor liegt darüber. */
+@media only screen and (min-width: 1008px) {
+  #Top_bar .menu > li {
+    margin: 0 2px;
+  }
+  #Header #Top_bar #menu > ul > li > a {
+    margin: 23px 0; /* (90 - 44) / 2: Pille mittig in der Kartenzeile */
+    padding: 0;
+    border-radius: var(--ok-radius-full);
+    background: transparent;
+  }
+  #Header #Top_bar .menu > li > a > span:not(.description) {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--ok-space-1);
+    padding: 0 14px;
+    line-height: 44px;
+    border-radius: var(--ok-radius-full);
+    font-family: var(--ok-font-headline);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ok-text-primary);
+    transition: background-color var(--ok-dur-base) var(--ok-ease);
+  }
+  #Top_bar .menu > li > a:hover > span,
+  #Top_bar .menu > li.hover > a > span {
+    background: var(--ok-bg-subtle);
+  }
+  #Top_bar .menu > li:is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a > span {
+    background: var(--ok-bg-mint);
+  }
+  #Top_bar .menu > li:is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a > span::before {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 6px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--ok-brand-gruen);
+  }
+  #Top_bar .menu > li:is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a:hover > span,
+  #Top_bar .menu > li:is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor).hover > a > span {
+    background: var(--ok-bg-subtle);
+  }
+
+  /* Untermenü: Pfeil (Lucide chevron-down) am Menüpunkt, Liste als Karte mit Rahmen. */
+  #Top_bar .menu > li.menu-item-has-children > a > span::after {
+    content: "";
+    flex: none;
+    width: 16px;
+    height: 16px;
+    background: currentColor;
+    -webkit-mask: url(../assets/icons/chevron-down.svg) center / contain no-repeat;
+    mask: url(../assets/icons/chevron-down.svg) center / contain no-repeat;
+    transition: transform var(--ok-dur-base) var(--ok-ease);
+  }
+  #Top_bar .menu > li.menu-item-has-children.hover > a > span::after {
+    transform: rotate(180deg);
+  }
+  #Top_bar .menu > li ul {
+    padding: var(--ok-space-2);
+    border: 1px solid var(--ok-border-subtle);
+    border-radius: var(--ok-radius-lg);
+  }
+  #Top_bar .menu > li ul li a {
+    border-radius: var(--ok-radius-base);
+  }
+  /* Das Menü steht rechts: Untermenü an der rechten Kante des Menüpunkts ausrichten, damit es im Bild bleibt. */
+  #Header #Top_bar .menu > li > ul {
+    left: auto;
+    right: 0;
+  }
+
+  /* Mitmachen: Primärbutton (wie .ok-btn--primary) in der Menüzeile. */
+  #Top_bar .menu > li.ok-menu-cta {
+    margin-left: var(--ok-space-3);
+  }
+  #Header #Top_bar #menu > ul > li.ok-menu-cta > a {
+    border-radius: var(--ok-radius-base);
+  }
+  #Header #Top_bar .menu > li.ok-menu-cta > a > span:not(.description) {
+    padding: 0 20px;
+    border-radius: var(--ok-radius-base);
+    background: var(--ok-action-primary);
+    color: var(--ok-text-on-action);
+    font-family: var(--ok-font-body);
+    font-weight: 700;
+    transition: background-color var(--ok-dur-base) var(--ok-ease), transform var(--ok-dur-base) var(--ok-ease), box-shadow var(--ok-dur-base) var(--ok-ease);
+  }
+  #Top_bar .menu > li.ok-menu-cta > a:hover > span,
+  #Top_bar .menu > li.ok-menu-cta.hover > a > span {
+    background: var(--ok-action-primary-hover);
+    transform: translateY(var(--ok-lift));
+    box-shadow: var(--ok-shadow-hover);
+  }
+}
+
+/* Login-Punkt im Menü entfällt (Anmeldung über /wp-admin/). */
+#Top_bar #menu li.menu-item-object-login,
+#Side_slide #menu li.menu-item-object-login {
+  display: none;
+}
+
+/* Menü-Button (bis 1007 px): rund, 48 px, weiß mit Rahmen border-control (3:1), mittig an der rechten
+   Kante der Karte. Ersetzt das grüne Quadrat; die Größe 64 px kommt aus einer Regel mit !important
+   in den Theme-Optionen, daher hier ebenfalls !important. */
+@media only screen and (max-width: 1007px) {
+  #Header #Top_bar a.responsive-menu-toggle {
+    position: absolute;
+    top: 50% !important;
+    right: var(--ok-space-3);
+    left: auto;
+    width: 48px !important;
+    height: 48px !important;
+    margin: -24px 0 0 !important;
+    box-sizing: border-box;
+    border: 1px solid var(--ok-border-control);
+    border-radius: var(--ok-radius-full);
+    font-size: 22px !important;
+    line-height: 46px !important;
+    transition: background-color var(--ok-dur-base) var(--ok-ease);
+  }
+  #Header #Top_bar a.responsive-menu-toggle i {
+    font-size: 22px !important;
+    line-height: 46px;
+  }
+  #Header #Top_bar a.responsive-menu-toggle:hover {
+    background: var(--ok-bg-subtle);
+  }
+}
+
+/* Mobil (bis 767 px): Karte mit 12 px Rand statt Überstand, Leitlogo statt der alten Quadratmarke
+   (Designsystem: Quadrat nur, wo es zwingend ist). */
+@media only screen and (max-width: 767px) {
+  html body:not(.template-slider) #Header_wrapper {
+    padding-top: var(--ok-space-3);
+  }
+  #Header #Top_bar {
+    position: relative;
+    box-sizing: border-box;
+    width: auto;
+    margin: 0 var(--ok-space-3) var(--ok-space-6);
+    border-radius: var(--ok-radius-lg);
+  }
+  #Header #Top_bar .column {
+    box-sizing: border-box;
+    margin: 0 !important; /* Betheme mobil: .column { margin-bottom: 10px !important } */
+    padding: var(--ok-space-3) 72px var(--ok-space-3) var(--ok-space-4);
+  }
+  #Header #Top_bar .logo {
+    width: auto;
+    height: auto;
+    margin: 0;
+  }
+  #Header #Top_bar #logo {
+    height: auto !important; /* Betheme (mobile-header-mini): 50 px mit !important */
+    line-height: 0 !important;
+    margin: 0;
+    padding: 0;
+  }
+  #Header #Top_bar #logo img.logo-mobile {
+    display: none;
+  }
+  #Header #Top_bar #logo img.logo-main {
+    display: block;
+    width: 240px;
+    height: auto;
+    max-width: 100%;
+    max-height: none !important;
+  }
+}
+
+/* Schwebend (html.ok-kopf-schwebt): Pille oben in der Mitte, Weiß 86 % (bg-base, halbtransparent)
+   mit Weichzeichner wie .ok-header. Leitlogo 40 px hoch (Mindesthöhe im Kopfbereich). */
+html.ok-kopf-schwebt #Header #Top_bar {
+  position: fixed;
+  top: var(--ok-space-3);
+  left: 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - 2 * var(--ok-space-3));
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  z-index: 800;
+  animation: ok-kopf-ein var(--ok-dur-slow) var(--ok-ease);
+}
+html.ok-kopf-schwebt body.admin-bar #Header #Top_bar {
+  top: calc(var(--ok-space-3) + var(--wp-admin--admin-bar--height, 32px));
+}
+html.ok-kopf-schwebt #Header #Top_bar .container {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+html.ok-kopf-schwebt #Header #Top_bar .column {
+  display: block;
+  float: none;
+  width: auto;
+  margin: 0 !important;
+  padding: 0;
+}
+html.ok-kopf-schwebt #Header #Top_bar .top_bar_left {
+  float: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ok-space-3);
+  width: auto;
+  height: 60px;
+  box-sizing: border-box;
+  padding: 0 var(--ok-space-2) 0 var(--ok-space-4);
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-full);
+  background: rgba(255, 255, 255, 0.86);
+  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  backdrop-filter: saturate(1.4) blur(12px);
+}
+html.ok-kopf-schwebt #Header #Top_bar .logo {
+  flex: none;
+  float: none;
+  width: auto;
+  height: auto;
+  margin: 0;
+}
+html.ok-kopf-schwebt #Header #Top_bar #logo {
+  height: 40px !important;
+  line-height: 0 !important;
+  margin: 0;
+  padding: 0;
+}
+html.ok-kopf-schwebt #Header #Top_bar #logo img.logo-mobile {
+  display: none;
+}
+html.ok-kopf-schwebt #Header #Top_bar #logo img.logo-main {
+  display: block;
+  width: auto;
+  height: 40px;
+  max-width: none;
+  max-height: none !important;
+}
+html.ok-kopf-schwebt #Header #Top_bar .menu_wrapper {
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+}
+@media only screen and (min-width: 1008px) {
+  html.ok-kopf-schwebt #Header #Top_bar #menu > ul > li > a {
+    margin: 9px 0; /* (58 - 40) / 2: Untermenü schließt an die Pille an */
+  }
+  html.ok-kopf-schwebt #Header #Top_bar .menu > li > a > span:not(.description) {
+    padding: 0 12px;
+    line-height: 40px;
+    font-size: 15px;
+  }
+  html.ok-kopf-schwebt #Top_bar .menu > li > a > span::before {
+    left: 12px;
+    right: 12px;
+    bottom: 5px;
+  }
+  html.ok-kopf-schwebt #Top_bar .menu > li.ok-menu-cta {
+    margin-left: var(--ok-space-2);
+  }
+  html.ok-kopf-schwebt #Header #Top_bar .menu > li.ok-menu-cta > a > span:not(.description) {
+    padding: 0 16px;
+  }
+}
+@media only screen and (max-width: 1007px) {
+  html.ok-kopf-schwebt #Header #Top_bar {
+    top: var(--ok-space-2);
+    left: var(--ok-space-2);
+    right: var(--ok-space-2);
+    translate: none;
+    width: auto;
+    max-width: none;
+  }
+  html.ok-kopf-schwebt #Header #Top_bar .top_bar_left {
+    padding: 0 64px 0 var(--ok-space-4);
+  }
+  html.ok-kopf-schwebt #Header #Top_bar #logo img.logo-main {
+    width: 240px;
+    height: auto;
+    max-width: 100%;
+  }
+  html.ok-kopf-schwebt #Header #Top_bar #logo {
+    height: auto !important;
+  }
+  html.ok-kopf-schwebt #Header #Top_bar a.responsive-menu-toggle {
+    right: 6px;
+  }
+}
+
+/* Seitenmenü (#Side_slide, bis 1007 px): Menüpunkte in Poppins 600 wie .ok-mobile__panel,
+   Untermenü in Open Sans, Mitmachen als Button über die Breite. */
+#Side_slide #menu ul li {
+  border-top: 1px solid var(--ok-border-subtle);
+}
+#Side_slide #menu ul li a {
+  padding: 12px 8px 12px 24px;
+  font-family: var(--ok-font-headline);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ok-text-primary);
+}
+#Side_slide #menu ul li ul li a {
+  padding-left: 40px;
+  font-family: var(--ok-font-body);
+  font-size: 18px;
+  font-weight: 400;
+}
+#Side_slide #menu ul li.submenu .menu-toggle {
+  top: 4px;
+  width: 48px;
+  height: 48px;
+  line-height: 48px;
+  opacity: 1;
+}
+#Side_slide #menu li.ok-menu-cta {
+  border-top: 0;
+  border-bottom: 0;
+  padding: var(--ok-space-6) var(--ok-space-6) 0;
+  box-sizing: border-box;
+}
+#Side_slide #menu li.ok-menu-cta > a {
+  margin: 0;
+  padding: 0 var(--ok-space-4);
+  border-radius: var(--ok-radius-base);
+  background: var(--ok-action-primary);
+  color: var(--ok-text-on-action);
+  font-family: var(--ok-font-body);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 52px;
+  text-align: center;
+}
+#Side_slide #menu li.ok-menu-cta > a:hover {
+  background: var(--ok-action-primary-hover);
+}
+
+/* Kein zweiter Seitentitel: Seiten mit eigenem Seitenkopf (Bereich ok-section--hero) blenden den
+   Titel von Betheme (#Subheader mit h1) aus. */
+body:has(.mcb-section.ok-section--hero) #Subheader {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.ok-kopf-schwebt #Header #Top_bar {
+    animation: none;
+  }
+  #Top_bar .menu > li.ok-menu-cta > a:hover > span,
+  #Top_bar .menu > li.ok-menu-cta.hover > a > span {
+    transform: none;
+  }
 }
 
 /* ---- Teil 3: BeBuilder-Elemente mit ok-Klassen (Designsystem 0.5, Entscheidungen 52 bis 54) ----

@@ -1,4 +1,4 @@
-/* OKNRW Designsystem: Verhalten für Spotlight, Magnet-Buttons, Laufband, mobiles Menü und Themenverlauf. Ohne Abhängigkeiten. */
+/* OKNRW Designsystem: Verhalten für Spotlight, Magnet-Buttons, Laufband, mobiles Menü, Themenverlauf und schwebenden Kopfbereich. Ohne Abhängigkeiten. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function spot(el) {
@@ -74,6 +74,43 @@
       anzeige.classList.add('is-wert');
     });
   }
+  // Kopfbereich als schwebende Karte: Nach dem Herunterscrollen bekommt das Element die Klasse is-schwebend
+  // und html die Klasse ok-kopf-schwebt; das Aussehen regelt das CSS. Schwelle: Unterkante der Karte plus 40 px,
+  // gemessen in dem Moment, in dem der Kopf zu schweben beginnt (spät geladene Bilder sind dann berücksichtigt).
+  // data-ok-kopf="fest": Das Elternelement behält solange seine Höhe (auch gegen min-height mit !important),
+  // damit der Inhalt nicht springt, wenn der Kopf aus dem Fluss geht. Ohne Skript bleibt die Karte oben stehen.
+  function kopf(el) {
+    var html = document.documentElement;
+    var platz = el.getAttribute('data-ok-kopf') === 'fest' ? el.parentNode : null;
+    var schwelle = 0, an = false, geplant = false;
+    function setzen(wert) {
+      an = wert;
+      el.classList.toggle('is-schwebend', wert);
+      html.classList.toggle('ok-kopf-schwebt', wert);
+      if (platz && !wert) platz.style.removeProperty('min-height');
+    }
+    function pruefen() {
+      geplant = false;
+      var y = window.pageYOffset;
+      if (!an) {
+        schwelle = Math.max(120, el.getBoundingClientRect().bottom + y + 40);
+        if (y > schwelle) {
+          if (platz) platz.style.setProperty('min-height', platz.offsetHeight + 'px', 'important');
+          setzen(true);
+        }
+      } else if (y <= schwelle) {
+        setzen(false);
+      }
+    }
+    pruefen();
+    window.addEventListener('scroll', function () {
+      if (!geplant) { geplant = true; window.requestAnimationFrame(pruefen); }
+    }, { passive: true });
+    window.addEventListener('resize', function () {
+      if (an) setzen(false);
+      pruefen();
+    });
+  }
   function init(root) {
     root = root || document;
     root.querySelectorAll('.ok-spot:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); spot(el); });
@@ -81,6 +118,7 @@
     root.querySelectorAll('[data-ok-menu]:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); menu(el); });
     root.querySelectorAll('.ok-marquee:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); marquee(el); });
     root.querySelectorAll('.ok-verlauf:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); verlauf(el); });
+    root.querySelectorAll('[data-ok-kopf]:not([data-ok-ready])').forEach(function (el) { el.setAttribute('data-ok-ready', ''); kopf(el); });
   }
   window.OKNRW = window.OKNRW || {};
   window.OKNRW.init = init;

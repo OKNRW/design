@@ -36,7 +36,7 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Inhaltsbausteine | [Zitat](Zitat.md) · [Vorschau](Zitat.html) | Hervorgehobenes Zitat mit Quelle |
 | Navigation | [Brotkrumen](Brotkrumen.md) · [Vorschau](Brotkrumen.html) | Pfad zur aktuellen Seite |
 | Navigation | [Fussbereich](Fussbereich.md) · [Vorschau](Fussbereich.html) | Projekte, Institut, Rechtliches und Kanäle |
-| Navigation | [Kopfbereich](Kopfbereich.md) · [Vorschau](Kopfbereich.html) | Logo, Hauptmenü, Suche und Primäraktion |
+| Navigation | [Kopfbereich](Kopfbereich.md) · [Vorschau](Kopfbereich.html) | Logo, Hauptmenü, Suche und Primäraktion; ab 0.12 als schwebende Karte (`ok-header--karte`) |
 | Navigation | [MobilesMenue](MobilesMenue.md) · [Vorschau](MobilesMenue.html) | Geschlossene Leiste und geöffnetes Menü |
 | Sektionen | [Hero](Hero.md) · [Vorschau](Hero.html) | Einstieg mit Verlauf, Muster, Textmarker und Magnet-Button |
 | Sektionen | [Laufband](Laufband.md) · [Vorschau](Laufband.html) | Themen als langsam laufendes Band, anhaltbar |

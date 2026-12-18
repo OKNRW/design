@@ -591,3 +591,24 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 .ok-autor__name{margin:0;font-weight:700}
 .ok-autor__name a{color:var(--ok-text-primary)}
 .ok-autor__text{margin:var(--ok-space-1) 0 0;font-size:var(--ok-font-size-klein);color:var(--ok-text-secondary)}
+
+/* ---- v0.12 (Entscheidung 69): Kopfbereich als schwebende Karte ---- */
+/* Oben eine weiße Karte mit feinem Rahmen, 24 px vom Rand. Menüpunkte als Pillen in Poppins 600: Hover Dunkelmint,
+   aktive Seite Mint mit grünem Balken. Nach dem Herunterscrollen (is-schwebend, gesetzt von js/oknrw.js über
+   data-ok-kopf) eine kompakte Pille oben in der Mitte, Weiß 86 % (bg-base halbtransparent) mit Weichzeichner;
+   mobil eine Leiste über die Breite. Ohne Skript bleibt die Karte oben stehen. */
+@keyframes ok-kopf-ein{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+.ok-header--karte{position:relative;top:auto;max-width:1200px;margin:var(--ok-space-6) max(var(--ok-space-6),calc(50% - 600px));padding:var(--ok-space-3) var(--ok-space-3) var(--ok-space-3) var(--ok-space-6);gap:var(--ok-space-6);border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);background:var(--ok-bg-base);-webkit-backdrop-filter:none;backdrop-filter:none}
+.ok-header--karte .ok-nav a,.ok-header--karte .ok-nav button.ok-nav__item{font:600 16px/1.2 var(--ok-font-headline)}
+.ok-header--karte .ok-nav a:hover,.ok-header--karte .ok-nav .is-hover,.ok-header--karte .ok-nav button.ok-nav__item:hover{background:var(--ok-bg-subtle)}
+.ok-header--karte .ok-nav [aria-current=page]{background:var(--ok-bg-mint)}
+.ok-header--karte .ok-nav [aria-current=page]:hover{background:var(--ok-bg-subtle)}
+.ok-header--karte .ok-nav a:hover::after,.ok-header--karte .ok-nav a.is-hover::after{transform:scaleX(0)}
+.ok-header--karte .ok-nav [aria-current=page]::after,.ok-header--karte .ok-nav [aria-current=page]:hover::after{transform:scaleX(1)}
+.ok-header--karte.is-schwebend{position:fixed;top:var(--ok-space-3);left:50%;translate:-50% 0;z-index:20;width:max-content;max-width:calc(100% - 2 * var(--ok-space-3));min-height:60px;margin:0;padding:var(--ok-space-2) var(--ok-space-2) var(--ok-space-2) var(--ok-space-4);gap:var(--ok-space-4);border-radius:var(--ok-radius-full);background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);animation:ok-kopf-ein var(--ok-dur-slow) var(--ok-ease)}
+.ok-header--karte.is-schwebend .ok-nav{margin-left:0}
+.ok-header--karte.is-schwebend .ok-nav a,.ok-header--karte.is-schwebend .ok-nav button.ok-nav__item{padding:10px 12px;font-size:15px}
+.ok-header--karte.is-schwebend .ok-nav a::after{left:12px;right:12px}
+.ok-header--karte.is-schwebend .ok-header__cta{min-height:40px;padding:6px 16px;font-size:16px}
+@media (max-width:960px){.ok-header--karte{margin:var(--ok-space-3);padding:var(--ok-space-2) var(--ok-space-2) var(--ok-space-2) var(--ok-space-4)}.ok-header--karte .ok-header__menu{border:1px solid var(--ok-border-control)}.ok-header--karte .ok-header__panel.is-open{top:calc(100% + var(--ok-space-2));border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);overflow:hidden}.ok-header--karte.is-schwebend{top:var(--ok-space-2);left:var(--ok-space-2);right:var(--ok-space-2);translate:none;width:auto;max-width:none}}
+@media (prefers-reduced-motion:reduce){.ok-header--karte.is-schwebend{animation:none}}
