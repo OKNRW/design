@@ -11,4 +11,19 @@ Logo links, Hauptmenü rechts, Suche als Icon-Button und eine Primäraktion.
 - Sprunglink „Zum Inhalt springen“ (`ok-skip`) als erstes Element im `body`; er erscheint erst mit Tastaturfokus und führt zu `main`. Anker in `main` und Sektionen halten 96 px Abstand zum fixierten Kopfbereich.
 - Unter 960 px Breite: mobiles Menü.
 
-Klassen: `ok-header`, `ok-header__logo`, `ok-nav`, `ok-header__cta`, `ok-skip`.
+## Schwebende Karte (ab 0.12, Entscheidung 69)
+
+Modifikator `ok-header--karte`, auf oknrw.de als Kopf von Betheme umgesetzt (Brücke Abschnitt 2.10).
+
+- Oben: weiße Karte mit 1 px `border-subtle` und Ecken `radius-lg`, 24 px vom Rand, höchstens 1200 px breit.
+- Menüpunkte als Pillen in Poppins 600, 16 px. Hover `bg-subtle` (Dunkelmint), aktive Seite `bg-mint` mit grünem Balken, damit sie nicht nur an der Farbe zu erkennen ist.
+- Nach dem Herunterscrollen (`is-schwebend`): kompakte Pille oben in der Mitte, 12 px vom Rand, Weiß 86 % (`bg-base` halbtransparent) mit Weichzeichner, Menüpunkte 15 px, kleiner Primärbutton. Einblenden mit `ok-kopf-ein` (320 ms), unter `prefers-reduced-motion` ohne Bewegung.
+- Unter 960 px: Karte mit 12 px Rand, Menü-Button rund mit Rahmen `border-control`; schwebend als Leiste über die Breite.
+- Verhalten: `js/oknrw.js` setzt `is-schwebend` am Kopf und `ok-kopf-schwebt` an `html`, sobald die Unterkante der Karte 40 px aus dem Bild ist. Mit `data-ok-kopf="fest"` behält das Elternelement seine Höhe, der Inhalt springt nicht. Ohne Skript bleibt die Karte oben stehen.
+- Logo: Leitlogo (Rechteck) in allen Zuständen, mindestens 40 px hoch (mobil 28 px). Die alte Quadratmarke nicht verwenden.
+
+Klassen: `ok-header`, `ok-header--karte`, `is-schwebend`, `ok-header__logo`, `ok-nav`, `ok-header__cta`, `ok-header__menu`, `ok-header__panel`, `ok-skip`. Attribut: `data-ok-kopf`.
+
+Tokens: `bg-base`, `bg-mint`, `bg-subtle`, `border-subtle`, `border-control`, `brand-gruen`, `action-primary`, `radius-lg`, `radius-full`, `space-2` bis `space-6`, `dur-slow`, `ease`.
+
+Klassen (Standard): `ok-header`, `ok-header__logo`, `ok-nav`, `ok-header__cta`, `ok-skip`.

@@ -140,3 +140,8 @@ Vorlagen: `examples/blog.html` und `examples/beitrag.html` (Entscheidungen 67 un
 - **Übersicht /blog/** als BeBuilder-Entwurf: Seitenkopf mit Kicker, H1 „Blog“ und Einleitung; Element Blog im Stil „Grid“ mit drei Spalten, `ok-bb-beitraege ok-bb-beitraege--hervor`, ohne Filter, mit „Mehr laden“; Abschluss mit Newsletter und Matrix.
 - **Einzelbeitrag** ohne BeBuilder: Betheme gibt Beiträge mit seiner Vorlage aus. Teil 4 der Brücke stellt sie auf die Lesespalte der Komponente Artikel um (keine Seitenleiste, 720 px). `inc/beitrag.php` hängt Autorenzeile, drei weitere Beiträge und den Abschluss an den Inhalt an. Die Änderung gilt für alle Beiträge, sobald das Child-Theme 0.11 aktiv ist.
 - Beitragsbilder in Übersichten kommen ungeschnitten (Größe „large“ statt 960 × 750 mit Beschnitt); das Seitenverhältnis 16:9 setzt Teil 3.13.
+
+## Kopfbereich und Seitentitel (ab 0.12)
+
+- Der Kopf (Menüleiste) ist kein BeBuilder-Element. Gestaltung und Verhalten kommen aus dem Child-Theme: Brücke Abschnitt 2.10, `inc/kopf.php`, `assets/js/oknrw.js` (Entscheidung 69).
+- Eine Seite mit eigenem Seitenkopf trägt im ersten Bereich `ok-section ok-section--hero`. Dann blendet das Child-Theme den Seitentitel von Betheme (#Subheader mit h1) aus; die Überschrift im Seitenkopf ist das einzige h1. Seiten ohne diesen Bereich behalten den Seitentitel.

@@ -80,3 +80,12 @@
 - [ ] Profiltexte der Autorinnen und Autoren in WordPress ergänzen (Biografische Angaben); ohne Text bleibt nur der Name.
 - [ ] „Mehr laden“ des Elements Blog mit dem Raster `ok-bb-beitraege--hervor` an der echten Vorschau prüfen (nachgeladene Karten).
 - [ ] Übersicht als BeBuilder-Entwurf bauen (Bauplan in OKNRW/oknrw-website, `inhalte/seiten/bauplan-blog-0.11.md`).
+
+## Menüleiste als schwebende Karte (Version 0.12)
+
+- [ ] Nach dem Theme-Update an oknrw.de prüfen: Karte oben, schwebende Pille nach dem Scrollen (Desktop, Tablet, Handy), Seitenmenü mit „Mitmachen“, Untermenü „Institut“.
+- [ ] Ziel von „Mitmachen“ festlegen; vorerst /kontakt/. Sobald die neue Startseite live ist, auf /#mitmachen umstellen (Filter `oknrw_mitmachen_url` in `inc/kopf.php`).
+- [ ] Menüpunkte in WordPress (Design → Menüs) in normaler Schreibweise benennen; der Filter in `inc/kopf.php` wandelt bis dahin Großbuchstaben um.
+- [ ] Login-Punkt im Menü ist ausgeblendet; Anmeldung über /wp-admin/. Wenn er dauerhaft entfallen soll, auch aus dem Menü entfernen.
+- [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
+- [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.

@@ -24,6 +24,9 @@ functions.php           lädt nach Betheme: assets/css/oknrw.css, css/oknrw-beth
 css/oknrw-betheme.css   Brücke: Betheme-Ausgabe auf var(--ok-…) umstellen (Teil 1 und 2),
                         Klassen ok-bb-… und ok-icon-… für BeBuilder-Elemente (Teil 3, ab 0.5)
 inc/update.php          Aktualisierung aus GitHub-Releases
+inc/kopf.php            Menüleiste (ab 0.12): Menüpunkte in normaler Schreibweise, Button „Mitmachen“,
+                        schwebender Kopf (data-ok-kopf an #Top_bar)
+inc/beitrag.php         Abschluss unter Blogbeiträgen (ab 0.11)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
                         ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6)
 daten/                  barcamp-auswertung.json: Zahlen für die Shortcodes
