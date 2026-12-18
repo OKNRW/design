@@ -76,7 +76,7 @@ body {
 }
 
 /* 2.2 Flächen: Weiß als Grundfläche, Mint für Sektionen und Fußbereich (Entscheidung 34).
-   #Subheader liegt in #Header_wrapper unter der Kopf-Karte und bleibt deshalb weiß. */
+   Hinter der Kopf-Karte liegt ab 0.17 der Hintergrund des Seitenkopfs (2.13); auf Beiträgen bleibt es weiß. */
 html,
 #Wrapper,
 #Content,
@@ -837,18 +837,12 @@ body:has(.mcb-section.ok-section--hero) #Subheader {
    aus wie der Kopf der BeBuilder-Seiten: Verlauf und Punktfeld wie ok-section--hero mit ok-bb-punktfeld,
    Kicker mit grünem Punkt, h1 in Poppins 44 px. Den Kickertext (Menübereich) setzt inc/seitenkopf.php als
    --ok-kopf-bereich. Brotkrumen entfallen wie in den BeBuilder-Köpfen. Beiträge behalten Teil 4. */
+/* Verlauf und Punktfeld liegen ab 0.17 auf #Header_wrapper und reichen damit hinter die Kopf-Karte (2.13). */
 body:not(.single-post) #Subheader {
   position: relative;
   overflow: hidden;
   padding: var(--ok-space-24) 0 var(--ok-space-16);
-  background: var(--ok-verlauf-hero);
-}
-body:not(.single-post) #Subheader::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url(../assets/muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;
-  pointer-events: none;
+  background: none;
 }
 body:not(.single-post) #Subheader > .container {
   position: relative;
@@ -881,12 +875,6 @@ body:not(.single-post) #Subheader .title {
 body:not(.single-post) #Subheader ul.breadcrumbs {
   display: none;
 }
-@media (max-width: 960px) {
-  body:not(.single-post) #Subheader::before {
-    background-size: 1000px auto;
-    background-position: right bottom;
-  }
-}
 @media (max-width: 767px) {
   /* Betheme setzt den Container mobil ohne Seitenabstand; 16 px wie ok-section mobil. */
   body:not(.single-post) #Subheader > .container {
@@ -898,6 +886,66 @@ body:not(.single-post) #Subheader ul.breadcrumbs {
   body:not(.single-post) #Subheader {
     padding: var(--ok-space-12) 0 var(--ok-space-8);
   }
+}
+
+/* 2.13 Kopf und Fuß ohne Kante (Version 0.17, Entscheidungen 79 und 80).
+   Der Hintergrund des Seitenkopfs reicht hinter der Kopf-Karte bis an den oberen Rand; es gibt keinen weißen Streifen
+   mehr zwischen Menü und Seitenkopf (Damian, 18.12.2026).
+   – Seiten mit BeBuilder-Kopf: Der erste Bereich ok-section--hero rückt um --ok-kopf-hoehe nach oben und innen um
+     denselben Betrag nach unten; Text und Buttons bleiben, wo sie waren. #Content (z-index 0, nach #Header_wrapper)
+     liegt über dem weißen Kopfgrund, die Karte #Top_bar (z-index 30) darüber.
+   – Seiten mit Betheme-Seitentitel (2.12): Verlauf und Punktfeld liegen auf #Header_wrapper, der Kopf und #Subheader
+     umschließt. Dafür braucht es keine Höhe.
+   --ok-kopf-hoehe ist die Höhe von #Header_wrapper, gemessen an oknrw.de mit Betheme 29.0.6.1 (Stand 2026-12-18).
+   Ändert sich die Höhe des Kopfes (z. B. mehr Menüpunkte zwischen 1008 und 1239 px), Wert anpassen; ist er zu klein,
+   erscheint oben ein weißer Streifen, ist er zu groß, beginnt der Verlauf etwas heller. */
+:root {
+  --ok-kopf-hoehe: 141px; /* ab 1240 px: Mindesthöhe von #Header (2.10) */
+}
+@media only screen and (min-width: 1008px) and (max-width: 1239px) {
+  :root {
+    --ok-kopf-hoehe: 228px; /* 24 + Karte mit Menü in zweiter Zeile 180 + 24 */
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1007px) {
+  :root {
+    --ok-kopf-hoehe: 138px; /* 24 + Karte 90 + 24 */
+  }
+}
+@media only screen and (max-width: 767px) {
+  :root {
+    --ok-kopf-hoehe: 100px; /* 12 + Leiste 64 + 24 */
+  }
+}
+#Content .mfn-builder-content > .mcb-section.ok-section--hero:first-child {
+  margin-top: calc(-1 * var(--ok-kopf-hoehe));
+  padding-top: calc(var(--ok-kopf-hoehe) + var(--ok-space-24));
+}
+@media (max-width: 720px) {
+  #Content .mfn-builder-content > .mcb-section.ok-section--hero:first-child {
+    padding-top: calc(var(--ok-kopf-hoehe) + var(--ok-space-12));
+  }
+}
+body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:has(> #Subheader) {
+  background: url(../assets/muster/punktfeld-mint.svg) 70% 50% / cover no-repeat, var(--ok-verlauf-hero);
+}
+@media (max-width: 960px) {
+  /* !important: Bis 768 px setzt der Abschnitt „Mobiles Menü“ (Teil 2) den Kopfgrund mit !important auf Weiß. */
+  body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:has(> #Subheader) {
+    background: url(../assets/muster/punktfeld-mint.svg) right bottom / 1000px auto no-repeat, var(--ok-verlauf-hero) !important;
+    border-radius: 0; /* Betheme rundet #Header_wrapper bis 768 px ab (radius-lg). */
+  }
+}
+/* Leere Bereiche von Betheme vor und nach dem BeBuilder-Inhalt: Seiteninhalt ohne Text (mobil 20 px hoch) und
+   Seitenzahlen ohne Links (mobil 10 px). Sie lägen als weiße Streifen zwischen Kopf und Seitenkopf oder vor dem Fuß. */
+#Content .section.the_content.no_content,
+#Content .section-page-footer:not(:has(a)) {
+  display: none;
+}
+/* Fuß: Der Abschlussbereich endet unten in Mint (Komponenten, Entscheidung 80); das grüne Punktfeld läuft aus. */
+.section.ok-section--abschluss.ok-bb-punktfeld::before {
+  -webkit-mask-image: linear-gradient(180deg, var(--ok-bg-base) 45%, transparent 90%);
+  mask-image: linear-gradient(180deg, var(--ok-bg-base) 45%, transparent 90%);
 }
 
 /* ---- Teil 3: BeBuilder-Elemente mit ok-Klassen (Designsystem 0.5, Entscheidungen 52 bis 54) ----
@@ -2296,9 +2344,11 @@ body.single-post.ok-mit-abschluss .section-post-about {
 /* 4.5 Abschluss: volle Breite unter der Lesespalte (#Wrapper schneidet waagerecht ab). */
 /* Die Textspalte steht ab 0.15 links auf der Kante von Titel und Bild; der Abschluss rückt um genau diesen
    Abstand zurück an den linken Rand, die Autorenzeile steht wieder auf der Kante. */
-/* Betheme setzt unter die Textspalte 15 px Abstand; mit Abschluss entstünde ein weißer Streifen vor dem Fuß. */
+/* Betheme setzt unter die Textspalte 15 px Abstand (mobil zusätzlich 10 px Innenabstand); mit Abschluss entstünde
+   ein weißer Streifen vor dem Fuß. */
 body.single-post.ok-mit-abschluss #Content .the_content_wrapper {
   margin-bottom: 0;
+  padding-bottom: 0;
 }
 body.single-post .the_content_wrapper > .ok-beitrag-abschluss {
   width: 100vw;
