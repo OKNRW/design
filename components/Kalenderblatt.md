@@ -1,6 +1,6 @@
 # Kalenderblatt
 
-Kündigt einen festen Termin als Grafik an, bevor Ort und Anmeldung feststehen.
+Kündigt einen festen Termin als Grafik an, bevor alle Angaben feststehen, etwa die Anmeldung.
 
 - Kalenderblatt (`ok-kalender`) mit großer Tageszahl, Monat, Wochentag und Monatsraster; der Tag als roter Kreis mit weißer Zahl (6,2:1, Rotakzent). Die Grafik ist `aria-hidden`, das Datum steht immer zusätzlich im Text daneben.
 - Die Tageszahl (96 px, mobil 72 px) ist Teil der Grafik, keine Schriftstufe (Entscheidung 51).

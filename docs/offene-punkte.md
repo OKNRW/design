@@ -26,7 +26,7 @@
 - [ ] Fotos für die Startseite in Punktfassung erzeugen (Hero, Barcamp, drei Schritte, Mitwirkung) und das Gruppenfoto für das Band auswählen; Einwilligungen und Bildnachweise klären. Die Fotos gehören in die Mediathek, nicht in dieses Repository.
 - [ ] Drei Zitate für „Stimmen aus dem Barcamp“ mit schriftlicher Freigabe einholen.
 - [ ] Erläuterungen zum Themenverlauf (Offene Daten als Konstante, Souveränität als Wachstumsfeld, KI als neues Thema, Methode) auf der Seite des Wissensarchivs unterbringen.
-- [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, dann die Kalenderdatei (`examples/oknrw-barcamp-2027.ics`) um `LOCATION` erweitern und in die Mediathek laden.
+- [x] Ort des Barcamps 2027: VHS Wuppertal wie 2026 (Damian, 18.12.2026); `LOCATION` steht in `examples/oknrw-barcamp-2027.ics` (Version 0.13). Offen: Datei neu in die Mediathek laden, Anmeldung ergänzen.
 - [ ] Platzhalter der Startseite füllen: Mitgliedsbeitrag, Spendenweg, Anschrift, Partnerlogos, Zeitraum Arbeitskreis Open Government.
 - [x] `ok-tile--dark` mit Version 0.5 entfernt (Entscheidung 47).
 - [x] Startseite als BeBuilder-Entwurf aufbauen (Repository OKNRW/oknrw-website): Entwurf mit HTML-Elementen angelegt.
@@ -63,14 +63,14 @@
 ## Veranstaltungsseite (Version 0.9)
 
 - [ ] Fotos für die Karten der Barcamps 2026, 2025 und 2024 aus der Mediathek wählen. Die bisherigen Bilder der Seite sind Keyvisuals, keine Fotos.
-- [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststehen.
+- [ ] Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststeht (Ort VHS Wuppertal seit Version 0.13 eingetragen).
 - [ ] Seite des Barcamps 2026 prüfen: Sie bietet möglicherweise noch die Anmeldung an.
 - [ ] Ausgabe von `ok-bb-karte` und `[ok_chronik bis="2023" links="1"]` an der echten Vorschau prüfen.
 
 ## Barcamp-Seite (Version 0.10)
 
 - [ ] Fotos bestätigen: Sessionwand und Gesprächsrunde vom Barcamp 2026 aus der Mediathek. Die bisherigen Bilder der Seite (Barcamp-Logo, zwei Fotos von 2018) haben keinen Alternativtext.
-- [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststehen.
+- [ ] Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststeht (Ort VHS Wuppertal seit Version 0.13 eingetragen).
 - [ ] Ausgabe von `ok-bb-checkliste--eine`, der nummerierten Liste und `ok-bb-badges` an der echten Vorschau prüfen.
 
 ## Blog und Beitragsansicht (Version 0.11)
@@ -89,6 +89,16 @@
 - [ ] Login-Punkt im Menü ist ausgeblendet; Anmeldung über /wp-admin/. Wenn er dauerhaft entfallen soll, auch aus dem Menü entfernen.
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
+
+## Fußbereich als Abschlusskarte (Version 0.13)
+
+- [ ] Nach dem Theme-Update an oknrw.de prüfen: Karte am Seitenende, Betheme-Fuß ausgeblendet, Desktop und Handy, Cookie-Banner überdeckt nichts Wichtiges.
+- [ ] Lizenzhinweis für die Grundzeile vom Vorstand bestätigen lassen; dann über den Filter `oknrw_fuss_lizenz` setzen.
+- [ ] Mint-Fassung des Leitlogos erstellen (Entscheidung 4); bis dahin steht das Logo auf einem weißen Feld.
+- [ ] Der Kopf zeigt noch das Logo aus den Betheme-Optionen (Logo.svg von 2022, dünne Schrift), der Fuß das Leitlogo (Entscheidung 1). Für ein einheitliches Bild das Logo in Betheme ersetzen, sobald eine Vektorfassung des Leitlogos vorliegt.
+- [ ] Seiten in anderen Sprachen (WPML) behalten den Betheme-Fuß; bei Bedarf eigene Spalten über `oknrw_fuss_spalten` je Sprache.
+- [ ] Die Betheme-Widgets im Fußbereich (Menüs footer-1 und footer-2, Bild ITZ) werden in der Standardsprache nicht mehr gezeigt; erst entfernen, wenn die Abschlusskarte live geprüft ist.
+- [ ] „Wissensarchiv“ erscheint in der Spalte Projekte automatisch, sobald /wissensarchiv/ veröffentlicht ist.
 
 ## Wissensarchiv und Artworks (Version 0.12.2)
 
