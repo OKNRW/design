@@ -13,7 +13,7 @@
  *   [ok_themenverlauf]
  *   [ok_feldverlauf thema="offene-daten"]
  *   [ok_chronik]
- *   [ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="Ort und Anmeldung folgen"]
+ *   [ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="VHS Wuppertal, Anmeldung folgt"]
  *
  * @package oknrw-child
  */
@@ -85,7 +85,7 @@ function oknrw_sc_kennzahlen() {
 	$anteil  = min( 1, $d['minuten_je_runde'] / 60 );
 	$raster  = str_repeat( '<i></i>', (int) $d['veranstaltungen'] );
 	$o = '<ul class="ok-kennzahlen">';
-	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true">' . $punkte . '</span><strong>seit ' . (int) $erstes . '</strong>Barcamps in Wuppertal' . ( $online ? ', ' . esc_html( implode( ' und ', $online ) ) . ' online' : '' ) . '</li>';
+	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true">' . $punkte . '</span><strong>seit ' . (int) ( isset( $d['beginn'] ) ? $d['beginn'] : $erstes ) . '</strong>Barcamps in Wuppertal' . ( $online ? ', ' . esc_html( implode( ' und ', $online ) ) . ' online' : '' ) . '</li>';
 	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--raster" aria-hidden="true">' . $raster . '</span><strong>' . (int) $d['veranstaltungen'] . '</strong>Veranstaltungen ausgewertet</li>';
 	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--saeulen" aria-hidden="true">' . $saeule . '</span><strong>' . (int) $d['runden_gesamt'] . '</strong>Gesprächsrunden dokumentiert, ' . (int) $erstes . ' bis ' . (int) $letztes . '</li>';
 	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true"><svg viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle class="ok-kennzahl__ring" cx="22" cy="22" r="18"/><circle class="ok-kennzahl__ring ok-kennzahl__ring--wert" cx="22" cy="22" r="18" stroke-dasharray="' . oknrw_zahl( $ring * $anteil ) . ' ' . oknrw_zahl( $ring ) . '" transform="rotate(-90 22 22)"/></svg></span><strong>' . (int) $d['minuten_je_runde'] . '</strong>Minuten dauert eine Gesprächsrunde</li>';

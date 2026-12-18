@@ -825,6 +825,14 @@ body:has(.mcb-section.ok-section--hero) #Subheader {
   }
 }
 
+/* 2.11 Fußbereich als Abschlusskarte (Version 0.13, Entscheidung 72).
+   inc/fuss.php gibt den Fußbereich des Designsystems (ok-footer ok-footer--karte) nach #Wrapper aus und setzt
+   die Klasse ok-fuss-karte an body. Dann entfällt der Fußbereich von Betheme (#Footer mit Widgets und
+   Copyright-Zeile). Auf Seiten in anderen Sprachen (WPML) bleibt #Footer mit 2.4 stehen. */
+.ok-fuss-karte #Footer {
+  display: none;
+}
+
 /* ---- Teil 3: BeBuilder-Elemente mit ok-Klassen (Designsystem 0.5, Entscheidungen 52 bis 54) ----
    Bereiche (Feld „Class“) tragen die Sektionsklassen des Designsystems: ok-section, ok-section--flaeche,
    ok-section--hero, ok-section--abschluss, ok-section--knapp, dazu ok-bb-punktfeld oder ok-bb-punktfeld--weiss.

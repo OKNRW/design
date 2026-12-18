@@ -23,6 +23,9 @@ require_once __DIR__ . '/inc/beitrag.php';
 // Kopfbereich als schwebende Karte: Mitmachen im Menü, Schreibweise der Menüpunkte, schwebender Kopf (Version 0.12).
 require_once __DIR__ . '/inc/kopf.php';
 
+// Fußbereich als Abschlusskarte statt des Betheme-Fußbereichs, nur in der Standardsprache (Version 0.13).
+require_once __DIR__ . '/inc/fuss.php';
+
 /**
  * Designsystem nach Betheme laden, damit die Brücken-Datei bei gleicher Spezifität gewinnt.
  * Betheme-Handles (be.min.css, static.css) werden nur als Abhängigkeit gesetzt, wenn sie

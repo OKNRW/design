@@ -26,11 +26,14 @@ css/oknrw-betheme.css   Brücke: Betheme-Ausgabe auf var(--ok-…) umstellen (Te
 inc/update.php          Aktualisierung aus GitHub-Releases
 inc/kopf.php            Menüleiste (ab 0.12): Menüpunkte in normaler Schreibweise, Button „Mitmachen“,
                         schwebender Kopf (data-ok-kopf an #Top_bar)
+inc/fuss.php            Fußbereich als Abschlusskarte (ab 0.13): eigener Fuß nach #Wrapper, Betheme-Fuß ausgeblendet,
+                        nur in der Standardsprache; Filter oknrw_fuss_spalten, oknrw_fuss_recht, oknrw_fuss_lizenz
 inc/beitrag.php         Abschluss unter Blogbeiträgen (ab 0.11)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
                         ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6)
 daten/                  barcamp-auswertung.json: Zahlen für die Shortcodes
-assets/                 beim Build erzeugt aus dist/, js/, fonts/, muster/, assets/grafiken/, assets/icons/ – nicht im Repository
+assets/                 beim Build erzeugt aus dist/, js/, fonts/, muster/, assets/grafiken/, assets/icons/ und dem
+                        Leitlogo aus assets/logos/ – nicht im Repository
 
 Welche Klasse an welches BeBuilder-Element gehört: docs/bebuilder.md.
 ```

@@ -1,4 +1,6 @@
 {
+ "beginn": 2011,
+ "_hinweis_beginn": "Erstes Barcamp 2011 in Wuppertal; Protokolle und Auswertung ab 2013 (Entscheidung 73). Die Kennzahl „seit …“ nutzt beginn, die übrigen Angaben das erste Jahr der Auswertung.",
  "_hinweis": "Auswertung der Barcamp-Protokolle 2013 bis 2026, Stand 17.12.2026. Quelle der Zahlen: examples/startseite.html (Version 0.4). Änderungen hier wirken auf die Shortcodes in inc/bausteine.php.",
  "runden_gesamt": 349,
  "veranstaltungen": 16,
