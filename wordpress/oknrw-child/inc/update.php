@@ -19,7 +19,8 @@ const OKNRW_UPDATE_REPO      = 'OKNRW/design';
 const OKNRW_UPDATE_TRANSIENT = 'oknrw_child_release';
 
 /**
- * Neuestes Release von GitHub, zwischengespeichert (6 Stunden, nach Fehlern 1 Stunde).
+ * Neuestes Release von GitHub, zwischengespeichert (1 Stunde, ab Version 0.13.1; vorher 6 Stunden).
+ * GitHub erlaubt ohne Schlüssel 60 Abfragen je Stunde und Adresse; eine je Stunde bleibt weit darunter.
  *
  * @return array|null ['version' => '0.3.1', 'package' => 'https://…zip', 'url' => 'https://…'] oder null.
  */
@@ -60,7 +61,7 @@ function oknrw_child_latest_release() {
 		}
 	}
 
-	set_site_transient(OKNRW_UPDATE_TRANSIENT, $release ? $release : array(), $release ? 6 * HOUR_IN_SECONDS : HOUR_IN_SECONDS);
+	set_site_transient(OKNRW_UPDATE_TRANSIENT, $release ? $release : array(), HOUR_IN_SECONDS);
 	return $release;
 }
 
