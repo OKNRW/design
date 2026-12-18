@@ -90,6 +90,12 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Einheitlicher Seitenkopf (Version 0.14)
+
+- [ ] Nach dem Theme-Update an alten Seiten prüfen (z. B. /newsletter/, /institut/impressum/, eine Seite unter /vergangene-veranstaltungen/): Kicker, Verlauf mit Punktfeld, Titel in Poppins.
+- [ ] Einige Archivseiten haben den Seitentitel von Betheme abgeschaltet und eigene h1 im Inhalt (z. B. Offene Kommunen.NRW 2024); dort greift 2.12 nicht.
+- [ ] Zuordnung der Kicker in `inc/seitenkopf.php` anpassen, sobald das Menü nach Tätigkeit live ist oder neue Hauptseiten entstehen.
+
 ## Fußbereich als Abschlusskarte (Version 0.13)
 
 - [ ] Nach dem Theme-Update an oknrw.de prüfen: Karte am Seitenende, Betheme-Fuß ausgeblendet, Desktop und Handy, Cookie-Banner überdeckt nichts Wichtiges.

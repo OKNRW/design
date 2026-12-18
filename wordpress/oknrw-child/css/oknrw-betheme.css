@@ -833,6 +833,74 @@ body:has(.mcb-section.ok-section--hero) #Subheader {
   display: none;
 }
 
+/* 2.12 Einheitlicher Seitenkopf (Version 0.14, Entscheidung 74).
+   Seiten ohne eigenen Kopf (kein Bereich ok-section--hero) zeigen den Seitentitel von Betheme. Er sieht
+   aus wie der Kopf der BeBuilder-Seiten: Verlauf und Punktfeld wie ok-section--hero mit ok-bb-punktfeld,
+   Kicker mit grünem Punkt, h1 in Poppins 44 px. Den Kickertext (Menübereich) setzt inc/seitenkopf.php als
+   --ok-kopf-bereich. Brotkrumen entfallen wie in den BeBuilder-Köpfen. Beiträge behalten Teil 4. */
+body:not(.single-post) #Subheader {
+  position: relative;
+  overflow: hidden;
+  padding: var(--ok-space-24) 0 var(--ok-space-16);
+  background: var(--ok-verlauf-hero);
+}
+body:not(.single-post) #Subheader::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(../assets/muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;
+  pointer-events: none;
+}
+body:not(.single-post) #Subheader > .container {
+  position: relative;
+  z-index: 1;
+}
+body:not(.single-post) #Subheader .column {
+  float: none;
+  width: auto;
+}
+body:not(.single-post) #Subheader .column::before {
+  content: var(--ok-kopf-bereich, "Offene Kommunen.NRW");
+  display: block;
+  margin: 0 0 var(--ok-space-3);
+  padding-left: calc(10px + var(--ok-space-2));
+  font: var(--ok-font-weight-bold) var(--ok-font-size-label) / var(--ok-line-height-label) var(--ok-font-body);
+  color: var(--ok-text-secondary);
+  /* Grüner Punkt 10 px wie beim Kicker (3.2), senkrecht mittig zur ersten Zeile. */
+  background: radial-gradient(circle, var(--ok-brand-gruen) 4.5px, transparent 5px) 0 50% / 10px 10px no-repeat;
+}
+body:not(.single-post) #Subheader .title {
+  float: none;
+  width: auto;
+  margin: 0;
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-h1) / var(--ok-line-height-h1) var(--ok-font-headline);
+  letter-spacing: var(--ok-tracking-h1);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+body:not(.single-post) #Subheader ul.breadcrumbs {
+  display: none;
+}
+@media (max-width: 960px) {
+  body:not(.single-post) #Subheader::before {
+    background-size: 1000px auto;
+    background-position: right bottom;
+  }
+}
+@media (max-width: 767px) {
+  /* Betheme setzt den Container mobil ohne Seitenabstand; 16 px wie ok-section mobil. */
+  body:not(.single-post) #Subheader > .container {
+    box-sizing: border-box;
+    padding-inline: var(--ok-space-4);
+  }
+}
+@media (max-width: 720px) {
+  body:not(.single-post) #Subheader {
+    padding: var(--ok-space-12) 0 var(--ok-space-8);
+  }
+}
+
 /* ---- Teil 3: BeBuilder-Elemente mit ok-Klassen (Designsystem 0.5, Entscheidungen 52 bis 54) ----
    Bereiche (Feld „Class“) tragen die Sektionsklassen des Designsystems: ok-section, ok-section--flaeche,
    ok-section--hero, ok-section--abschluss, ok-section--knapp, dazu ok-bb-punktfeld oder ok-bb-punktfeld--weiss.

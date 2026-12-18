@@ -146,3 +146,11 @@ Vorlagen: `examples/blog.html` und `examples/beitrag.html` (Entscheidungen 67 un
 
 - Der Kopf (Menüleiste) ist kein BeBuilder-Element. Gestaltung und Verhalten kommen aus dem Child-Theme: Brücke Abschnitt 2.10, `inc/kopf.php`, `assets/js/oknrw.js` (Entscheidung 69).
 - Eine Seite mit eigenem Seitenkopf trägt im ersten Bereich `ok-section ok-section--hero`. Dann blendet das Child-Theme den Seitentitel von Betheme (#Subheader mit h1) aus; die Überschrift im Seitenkopf ist das einzige h1. Seiten ohne diesen Bereich behalten den Seitentitel.
+
+## Einheitlicher Seitenkopf (ab 0.14, Entscheidung 74)
+
+Alle Seiten außer der Startseite beginnen gleich: Kicker, h1, bei BeBuilder-Seiten danach Einleitung und höchstens zwei Buttons, kein Bild.
+
+- **BeBuilder-Seiten:** erster Bereich `ok-section ok-section--hero ok-bb-punktfeld`, ein Wrap 1/1 mit Column `ok-bb-kicker`, Heading h1 `ok-bb-h1`, Column `ok-bb-lead`, höchstens zwei Buttons. Bilder stehen erst im zweiten Bereich.
+- **Kicker = Menübereich:** Barcamp, Themen, Projekte, Blog oder Institut. Heißt die Seite wie ihr Bereich (Blog, Projekte), steht „Offene Kommunen.NRW“.
+- **Übrige Seiten:** Das Child-Theme gestaltet den Seitentitel von Betheme (#Subheader) genauso (Brücke 2.12) und setzt den Kicker über `inc/seitenkopf.php` nach der obersten Elternseite. Brotkrumen entfallen. Beiträge behalten ihre Lesespalte (Teil 4).
