@@ -40,7 +40,7 @@ Welche Klasse an welches BeBuilder-Element gehört: docs/bebuilder.md.
 
 ## Aktualisierungen
 
-Bei jeder Aktualisierungsprüfung von WordPress (von sich aus etwa alle zwölf Stunden) liest das Theme das neueste Release unter https://github.com/OKNRW/design/releases (Entscheidung 38); die Antwort von GitHub wird bis zu sechs Stunden zwischengespeichert. Ist die Version des Releases höher als die installierte, erscheint die Aktualisierung unter Dashboard → Aktualisierungen und unter Design → Themes. Dort lässt sie sich mit einem Klick installieren oder als automatische Aktualisierung einschalten. „Erneut prüfen“ unter Dashboard → Aktualisierungen fragt GitHub sofort neu ab.
+Bei jeder Aktualisierungsprüfung von WordPress (von sich aus etwa alle zwölf Stunden) liest das Theme das neueste Release unter https://github.com/OKNRW/design/releases (Entscheidung 38); die Antwort von GitHub wird bis zu einer Stunde zwischengespeichert (ab 0.13.1; vorher sechs Stunden). Ist die Version des Releases höher als die installierte, erscheint die Aktualisierung unter Dashboard → Aktualisierungen und unter Design → Themes. Dort lässt sie sich mit einem Klick installieren oder als automatische Aktualisierung einschalten. „Erneut prüfen“ unter Dashboard → Aktualisierungen fragt GitHub sofort neu ab.
 
 Eine neue Version entsteht so:
 
