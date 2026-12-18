@@ -15,7 +15,7 @@ Logo links, Hauptmenü rechts, Suche als Icon-Button und eine Primäraktion.
 
 Modifikator `ok-header--karte`, auf oknrw.de als Kopf von Betheme umgesetzt (Brücke Abschnitt 2.10).
 
-- Oben: weiße Karte mit 1 px `border-subtle` und Ecken `radius-lg`, 24 px vom Rand, höchstens 1200 px breit.
+- Oben: weiße Karte ohne Rahmen (ab 0.16, Entscheidung 78; vorher 1 px `border-subtle`) mit Ecken `radius-lg`, 24 px vom Rand, höchstens 1200 px breit. Auf weißen Seiten hebt sich die Karte nur über den Verlauf des Seitenkopfs ab.
 - Menüpunkte als Pillen in Poppins 600, 16 px. Hover `bg-subtle` (Dunkelmint), aktive Seite `bg-mint` mit grünem Balken, damit sie nicht nur an der Farbe zu erkennen ist.
 - Nach dem Herunterscrollen (`is-schwebend`): kompakte Pille oben in der Mitte, 12 px vom Rand, Weiß 86 % (`bg-base` halbtransparent) mit Weichzeichner, Menüpunkte 15 px, kleiner Primärbutton. Einblenden mit `ok-kopf-ein` (320 ms), unter `prefers-reduced-motion` ohne Bewegung.
 - Unter 960 px: Karte mit 12 px Rand, Menü-Button rund mit Rahmen `border-control`; schwebend als Leiste über die Breite.

@@ -598,12 +598,12 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 .ok-autor__text{margin:var(--ok-space-1) 0 0;font-size:var(--ok-font-size-klein);color:var(--ok-text-secondary)}
 
 /* ---- v0.12 (Entscheidung 69): Kopfbereich als schwebende Karte ---- */
-/* Oben eine weiße Karte mit feinem Rahmen, 24 px vom Rand. Menüpunkte als Pillen in Poppins 600: Hover Dunkelmint,
+/* Oben eine weiße Karte ohne Rahmen (ab 0.16, Entscheidung 78), 24 px vom Rand. Menüpunkte als Pillen in Poppins 600: Hover Dunkelmint,
    aktive Seite Mint mit grünem Balken. Nach dem Herunterscrollen (is-schwebend, gesetzt von js/oknrw.js über
    data-ok-kopf) eine kompakte Pille oben in der Mitte, Weiß 86 % (bg-base halbtransparent) mit Weichzeichner;
    mobil eine Leiste über die Breite. Ohne Skript bleibt die Karte oben stehen. */
 @keyframes ok-kopf-ein{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
-.ok-header--karte{position:relative;top:auto;max-width:1200px;margin:var(--ok-space-6) max(var(--ok-space-6),calc(50% - 600px));padding:var(--ok-space-3) var(--ok-space-3) var(--ok-space-3) var(--ok-space-6);gap:var(--ok-space-6);border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);background:var(--ok-bg-base);-webkit-backdrop-filter:none;backdrop-filter:none}
+.ok-header--karte{position:relative;top:auto;max-width:1200px;margin:var(--ok-space-6) max(var(--ok-space-6),calc(50% - 600px));padding:var(--ok-space-3) var(--ok-space-3) var(--ok-space-3) var(--ok-space-6);gap:var(--ok-space-6);border:0;border-radius:var(--ok-radius-lg);background:var(--ok-bg-base);-webkit-backdrop-filter:none;backdrop-filter:none}
 .ok-header--karte .ok-nav a,.ok-header--karte .ok-nav button.ok-nav__item{font:600 16px/1.2 var(--ok-font-headline)}
 .ok-header--karte .ok-nav a:hover,.ok-header--karte .ok-nav .is-hover,.ok-header--karte .ok-nav button.ok-nav__item:hover{background:var(--ok-bg-subtle)}
 .ok-header--karte .ok-nav [aria-current=page]{background:var(--ok-bg-mint)}
@@ -618,29 +618,22 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 @media (max-width:960px){.ok-header--karte{margin:var(--ok-space-3);padding:var(--ok-space-2) var(--ok-space-2) var(--ok-space-2) var(--ok-space-4)}.ok-header--karte .ok-header__menu{border:1px solid var(--ok-border-control)}.ok-header--karte .ok-header__panel.is-open{top:calc(100% + var(--ok-space-2));border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);overflow:hidden}.ok-header--karte.is-schwebend{top:var(--ok-space-2);left:var(--ok-space-2);right:var(--ok-space-2);translate:none;width:auto;max-width:none}}
 @media (prefers-reduced-motion:reduce){.ok-header--karte.is-schwebend{animation:none}}
 
-/* ---- v0.13 (Entscheidung 72), ab v0.15 über die volle Breite (Entscheidung 75): Fußbereich ----
-   Mint-Fläche mit weißem Punktfeld über die ganze Breite, Inhalt in der Inhaltsbreite. Oben eine Zeile mit
-   Marke (Logo auf weißem Feld, weil es keine Mint-Fassung gibt), Mitmachen, Newsletter und Siegel; darunter
-   drei Linkspalten mit Luft; unten eine schlichte Zeile mit Rechtlichem und „Nach oben“.
-   Klassenname ok-footer__karte bleibt aus 0.13, damit inc/fuss.php unverändert bleibt. */
-.ok-footer--karte{border-top:1px solid var(--ok-border-subtle);padding-block:var(--ok-space-16) var(--ok-space-4);background:url(../muster/punktfeld-weiss.svg) right -120px top -60px / 1100px auto no-repeat,var(--ok-bg-mint)}
-.ok-footer__karte{display:grid;gap:var(--ok-space-12)}
-.ok-footer__marke{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ok-space-4) var(--ok-space-6);padding-bottom:var(--ok-space-8);border-bottom:1px solid var(--ok-border-subtle)}
-.ok-footer .ok-footer__logo{display:inline-block;padding:var(--ok-space-2) var(--ok-space-3);background:var(--ok-bg-base);border-radius:var(--ok-radius-base);line-height:0;text-decoration:none}
-.ok-footer__logo img{display:block;width:auto;max-width:100%;height:40px}
-.ok-footer__aktionen{display:flex;flex-wrap:wrap;gap:var(--ok-space-3);margin-left:auto}
-.ok-footer .ok-btn{text-decoration:none}
-.ok-footer .ok-btn--primary,.ok-footer .ok-btn--primary:hover{color:var(--ok-text-on-action)}
-.ok-footer .ok-footer__siegel{display:inline-flex;align-items:center;min-height:var(--ok-ziel-min);text-decoration:none}
-.ok-footer__siegel img{display:block;width:auto;max-width:100%;height:48px}
+/* ---- v0.13 (Entscheidung 72), volle Breite ab v0.15 (Entscheidung 75), schlicht ab v0.16 (Entscheidung 77): Fußbereich ----
+   Mint-Fläche mit weißem Punktfeld über die ganze Breite, Inhalt in der Inhaltsbreite, ohne Linien. Drei Linkspalten;
+   darunter eine Zeile mit Rechtlichem, dem Siegel der Initiative Transparente Zivilgesellschaft und „Nach oben“.
+   Kein Logo und keine Buttons (Damian, 18.12.2026). Klassenname ok-footer__karte bleibt aus 0.13. */
+.ok-footer--karte{border-top:0;padding-block:var(--ok-space-16) var(--ok-space-6);background:url(../muster/punktfeld-weiss.svg) right -120px top -60px / 1100px auto no-repeat,var(--ok-bg-mint)}
 .ok-footer--karte .ok-footer__cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ok-space-12);align-content:start}
 .ok-footer--karte h2{margin-bottom:var(--ok-space-4)}
 .ok-footer--karte ul{gap:var(--ok-space-3)}
 .ok-footer--karte li{overflow-wrap:break-word}
 .ok-footer a:hover{color:var(--ok-text-primary)}
 .ok-footer a:focus-visible,.ok-footer a.is-focus{outline:2px solid var(--ok-border-focus);outline-offset:2px;border-radius:2px}
-.ok-footer--karte .ok-footer__base{justify-content:flex-start;align-items:center;gap:var(--ok-space-1) var(--ok-space-6);margin-top:var(--ok-space-12);padding:var(--ok-space-2) 0 0;border-top:1px solid var(--ok-border-subtle)}
+.ok-footer--karte .ok-footer__base{justify-content:flex-start;align-items:center;gap:var(--ok-space-1) var(--ok-space-6);margin-top:var(--ok-space-12);padding:0;border-top:0}
 .ok-footer .ok-footer__recht{flex-direction:row;flex-wrap:wrap;gap:0 var(--ok-space-6)}
 .ok-footer--karte .ok-footer__base a{display:inline-flex;align-items:center;min-height:var(--ok-ziel-min)}
+.ok-footer .ok-footer__siegel{margin-left:auto;text-decoration:none}
+.ok-footer__siegel img{display:block;width:auto;max-width:100%;height:48px}
 .ok-footer--karte .ok-footer__hoch{margin-left:auto}
-@media (max-width:720px){.ok-footer--karte{padding-block:var(--ok-space-12) var(--ok-space-4);background-size:760px auto;background-position:right -80px top -40px}.ok-footer__karte{gap:var(--ok-space-8)}.ok-footer__marke{padding-bottom:var(--ok-space-6)}.ok-footer__aktionen{margin-left:0}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-8) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{margin-top:var(--ok-space-8)}}
+.ok-footer__siegel+.ok-footer__hoch{margin-left:var(--ok-space-6)}
+@media (max-width:720px){.ok-footer--karte{padding-block:var(--ok-space-12) var(--ok-space-4);background-size:760px auto;background-position:right -80px top -40px}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-8) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{margin-top:var(--ok-space-8)}.ok-footer .ok-footer__siegel{margin-left:0}}
