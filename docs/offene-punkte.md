@@ -90,10 +90,16 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Partnerlogos enger, KI ohne Rot (Version 0.17.3)
+
+- [ ] Nach dem Theme-Update die Startseite (Bereich „Netzwerk und Transparenz“) und die Partnerseite ansehen: Logos enger, linksbündig unter der Überschrift.
+- [ ] Bildschirmseiten mit Themenfeldern haben ohne das rote KI-Symbol keinen Rotakzent mehr; bei Bedarf eine andere kleine Stelle wählen (Entscheidung 44).
+- [ ] Seite „Save the Date“ (Entwurf 7168): Motto und Programm 2027 ergänzen, veröffentlichen; erst dann führt der Button im Kopf der Startseite dorthin.
+
 ## Fotos im Punktstil, Bildband heller (Version 0.17.2)
 
-- [ ] Fotos auf den neuen Seiten durch Punktfassungen ersetzen (Klasse `ok-bb-foto--punkt`); veröffentlichte Seiten über Entwurfskopien und Austausch nach Sicherung.
-- [ ] Porträts in Personenkarten (Vorstand, Team): Punktstil oder Graustufen klären.
+- [x] Fotos auf den neuen Seiten durch Punktfassungen ersetzen (Klasse `ok-bb-foto--punkt`). Vermerk 2026-12-18: zwei Fotos auf /oknrw-barcamp/ ersetzt, alle übrigen waren schon Punktbilder.
+- [x] Porträts in Personenkarten (Vorstand, Team): Punktstil oder Graustufen klären. Vermerk 2026-12-18: Graustufen bleiben (Damian).
 - [ ] Nach dem Theme-Update das Bildband der Startseite ansehen: Gruppenfoto in Schwarz-Weiß, heller, Bildunterschrift lesbar.
 - [ ] Seite „Mitmachen“ (Entwurf 7162): Platzhalter füllen, veröffentlichen; danach zeigt der Button „Mitmachen“ im Kopf dorthin.
 

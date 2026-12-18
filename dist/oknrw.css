@@ -286,8 +286,10 @@ body{margin:0;font-family:var(--ok-font-body);font-size:18px;line-height:1.6;col
 .ok-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--ok-space-12);align-items:center}
 .ok-form-inline{display:flex;gap:var(--ok-space-3);align-items:flex-end;flex-wrap:wrap}
 .ok-form-inline .ok-field{flex:1;min-width:220px;max-width:none}
-.ok-partners{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--ok-space-4);list-style:none;margin:var(--ok-space-6) 0 0;padding:0}
-.ok-partners li{display:flex;align-items:center;justify-content:center;height:88px;border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);background:var(--ok-bg-base);font-size:14px;color:var(--ok-text-secondary);transition:border-color var(--ok-dur-base) var(--ok-ease),transform var(--ok-dur-base) var(--ok-ease)}
+/* Partnerlogos ab v0.17.3 enger (Entscheidung 83): Karten höchstens 184 px breit, 12 px Abstand. */
+.ok-partners{display:grid;grid-template-columns:repeat(auto-fill,184px);gap:var(--ok-space-3);list-style:none;margin:var(--ok-space-6) 0 0;padding:0}
+.ok-partners li{display:flex;align-items:center;justify-content:center;height:80px;border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);background:var(--ok-bg-base);font-size:14px;color:var(--ok-text-secondary);transition:border-color var(--ok-dur-base) var(--ok-ease),transform var(--ok-dur-base) var(--ok-ease)}
+@media (max-width:600px){.ok-partners{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ok-partners li:hover{border-color:var(--ok-border-control);transform:translateY(-2px)}
 @media (max-width:720px){.ok-hero,.ok-split{grid-template-columns:1fr}.ok-footer__cols{grid-template-columns:1fr 1fr}.ok-partners{grid-template-columns:repeat(2,1fr)}.ok-teaser{grid-template-columns:1fr}.ok-display{font-size:36px}.ok-section{padding:var(--ok-space-12) var(--ok-space-4)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:1ms !important;animation-duration:1ms !important}.ok-btn:hover,.ok-card:hover,.ok-event:hover,.ok-card.is-hover,.ok-btn.is-hover,.ok-event.is-hover{transform:none}.ok-card:hover .ok-card__media svg{transform:none}}

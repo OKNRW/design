@@ -43,7 +43,7 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Grafik | Image | `ok-bb-grafik` | flache Grafik, durchsichtiger Grund |
 | Kachel mit Link | Icon Box | `ok-bb-tile` oder `ok-bb-tile--weiss` (auf Flächen) | Feld „Link“ macht die ganze Kachel klickbar; Symbol über `ok-icon-…` |
 | Kanal | Icon Box | `ok-bb-kanal` | ohne Feld „Link“; Links stehen im Text und bekommen einen Pfeil |
-| Partnerlogo | Feature Box | `ok-bb-partner` | Logos unverändert; mobil Breite 1/2 wählen |
+| Partnerlogo | Feature Box | `ok-bb-partner` | Logos unverändert; Breite setzt die Brücke (172-px-Karten, 12 px Abstand, mobil zwei je Zeile) |
 | Linkliste | Column | `ok-bb-linkliste` | Liste `<ul>` mit Pfeil-Links (`ok-link ok-link--arrow`), höchstens vier |
 | Aufklapper | Column | `ok-bb-aufklapper` | `details.ok-aufklapper` als HTML im Text, ohne Leerzeilen; mehrere in `div.ok-aufklapper-gruppe` |
 | Personenkarte | Our Team | `ok-bb-person` | Stil „vertikal“; Foto aus der Mediathek (Alternativtext leer, der Name steht darunter); Felder E-Mail, LinkedIn, Website werden Symbol-Buttons |
