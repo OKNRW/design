@@ -51,14 +51,16 @@ add_filter('wp_nav_menu_objects', function ($items, $args) {
 
 /**
  * Menüpunkt „Mitmachen“ am Ende des Hauptmenüs (in der Karte als Button, im Seitenmenü über die Breite).
- * Ziel bis zur neuen Startseite: /kontakt/. Ändern mit
- * add_filter('oknrw_mitmachen_url', function () { return home_url('/#mitmachen'); });
+ * Ziel: die Seite /mitmachen/, sobald sie veröffentlicht ist (ab 0.17.2), bis dahin /kontakt/. Ändern mit
+ * add_filter('oknrw_mitmachen_url', function () { return home_url('/kontakt/'); });
  */
 add_filter('wp_nav_menu_items', function ($html, $args) {
 	if (!oknrw_child_ist_hauptmenue($args)) {
 		return $html;
 	}
-	$url = apply_filters('oknrw_mitmachen_url', home_url('/kontakt/'));
+	$seite = get_page_by_path('mitmachen');
+	$ziel  = ($seite && 'publish' === $seite->post_status) ? get_permalink($seite) : home_url('/kontakt/');
+	$url   = apply_filters('oknrw_mitmachen_url', $ziel);
 	return $html . '<li class="menu-item ok-menu-cta"><a href="' . esc_url($url) . '"><span>' . esc_html('Mitmachen') . '</span></a></li>';
 }, 10, 2);
 

@@ -84,16 +84,23 @@
 ## Menüleiste als schwebende Karte (Version 0.12)
 
 - [ ] Nach dem Theme-Update an oknrw.de prüfen: Karte oben, schwebende Pille nach dem Scrollen (Desktop, Tablet, Handy), Seitenmenü mit „Mitmachen“, Untermenü „Institut“.
-- [ ] Ziel von „Mitmachen“ festlegen; vorerst /kontakt/. Sobald die neue Startseite live ist, auf /#mitmachen umstellen (Filter `oknrw_mitmachen_url` in `inc/kopf.php`).
+- [x] Ziel von „Mitmachen“ festlegen. Vermerk 2026-12-18 (0.17.2): Der Button führt auf /mitmachen/, sobald die Seite veröffentlicht ist, bis dahin auf /kontakt/ (`inc/kopf.php`, Filter `oknrw_mitmachen_url` bleibt).
 - [ ] Menüpunkte in WordPress (Design → Menüs) in normaler Schreibweise benennen; der Filter in `inc/kopf.php` wandelt bis dahin Großbuchstaben um.
 - [ ] Login-Punkt im Menü ist ausgeblendet; Anmeldung über /wp-admin/. Wenn er dauerhaft entfallen soll, auch aus dem Menü entfernen.
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Fotos im Punktstil, Bildband heller (Version 0.17.2)
+
+- [ ] Fotos auf den neuen Seiten durch Punktfassungen ersetzen (Klasse `ok-bb-foto--punkt`); veröffentlichte Seiten über Entwurfskopien und Austausch nach Sicherung.
+- [ ] Porträts in Personenkarten (Vorstand, Team): Punktstil oder Graustufen klären.
+- [ ] Nach dem Theme-Update das Bildband der Startseite ansehen: Gruppenfoto in Schwarz-Weiß, heller, Bildunterschrift lesbar.
+- [ ] Seite „Mitmachen“ (Entwurf 7162): Platzhalter füllen, veröffentlichen; danach zeigt der Button „Mitmachen“ im Kopf dorthin.
+
 ## Sessions, Bildband als Punktbild (Version 0.17.1)
 
 - [ ] Nach dem Theme-Update auf /themen/, /oknrw-barcamp/ und /wissensarchiv/ prüfen, dass Kennzahlen, Themenfelder, Themenverlauf und Chronik „Sessions“ zeigen.
-- [ ] Bildband der Startseite (Punktbild, Medium 7118) in der Vorschau ansehen: Ausschnitt bei 40 % Höhe, Bildunterschrift lesbar.
+- [x] Bildband der Startseite (Punktbild, Medium 7118) in der Vorschau ansehen. Vermerk 2026-12-18: durch Entscheidung 82 überholt, das Band ist wieder Schwarz-Weiß.
 
 ## Kopf und Fuß ohne Kante (Version 0.17)
 

@@ -317,10 +317,11 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 .ok-foto--artwork img{filter:none}
 .ok-foto--artwork::after{display:none}
 .ok-foto--band{height:clamp(300px,40vw,540px);border-radius:0}
-.ok-foto--band img{object-position:50% 40%;filter:grayscale(1) brightness(1.16) contrast(.9)}
+/* Bildband hell in Schwarz-Weiß (ab v0.17.2 heller, Entscheidung 82). */
+.ok-foto--band img{object-position:50% 40%;filter:grayscale(1) brightness(1.32) contrast(.82)}
 .ok-foto--band::after{display:none}
 .ok-foto--band figcaption{left:max(var(--ok-space-4),calc((100% - 1200px) / 2))}
-/* Bildband als Punktbild (ab v0.17.1, Entscheidung 81): grüne Punkte auf Weiß, ohne Graufilter. */
+/* Bildband als Punktbild (ab v0.17.1, Entscheidung 81): grüne Punkte auf Weiß, ohne Graufilter. Seit Entscheidung 82 nicht mehr vorgesehen. */
 .ok-foto--band.ok-foto--punkt{background:var(--ok-bg-base)}
 .ok-foto--band.ok-foto--punkt img{filter:none}
 .ok-foto__platzhalter{display:grid;place-items:center;width:100%;height:100%;min-height:200px;padding:var(--ok-space-4);box-sizing:border-box;background:repeating-linear-gradient(135deg,var(--ok-mint-100) 0 14px,var(--ok-bg-base) 14px 28px);color:var(--ok-text-secondary);font-size:14px;text-align:center}
