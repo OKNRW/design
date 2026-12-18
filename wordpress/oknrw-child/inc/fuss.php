@@ -1,9 +1,10 @@
 <?php
 /**
- * Fußbereich als Abschlusskarte (Version 0.13, Entscheidung 72).
+ * Fußbereich (Version 0.13, Entscheidung 72; volle Breite ab 0.15, Entscheidung 75; schlicht ab 0.16,
+ * Entscheidung 77).
  *
- * Gibt am Seitenende den Fußbereich des Designsystems aus (ok-footer ok-footer--karte) und blendet den
- * Fußbereich von Betheme (#Footer) aus. Links:
+ * Gibt am Seitenende den Fußbereich des Designsystems aus (ok-footer ok-footer--karte): drei Linkspalten,
+ * darunter Rechtliches, Siegel und „Nach oben“. Der Fußbereich von Betheme (#Footer) wird ausgeblendet. Links:
  * - Interne Seiten erscheinen nur, wenn die Seite veröffentlicht ist (z. B. „Wissensarchiv“ erst nach
  *   der Veröffentlichung von /wissensarchiv/).
  * - Spalten und Rechtliches lassen sich mit den Filtern oknrw_fuss_spalten und oknrw_fuss_recht ändern,
@@ -53,7 +54,6 @@ function oknrw_child_fuss_ziel($ziel) {
  */
 function oknrw_child_fuss_symbol($name) {
 	$pfade = array(
-		'mail'     => '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
 		'arrow-up' => '<path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>',
 	);
 	if (!isset($pfade[$name])) {
@@ -119,24 +119,11 @@ add_action('wp_footer', function () {
 		'Cookie-Richtlinie' => '/cookie-richtlinie-eu/',
 	));
 	$lizenz = (string) apply_filters('oknrw_fuss_lizenz', '');
-	$mitmachen = apply_filters('oknrw_mitmachen_url', home_url('/kontakt/'));
-	$newsletter = oknrw_child_fuss_ziel('/newsletter/');
 	$transparenz = oknrw_child_fuss_ziel('/transparenzinformationen/');
 	$siegel = apply_filters('oknrw_fuss_siegel', home_url('/wp-content/uploads/2021/07/Transparente_ZivilgesellschaftPNG.png'));
-	$logo = get_stylesheet_directory_uri() . '/assets/logos/oknrw-logo-rechteck-eng.png';
 
+	// Ab 0.16 (Entscheidung 77) ohne Logo und ohne Buttons; das Siegel steht in der unteren Zeile.
 	$o  = '<footer class="ok-footer ok-footer--karte"><div class="ok-footer__karte">';
-	$o .= '<div class="ok-footer__marke">';
-	$o .= '<a class="ok-footer__logo" href="' . esc_url(home_url('/')) . '"><img src="' . esc_url($logo) . '" alt="Offene Kommunen.NRW, zur Startseite" width="1042" height="163" loading="lazy" data-no-lazy="1"></a>';
-	$o .= '<div class="ok-footer__aktionen"><a class="ok-btn ok-btn--primary" href="' . esc_url($mitmachen) . '">Mitmachen</a>';
-	if ('' !== $newsletter) {
-		$o .= '<a class="ok-btn ok-btn--secondary" href="' . esc_url($newsletter) . '">' . oknrw_child_fuss_symbol('mail') . 'Newsletter</a>';
-	}
-	$o .= '</div>';
-	if ($siegel && '' !== $transparenz) {
-		$o .= '<a class="ok-footer__siegel" href="' . esc_url($transparenz) . '"><img src="' . esc_url($siegel) . '" alt="Initiative Transparente Zivilgesellschaft, zu unseren Transparenzinformationen" width="735" height="200" loading="lazy" data-no-lazy="1"></a>';
-	}
-	$o .= '</div>';
 	$o .= '<nav class="ok-footer__cols" aria-label="Fußbereich">';
 	foreach ($spalten as $titel => $links) {
 		$liste = oknrw_child_fuss_liste($links);
@@ -151,6 +138,9 @@ add_action('wp_footer', function () {
 		$o .= '<span>' . esc_html($lizenz) . '</span>';
 	}
 	$o .= '<ul class="ok-footer__recht">' . oknrw_child_fuss_liste($recht) . '</ul>';
+	if ($siegel && '' !== $transparenz) {
+		$o .= '<a class="ok-footer__siegel" href="' . esc_url($transparenz) . '"><img src="' . esc_url($siegel) . '" alt="Initiative Transparente Zivilgesellschaft, zu unseren Transparenzinformationen" width="735" height="200" loading="lazy" data-no-lazy="1"></a>';
+	}
 	$o .= '<a class="ok-footer__hoch" href="#Wrapper">Nach oben' . oknrw_child_fuss_symbol('arrow-up') . '</a>';
 	$o .= '</div></footer>';
 

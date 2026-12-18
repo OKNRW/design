@@ -90,6 +90,11 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Fußbereich schlicht, Kopf ohne Rahmen (Version 0.16)
+
+- [ ] Nach dem Theme-Update ansehen, ob sich die Kopfkarte ohne Rahmen auf Seiten mit weißem Inhalt noch genug abhebt (auf dem Verlauf des Seitenkopfs ist sie klar zu sehen).
+- [ ] Übergang zum Fußbereich auf Seiten, deren letzter Bereich Mint oder Verlauf ist, ansehen.
+
 ## Fußbereich und Beitragskopf (Version 0.15)
 
 - [ ] Nach dem Theme-Update an einem Beitrag prüfen: Titel und Bild enden rechts auf einer Linie, Text und Autorenzeile stehen auf der linken Kante, der Abschluss reicht über die volle Breite.

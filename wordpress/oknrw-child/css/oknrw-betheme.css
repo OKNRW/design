@@ -85,18 +85,11 @@ html,
   background-color: var(--ok-bg-base);
 }
 
-/* Kopf-Karte auf Weiß: feiner Rahmen wie in der Komponente Kopfbereich.
+/* Kopf-Karte ohne Rahmen (ab 0.16, Entscheidung 78; vorher 1 px border-subtle).
    Die abgerundete Karte ist am Desktop .top_bar_left, mobil #Top_bar. */
-#Header .top_bar_left {
-  border: 1px solid var(--ok-border-subtle);
-}
-@media only screen and (max-width: 768px) {
-  #Header .top_bar_left {
-    border: 0;
-  }
-  #Top_bar {
-    border: 1px solid var(--ok-border-subtle);
-  }
+#Header .top_bar_left,
+#Top_bar {
+  border: 0;
 }
 /* Zwischen 768 und 1239 px bricht das Menü in eine zweite Zeile. Die Kopf-Karte ist bei
    header-modern absolut gesetzt und würde dann den Seitentitel überdecken. In diesem Bereich
@@ -425,7 +418,7 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
 }
 
 /* 2.10 Menüleiste als schwebende Karte (Version 0.12, Entscheidung 69).
-   Oben steht der Kopf als weiße Karte mit feinem Rahmen; die Menüpunkte sind Pillen in Poppins, rechts steht
+   Oben steht der Kopf als weiße Karte (ab 0.16 ohne Rahmen, Entscheidung 78); die Menüpunkte sind Pillen in Poppins, rechts steht
    der Button „Mitmachen“. Nach dem Herunterscrollen erscheint der Kopf als kompakte, leicht durchscheinende
    Pille oben in der Mitte, mobil als Leiste über die Breite. Die Klasse ok-kopf-schwebt an html setzt
    js/oknrw.js (Funktion kopf; data-ok-kopf an #Top_bar setzt functions.php). Ohne Skript bleibt die Karte oben.
@@ -680,7 +673,7 @@ html.ok-kopf-schwebt #Header #Top_bar .top_bar_left {
   height: 60px;
   box-sizing: border-box;
   padding: 0 var(--ok-space-2) 0 var(--ok-space-4);
-  border: 1px solid var(--ok-border-subtle);
+  border: 0;
   border-radius: var(--ok-radius-full);
   background: rgba(255, 255, 255, 0.86);
   -webkit-backdrop-filter: saturate(1.4) blur(12px);
@@ -2303,6 +2296,10 @@ body.single-post.ok-mit-abschluss .section-post-about {
 /* 4.5 Abschluss: volle Breite unter der Lesespalte (#Wrapper schneidet waagerecht ab). */
 /* Die Textspalte steht ab 0.15 links auf der Kante von Titel und Bild; der Abschluss rückt um genau diesen
    Abstand zurück an den linken Rand, die Autorenzeile steht wieder auf der Kante. */
+/* Betheme setzt unter die Textspalte 15 px Abstand; mit Abschluss entstünde ein weißer Streifen vor dem Fuß. */
+body.single-post.ok-mit-abschluss #Content .the_content_wrapper {
+  margin-bottom: 0;
+}
 body.single-post .the_content_wrapper > .ok-beitrag-abschluss {
   width: 100vw;
   margin: var(--ok-space-16) 0 0 calc(-1 * max(24px, (100vw - var(--ok-breite-weit)) / 2));
