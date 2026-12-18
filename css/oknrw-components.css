@@ -292,7 +292,10 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
    rgba(255,255,255,0) = bg-base, vollständig durchsichtig. */
 .ok-section--flaeche{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 14%,rgba(255,255,255,0) 86%,var(--ok-bg-base) 100%),var(--ok-verlauf-hero)}
 .ok-section--flaeche>.ok-section__inner{position:relative;z-index:1}
-.ok-section--abschluss{background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 35%),linear-gradient(200deg,var(--ok-bg-base) 10%,var(--ok-bg-mint) 100%)}
+/* Abschluss: endet ab v0.17 unten in reinem Mint, damit der Fußbereich ohne Kante anschließt (Entscheidung 80).
+   rgba(223,241,217,0) = bg-mint, vollständig durchsichtig. Das Punktfeld läuft nach unten aus (Maske: nur die Deckkraft zählt). */
+.ok-section--abschluss{background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 35%),linear-gradient(180deg,rgba(223,241,217,0) 55%,var(--ok-bg-mint) 100%),linear-gradient(200deg,var(--ok-bg-base) 10%,var(--ok-bg-mint) 100%)}
+.ok-section--abschluss>.ok-punktfeld{-webkit-mask-image:linear-gradient(180deg,var(--ok-bg-base) 45%,transparent 90%);mask-image:linear-gradient(180deg,var(--ok-bg-base) 45%,transparent 90%)}
 
 /* Punktfeld: organisch gestreute Punkte als Hintergrund (muster/). Nur in Hero, Fläche und Abschluss. */
 .ok-punktfeld{position:absolute;inset:0;background:url(../muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;pointer-events:none}
@@ -622,7 +625,12 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
    Mint-Fläche mit weißem Punktfeld über die ganze Breite, Inhalt in der Inhaltsbreite, ohne Linien. Drei Linkspalten;
    darunter eine Zeile mit Rechtlichem, dem Siegel der Initiative Transparente Zivilgesellschaft und „Nach oben“.
    Kein Logo und keine Buttons (Damian, 18.12.2026). Klassenname ok-footer__karte bleibt aus 0.13. */
-.ok-footer--karte{border-top:0;padding-block:var(--ok-space-16) var(--ok-space-6);background:url(../muster/punktfeld-weiss.svg) right -120px top -60px / 1100px auto no-repeat,var(--ok-bg-mint)}
+.ok-footer--karte{position:relative;isolation:isolate;border-top:0;padding-block:var(--ok-space-16) var(--ok-space-6);background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) var(--ok-space-24)),var(--ok-bg-mint)}
+/* Übergang ohne Kante (ab v0.17, Entscheidung 80): Der Fuß beginnt in Weiß und läuft in 96 px zu Mint; folgt er auf einen
+   Abschlussbereich (endet in Mint), beginnt er gleich in Mint. Das weiße Punktfeld blendet oben ein, statt an der Kante
+   abgeschnitten zu sein. rgba(255,255,255,0) = bg-base, durchsichtig; Maske: nur die Deckkraft zählt. */
+body:has(.ok-section--abschluss) .ok-footer--karte{background:var(--ok-bg-mint)}
+.ok-footer--karte::before{content:"";position:absolute;inset:0;z-index:-1;background:url(../muster/punktfeld-weiss.svg) right -120px top -60px / 1100px auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,var(--ok-bg-base) 240px);mask-image:linear-gradient(180deg,transparent 0,var(--ok-bg-base) 240px);pointer-events:none}
 .ok-footer--karte .ok-footer__cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ok-space-12);align-content:start}
 .ok-footer--karte h2{margin-bottom:var(--ok-space-4)}
 .ok-footer--karte ul{gap:var(--ok-space-3)}
@@ -636,4 +644,4 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 .ok-footer__siegel img{display:block;width:auto;max-width:100%;height:48px}
 .ok-footer--karte .ok-footer__hoch{margin-left:auto}
 .ok-footer__siegel+.ok-footer__hoch{margin-left:var(--ok-space-6)}
-@media (max-width:720px){.ok-footer--karte{padding-block:var(--ok-space-12) var(--ok-space-4);background-size:760px auto;background-position:right -80px top -40px}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-8) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{margin-top:var(--ok-space-8)}.ok-footer .ok-footer__siegel{margin-left:0}}
+@media (max-width:720px){.ok-footer--karte{padding-block:var(--ok-space-12) var(--ok-space-4)}.ok-footer--karte::before{background-size:760px auto;background-position:right -80px top -40px}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-8) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{margin-top:var(--ok-space-8)}.ok-footer .ok-footer__siegel{margin-left:0}}

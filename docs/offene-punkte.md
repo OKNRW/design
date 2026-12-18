@@ -90,10 +90,17 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Kopf und Fuß ohne Kante (Version 0.17)
+
+- [ ] Nach dem Theme-Update an /kontakt/, /newsletter/ und einem Beitrag bei Desktop, Tablet (um 1100 px) und Handy ansehen: kein weißer Streifen über dem Seitenkopf, kein Absatz vor dem Fuß.
+- [ ] Ändert sich die Höhe des Kopfes (neues Menü nach Tätigkeit, anderes Logo), `--ok-kopf-hoehe` in Brücke 2.13 neu messen; sonst erscheint oben ein weißer Streifen.
+- [ ] Steht auf einer BeBuilder-Seite klassischer Seiteninhalt über dem ersten Bereich, überdeckt der hochgerückte Seitenkopf ihn; solche Seiten gibt es derzeit nicht.
+- [ ] `examples/*.html` zeigen noch den einfachen Fußbereich mit Linie und den Standardkopf; bei Gelegenheit auf `ok-footer--karte` und `ok-header--karte` umstellen.
+
 ## Fußbereich schlicht, Kopf ohne Rahmen (Version 0.16)
 
 - [ ] Nach dem Theme-Update ansehen, ob sich die Kopfkarte ohne Rahmen auf Seiten mit weißem Inhalt noch genug abhebt (auf dem Verlauf des Seitenkopfs ist sie klar zu sehen).
-- [ ] Übergang zum Fußbereich auf Seiten, deren letzter Bereich Mint oder Verlauf ist, ansehen.
+- [x] Übergang zum Fußbereich auf Seiten, deren letzter Bereich Mint oder Verlauf ist, ansehen (in 0.17 ohne Kante, Entscheidung 80).
 
 ## Fußbereich und Beitragskopf (Version 0.15)
 
