@@ -51,3 +51,11 @@
 - [ ] Die Beschriftungen der Kontaktsymbole im Element „Our Team“ setzt Betheme auf Englisch („mail“, „linkedin“, „vcard“). Prüfen, ob sich das ändern lässt.
 - [ ] Ausgabe von `ok-bb-person` an der echten Vorschau prüfen.
 
+
+## Transparenz- und Kontaktseite (Version 0.8)
+
+- [ ] Tätigkeitsbericht und Jahresbericht für 2025 ergänzen.
+- [ ] Angaben zur Steuerbegünstigung aktualisieren: Der genannte Freistellungsbescheid ist vom 26.06.2018 und gilt für 2018 bis 2020.
+- [ ] Mittelherkunft und Mittelverwendung verweisen auf den Jahresbericht 2019. Im Beispiel verweisen sie auf den Bericht des jeweiligen Jahres; bitte bestätigen.
+- [ ] Die PDF-Dateien der Jahresberichte 2021 bis 2024 heißen „Kontoführung“. Prüfen, ob es sich um Jahresberichte oder um Kontoauszüge handelt.
+- [ ] Ausgabe von `ok-bb-aufklapper` an der echten Vorschau prüfen (leere Absätze, Pfeil).

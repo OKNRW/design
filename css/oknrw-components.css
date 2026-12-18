@@ -517,3 +517,28 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 .ok-person__links{display:flex;flex-wrap:wrap;gap:var(--ok-space-1);margin:var(--ok-space-2) 0 0 calc(-1 * var(--ok-space-3));padding:0;list-style:none}
 .ok-person__links .ok-btn--icon:hover,.ok-person__links .ok-btn--icon.is-hover{background:var(--ok-bg-subtle)}
 @media (prefers-reduced-motion:reduce){.ok-person__foto img,.ok-person:hover .ok-person__foto img,.ok-person.is-hover .ok-person__foto img{transition:none;transform:none}}
+
+/* ===== v0.8 (Entscheidung 60) ===== */
+
+/* Aufklapper: natives details/summary, ohne JavaScript bedienbar. Für lange, nachrangige Abschnitte
+   wie die Tätigkeitsberichte je Jahr. Die Gruppe trennt die Einträge mit feinen Linien (border-subtle);
+   Hover nutzt Dunkelmint (bg-subtle) mit text-primary, der Pfeil dreht sich beim Öffnen. */
+.ok-aufklapper-gruppe{margin:0;border-top:1px solid var(--ok-border-subtle)}
+.ok-aufklapper{border-bottom:1px solid var(--ok-border-subtle)}
+.ok-aufklapper__kopf{display:flex;align-items:center;justify-content:space-between;gap:var(--ok-space-4);min-height:var(--ok-ziel-min);margin:0 calc(-1 * var(--ok-space-3));padding:var(--ok-space-3);box-sizing:border-box;border-radius:var(--ok-radius-base);font-family:var(--ok-font-headline);font-weight:600;font-size:22px;line-height:1.3;color:var(--ok-text-primary);cursor:pointer;list-style:none;transition:background-color var(--ok-dur-base) var(--ok-ease)}
+.ok-aufklapper__kopf::-webkit-details-marker{display:none}
+.ok-aufklapper__kopf::marker{content:""}
+.ok-aufklapper__kopf:hover,.ok-aufklapper__kopf.is-hover{background:var(--ok-bg-subtle)}
+.ok-aufklapper__kopf:focus-visible,.ok-aufklapper__kopf.is-focus{outline:2px solid var(--ok-border-focus);outline-offset:2px}
+.ok-aufklapper__zeichen{display:flex;flex:none;transition:transform var(--ok-dur-base) var(--ok-ease)}
+.ok-aufklapper__zeichen .ok-icon{width:24px;height:24px}
+.ok-aufklapper[open]>.ok-aufklapper__kopf .ok-aufklapper__zeichen{transform:rotate(180deg)}
+.ok-aufklapper__inhalt{max-width:var(--ok-breite-text);padding:var(--ok-space-2) 0 var(--ok-space-8)}
+.ok-aufklapper__inhalt>:first-child{margin-top:0}
+.ok-aufklapper__inhalt>:last-child{margin-bottom:0}
+.ok-aufklapper__inhalt p{margin:0 0 var(--ok-space-4)}
+.ok-aufklapper__inhalt h3,.ok-aufklapper__inhalt h4{margin:var(--ok-space-6) 0 var(--ok-space-2);font-family:var(--ok-font-body);font-weight:700;font-size:var(--ok-font-size-fliesstext);line-height:1.5;color:var(--ok-text-primary)}
+.ok-aufklapper__inhalt ul{margin:0 0 var(--ok-space-4);padding-left:1.25em}
+.ok-aufklapper__inhalt li+li{margin-top:var(--ok-space-2)}
+.ok-aufklapper__inhalt li::marker{color:var(--ok-text-secondary)}
+@media (prefers-reduced-motion:reduce){.ok-aufklapper__kopf,.ok-aufklapper__zeichen{transition:none}}

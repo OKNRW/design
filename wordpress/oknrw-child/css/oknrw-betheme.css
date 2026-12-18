@@ -1376,3 +1376,38 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
     transform: none;
   }
 }
+
+/* 3.18 Aufklapper (ok-bb-aufklapper, Version 0.8): Element „Column“ mit details-Elementen im Text.
+   Die Klassen ok-aufklapper… stehen im HTML und bringen das Aussehen aus oknrw.css mit. Die Brücke
+   nimmt leere Absätze heraus, die der Editor zwischen die Blöcke setzt, und zeichnet den Pfeil,
+   wenn im Kopf kein SVG steht (Lucide chevron-down als Maske in der Textfarbe). */
+.mcb-column.ok-bb-aufklapper .column_attr > p:empty,
+.mcb-column.ok-bb-aufklapper .ok-aufklapper > p:empty,
+.mcb-column.ok-bb-aufklapper .ok-aufklapper > br {
+  display: none;
+}
+.mcb-column.ok-bb-aufklapper .ok-aufklapper__kopf:not(:has(.ok-aufklapper__zeichen))::after {
+  content: "";
+  display: block;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  -webkit-mask: url(../assets/icons/chevron-down.svg) center / contain no-repeat;
+  mask: url(../assets/icons/chevron-down.svg) center / contain no-repeat;
+  transition: transform var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-column.ok-bb-aufklapper .ok-aufklapper[open] > .ok-aufklapper__kopf::after {
+  transform: rotate(180deg);
+}
+.mcb-column.ok-bb-aufklapper .ok-aufklapper__inhalt ul {
+  list-style: disc;
+}
+.mcb-column.ok-bb-aufklapper .ok-aufklapper__inhalt li::before {
+  content: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mcb-column.ok-bb-aufklapper .ok-aufklapper__kopf::after {
+    transition: none;
+  }
+}

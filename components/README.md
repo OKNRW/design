@@ -30,6 +30,7 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Inhaltsbausteine | [Feldverlauf](Feldverlauf.md) · [Vorschau](Feldverlauf.html) | Anteil eines Themenfelds je Jahr als Säulen |
 | Inhaltsbausteine | [Linkliste](Linkliste.md) · [Vorschau](Linkliste.html) | Weiterführende Pfeil-Links untereinander |
 | Inhaltsbausteine | [Personenkarte](Personenkarte.md) · [Vorschau](Personenkarte.html) | Person aus Vorstand oder Team mit Foto, Rolle und Kontaktwegen |
+| Inhaltsbausteine | [Aufklapper](Aufklapper.md) · [Vorschau](Aufklapper.html) | Lange, nachrangige Abschnitte zum Ein- und Ausblenden, z. B. Berichte je Jahr |
 | Inhaltsbausteine | [Veranstaltungskarte](Veranstaltungskarte.md) · [Vorschau](Veranstaltungskarte.html) | Termin mit Datum, Ort und Anmeldung |
 | Inhaltsbausteine | [Zitat](Zitat.md) · [Vorschau](Zitat.html) | Hervorgehobenes Zitat mit Quelle |
 | Navigation | [Brotkrumen](Brotkrumen.md) · [Vorschau](Brotkrumen.html) | Pfad zur aktuellen Seite |

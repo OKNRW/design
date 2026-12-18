@@ -44,6 +44,7 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Kanal | Icon Box | `ok-bb-kanal` | ohne Feld „Link“; Links stehen im Text und bekommen einen Pfeil |
 | Partnerlogo | Feature Box | `ok-bb-partner` | Logos unverändert; mobil Breite 1/2 wählen |
 | Linkliste | Column | `ok-bb-linkliste` | Liste `<ul>` mit Pfeil-Links (`ok-link ok-link--arrow`), höchstens vier |
+| Aufklapper | Column | `ok-bb-aufklapper` | `details.ok-aufklapper` als HTML im Text, ohne Leerzeilen; mehrere in `div.ok-aufklapper-gruppe` |
 | Personenkarte | Our Team | `ok-bb-person` | Stil „vertikal“; Foto aus der Mediathek (Alternativtext leer, der Name steht darunter); Felder E-Mail, LinkedIn, Website werden Symbol-Buttons |
 | Checkliste | Column | `ok-bb-checkliste` | Liste `<ul>`, je Punkt `<strong>Stichwort.</strong> Satz` |
 | Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
@@ -100,3 +101,20 @@ Vorlage: `examples/institut.html`. Personenkarten als Element „Our Team“ mit
 | Gremienarbeit | `ok-icon-landmark` |
 | Wissensarchiv | `ok-icon-archive` |
 | Beratung und Förderung | `ok-icon-lightbulb` |
+
+## Transparenzseite (ab 0.8)
+
+Vorlage: `examples/transparenz.html`. Die zehn Angaben als nummerierte Liste in einer Column `ok-bb-schmal` (die Checkliste passt nicht: höchstens sechs Einträge, keine Links). Satzung und Jahresberichte als Columns `ok-bb-linkliste`, die Jahresberichte in zwei Listen zu je drei. Die Tätigkeitsberichte in einer Column `ok-bb-aufklapper`, ein `details` je Jahr, das neueste mit `open`.
+
+## Kontaktseite (ab 0.8)
+
+Vorlage: `examples/kontakt.html`. Sechs Kanäle als Icon Box `ok-bb-kanal` ohne Feld „Link“, je Breite 1/3 (Tablet 1/2, mobil 1/1).
+
+| Kanal | Symbol |
+| --- | --- |
+| E-Mail | `ok-icon-mail` |
+| Mastodon | `ok-icon-at-sign` |
+| LinkedIn | `ok-icon-linkedin` |
+| Facebook | `ok-icon-facebook` |
+| Newsletter | `ok-icon-newspaper` |
+| Matrix | `ok-icon-messages-square` |
