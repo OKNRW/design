@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offene Kommunen.NRW – Veranstaltungen (Beispiel, Version 0.9)</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+</head>
+<body>
+<!-- Beispiel der Veranstaltungsseite, abgestimmt am 18.12.2026: Kalenderblatt für 2027, die letzten drei Barcamps als Fotokarten, frühere Barcamps in der Zeitleiste mit Links (Entscheidungen 63 und 64). Keine Fotos von Menschen in diesem Repository, nur Platzhalter. -->
+<a class="ok-skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="ok-header">
+ <a class="ok-header__logo" href="#"><img src="../assets/logos/oknrw-logo-rechteck-eng.png" alt="Offene Kommunen.NRW – zur Startseite" width="1042" height="163"></a>
+ <nav class="ok-nav" aria-label="Hauptmenü"><a href="#ueber">Über uns</a><a href="#themen">Themenfelder</a><a href="#barcamp">Barcamp</a><a href="#verlauf">Wissensarchiv</a><a href="#aktuelles">Stellungnahmen</a></nav>
+ <a class="ok-btn ok-btn--primary ok-header__cta" href="#mitmachen">Mitmachen</a>
+ <button class="ok-btn ok-btn--icon ok-header__menu" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menue" data-ok-menu><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
+ <nav class="ok-header__panel ok-mobile__panel" id="menue" aria-label="Hauptmenü mobil"><ul><li><a href="#ueber">Über uns <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#themen">Themenfelder <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#barcamp">Barcamp <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#verlauf">Wissensarchiv <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li><li><a href="#aktuelles">Stellungnahmen <svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></a></li></ul><a class="ok-btn ok-btn--primary" href="#mitmachen">Mitmachen</a></nav>
+</header>
+<main id="inhalt">
+
+<!-- Seitenkopf mit nächstem Termin -->
+<section class="ok-section ok-section--hero" aria-labelledby="veranstaltungen-t">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-section__inner ok-split">
+  <div>
+   <p class="ok-kicker">Barcamp und mehr</p>
+   <h1 id="veranstaltungen-t" class="ok-h1">Veranstaltungen</h1>
+   <p class="ok-lead" style="max-width:560px">Jedes Jahr laden wir zum OKNRW-Barcamp ein. Das nächste findet am Samstag, 20. November 2027 statt. Ort und Anmeldung folgen.</p>
+   <div class="ok-row" style="margin-top:var(--ok-space-8)"><a class="ok-btn ok-btn--primary" href="https://oknrw.de/oknrw-barcamp/">Über das Barcamp<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a><a class="ok-btn ok-btn--secondary" href="oknrw-barcamp-2027.ics" download><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/> <path d="M16 2v4"/> <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"/> <path d="M3 10h18"/> <path d="M16 19h6"/> <path d="M19 16v6"/></svg>Termin speichern</a></div>
+   <p class="ok-small" style="margin:var(--ok-space-3) 0 0">Kalenderdatei im iCal-Format (.ics), ganztägig am 20. November 2027.</p>
+  </div>
+  <div class="ok-collage"><div class="ok-kalender" aria-hidden="true"><div class="ok-kalender__tag"><span class="ok-kalender__zahl">20</span><span>November 2027</span><span class="ok-small">Samstag</span></div><div class="ok-kalender__monat"><b>Mo</b><b>Di</b><b>Mi</b><b>Do</b><b>Fr</b><b>Sa</b><b>So</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-tag">20</i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="ok-notiz"><span class="ok-small ok-notiz__kicker">Save the Date</span><b class="ok-notiz__titel">Ort und Anmeldung folgen</b></div></div>
+ </div>
+</section>
+
+<!-- Die letzten drei Barcamps als Fotokarten -->
+<section id="rueckblick" class="ok-section" aria-labelledby="rueckblick-t">
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Rückblick</p>
+  <h2 id="rueckblick-t" class="ok-h2" style="margin-bottom:var(--ok-space-8)">Die letzten Barcamps</h2>
+  <div class="ok-grid"><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Foto vom Barcamp 2026, entsättigt]</div></div><div class="ok-card__body"><div class="ok-card__meta"><span class="ok-badge">Barcamp 2026</span><span>21. November 2026</span></div><h3 class="ok-card__title">Gemeinsam (un)abhängig?</h3><p class="ok-card__text">Demokratie und Technik zum Selbermachen.</p><div class="ok-card__foot"><a class="ok-link ok-link--arrow" href="https://oknrw.de/veranstaltungen/offene-kommunen-nrw-2026/">Zum Barcamp 2026<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Foto vom Barcamp 2025, entsättigt]</div></div><div class="ok-card__body"><div class="ok-card__meta"><span class="ok-badge">Barcamp 2025</span><span>22. November 2025</span></div><h3 class="ok-card__title">Dis/connected</h3><p class="ok-card__text">Was uns trennt, was uns verbindet.</p><div class="ok-card__foot"><a class="ok-link ok-link--arrow" href="https://oknrw.de/rueckblende-oknrw-barcamp-2025/">Rückblick auf 2025<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="ok-card"><div class="ok-card__media"><div class="ok-foto__platzhalter">[Foto vom Barcamp 2024, entsättigt]</div></div><div class="ok-card__body"><div class="ok-card__meta"><span class="ok-badge">Barcamp 2024</span><span>23. November 2024</span></div><h3 class="ok-card__title">Von der Ohnmacht zum Handeln</h3><p class="ok-card__text">Wie wir vor Ort unsere Demokratie stärken können.</p><div class="ok-card__foot"><a class="ok-link ok-link--arrow" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2024/">Zum Barcamp 2024<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></div></div></article></div>
+ </div>
+</section>
+
+<!-- Frühere Barcamps: Zeitleiste mit Links -->
+<section id="chronik" class="ok-section ok-section--flaeche" aria-labelledby="chronik-t">
+ <div class="ok-punktfeld ok-punktfeld--weiss" aria-hidden="true"></div>
+ <div class="ok-section__inner">
+  <p class="ok-kicker">2013 bis 2023</p>
+  <h2 id="chronik-t" class="ok-h2">Frühere Barcamps</h2>
+  <p style="margin:var(--ok-space-4) 0 var(--ok-space-12);max-width:var(--ok-breite-text)">Jedes Barcamp hatte ein eigenes Motto. Ein Klick auf das Motto führt zur Seite der Veranstaltung.</p>
+  <ol class="ok-chronik" aria-label="Mottos der Barcamps 2013 bis 2023"><li><span class="ok-chronik__jahr">2013</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2013/">Schritte in die Praxis</a></p><span class="ok-small">Wuppertal · 7 Runden</span></li><li><span class="ok-chronik__jahr">2014</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2014/">Mehr Energie!</a></p><span class="ok-small">Wuppertal · 15 Runden</span></li><li><span class="ok-chronik__jahr">2015</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2015/">Geht doch!</a></p><span class="ok-small">Wuppertal · 32 Runden</span></li><li><span class="ok-chronik__jahr">2016</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2016/">Mehr Verkehr!</a></p><span class="ok-small">Wuppertal · 26 Runden</span></li><li><span class="ok-chronik__jahr">2017</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2017/">Wie wird die City smart?</a></p><span class="ok-small">Wuppertal · 46 Runden</span></li><li><span class="ok-chronik__jahr">2018</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2018/">Lernende Stadt</a></p><span class="ok-small">Wuppertal und Köln · 51 Runden</span></li><li><span class="ok-chronik__jahr">2019</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2019/">Klima-Unkonferenz, mehr Klimaschutz durch mehr Demokratie</a></p><span class="ok-small">Wuppertal · 30 Runden</span></li><li><span class="ok-chronik__jahr">2020</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2020/">10 Jahre OKNRW, auf zur nächsten Version!</a></p><span class="ok-small">online · 24 Runden</span></li><li><span class="ok-chronik__jahr">2021</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021/">Offene Infrastrukturen für resiliente Kommunen</a></p><span class="ok-small">online · 33 Runden</span></li><li><span class="ok-chronik__jahr">2022</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2022/">Auf Augenhöhe</a></p><span class="ok-small">Wuppertal · 10 Runden</span></li><li><span class="ok-chronik__jahr">2023</span><p class="ok-chronik__motto"><a class="ok-link" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2023/">Offene Ökosysteme, von der Open-Source-Tomate zur digitalen Souveränität</a></p><span class="ok-small">Wuppertal · 12 Runden</span></li></ol>
+ </div>
+</section>
+
+<!-- Weitere Veranstaltungen -->
+<section id="weitere" class="ok-section ok-section--knapp" aria-labelledby="weitere-t">
+ <div class="ok-section__inner">
+  <h2 id="weitere-t" class="ok-h3">Weitere Veranstaltungen</h2>
+  <ul class="ok-linkliste" style="margin-top:var(--ok-space-4)"><li><a class="ok-link ok-link--arrow" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2022-opendataday/">Open Data Day 2022<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></li><li><a class="ok-link ok-link--arrow" href="https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021-opendataday/">Open Data Day 2021<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></li><li><a class="ok-link ok-link--arrow" href="https://oknrw.de/kommunale-open-government-konferenz-2018/">Kommunale Open-Government-Konferenz 2018<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a></li></ul>
+ </div>
+</section>
+
+<!-- Abschluss -->
+<section class="ok-section ok-section--flaeche ok-section--abschluss" aria-labelledby="abschluss-t">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-section__inner">
+  <p class="ok-kicker">Auf dem Laufenden bleiben</p>
+  <h2 id="abschluss-t" class="ok-h2">Neuigkeiten zum Barcamp</h2>
+  <p class="ok-lead" style="margin:var(--ok-space-4) 0 0;max-width:560px">Ort und Anmeldung für 2027 kündigen wir im Newsletter und im Matrix-Raum an.</p>
+  <div class="ok-row" style="margin-top:var(--ok-space-8)"><a class="ok-btn ok-btn--primary" href="https://oknrw.de/newsletter/">Newsletter abonnieren<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></svg></a><a class="ok-btn ok-btn--secondary" href="https://matrix.to/#/#oknrw-barcamp:matrix.org">Matrix beitreten</a></div>
+ </div>
+</section>
+
+</main>
+
+<footer class="ok-footer">
+ <div class="ok-footer__cols">
+  <div><h2>Themen</h2><ul><li><a href="#themen">Themenfelder</a></li><li><a href="#verlauf">Wissensarchiv</a></li><li><a href="#">Glossar</a></li></ul></div>
+  <div><h2>Projekte</h2><ul><li><a href="https://oknrw.de/oknrw-barcamp/">OKNRW-Barcamp</a></li><li><a href="https://oknrw.de/o-mat-nrw/">O-MAT.NRW</a></li><li><a href="https://oknrw.de/science-tracks-sammelbaende/">Science-Tracks Sammelbände</a></li><li><a href="https://oknrw.de/open-government-manifest-nrw/">Open Government Manifest NRW</a></li></ul></div>
+  <div><h2>Verein</h2><ul><li><a href="#">Satzung</a></li><li><a href="#">Transparenz</a></li><li><a href="#">Kontakt</a></li><li><a href="#">Impressum</a></li><li><a href="#">Datenschutz</a></li></ul></div>
+  <div class="ok-footer__social"><h2>Folgen</h2><ul><li><a href="https://oknrw.de/newsletter/"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Newsletter</a></li><li><a href="https://matrix.to/#/#oknrw-barcamp:matrix.org"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>Matrix</a></li><li><a href="https://nrw.social/@offenekommunen">Fediverse</a></li><li><a href="https://oknrw.de/feed/"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>RSS-Feed</a></li></ul></div>
+ </div>
+ <div class="ok-footer__base"><span>Offene Kommunen.NRW Institut e.V. · [Anschrift ergänzen]</span><span>Inhalte, soweit nicht anders angegeben, unter [Lizenz bestätigen]</span><a class="ok-footer__hoch" href="#inhalt">Nach oben<svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></div>
+</footer>
+<script src="../js/oknrw.js"></script>
+</body>
+</html>
