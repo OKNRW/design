@@ -44,6 +44,7 @@
   "ok-radius-full": "999px",
   "ok-breite-inhalt": "1200px",
   "ok-breite-text": "720px",
+  "ok-breite-weit": "960px",
   "ok-ziel-min": "48px",
   "ok-shadow-hover": "0 14px 32px -14px rgba(40, 122, 37, 0.38), 0 2px 8px rgba(26, 26, 26, 0.06)",
   "ok-shadow-menu": "0 18px 40px -18px rgba(26, 26, 26, 0.28)",

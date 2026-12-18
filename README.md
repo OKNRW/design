@@ -1,6 +1,6 @@
 # OKNRW Designsystem
 
-Designsystem von Offene Kommunen.NRW Institut e.V. für Website, Webanwendungen und Kommunikationsmaterial. Version 0.14.0 (Entwurf), Stand 2026-12-18. Gestaltung: Damian Paderta.
+Designsystem von Offene Kommunen.NRW Institut e.V. für Website, Webanwendungen und Kommunikationsmaterial. Version 0.15.0 (Entwurf), Stand 2026-12-18. Gestaltung: Damian Paderta.
 
 Enthalten sind Design-Tokens im W3C-Format (DTCG), daraus erzeugte CSS-Variablen, CSS-Komponenten mit Vorschauseiten, ein kleines Skript für Interaktionen, Schriften, Logos, Icons, Richtlinien und Protokolle.
 
