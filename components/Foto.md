@@ -4,6 +4,7 @@ Zeigt Menschen und Situationen aus der Arbeit des Vereins in einer einheitlichen
 
 - Standard ist die Punktfassung (`ok-foto--punkt`, Variante A): feines gewichtetes Stippling in `gruen-700` auf Weiß, erzeugt mit `werkzeug/bildstil/punktfoto.py` (Entscheidung 42). Ausgabe in doppelter Anzeigegröße als WebP.
 - Fotos ohne Punktfassung bekommen per CSS die Grundbehandlung: entsättigt, leicht aufgehellt, mit einem Schleier in `mint-300`.
+- `ok-foto--artwork` (ab 0.12.2, Entscheidung 70): das Artwork (Keyvisual) eines Barcamps, etwa in Veranstaltungskarten. Originalfarben, ohne Filter und ohne Mint-Schleier. Nur für Artworks, nie für Fotos von Menschen.
 - `ok-foto--band`: ein Gruppenfoto über die volle Breite, hell in Schwarz-Weiß, ohne Grünstich und ohne Punktstil. Höchstens ein Band je Seite.
 - Kein Text im Bild. Beschriftung als `figcaption` auf weißem Schild unten links, mit `ok-foto--oben` oben links.
 - Alternativtext beschreibt, was zu sehen ist. Fotos von Menschen nur mit Einwilligung und mit Bildnachweis; im öffentlichen Repository stehen deshalb nur Platzhalter.
@@ -12,4 +13,4 @@ Zeigt Menschen und Situationen aus der Arbeit des Vereins in einer einheitlichen
 
 Tokens: `bg-mint`, `bg-base`, `mint-300`, `mint-100`, `border-subtle`, `text-primary`, `text-secondary`, `radius-lg`, `radius-base`, `dur-slow`, `ease`, `space-1`, `space-3`, `space-4`.
 
-Klassen: `ok-foto`, `ok-foto--punkt`, `ok-foto--band`, `ok-foto--oben`, `ok-foto__platzhalter`.
+Klassen: `ok-foto`, `ok-foto--punkt`, `ok-foto--artwork`, `ok-foto--band`, `ok-foto--oben`, `ok-foto__platzhalter`.

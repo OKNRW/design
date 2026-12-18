@@ -89,3 +89,8 @@
 - [ ] Login-Punkt im Menü ist ausgeblendet; Anmeldung über /wp-admin/. Wenn er dauerhaft entfallen soll, auch aus dem Menü entfernen.
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
+
+## Wissensarchiv und Artworks (Version 0.12.2)
+
+- [ ] `examples/startseite.html` und `examples/themen.html` zeigen noch die große Tabelle beziehungsweise die Feldverläufe; an die Entwürfe angleichen (Teaser „Zum Wissensarchiv“, Entscheidung 71) und `examples/wissensarchiv.html` anlegen.
+- [ ] Seite „Wissensarchiv“ (Entwurf 7070): Ort der älteren Protokolle ergänzen, SEO-Felder setzen, veröffentlichen; erst dann führen die Teaser auf /wissensarchiv/.

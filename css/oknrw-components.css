@@ -310,6 +310,9 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 .ok-foto--punkt{background:var(--ok-bg-base)}
 .ok-foto--punkt img{filter:none}
 .ok-foto--punkt::after{background:none;mix-blend-mode:normal;opacity:1;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--ok-border-subtle)}
+/* Artwork eines Barcamps (Entscheidung 70): ohne Filter und Schleier. */
+.ok-foto--artwork img{filter:none}
+.ok-foto--artwork::after{display:none}
 .ok-foto--band{height:clamp(300px,40vw,540px);border-radius:0}
 .ok-foto--band img{object-position:50% 40%;filter:grayscale(1) brightness(1.16) contrast(.9)}
 .ok-foto--band::after{display:none}
