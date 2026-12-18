@@ -1505,7 +1505,30 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
 }
 
 /* 3.10 Partnerlogo (Element „Feature Box“ wie auf /institut/partner/): weiße Fläche mit feinem Rahmen.
-   Logos bleiben unverändert, nur ihre Größe wird begrenzt. */
+   Logos bleiben unverändert, nur ihre Größe wird begrenzt. Ab 0.17.3 (Entscheidung 83) enger gesetzt:
+   Karten 172 px breit mit 12 px Abstand, linksbündig unter der Überschrift; mobil zwei je Zeile. Die in
+   BeBuilder gewählte Spaltenbreite (z. B. 1/5) wird dafür übergangen. */
+.mcb-column.ok-bb-partner > .mcb-column-inner {
+  margin: 0 0 var(--ok-space-3) var(--ok-space-3);
+}
+@media (min-width: 768px) {
+  .mcb-column.ok-bb-partner {
+    flex: 0 0 184px;
+    width: 184px;
+    max-width: 50%;
+  }
+}
+@media (max-width: 767px) {
+  .mcb-wrap-inner:has(> .mcb-column.ok-bb-partner) {
+    justify-content: space-between;
+  }
+  .mcb-column.ok-bb-partner {
+    width: calc(50% - var(--ok-space-3) / 2) !important;
+  }
+  .mcb-column.ok-bb-partner > .mcb-column-inner {
+    margin: 0 0 var(--ok-space-3);
+  }
+}
 .mcb-column.ok-bb-partner .feature_box,
 .mcb-column.ok-bb-partner .feature_box_wrapper {
   height: 100%;
@@ -1515,7 +1538,7 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 88px;
+  min-height: 80px;
   padding: var(--ok-space-3) var(--ok-space-4);
   box-sizing: border-box;
   border: 1px solid var(--ok-border-subtle);
@@ -1535,7 +1558,7 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 64px;
+  max-height: 52px;
 }
 .mcb-column.ok-bb-partner .desc_wrapper:empty {
   display: none;
