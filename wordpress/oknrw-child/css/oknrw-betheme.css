@@ -1233,7 +1233,7 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
 .mcb-column.ok-bb-foto--artwork .image_frame::after {
   display: none;
 }
-/* Bildband: volle Breite (Bereich „Full width“), hell in Schwarz-Weiß. */
+/* Bildband: volle Breite (Bereich „Full width“), hell in Schwarz-Weiß (ab 0.17.2 heller, Entscheidung 82). */
 .mcb-column.ok-bb-foto--band > .mcb-column-inner {
   margin: 0;
 }
@@ -1245,13 +1245,14 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
 }
 .mcb-column.ok-bb-foto--band .image_wrapper img {
   object-position: 50% 40%;
-  filter: grayscale(1) brightness(1.16) contrast(.9);
+  filter: grayscale(1) brightness(1.32) contrast(.82);
 }
 .mcb-column.ok-bb-foto--band .wp-caption-text {
   left: max(var(--ok-space-4), calc((100% - var(--ok-breite-inhalt)) / 2));
 }
 /* Bildband als Punktbild (ab 0.17.1, Entscheidung 81): zusammen mit ok-bb-foto--punkt. Grüne Punkte auf Weiß,
-   kein Graufilter; ohne Rahmenlinie, weil das Band über die volle Breite läuft. */
+   kein Graufilter; ohne Rahmenlinie, weil das Band über die volle Breite läuft. Seit Entscheidung 82 nicht mehr
+   vorgesehen (das Band bleibt Schwarz-Weiß); die Regel bleibt, damit bestehende Entwürfe nicht brechen. */
 .mcb-column.ok-bb-foto--band.ok-bb-foto--punkt .image_wrapper img {
   filter: none;
 }
