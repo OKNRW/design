@@ -30,6 +30,7 @@
   --ok-radius-full: 999px; /** Badges (Pillen), Icon-Buttons, Menüpunkte beim Hover. */
   --ok-breite-inhalt: 1200px; /** Maximale Inhaltsbreite. */
   --ok-breite-text: 720px; /** Maximale Zeilenlänge für Fließtext. */
+  --ok-breite-weit: 960px; /** Kopf und Bild eines Beitrags (Komponente Artikel): breiter als der Fließtext, schmaler als der Inhalt. */
   --ok-ziel-min: 48px; /** Mindestgröße für Klickflächen. */
   --ok-shadow-hover: 0 14px 32px -14px rgba(40, 122, 37, 0.38), 0 2px 8px rgba(26, 26, 26, 0.06); /** Buttons und Karten beim Hover; grün getönt, weich. (CSS-Schreibweise) */
   --ok-shadow-menu: 0 18px 40px -18px rgba(26, 26, 26, 0.28); /** Geöffnete Untermenüs und Ausklappflächen. (CSS-Schreibweise) */
@@ -671,13 +672,14 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 .ok-card--quer + .ok-grid{margin-top:var(--ok-space-6)}
 @media (max-width:767px){.ok-card--quer{display:flex}.ok-card--quer .ok-card__body{padding:var(--ok-space-6)}.ok-card--quer .ok-card__title{font-size:var(--ok-font-size-h4)}}
 /* Lesespalte eines Beitrags: höchstens 720 px, ruhiger Rhythmus, Zwischenüberschriften in Poppins. */
-.ok-artikel{max-width:var(--ok-breite-text);margin:0 auto}
+.ok-artikel{max-width:var(--ok-breite-weit);margin:0 auto}
 .ok-artikel__kopf{margin:0 0 var(--ok-space-8)}
-.ok-artikel__titel{margin:var(--ok-space-3) 0 var(--ok-space-4);font:600 var(--ok-font-size-h1)/1.12 var(--ok-font-headline);letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+.ok-artikel__titel{margin:var(--ok-space-3) 0 var(--ok-space-4);font:600 var(--ok-font-size-h1)/1.12 var(--ok-font-headline);letter-spacing:-.02em;text-wrap:pretty;overflow-wrap:break-word}
 .ok-artikel__meta{display:flex;flex-wrap:wrap;gap:var(--ok-space-2) var(--ok-space-3);align-items:center;font-size:var(--ok-font-size-klein);color:var(--ok-text-secondary)}
 .ok-artikel__bild{margin:0 0 var(--ok-space-12)}
 .ok-artikel__bild img,.ok-artikel__bild .ok-foto__platzhalter{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--ok-radius-lg);border:1px solid var(--ok-border-subtle)}
 .ok-artikel__bild img{display:block;object-fit:cover}
+.ok-artikel__text,.ok-artikel>.ok-autor{max-width:var(--ok-breite-text)}
 .ok-artikel__text>*{margin:0 0 var(--ok-space-6)}
 .ok-artikel__text>:last-child{margin-bottom:0}
 .ok-artikel__text p{line-height:1.7}
@@ -719,27 +721,29 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 @media (max-width:960px){.ok-header--karte{margin:var(--ok-space-3);padding:var(--ok-space-2) var(--ok-space-2) var(--ok-space-2) var(--ok-space-4)}.ok-header--karte .ok-header__menu{border:1px solid var(--ok-border-control)}.ok-header--karte .ok-header__panel.is-open{top:calc(100% + var(--ok-space-2));border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);overflow:hidden}.ok-header--karte.is-schwebend{top:var(--ok-space-2);left:var(--ok-space-2);right:var(--ok-space-2);translate:none;width:auto;max-width:none}}
 @media (prefers-reduced-motion:reduce){.ok-header--karte.is-schwebend{animation:none}}
 
-/* ---- v0.13 (Entscheidung 72): Fußbereich als Abschlusskarte ----
-   Gegenstück zum Kopf (ok-header--karte): Mint-Karte mit feinem Rahmen und weißem Punktfeld auf weißer Seite.
-   Links Marke (Logo auf weißem Feld, weil es keine Mint-Fassung gibt), Mitmachen, Newsletter und Siegel;
-   rechts drei Linkspalten. Darunter eine schlichte Zeile mit Rechtlichem und „Nach oben“. */
-.ok-footer--karte{background:var(--ok-bg-base);border-top:0;padding-block:var(--ok-space-6) var(--ok-space-4)}
-.ok-footer__karte{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--ok-space-12);padding:var(--ok-space-12);border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);background:url(../muster/punktfeld-weiss.svg) right -80px top 18% / 1100px auto no-repeat,var(--ok-bg-mint)}
-.ok-footer__marke{display:flex;flex-direction:column;align-items:flex-start;gap:var(--ok-space-6)}
+/* ---- v0.13 (Entscheidung 72), ab v0.15 über die volle Breite (Entscheidung 75): Fußbereich ----
+   Mint-Fläche mit weißem Punktfeld über die ganze Breite, Inhalt in der Inhaltsbreite. Oben eine Zeile mit
+   Marke (Logo auf weißem Feld, weil es keine Mint-Fassung gibt), Mitmachen, Newsletter und Siegel; darunter
+   drei Linkspalten mit Luft; unten eine schlichte Zeile mit Rechtlichem und „Nach oben“.
+   Klassenname ok-footer__karte bleibt aus 0.13, damit inc/fuss.php unverändert bleibt. */
+.ok-footer--karte{border-top:1px solid var(--ok-border-subtle);padding-block:var(--ok-space-16) var(--ok-space-4);background:url(../muster/punktfeld-weiss.svg) right -120px top -60px / 1100px auto no-repeat,var(--ok-bg-mint)}
+.ok-footer__karte{display:grid;gap:var(--ok-space-12)}
+.ok-footer__marke{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ok-space-4) var(--ok-space-6);padding-bottom:var(--ok-space-8);border-bottom:1px solid var(--ok-border-subtle)}
 .ok-footer .ok-footer__logo{display:inline-block;padding:var(--ok-space-2) var(--ok-space-3);background:var(--ok-bg-base);border-radius:var(--ok-radius-base);line-height:0;text-decoration:none}
 .ok-footer__logo img{display:block;width:auto;max-width:100%;height:40px}
-.ok-footer__aktionen{display:flex;flex-wrap:wrap;gap:var(--ok-space-3)}
+.ok-footer__aktionen{display:flex;flex-wrap:wrap;gap:var(--ok-space-3);margin-left:auto}
 .ok-footer .ok-btn{text-decoration:none}
 .ok-footer .ok-btn--primary,.ok-footer .ok-btn--primary:hover{color:var(--ok-text-on-action)}
 .ok-footer .ok-footer__siegel{display:inline-flex;align-items:center;min-height:var(--ok-ziel-min);text-decoration:none}
 .ok-footer__siegel img{display:block;width:auto;max-width:100%;height:48px}
-.ok-footer--karte .ok-footer__cols{grid-template-columns:repeat(3,minmax(0,1fr));align-content:start}
+.ok-footer--karte .ok-footer__cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ok-space-12);align-content:start}
+.ok-footer--karte h2{margin-bottom:var(--ok-space-4)}
+.ok-footer--karte ul{gap:var(--ok-space-3)}
 .ok-footer--karte li{overflow-wrap:break-word}
 .ok-footer a:hover{color:var(--ok-text-primary)}
 .ok-footer a:focus-visible,.ok-footer a.is-focus{outline:2px solid var(--ok-border-focus);outline-offset:2px;border-radius:2px}
-.ok-footer--karte .ok-footer__base{justify-content:flex-start;align-items:center;gap:var(--ok-space-1) var(--ok-space-6);margin-top:0;padding:var(--ok-space-2) var(--ok-space-4) 0;border-top:0}
+.ok-footer--karte .ok-footer__base{justify-content:flex-start;align-items:center;gap:var(--ok-space-1) var(--ok-space-6);margin-top:var(--ok-space-12);padding:var(--ok-space-2) 0 0;border-top:1px solid var(--ok-border-subtle)}
 .ok-footer .ok-footer__recht{flex-direction:row;flex-wrap:wrap;gap:0 var(--ok-space-6)}
 .ok-footer--karte .ok-footer__base a{display:inline-flex;align-items:center;min-height:var(--ok-ziel-min)}
 .ok-footer--karte .ok-footer__hoch{margin-left:auto}
-@media (max-width:960px){.ok-footer__karte{grid-template-columns:1fr;gap:var(--ok-space-8)}}
-@media (max-width:720px){.ok-footer--karte{padding-inline:var(--ok-space-3)}.ok-footer__karte{padding:var(--ok-space-6) var(--ok-space-4);background-size:760px auto;background-position:right -60px top 40px}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-6) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{padding-inline:var(--ok-space-1)}}
+@media (max-width:720px){.ok-footer--karte{padding-block:var(--ok-space-12) var(--ok-space-4);background-size:760px auto;background-position:right -80px top -40px}.ok-footer__karte{gap:var(--ok-space-8)}.ok-footer__marke{padding-bottom:var(--ok-space-6)}.ok-footer__aktionen{margin-left:0}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-8) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{margin-top:var(--ok-space-8)}}

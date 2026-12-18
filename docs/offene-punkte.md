@@ -90,6 +90,12 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Fußbereich und Beitragskopf (Version 0.15)
+
+- [ ] Nach dem Theme-Update an einem Beitrag prüfen: Titel und Bild enden rechts auf einer Linie, Text und Autorenzeile stehen auf der linken Kante, der Abschluss reicht über die volle Breite.
+- [ ] Zwischen 960 und 1239 px ist der Beitragskopf (960 px) etwas breiter als die Kopfkarte von Betheme (940 px); ansehen.
+- [ ] Betheme-Einstellung für den Fußbereich wieder auf „Default“ stellen (derzeit „Sliding“); die Brücke hebt die Wirkung auf, nötig ist die Einstellung nicht.
+
 ## Einheitlicher Seitenkopf (Version 0.14)
 
 - [ ] Nach dem Theme-Update an alten Seiten prüfen (z. B. /newsletter/, /institut/impressum/, eine Seite unter /vergangene-veranstaltungen/): Kicker, Verlauf mit Punktfeld, Titel in Poppins.

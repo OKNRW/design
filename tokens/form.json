@@ -78,6 +78,11 @@
       "$type": "dimension",
       "$value": "720px",
       "$description": "Maximale Zeilenlänge für Fließtext."
+    },
+    "weit": {
+      "$type": "dimension",
+      "$value": "960px",
+      "$description": "Kopf und Bild eines Beitrags (Komponente Artikel): breiter als der Fließtext, schmaler als der Inhalt."
     }
   },
   "ziel": {

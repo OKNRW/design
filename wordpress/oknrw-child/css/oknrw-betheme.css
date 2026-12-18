@@ -832,6 +832,12 @@ body:has(.mcb-section.ok-section--hero) #Subheader {
 .ok-fuss-karte #Footer {
   display: none;
 }
+/* Die Betheme-Fußstile „Fixed“ und „Sliding“ geben #Content per Skript einen unteren Abstand in Höhe von
+   #Footer (im style-Attribut, daher !important). Mit dem eigenen Fußbereich bliebe dort eine leere Fläche.
+   Volle Breite hat der Fußbereich ab 0.15 von sich aus (Entscheidung 75). */
+.ok-fuss-karte #Content {
+  margin-bottom: 0 !important;
+}
 
 /* 2.12 Einheitlicher Seitenkopf (Version 0.14, Entscheidung 74).
    Seiten ohne eigenen Kopf (kein Bereich ok-section--hero) zeigen den Seitentitel von Betheme. Er sieht
@@ -2170,15 +2176,27 @@ body.single-post .sections_group {
   width: 100%;
 }
 
-/* 4.2 Lesespalte: Titel, Datum, Bild und Text höchstens 720 px breit und mittig.
-   Mit #Content, weil Betheme .with_aside #Content .section_wrapper setzt. */
+/* 4.2 Lesespalte (ab 0.15, Entscheidung 76): Titel, Datum und Bild bis 960 px breit (breite-weit) und
+   mittig, der Text bis 720 px (breite-text) auf derselben linken Kante. So enden Titel und Bild rechts auf
+   einer Linie, und lange Titel brauchen weniger Zeilen. Mit #Content, weil Betheme .with_aside #Content
+   .section_wrapper setzt; .content_wrapper begrenzt Betheme zwischen 960 und 1239 px auf 940 px. */
+body.single-post #Content .content_wrapper {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
 body.single-post #Subheader .column,
 body.single-post #Content .section-post-header .section_wrapper,
 body.single-post #Content .the_content .section_wrapper {
   float: none;
   width: auto;
-  max-width: min(var(--ok-breite-text), calc(100% - 48px));
+  max-width: min(var(--ok-breite-weit), calc(100% - 48px));
   margin-inline: auto;
+}
+body.single-post #Content .the_content .section_wrapper {
+  max-width: min(var(--ok-breite-text), calc(100% - 48px));
+  margin-left: max(24px, calc((100% - var(--ok-breite-weit)) / 2));
+  margin-right: auto;
 }
 /* Der Seitenkopf hat links 15 px Innenabstand und einen eigenen Container; ohne beides
    steht der Titel genau über dem Text. */
@@ -2207,12 +2225,15 @@ body.single-post #Content :is(.post-header, .single-photo-wrapper) .mcb-column-i
     max-width: calc(100% - 48px) !important;
   }
 }
+/* Betheme gibt dem Titel 70 % der Breite (daneben standen die Brotkrumen); er nimmt die ganze Breite.
+   text-wrap: pretty statt balance, damit die Zeilen bis zur rechten Kante des Bildes laufen. */
 body.single-post #Subheader .title {
+  float: none;
+  width: auto;
   font: 600 var(--ok-font-size-h1) / 1.12 var(--ok-font-headline);
   letter-spacing: -0.02em;
-  text-wrap: balance;
+  text-wrap: pretty;
   overflow-wrap: break-word;
-  hyphens: auto;
 }
 @media (max-width: 767px) {
   body.single-post #Subheader .title {
@@ -2280,13 +2301,15 @@ body.single-post.ok-mit-abschluss .section-post-about {
 }
 
 /* 4.5 Abschluss: volle Breite unter der Lesespalte (#Wrapper schneidet waagerecht ab). */
+/* Die Textspalte steht ab 0.15 links auf der Kante von Titel und Bild; der Abschluss rückt um genau diesen
+   Abstand zurück an den linken Rand, die Autorenzeile steht wieder auf der Kante. */
 body.single-post .the_content_wrapper > .ok-beitrag-abschluss {
   width: 100vw;
-  margin: var(--ok-space-16) 0 0 calc(50% - 50vw);
+  margin: var(--ok-space-16) 0 0 calc(-1 * max(24px, (100vw - var(--ok-breite-weit)) / 2));
 }
 body.single-post .the_content_wrapper > .ok-beitrag-abschluss .ok-autor {
   max-width: var(--ok-breite-text);
-  margin: 0 auto var(--ok-space-12);
+  margin: 0 auto var(--ok-space-12) max(24px, calc((100% - var(--ok-breite-weit)) / 2));
   padding-inline: 0;
 }
 @media (max-width: 767px) {
