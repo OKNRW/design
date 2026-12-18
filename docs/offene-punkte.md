@@ -66,3 +66,9 @@
 - [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststehen.
 - [ ] Seite des Barcamps 2026 prüfen: Sie bietet möglicherweise noch die Anmeldung an.
 - [ ] Ausgabe von `ok-bb-karte` und `[ok_chronik bis="2023" links="1"]` an der echten Vorschau prüfen.
+
+## Barcamp-Seite (Version 0.10)
+
+- [ ] Fotos bestätigen: Sessionwand und Gesprächsrunde vom Barcamp 2026 aus der Mediathek. Die bisherigen Bilder der Seite (Barcamp-Logo, zwei Fotos von 2018) haben keinen Alternativtext.
+- [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststehen.
+- [ ] Ausgabe von `ok-bb-checkliste--eine`, der nummerierten Liste und `ok-bb-badges` an der echten Vorschau prüfen.

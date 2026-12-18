@@ -47,6 +47,9 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Aufklapper | Column | `ok-bb-aufklapper` | `details.ok-aufklapper` als HTML im Text, ohne Leerzeilen; mehrere in `div.ok-aufklapper-gruppe` |
 | Personenkarte | Our Team | `ok-bb-person` | Stil „vertikal“; Foto aus der Mediathek (Alternativtext leer, der Name steht darunter); Felder E-Mail, LinkedIn, Website werden Symbol-Buttons |
 | Checkliste | Column | `ok-bb-checkliste` | Liste `<ul>`, je Punkt `<strong>Stichwort.</strong> Satz` |
+| Checkliste einspaltig | Column | zusätzlich `ok-bb-checkliste--eine` | z. B. im Wrap 1/2 neben einer zweiten Liste |
+| Nummerierte Liste (Regeln) | Column | `ok-bb-checkliste`, Liste `<ol>` statt `<ul>` | Zahl im Ring statt Häkchen; mit `ok-bb-checkliste--eine` einspaltig |
+| Badge-Gruppe | Column | `ok-bb-badges` | Liste `<ul>`, jeder Eintrag wird zum Badge, z. B. Zielgruppen |
 | Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
 | Beiträge | Blog | `ok-bb-beitraege` | Stil „Grid“ |
 | Karte (wie Beitragskarte) | Wrap | `ok-bb-karte` am Wrap | darin Image `ok-bb-foto`, Column `ok-bb-meta`, Heading h3, Column mit genau einem Pfeil-Link; die Karte ist als Ganzes klickbar |
@@ -124,3 +127,7 @@ Vorlage: `examples/kontakt.html`. Sechs Kanäle als Icon Box `ok-bb-kanal` ohne 
 ## Veranstaltungsseite (ab 0.9)
 
 Vorlage: `examples/veranstaltungen.html`. Seitenkopf mit `[ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="Ort und Anmeldung folgen"]` neben dem Text. Die letzten drei Barcamps als Wraps 1/3 mit `ok-bb-karte` (Tablet 1/3, mobil 1/1). Frühere Barcamps mit `[ok_chronik bis="2023" links="1"]` auf einer Sektionsfläche. Open Data Days und die Konferenz 2018 als Column `ok-bb-linkliste`.
+
+## Barcamp-Seite (ab 0.10)
+
+Vorlage: `examples/barcamp.html`. Seitenkopf mit Foto `ok-bb-foto ok-bb-format-4-3 ok-bb-foto--oben` neben dem Text. Ablauf als drei Wraps 1/3 mit Badge „Schritt n“, Heading h3 und Text, ohne Fotos (die Startseite zeigt die Schritte schon mit Fotos). Grundsätze und Regeln als zwei Wraps 1/2 mit je einer Column `ok-bb-checkliste ok-bb-checkliste--eine`, die Regeln als `<ol>`. Zielgruppen als Column `ok-bb-badges`. Sessionthemen mit `[ok_kennzahlen]` auf einer Sektionsfläche, danach `[ok_laufband]` über die volle Breite. Abschluss mit `[ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="Ort und Anmeldung folgen"]`.
