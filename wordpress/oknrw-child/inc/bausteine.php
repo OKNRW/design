@@ -192,7 +192,7 @@ function oknrw_sc_themenverlauf() {
 	}
 	$o .= '</table></div>';
 	$o .= '<ul class="ok-verlauf__legende"><li>Anteil der Runden in Prozent:</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--0"></i>0</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--1"></i>1 bis 14</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--2"></i>15 bis 29</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--3"></i>30 bis 44</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--4"></i>45 und mehr</li></ul>';
-	$o .= '<p><button class="ok-btn ok-btn--secondary" type="button" aria-controls="verlauf-weitere" data-ok-verlauf-weitere hidden>Weitere Themen zeigen</button></p></div>';
+	$o .= '<p class="ok-verlauf__aktion"><button class="ok-btn ok-btn--secondary" type="button" aria-controls="verlauf-weitere" data-ok-verlauf-weitere hidden>Weitere Themen zeigen</button></p></div>';
 	return $o;
 }
 add_shortcode( 'ok_themenverlauf', 'oknrw_sc_themenverlauf' );
