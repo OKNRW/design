@@ -87,13 +87,13 @@ function oknrw_sc_kennzahlen() {
 	$o = '<ul class="ok-kennzahlen">';
 	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true">' . $punkte . '</span><strong>seit ' . (int) ( isset( $d['beginn'] ) ? $d['beginn'] : $erstes ) . '</strong>Barcamps in Wuppertal' . ( $online ? ', ' . esc_html( implode( ' und ', $online ) ) . ' online' : '' ) . '</li>';
 	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--raster" aria-hidden="true">' . $raster . '</span><strong>' . (int) $d['veranstaltungen'] . '</strong>Veranstaltungen ausgewertet</li>';
-	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--saeulen" aria-hidden="true">' . $saeule . '</span><strong>' . (int) $d['runden_gesamt'] . '</strong>Gesprächsrunden dokumentiert, ' . (int) $erstes . ' bis ' . (int) $letztes . '</li>';
-	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true"><svg viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle class="ok-kennzahl__ring" cx="22" cy="22" r="18"/><circle class="ok-kennzahl__ring ok-kennzahl__ring--wert" cx="22" cy="22" r="18" stroke-dasharray="' . oknrw_zahl( $ring * $anteil ) . ' ' . oknrw_zahl( $ring ) . '" transform="rotate(-90 22 22)"/></svg></span><strong>' . (int) $d['minuten_je_runde'] . '</strong>Minuten dauert eine Gesprächsrunde</li>';
+	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik ok-kennzahl__grafik--saeulen" aria-hidden="true">' . $saeule . '</span><strong>' . (int) $d['runden_gesamt'] . '</strong>Sessions dokumentiert, ' . (int) $erstes . ' bis ' . (int) $letztes . '</li>';
+	$o .= '<li class="ok-kennzahl"><span class="ok-kennzahl__grafik" aria-hidden="true"><svg viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle class="ok-kennzahl__ring" cx="22" cy="22" r="18"/><circle class="ok-kennzahl__ring ok-kennzahl__ring--wert" cx="22" cy="22" r="18" stroke-dasharray="' . oknrw_zahl( $ring * $anteil ) . ' ' . oknrw_zahl( $ring ) . '" transform="rotate(-90 22 22)"/></svg></span><strong>' . (int) $d['minuten_je_runde'] . '</strong>Minuten dauert eine Session</li>';
 	return $o . '</ul>';
 }
 add_shortcode( 'ok_kennzahlen', 'oknrw_sc_kennzahlen' );
 
-/* ---- [ok_laufband]: Titel von Gesprächsrunden mit Stopp-Button ---- */
+/* ---- [ok_laufband]: Titel von Sessions mit Stopp-Button ---- */
 function oknrw_sc_laufband() {
 	$d = oknrw_daten();
 	if ( empty( $d['laufband'] ) ) {
@@ -103,7 +103,7 @@ function oknrw_sc_laufband() {
 	foreach ( $d['laufband'] as $titel ) {
 		$liste .= '<li>' . esc_html( $titel ) . '</li>';
 	}
-	return '<div class="ok-marquee" role="region" aria-label="Gesprächsrunden der letzten Barcamps"><div class="ok-marquee__viewport"><div class="ok-marquee__track"><ul class="ok-marquee__list">' . $liste . '</ul><ul class="ok-marquee__list" aria-hidden="true">' . $liste . '</ul></div></div><button class="ok-btn ok-btn--icon ok-marquee__toggle" type="button" aria-label="Laufband anhalten" aria-pressed="false">' . oknrw_icon( 'pause', 'ok-pause' ) . oknrw_icon( 'play', 'ok-play' ) . '</button></div>';
+	return '<div class="ok-marquee" role="region" aria-label="Sessions der letzten Barcamps"><div class="ok-marquee__viewport"><div class="ok-marquee__track"><ul class="ok-marquee__list">' . $liste . '</ul><ul class="ok-marquee__list" aria-hidden="true">' . $liste . '</ul></div></div><button class="ok-btn ok-btn--icon ok-marquee__toggle" type="button" aria-label="Laufband anhalten" aria-pressed="false">' . oknrw_icon( 'pause', 'ok-pause' ) . oknrw_icon( 'play', 'ok-play' ) . '</button></div>';
 }
 add_shortcode( 'ok_laufband', 'oknrw_sc_laufband' );
 
@@ -130,7 +130,7 @@ function oknrw_sc_themenfelder( $atts ) {
 			if ( $t['gruppe'] !== $gruppe || empty( $t['name'] ) ) {
 				continue;
 			}
-			$zahl = (int) $t['runden'] . ' von ' . $gesamt . ' Gesprächsrunden' . ( $t['hinweis'] ? ', ' . $t['hinweis'] : '' );
+			$zahl = (int) $t['runden'] . ' von ' . $gesamt . ' Sessions' . ( $t['hinweis'] ? ', ' . $t['hinweis'] : '' );
 			$o   .= '<a class="ok-tile ok-spot" href="' . esc_url( $a['link'] . ( '#' === $a['link'] ? '' : '#' . $t['anker'] ) ) . '">'
 				. '<span class="ok-tile__icon">' . oknrw_icon( $t['icon'], $t['akzent'] ? 'ok-akzent' : '' ) . '</span>'
 				. '<h' . $ebene . ' class="ok-tile__title">' . esc_html( $t['name'] ) . '</h' . $ebene . '>'
@@ -166,14 +166,14 @@ function oknrw_sc_themenverlauf() {
 	$erstes = (int) $jahre[0]['jahr'];
 	$letztes = (int) $jahre[ count( $jahre ) - 1 ]['jahr'];
 	$kopf   = '<tr><th scope="col"><span class="ok-sr">Thema</span></th>';
-	$n      = '<tr class="ok-verlauf__n"><th scope="row">Runden (n)</th>';
+	$n      = '<tr class="ok-verlauf__n"><th scope="row">Sessions (n)</th>';
 	foreach ( $jahre as $j ) {
 		$kopf .= '<th scope="col">' . (int) $j['jahr'] . '</th>';
 		$n    .= '<td' . ( $j['runden'] < 15 ? ' class="is-wenig"' : '' ) . '>' . (int) $j['runden'] . '</td>';
 	}
 	$o  = '<div class="ok-verlauf"><p class="ok-verlauf__anzeige" aria-live="polite">Wert und Fallzahl erscheinen hier, wenn Sie auf ein Feld zeigen.</p>';
 	$o .= '<div class="ok-verlauf__rahmen" role="region" aria-label="Themenverlauf, waagerecht scrollbar" tabindex="0"><table class="ok-verlauf__tabelle">';
-	$o .= '<caption class="ok-sr">Anteil der Gesprächsrunden je Thema und Jahr in Prozent, ' . $erstes . ' bis ' . $letztes . '</caption>';
+	$o .= '<caption class="ok-sr">Anteil der Sessions je Thema und Jahr in Prozent, ' . $erstes . ' bis ' . $letztes . '</caption>';
 	$o .= '<thead>' . $kopf . '</tr>' . $n . '</tr></thead>';
 	foreach ( array( 'kern', 'gewachsen', 'weitere' ) as $gruppe ) {
 		$o .= ( 'weitere' === $gruppe ) ? '<tbody class="ok-verlauf__weitere" id="verlauf-weitere">' : '<tbody>';
@@ -191,7 +191,7 @@ function oknrw_sc_themenverlauf() {
 		$o .= '</tbody>';
 	}
 	$o .= '</table></div>';
-	$o .= '<ul class="ok-verlauf__legende"><li>Anteil der Runden in Prozent:</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--0"></i>0</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--1"></i>1 bis 14</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--2"></i>15 bis 29</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--3"></i>30 bis 44</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--4"></i>45 und mehr</li></ul>';
+	$o .= '<ul class="ok-verlauf__legende"><li>Anteil der Sessions in Prozent:</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--0"></i>0</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--1"></i>1 bis 14</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--2"></i>15 bis 29</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--3"></i>30 bis 44</li><li><i class="ok-verlauf__farbe ok-verlauf__wert--4"></i>45 und mehr</li></ul>';
 	$o .= '<p class="ok-verlauf__aktion"><button class="ok-btn ok-btn--secondary" type="button" aria-controls="verlauf-weitere" data-ok-verlauf-weitere hidden>Weitere Themen zeigen</button></p></div>';
 	return $o;
 }
@@ -243,7 +243,7 @@ function oknrw_sc_feldverlauf( $atts ) {
 		}
 		$saeulen .= '<li' . ( $klasse ? ' class="' . implode( ' ', $klasse ) . '"' : '' )
 			. ' style="--wert:' . oknrw_zahl( $wert / $skala * 100 ) . '%"'
-			. ' data-wert="' . esc_attr( $jahr . ': ' . (int) $wert . ' % der ' . $runden . ' Runden' ) . '">'
+			. ' data-wert="' . esc_attr( $jahr . ': ' . (int) $wert . ' % der ' . $runden . ' Sessions' ) . '">'
 			. ( $i === $max_i ? '<b class="ok-feldverlauf__max">' . (int) $wert . ' %</b>' : '' ) . '</li>';
 		$zeilen  .= '<tr><th scope="row">' . $jahr . '</th><td>' . (int) $wert . '</td><td>' . $runden . '</td></tr>';
 	}
@@ -251,13 +251,13 @@ function oknrw_sc_feldverlauf( $atts ) {
 	$max_runden = (int) $jahre[ $max_i ]['runden'];
 	$name       = wp_strip_all_tags( str_replace( "\u{00AD}", '', $feld['name'] ) );
 	$o  = '<figure class="ok-feldverlauf">';
-	$o .= '<p class="ok-feldverlauf__zahl"><strong>' . (int) $feld['runden'] . '</strong>von ' . $gesamt . ' Gesprächsrunden, ' . $erstes . ' bis ' . $letztes . '</p>';
+	$o .= '<p class="ok-feldverlauf__zahl"><strong>' . (int) $feld['runden'] . '</strong>von ' . $gesamt . ' Sessions, ' . $erstes . ' bis ' . $letztes . '</p>';
 	$o .= '<div class="ok-feldverlauf__diagramm" aria-hidden="true"><span class="ok-feldverlauf__skala">' . $skala . ' %</span>';
 	$o .= '<ol class="ok-feldverlauf__saeulen" style="--n:' . count( $feld['anteile'] ) . '">' . $saeulen . '</ol>';
 	$o .= '<div class="ok-feldverlauf__achse"><span>' . $erstes . '</span><span>' . $letztes . '</span></div></div>';
-	$o .= '<figcaption class="ok-feldverlauf__text">Anteil der Runden je Jahr. Höchster Anteil ' . $max_jahr . ': ' . (int) $feld['anteile'][ $max_i ] . ' Prozent der ' . $max_runden . ' Runden.</figcaption>';
-	$o .= '<div class="ok-sr"><table><caption>' . esc_html( $name ) . ': Anteil der Gesprächsrunden je Jahr</caption>'
-		. '<thead><tr><th scope="col">Jahr</th><th scope="col">Anteil in Prozent</th><th scope="col">Runden insgesamt</th></tr></thead>'
+	$o .= '<figcaption class="ok-feldverlauf__text">Anteil der Sessions je Jahr. Höchster Anteil ' . $max_jahr . ': ' . (int) $feld['anteile'][ $max_i ] . ' Prozent der ' . $max_runden . ' Sessions.</figcaption>';
+	$o .= '<div class="ok-sr"><table><caption>' . esc_html( $name ) . ': Anteil der Sessions je Jahr</caption>'
+		. '<thead><tr><th scope="col">Jahr</th><th scope="col">Anteil in Prozent</th><th scope="col">Sessions insgesamt</th></tr></thead>'
 		. '<tbody>' . $zeilen . '</tbody></table></div>';
 	return $o . '</figure>';
 }
@@ -295,7 +295,7 @@ function oknrw_sc_chronik( $atts = array() ) {
 		if ( $links && ! empty( $j['seite'] ) ) {
 			$motto = '<a class="ok-link" href="' . esc_url( $j['seite'] ) . '">' . $motto . '</a>';
 		}
-		$o .= '<li' . ( $aktuell && $i === $letztes ? ' class="is-aktuell"' : '' ) . '><span class="ok-chronik__jahr">' . (int) $j['jahr'] . '</span><p class="ok-chronik__motto">' . $motto . '</p><span class="ok-small">' . esc_html( $j['ort'] ) . ' · ' . (int) $j['runden'] . ' Runden</span></li>';
+		$o .= '<li' . ( $aktuell && $i === $letztes ? ' class="is-aktuell"' : '' ) . '><span class="ok-chronik__jahr">' . (int) $j['jahr'] . '</span><p class="ok-chronik__motto">' . $motto . '</p><span class="ok-small">' . esc_html( $j['ort'] ) . ' · ' . (int) $j['runden'] . ' Sessions</span></li>';
 	}
 	return $o . '</ol>';
 }

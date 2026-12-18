@@ -69,7 +69,7 @@
       var th = td.parentNode.cells[0];
       var thema = (th.getAttribute('data-thema') || th.firstChild.textContent).trim();
       var text = kopf[i].textContent.trim() + ', ' + thema + ': ' + td.textContent.trim() + ' Prozent';
-      if (n && n.cells[i]) text += ' von ' + n.cells[i].textContent.trim() + ' Runden';
+      if (n && n.cells[i]) text += ' von ' + n.cells[i].textContent.trim() + ' Sessions';
       anzeige.textContent = text;
       anzeige.classList.add('is-wert');
     });
