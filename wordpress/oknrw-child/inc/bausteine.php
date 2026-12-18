@@ -263,17 +263,39 @@ function oknrw_sc_feldverlauf( $atts ) {
 }
 add_shortcode( 'ok_feldverlauf', 'oknrw_sc_feldverlauf' );
 
-/* ---- [ok_chronik]: Barcamp-Mottos auf einer Linie; das jüngste Jahr ist hervorgehoben ---- */
-function oknrw_sc_chronik() {
+/* ---- [ok_chronik]: Barcamp-Mottos auf einer Linie ----
+   Attribute: von, bis (Jahre eingrenzen), links="1" (Motto verlinkt auf die Seite des Jahres, Feld „seite“).
+   Den roten Punkt bekommt das jüngste Jahr nur, wenn die Reihe bis zum jüngsten Jahr der Daten reicht. */
+function oknrw_sc_chronik( $atts = array() ) {
+	$a = shortcode_atts( array( 'von' => '', 'bis' => '', 'links' => '' ), $atts, 'ok_chronik' );
 	$d = oknrw_daten();
 	if ( empty( $d['jahre'] ) ) {
 		return oknrw_ohne_daten( 'ok_chronik' );
 	}
-	$jahre  = $d['jahre'];
+	$alle   = $d['jahre'];
+	$juengstes = (int) $alle[ count( $alle ) - 1 ]['jahr'];
+	$jahre  = array_values(
+		array_filter(
+			$alle,
+			function ( $j ) use ( $a ) {
+				$y = (int) $j['jahr'];
+				return ( '' === $a['von'] || $y >= (int) $a['von'] ) && ( '' === $a['bis'] || $y <= (int) $a['bis'] );
+			}
+		)
+	);
+	if ( empty( $jahre ) ) {
+		return '';
+	}
 	$letztes = count( $jahre ) - 1;
-	$o      = '<ol class="ok-chronik" aria-label="Mottos der Barcamps ' . (int) $jahre[0]['jahr'] . ' bis ' . (int) $jahre[ $letztes ]['jahr'] . '">';
+	$aktuell = (int) $jahre[ $letztes ]['jahr'] === $juengstes;
+	$links   = '1' === (string) $a['links'];
+	$o       = '<ol class="ok-chronik" aria-label="Mottos der Barcamps ' . (int) $jahre[0]['jahr'] . ' bis ' . (int) $jahre[ $letztes ]['jahr'] . '">';
 	foreach ( $jahre as $i => $j ) {
-		$o .= '<li' . ( $i === $letztes ? ' class="is-aktuell"' : '' ) . '><span class="ok-chronik__jahr">' . (int) $j['jahr'] . '</span><p class="ok-chronik__motto">' . esc_html( $j['motto'] ) . '</p><span class="ok-small">' . esc_html( $j['ort'] ) . ' · ' . (int) $j['runden'] . ' Runden</span></li>';
+		$motto = esc_html( $j['motto'] );
+		if ( $links && ! empty( $j['seite'] ) ) {
+			$motto = '<a class="ok-link" href="' . esc_url( $j['seite'] ) . '">' . $motto . '</a>';
+		}
+		$o .= '<li' . ( $aktuell && $i === $letztes ? ' class="is-aktuell"' : '' ) . '><span class="ok-chronik__jahr">' . (int) $j['jahr'] . '</span><p class="ok-chronik__motto">' . $motto . '</p><span class="ok-small">' . esc_html( $j['ort'] ) . ' · ' . (int) $j['runden'] . ' Runden</span></li>';
 	}
 	return $o . '</ol>';
 }

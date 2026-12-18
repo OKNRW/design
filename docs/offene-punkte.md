@@ -59,3 +59,10 @@
 - [ ] Mittelherkunft und Mittelverwendung verweisen auf den Jahresbericht 2019. Im Beispiel verweisen sie auf den Bericht des jeweiligen Jahres; bitte bestätigen.
 - [ ] Die PDF-Dateien der Jahresberichte 2021 bis 2024 heißen „Kontoführung“. Prüfen, ob es sich um Jahresberichte oder um Kontoauszüge handelt.
 - [ ] Ausgabe von `ok-bb-aufklapper` an der echten Vorschau prüfen (leere Absätze, Pfeil).
+
+## Veranstaltungsseite (Version 0.9)
+
+- [ ] Fotos für die Karten der Barcamps 2026, 2025 und 2024 aus der Mediathek wählen. Die bisherigen Bilder der Seite sind Keyvisuals, keine Fotos.
+- [ ] Ort und Anmeldung für das Barcamp 2027 ergänzen, sobald sie feststehen.
+- [ ] Seite des Barcamps 2026 prüfen: Sie bietet möglicherweise noch die Anmeldung an.
+- [ ] Ausgabe von `ok-bb-karte` und `[ok_chronik bis="2023" links="1"]` an der echten Vorschau prüfen.

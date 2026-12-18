@@ -11,4 +11,6 @@ Vorschau auf einen Blogbeitrag in Listen und auf der Startseite.
 - Scroll-Einblendung (`ok-reveal`): Karten blenden beim Scrollen gestaffelt ein (CSS, ohne JavaScript; Browser ohne Unterstützung zeigen sie sofort).
 - Karte immer `bg-base`, auch auf Mint-Sektionen.
 
+In BeBuilder (ab 0.9): Wrap mit der Klasse `ok-bb-karte`; darin Image (`ok-bb-foto`), Column `ok-bb-meta`, Heading und eine Column mit genau einem Pfeil-Link, der die ganze Karte klickbar macht.
+
 Klassen: `ok-card`, `ok-card__media`, `__body`, `__meta`, `__title`, `__text`, `__foot`.

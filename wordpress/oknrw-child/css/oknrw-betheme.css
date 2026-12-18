@@ -1411,3 +1411,92 @@ body .gform_wrapper .gfield.gfield_error .gfield_consent label {
     transition: none;
   }
 }
+
+/* 3.19 Karte (ok-bb-karte am Wrap, Version 0.9): Ein Wrap mit Image (ok-bb-foto), Column ok-bb-meta,
+   Heading und einer Column mit genau einem Pfeil-Link wird zur Karte wie .ok-card. Der Pfeil-Link
+   spannt sich über die ganze Karte; ein weiterer Link darf in der Karte nicht stehen. */
+.mcb-wrap.ok-bb-karte {
+  display: flex;
+  align-self: stretch;
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner {
+  position: relative;
+  flex: 1;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
+  background: var(--ok-bg-base);
+  transition: transform var(--ok-dur-slow) var(--ok-ease), box-shadow var(--ok-dur-slow) var(--ok-ease), border-color var(--ok-dur-base) var(--ok-ease);
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner:hover {
+  transform: translateY(var(--ok-lift-card));
+  box-shadow: var(--ok-shadow-hover);
+  border-color: var(--ok-mint-300);
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner:focus-within {
+  outline: 2px solid var(--ok-border-focus);
+  outline-offset: 3px;
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner > .mcb-column {
+  width: 100%;
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner > .mcb-column > .mcb-column-inner {
+  margin: 0 var(--ok-space-6) var(--ok-space-3);
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner > .column_image > .mcb-column-inner {
+  margin: 0 0 var(--ok-space-6);
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner > .mcb-column:last-child {
+  margin-top: auto;
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner > .mcb-column:last-child > .mcb-column-inner {
+  margin-bottom: var(--ok-space-6);
+}
+.mcb-wrap.ok-bb-karte .column_image .image_frame {
+  aspect-ratio: 3 / 2;
+  border-radius: 0;
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner:hover .column_image img {
+  transform: scale(1.04);
+}
+.mcb-section .mcb-wrap.ok-bb-karte .column_heading .title {
+  margin: 0;
+  text-align: left;
+  font: var(--ok-font-weight-semibold) 22px / 1.3 var(--ok-font-headline);
+  letter-spacing: -.005em;
+  color: var(--ok-text-primary);
+  text-wrap: balance;
+}
+.mcb-wrap.ok-bb-karte .ok-link--arrow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.mcb-wrap.ok-bb-karte .ok-link--arrow:focus-visible {
+  outline: none;
+}
+.mcb-wrap.ok-bb-karte > .mcb-wrap-inner:hover .ok-link--arrow .ok-icon {
+  transform: translateX(3px);
+}
+/* Metazeile (Element „Column“): Datum und Ort, klein und gedämpft. */
+.mcb-column.ok-bb-meta .column_attr {
+  font-size: var(--ok-font-size-klein);
+  line-height: 1.5;
+  color: var(--ok-text-secondary);
+}
+.mcb-column.ok-bb-meta .column_attr p {
+  margin: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mcb-wrap.ok-bb-karte > .mcb-wrap-inner,
+  .mcb-wrap.ok-bb-karte > .mcb-wrap-inner:hover,
+  .mcb-wrap.ok-bb-karte > .mcb-wrap-inner:hover .column_image img {
+    transition: none;
+    transform: none;
+  }
+}

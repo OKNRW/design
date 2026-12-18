@@ -49,6 +49,8 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Checkliste | Column | `ok-bb-checkliste` | Liste `<ul>`, je Punkt `<strong>Stichwort.</strong> Satz` |
 | Stimme | Column | `ok-bb-stimme` | `<blockquote>` mit Zitat, danach ein Absatz mit Name und Rolle |
 | Beiträge | Blog | `ok-bb-beitraege` | Stil „Grid“ |
+| Karte (wie Beitragskarte) | Wrap | `ok-bb-karte` am Wrap | darin Image `ok-bb-foto`, Column `ok-bb-meta`, Heading h3, Column mit genau einem Pfeil-Link; die Karte ist als Ganzes klickbar |
+| Metazeile | Column | `ok-bb-meta` | Datum und Ort, 14 px gedämpft |
 | Shortcode über volle Breite | Plain Text | `ok-bb-vollbreit` | z. B. Laufband |
 
 Gleich hohe Kacheln, Kanäle, Partner und Stimmen in einer Reihe stellt die Brücke selbst her.
@@ -68,7 +70,7 @@ In ein Element „Plain Text“ mit eingeschaltetem Shortcode-Parser setzen. Die
 | `[ok_themenfelder]` | Themenkacheln mit Anteilsbalken | `gruppe="kern"`, `"gewachsen"` oder `"alle"`; `link="/themen/"` (Anker je Thema; `link=""` springt auf derselben Seite zum Anker); `ebene="3"` |
 | `[ok_themenverlauf]` | Tabelle 2013 bis 2026 | keine |
 | `[ok_feldverlauf thema="offene-daten"]` | Säulen je Jahr für ein Feld, mit Zahl der Runden | `thema` = Anker des Felds (siehe unten) |
-| `[ok_chronik]` | Mottos der Barcamps | keine |
+| `[ok_chronik]` | Mottos der Barcamps | `von`, `bis` (Jahre), `links="1"` (Motto verlinkt auf die Seite des Jahres); endet die Reihe vor dem jüngsten Jahr, entfällt der rote Punkt |
 | `[ok_kalenderblatt datum="2027-11-20" notiz="Ort und Anmeldung folgen"]` | Kalenderblatt mit Notiz | `datum` (JJJJ-MM-TT), `kicker`, `notiz`; das Datum gehört zusätzlich in den Text |
 
 Neue Jahre oder Themen kommen in `daten/barcamp-auswertung.json`; die Seiten bleiben unverändert.
@@ -118,3 +120,7 @@ Vorlage: `examples/kontakt.html`. Sechs Kanäle als Icon Box `ok-bb-kanal` ohne 
 | Facebook | `ok-icon-facebook` |
 | Newsletter | `ok-icon-newspaper` |
 | Matrix | `ok-icon-messages-square` |
+
+## Veranstaltungsseite (ab 0.9)
+
+Vorlage: `examples/veranstaltungen.html`. Seitenkopf mit `[ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="Ort und Anmeldung folgen"]` neben dem Text. Die letzten drei Barcamps als Wraps 1/3 mit `ok-bb-karte` (Tablet 1/3, mobil 1/1). Frühere Barcamps mit `[ok_chronik bis="2023" links="1"]` auf einer Sektionsfläche. Open Data Days und die Konferenz 2018 als Column `ok-bb-linkliste`.
