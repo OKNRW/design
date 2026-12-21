@@ -154,3 +154,9 @@ Alle Seiten außer der Startseite beginnen gleich: Kicker, h1, bei BeBuilder-Sei
 - **BeBuilder-Seiten:** erster Bereich `ok-section ok-section--hero ok-bb-punktfeld`, ein Wrap 1/1 mit Column `ok-bb-kicker`, Heading h1 `ok-bb-h1`, Column `ok-bb-lead`, höchstens zwei Buttons. Bilder stehen erst im zweiten Bereich.
 - **Kicker = Menübereich:** Barcamp, Themen, Projekte, Blog oder Institut. Heißt die Seite wie ihr Bereich (Blog, Projekte), steht „Offene Kommunen.NRW“.
 - **Übrige Seiten:** Das Child-Theme gestaltet den Seitentitel von Betheme (#Subheader) genauso (Brücke 2.12) und setzt den Kicker über `inc/seitenkopf.php` nach der obersten Elternseite. Brotkrumen entfallen. Beiträge behalten ihre Lesespalte (Teil 4).
+
+## Textseiten ohne BeBuilder (ab 0.18, Entscheidung 84)
+
+- Seiten, deren Text im normalen Editor steht (Impressum, Datenschutz, Cookie-Richtlinie, ältere Veranstaltungsseiten), brauchen keinen Umbau: Teil 5 der Brücke stellt den Text unter dem Seitentitel in die Lesespalte (720 px, linke Kante wie der Titel), Überschriften h2 und h3 wie in Beiträgen.
+- Dokumente von Complianz (Shortcode der Cookie-Richtlinie) bekommen Schrift, Aufklapper und Tabellen des Designsystems, auch in einem BeBuilder-Bereich.
+- Für neue Textseiten genügt der normale Editor mit Absätzen, h2, h3 und Listen; keine Schriftgrößen oder Farben im Editor setzen.
