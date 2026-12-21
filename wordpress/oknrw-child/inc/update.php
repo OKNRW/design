@@ -103,12 +103,14 @@ add_filter('pre_set_site_transient_update_themes', function ($transient) {
 
 /**
  * „Erneut prüfen“ unter Dashboard → Aktualisierungen soll auch GitHub neu abfragen.
+ * Priorität 1, damit der Zwischenspeicher vor der Prüfung von WordPress (wp_update_themes,
+ * ebenfalls an load-update-core.php, Priorität 10) geleert ist (ab Version 0.18.2).
  */
 add_action('load-update-core.php', function () {
 	if (isset($_GET['force-check'])) {
 		delete_site_transient(OKNRW_UPDATE_TRANSIENT);
 	}
-});
+}, 1);
 
 /**
  * Nach einer Aktualisierung den Zwischenspeicher leeren.
