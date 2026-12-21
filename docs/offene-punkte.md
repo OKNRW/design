@@ -90,6 +90,13 @@
 - [ ] Auf Unterseiten mit Bereich `ok-section--hero` entfällt der Seitentitel von Betheme. In den Entwürfen prüfen, dass genau ein h1 bleibt.
 - [ ] Startseite (bisheriger Kopf mit eigenem Hero): Karte liegt jetzt 24 px unter dem oberen Rand und schließt knapp an den Hero an; ansehen.
 
+## Textseiten in der Lesespalte (Version 0.18.0)
+
+- [ ] Nach dem Theme-Update Impressum, Datenschutz und Cookie-Richtlinie ansehen (Desktop und Handy): Text 720 px breit unter dem Titel, Aufklapper der Cookie-Richtlinie als Karten.
+- [ ] Datenschutz (/institut/datenschutz/): Die Seite zeigt die Cookie-Richtlinie von Complianz zweimal (Seiteninhalt und BeBuilder-Bereich) und keine eigene Datenschutzerklärung. Klären, welcher Text dort stehen soll.
+- [ ] Ältere Veranstaltungsseiten mit klassischem Inhalt erscheinen ebenfalls in der Lesespalte; Stichprobe 2014, 2017 ansehen.
+- [ ] /institut/logos/ hat neben dem BeBuilder-Inhalt einen fast leeren Seiteninhalt (ein Leerzeichen); er erzeugt jetzt einen kleinen Abstand unter dem Seitenkopf. Bei Gelegenheit im Editor leeren.
+
 ## Partnerlogos enger, KI ohne Rot (Version 0.17.3)
 
 - [ ] Nach dem Theme-Update die Startseite (Bereich „Netzwerk und Transparenz“) und die Partnerseite ansehen: Logos enger, linksbündig unter der Überschrift.

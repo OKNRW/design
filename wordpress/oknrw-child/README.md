@@ -22,7 +22,8 @@ style.css               Theme-Kopf; Version wird beim Build gesetzt
 functions.php           lädt nach Betheme: assets/css/oknrw.css, css/oknrw-betheme.css,
                         assets/js/oknrw.js (Footer, defer); entfernt Betheme-Schriften und Google Fonts
 css/oknrw-betheme.css   Brücke: Betheme-Ausgabe auf var(--ok-…) umstellen (Teil 1 und 2),
-                        Klassen ok-bb-… und ok-icon-… für BeBuilder-Elemente (Teil 3, ab 0.5)
+                        Klassen ok-bb-… und ok-icon-… für BeBuilder-Elemente (Teil 3, ab 0.5),
+                        Beiträge (Teil 4, ab 0.11), Textseiten und Complianz-Dokumente (Teil 5, ab 0.18)
 inc/update.php          Aktualisierung aus GitHub-Releases
 inc/kopf.php            Menüleiste (ab 0.12): Menüpunkte in normaler Schreibweise, Button „Mitmachen“,
                         schwebender Kopf (data-ok-kopf an #Top_bar)

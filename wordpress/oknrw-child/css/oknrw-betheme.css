@@ -2399,3 +2399,206 @@ body.single-post .the_content_wrapper > .ok-beitrag-abschluss .ok-autor {
     max-width: calc(100% - 48px);
   }
 }
+
+/* ---- Teil 5: Textseiten (Version 0.18, Entscheidung 84) ----
+   Seiten mit klassischem Inhalt statt BeBuilder-Aufbau: Impressum, Datenschutz, Cookie-Richtlinie und ältere
+   Veranstaltungsseiten. Unter dem Seitenkopf (2.12) steht der Text in einer Lesespalte, höchstens 720 px breit
+   (breite-text), auf der linken Kante des Seitentitels; Schrift und Abstände wie in Beiträgen (4.3). Die Texte
+   bleiben unverändert. BeBuilder-Seiten geben diesen Bereich leer aus (ohne .section_wrapper), für sie gilt 5.1
+   nicht. Dokumente von Complianz (.cmplz-document) bekommen Schrift, Flächen und Linien des Designsystems (5.3),
+   auch wenn sie in einem BeBuilder-Bereich stehen. Selektoren geprüft an oknrw.de (Stand 2026-12-21). */
+
+/* 5.1 Lesespalte */
+body.page #Content .section.the_content.has_content > .section_wrapper {
+  padding: var(--ok-space-12) 0 var(--ok-space-16);
+}
+body.page #Content .the_content.has_content .the_content_wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--ok-breite-text);
+  margin: 0;
+  padding-inline: 0;
+  overflow-wrap: break-word; /* lange Adressen in älteren Seiten */
+}
+@media (max-width: 767px) {
+  /* 16 px Seitenabstand wie der Seitenkopf mobil (2.12); Betheme setzt hier 10 px. */
+  body.page #Content .the_content.has_content .the_content_wrapper {
+    max-width: calc(var(--ok-breite-text) + 2 * var(--ok-space-4));
+    padding-inline: var(--ok-space-4);
+  }
+}
+@media (max-width: 720px) {
+  body.page #Content .section.the_content.has_content > .section_wrapper {
+    padding: var(--ok-space-8) 0 var(--ok-space-12);
+  }
+}
+
+/* 5.2 Schrift. Nur direkte Kinder der Textspalte und des Complianz-Dokuments; die Köpfe der Aufklapper (5.3)
+   behalten ihre eigene Größe. */
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > :is(p, ul, ol) {
+  margin: 0 0 var(--ok-space-6);
+  font-size: var(--ok-font-size-fliesstext);
+  line-height: 1.7;
+}
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > :is(ul, ol) {
+  padding-left: 1.25em;
+}
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > :is(ul, ol) li {
+  font-size: inherit;
+}
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > :is(ul, ol) li + li {
+  margin-top: var(--ok-space-2);
+}
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > h2 {
+  margin: var(--ok-space-12) 0 var(--ok-space-4);
+  padding: 0;
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-h3) / 1.25 var(--ok-font-headline);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > h3 {
+  margin: var(--ok-space-8) 0 var(--ok-space-3);
+  padding: 0;
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-h4) / 1.3 var(--ok-font-headline);
+  text-wrap: balance;
+}
+:is(body.page #Content .the_content.has_content .the_content_wrapper, #Content .cmplz-document) > :is(h2, h3):first-child {
+  margin-top: 0;
+}
+
+/* 5.3 Complianz-Dokumente (Cookie-Richtlinie). Complianz setzt Text auf 14 px, 800 px Breite, graue Flächen und
+   einen schwarzen Rahmen als Fokus. Hier: Grundgröße 18 px, Lesespalte, Aufklapper als Karte mit Mint-Kopf
+   (Hover Dunkelmint), Tabellen mit Linien in border-subtle, Fokus wie im Designsystem. body davor, weil Complianz
+   einzelne Zeilen mit :nth-child einfärbt (gleiche Spezifität). */
+#Content .cmplz-document {
+  max-width: var(--ok-breite-text);
+  font-size: var(--ok-font-size-fliesstext);
+}
+#Content .cmplz-document a:focus {
+  padding: 0;
+  border: 0;
+}
+#Content .cmplz-document a:focus-visible {
+  outline: 2px solid var(--ok-border-focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+body #Content .cmplz-document .cmplz-dropdown {
+  margin: 0 0 var(--ok-space-3);
+  padding: 0;
+  background: var(--ok-bg-base);
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
+}
+body #Content .cmplz-document .cmplz-dropdown summary {
+  box-sizing: border-box;
+  min-height: var(--ok-ziel-min);
+  margin: 0;
+  padding: var(--ok-space-3) var(--ok-space-4);
+  background: var(--ok-bg-mint);
+  border-radius: calc(var(--ok-radius-lg) - 1px);
+  transition: background-color var(--ok-dur-base) var(--ok-ease);
+}
+body #Content .cmplz-document .cmplz-dropdown[open] summary {
+  border-radius: calc(var(--ok-radius-lg) - 1px) calc(var(--ok-radius-lg) - 1px) 0 0;
+}
+body #Content .cmplz-document .cmplz-dropdown summary:hover {
+  background: var(--ok-bg-subtle);
+}
+/* Auf Dunkelmint nur text-primary (Farbregeln). */
+body #Content .cmplz-document .cmplz-dropdown summary:hover p {
+  color: var(--ok-text-primary);
+}
+body #Content .cmplz-document .cmplz-dropdown summary:focus-visible {
+  outline: 2px solid var(--ok-border-focus);
+  outline-offset: 2px;
+}
+body #Content .cmplz-document .cmplz-dropdown summary h3 {
+  margin: 0;
+  padding: 0;
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-fliesstext) / 1.3 var(--ok-font-headline);
+}
+body #Content .cmplz-document .cmplz-dropdown summary p {
+  font-size: var(--ok-font-size-klein);
+  line-height: var(--ok-line-height-klein);
+  color: var(--ok-text-secondary);
+}
+body #Content .cmplz-document .cmplz-dropdown summary input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--ok-action-primary);
+}
+body #Content .cmplz-document .cmplz-dropdown :is(.cmplz-service-description, .cmplz-sharing-data) {
+  box-sizing: border-box;
+  padding: var(--ok-space-4) var(--ok-space-4) 0;
+}
+body #Content .cmplz-document .cmplz-dropdown :is(.cmplz-service-description, .cmplz-sharing-data) :is(p, h4, ul) {
+  padding: 0;
+}
+body #Content .cmplz-document .cmplz-dropdown :is(p, a) {
+  font-size: var(--ok-font-size-fliesstext);
+  line-height: 1.6;
+}
+body #Content .cmplz-document .cmplz-dropdown h4 {
+  margin: 0 0 var(--ok-space-2);
+  font: var(--ok-font-weight-semibold) var(--ok-font-size-fliesstext) / 1.4 var(--ok-font-headline);
+}
+body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose {
+  margin: var(--ok-space-4);
+  overflow: hidden;
+  background-color: var(--ok-border-subtle);
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-base);
+}
+/* Unter 600 px stellt Complianz die Tabelle als Paare (Kopf | Wert) mit 100 px Kopfspalte; „Ablaufdatum“ bräche dort um. */
+@media (max-width: 599px) {
+  body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose {
+    grid-template-columns: 124px 1fr;
+  }
+}
+body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose div {
+  padding: var(--ok-space-2) var(--ok-space-3);
+  background-color: var(--ok-bg-base);
+  font-size: var(--ok-font-size-klein);
+  line-height: var(--ok-line-height-klein);
+  overflow-wrap: anywhere;
+}
+body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose div a {
+  font-size: inherit;
+}
+body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose :is(.purpose, .name-header, .retention-header, .function-header) {
+  background-color: var(--ok-bg-mint);
+}
+body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose :is(h4, h5) {
+  margin: 0;
+  padding: 0;
+  font: var(--ok-font-weight-bold) var(--ok-font-size-klein) / var(--ok-line-height-klein) var(--ok-font-body);
+}
+
+/* 5.4 Text nur für Screenreader (wie im WordPress-Kern). Complianz und WordPress nutzen die Klasse, Betheme blendet sie
+   nicht aus; auf der Cookie-Richtlinie stand deshalb „Consent to service …“ sichtbar in jedem Aufklapper. */
+.screen-reader-text {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.screen-reader-text:focus {
+  top: var(--ok-space-2);
+  left: var(--ok-space-2);
+  z-index: 100000;
+  width: auto;
+  height: auto;
+  padding: var(--ok-space-3) var(--ok-space-4);
+  clip-path: none;
+  background: var(--ok-bg-base);
+  color: var(--ok-text-primary);
+  border-radius: var(--ok-radius-base);
+  box-shadow: var(--ok-shadow-menu);
+}
