@@ -9,10 +9,10 @@
  *
  *   [ok_kennzahlen]
  *   [ok_laufband]
- *   [ok_themenfelder gruppe="kern|gewachsen|alle" link="/themen/" ebene="3"]
+ *   [ok_themenfelder gruppe="kern|gewachsen|alle" link="/themen/" ebene="3" zahlen="nein"]
  *   [ok_themenverlauf]
  *   [ok_feldverlauf thema="offene-daten"]
- *   [ok_chronik]
+ *   [ok_chronik zahlen="nein"]
  *   [ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="VHS Wuppertal, Anmeldung folgt"]
  *
  * @package oknrw-child
@@ -107,13 +107,15 @@ function oknrw_sc_laufband() {
 }
 add_shortcode( 'ok_laufband', 'oknrw_sc_laufband' );
 
-/* ---- [ok_themenfelder]: Kacheln mit Anteilsbalken; Zahl steht immer als Text daneben ---- */
+/* ---- [ok_themenfelder]: Kacheln mit Anteilsbalken; Zahl steht immer als Text daneben.
+ * zahlen="nein" lässt Balken und Zahl weg (Startseite, Entscheidung 85). ---- */
 function oknrw_sc_themenfelder( $atts ) {
 	$a = shortcode_atts(
 		array(
 			'gruppe' => 'alle',
 			'link'   => '/themen/',
 			'ebene'  => '3',
+			'zahlen' => 'ja',
 		),
 		$atts,
 		'ok_themenfelder'
@@ -124,7 +126,8 @@ function oknrw_sc_themenfelder( $atts ) {
 	}
 	$ebene  = in_array( $a['ebene'], array( '2', '3', '4' ), true ) ? $a['ebene'] : '3';
 	$gesamt = (int) $d['runden_gesamt'];
-	$raster = function ( $gruppe ) use ( $d, $a, $ebene, $gesamt ) {
+	$zahlen = 'nein' !== $a['zahlen'];
+	$raster = function ( $gruppe ) use ( $d, $a, $ebene, $gesamt, $zahlen ) {
 		$o = '<div class="ok-bento">';
 		foreach ( $d['themen'] as $t ) {
 			if ( $t['gruppe'] !== $gruppe || empty( $t['name'] ) ) {
@@ -135,8 +138,11 @@ function oknrw_sc_themenfelder( $atts ) {
 				. '<span class="ok-tile__icon">' . oknrw_icon( $t['icon'], $t['akzent'] ? 'ok-akzent' : '' ) . '</span>'
 				. '<h' . $ebene . ' class="ok-tile__title">' . esc_html( $t['name'] ) . '</h' . $ebene . '>'
 				. '<p class="ok-tile__text">' . esc_html( $t['text'] ) . '</p>'
-				. '<span class="ok-anteil" aria-hidden="true"><i style="width:' . (int) round( $t['runden'] / $gesamt * 100 ) . '%"></i></span>'
-				. '<span class="ok-tile__kicker">' . esc_html( $zahl ) . '</span></a>';
+				. ( $zahlen
+					? '<span class="ok-anteil" aria-hidden="true"><i style="width:' . (int) round( $t['runden'] / $gesamt * 100 ) . '%"></i></span>'
+						. '<span class="ok-tile__kicker">' . esc_html( $zahl ) . '</span>'
+					: '' )
+				. '</a>';
 		}
 		return $o . '</div>';
 	};
@@ -267,7 +273,7 @@ add_shortcode( 'ok_feldverlauf', 'oknrw_sc_feldverlauf' );
    Attribute: von, bis (Jahre eingrenzen), links="1" (Motto verlinkt auf die Seite des Jahres, Feld „seite“).
    Den roten Punkt bekommt das jüngste Jahr nur, wenn die Reihe bis zum jüngsten Jahr der Daten reicht. */
 function oknrw_sc_chronik( $atts = array() ) {
-	$a = shortcode_atts( array( 'von' => '', 'bis' => '', 'links' => '' ), $atts, 'ok_chronik' );
+	$a = shortcode_atts( array( 'von' => '', 'bis' => '', 'links' => '', 'zahlen' => 'ja' ), $atts, 'ok_chronik' );
 	$d = oknrw_daten();
 	if ( empty( $d['jahre'] ) ) {
 		return oknrw_ohne_daten( 'ok_chronik' );
@@ -289,13 +295,14 @@ function oknrw_sc_chronik( $atts = array() ) {
 	$letztes = count( $jahre ) - 1;
 	$aktuell = (int) $jahre[ $letztes ]['jahr'] === $juengstes;
 	$links   = '1' === (string) $a['links'];
+	$zahlen  = 'nein' !== $a['zahlen'];
 	$o       = '<ol class="ok-chronik" aria-label="Mottos der Barcamps ' . (int) $jahre[0]['jahr'] . ' bis ' . (int) $jahre[ $letztes ]['jahr'] . '">';
 	foreach ( $jahre as $i => $j ) {
 		$motto = esc_html( $j['motto'] );
 		if ( $links && ! empty( $j['seite'] ) ) {
 			$motto = '<a class="ok-link" href="' . esc_url( $j['seite'] ) . '">' . $motto . '</a>';
 		}
-		$o .= '<li' . ( $aktuell && $i === $letztes ? ' class="is-aktuell"' : '' ) . '><span class="ok-chronik__jahr">' . (int) $j['jahr'] . '</span><p class="ok-chronik__motto">' . $motto . '</p><span class="ok-small">' . esc_html( $j['ort'] ) . ' · ' . (int) $j['runden'] . ' Sessions</span></li>';
+		$o .= '<li' . ( $aktuell && $i === $letztes ? ' class="is-aktuell"' : '' ) . '><span class="ok-chronik__jahr">' . (int) $j['jahr'] . '</span><p class="ok-chronik__motto">' . $motto . '</p><span class="ok-small">' . esc_html( $j['ort'] ) . ( $zahlen ? ' · ' . (int) $j['runden'] . ' Sessions' : '' ) . '</span></li>';
 	}
 	return $o . '</ol>';
 }
