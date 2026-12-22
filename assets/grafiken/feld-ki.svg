@@ -7,14 +7,14 @@
 <path d="M74.1 288A13.9 13.4 0 0 1 101.9 288Z" fill="#1a1a1a"/>
 <circle cx="392" cy="272" r="46" fill="#ffffff" stroke="#c20e1a" stroke-width="5"/>
 <path d="M392 252.7V288.6M380 288.6h23.9M370.8 260H413.2M370.8 260L364.4 273.8M370.8 260L377.3 273.8M413.2 260L406.7 273.8M413.2 260L419.6 273.8" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
-<path d="M363.5 273.8A7.4 6 0 0 0 378.2 273.8Z" fill="#3aaa35" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
-<path d="M405.8 273.8A7.4 6 0 0 0 420.5 273.8Z" fill="#3aaa35" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M363.5 273.8A7.4 6 0 0 0 378.2 273.8Z" fill="#287a25" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M405.8 273.8A7.4 6 0 0 0 420.5 273.8Z" fill="#287a25" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
 <circle cx="240" cy="56" r="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
-<path d="M227.6 40h16.8l8 8v24h-24.8Z" fill="#3aaa35" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M227.6 40h16.8l8 8v24h-24.8Z" fill="#287a25" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
 <path d="M232.1 53.4h15.4" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
 <path d="M232.1 59.2h15.4" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
 <path d="M232.1 65h9.9" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
-<circle cx="240" cy="184" r="64" fill="#3aaa35" stroke="#1a1a1a" stroke-width="5"/>
+<circle cx="240" cy="184" r="64" fill="#287a25" stroke="#1a1a1a" stroke-width="5"/>
 <path d="M234.9 158.4C238.4 184.3 238.4 184.3 264.3 187.8C238.4 191.4 238.4 191.4 234.9 217.3C231.3 191.4 231.3 191.4 205.4 187.8C231.3 184.3 231.3 184.3 234.9 158.4Z" fill="#1a1a1a"/>
 <path d="M263 152C264.4 162.1 264.4 162.1 274.6 163.5C264.4 164.9 264.4 164.9 263 175C261.7 164.9 261.7 164.9 251.5 163.5C261.7 162.1 261.7 162.1 263 152Z" fill="#1a1a1a"/>
 </svg>

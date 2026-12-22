@@ -10,23 +10,23 @@
 <rect x="98" y="92.3" width="5.1" height="16.6" fill="#1a1a1a"/>
 <rect x="58.7" y="110.7" width="50.6" height="5.1" rx="2" fill="#1a1a1a"/>
 <circle cx="396" cy="96" r="44" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
-<path d="M396 87.2Q385.4 81 373.1 84.6V109.2Q385.4 105.7 396 111Z" fill="#3aaa35" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
-<path d="M396 87.2Q406.6 81 418.9 84.6V109.2Q406.6 105.7 396 111Z" fill="#3aaa35" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M396 87.2Q385.4 81 373.1 84.6V109.2Q385.4 105.7 396 111Z" fill="#287a25" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M396 87.2Q406.6 81 418.9 84.6V109.2Q406.6 105.7 396 111Z" fill="#287a25" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
 <circle cx="110" cy="296" r="40" fill="#ffffff" stroke="#c20e1a" stroke-width="5"/>
 <path d="M94.8 280h30.4q4.8 0 4.8 4.8v15.2q0 4.8 -4.8 4.8H108.4l-9.6 8.8v-8.8H94.8q-4.8 0 -4.8 -4.8V284.8q0 -4.8 4.8 -4.8Z" fill="#1a1a1a"/>
 <circle cx="100.4" cy="292.4" r="2.8" fill="#ffffff"/>
 <circle cx="110" cy="292.4" r="2.8" fill="#ffffff"/>
 <circle cx="119.6" cy="292.4" r="2.8" fill="#ffffff"/>
 <circle cx="370" cy="296" r="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
-<path d="M357.6 280h16.8l8 8v24h-24.8Z" fill="#3aaa35" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M357.6 280h16.8l8 8v24h-24.8Z" fill="#287a25" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
 <path d="M362.1 293.4h15.4" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
 <path d="M362.1 299.2h15.4" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
 <path d="M362.1 305h9.9" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
-<circle cx="240" cy="186" r="68" fill="#3aaa35" stroke="#1a1a1a" stroke-width="5"/>
+<circle cx="240" cy="186" r="68" fill="#287a25" stroke="#1a1a1a" stroke-width="5"/>
 <circle cx="215.5" cy="180.8" r="8.2" fill="#1a1a1a"/>
-<path d="M201.4 206.9A14.1 13.6 0 0 1 229.7 206.9Z" fill="#1a1a1a" stroke="#3aaa35" stroke-width="2"/>
+<path d="M201.4 206.9A14.1 13.6 0 0 1 229.7 206.9Z" fill="#1a1a1a" stroke="#287a25" stroke-width="2"/>
 <circle cx="264.5" cy="180.8" r="8.2" fill="#1a1a1a"/>
-<path d="M250.3 206.9A14.1 13.6 0 0 1 278.6 206.9Z" fill="#1a1a1a" stroke="#3aaa35" stroke-width="2"/>
+<path d="M250.3 206.9A14.1 13.6 0 0 1 278.6 206.9Z" fill="#1a1a1a" stroke="#287a25" stroke-width="2"/>
 <circle cx="240" cy="171.7" r="10.2" fill="#1a1a1a"/>
-<path d="M222.3 204.4A17.7 17 0 0 1 257.7 204.4Z" fill="#1a1a1a" stroke="#3aaa35" stroke-width="2"/>
+<path d="M222.3 204.4A17.7 17 0 0 1 257.7 204.4Z" fill="#1a1a1a" stroke="#287a25" stroke-width="2"/>
 </svg>
