@@ -2,7 +2,14 @@
 // Ein Paar mit "pflicht: true" muss bestehen, sonst endet das Skript mit Fehlercode 1.
 import { readFileSync, writeFileSync } from 'node:fs';
 const flat = JSON.parse(readFileSync('dist/oknrw-tokens.json', 'utf8'));
-const get = (n) => flat['ok-' + n] ?? flat[n] ?? flat[n.replace(/-/g, '')];
+const tok = (n) => flat['ok-' + n] ?? flat[n] ?? flat[n.replace(/-/g, '')];
+// mix:<token>:<Prozent>:<token> wie color-mix(in srgb, …) im CSS, z. B. Themenverlauf Stufe 3.
+const get = (n) => {
+  if (!n.startsWith('mix:')) return tok(n);
+  const [, a, p, b] = n.split(':'); const x = tok(a), y = tok(b); if (!x || !y) return undefined;
+  const ch = (h, i) => parseInt(h.replace('#', '').slice(i, i + 2), 16);
+  return '#' + [0, 2, 4].map((i) => Math.round(ch(x, i) * p / 100 + ch(y, i) * (100 - p) / 100).toString(16).padStart(2, '0')).join('');
+};
 const lum = (hex) => {
   const h = hex.replace('#', '');
   const c = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4));
@@ -20,10 +27,11 @@ const pairs = [
   ['text-on-dark', 'neutral-900', 4.5, true], ['text-on-dark', 'rot-700', 4.5, true],
   ['border-control', 'bg-base', 3, true], ['border-control', 'bg-mint', 3, true], ['border-focus', 'bg-mint', 3, true],
   ['text-primary', 'mint-300', 4.5, true, 'dunkelster Punkt von verlauf-kachel-hover'],
-  ['action-primary', 'bg-mint', 3, false, 'Buttonfläche auf Mint; zulässig, weil die Beschriftung den Button erkennbar macht'],
+  ['action-primary', 'bg-mint', 3, true, 'Buttonfläche auf Mint (ab Entscheidung 87 Dunkelgrün)'], ['action-primary', 'bg-base', 3, true, 'Buttonfläche auf Weiß'],
+  ['brand-gruen', 'bg-mint', 3, true, 'Grüne Punkte, Linien und Grafiken auf Mint'],
   // v0.4: Themenverlauf (fünf Stufen mit Zahl im Feld), Kalenderblatt, Rotakzent
   ['text-primary', 'mint-100', 4.5, true, 'Themenverlauf, Stufe 1 (Stufe 0: text-secondary auf bg-base, oben)'],
-  ['text-primary', 'mint-300', 4.5, true, 'Themenverlauf, Stufe 2'], ['text-primary', 'gruen-400', 4.5, true, 'Themenverlauf, Stufe 3'],
+  ['text-primary', 'mint-300', 4.5, true, 'Themenverlauf, Stufe 2'], ['text-primary', 'mix:gruen-700:55:bg-base', 4.5, true, 'Themenverlauf, Stufe 3 (gruen-700 zu 55 % auf Weiß)'],
   ['text-on-dark', 'gruen-700', 4.5, true, 'Themenverlauf, Stufe 4'],
   ['text-on-dark', 'text-highlight', 4.5, true, 'Markierter Tag im Kalenderblatt'],
   ['text-highlight', 'mint-100', 3, true, 'Rotes Symbol oder roter Punkt auf Mint (Grafik, 3:1)'],

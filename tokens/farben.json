@@ -1,19 +1,14 @@
 {
   "gruen": {
-    "400": {
-      "$type": "color",
-      "$value": "#5bbc56",
-      "$description": "Hover-Ton der CTA-Fläche. Heller statt dunkler, damit text-on-action lesbar bleibt (7,3:1)."
-    },
     "500": {
       "$type": "color",
       "$value": "#3aaa35",
-      "$description": "Starkes Grün, Logo-Grün (Satz A). CTA-Fläche. Nicht für Text auf Weiß oder Mint (3,0:1 bzw. 2,5:1)."
+      "$description": "Logo-Grün (Satz A). Nur im Logo, nicht in der Oberfläche (Entscheidung 87)."
     },
     "700": {
       "$type": "color",
       "$value": "#287a25",
-      "$description": "Textgrün für Links und Erfolgsmeldungen: 5,4:1 auf Weiß, 4,5:1 auf Mint."
+      "$description": "Das eine kräftige Grün der Oberfläche (Entscheidung 87): Buttons mit weißer Schrift (5,4:1), Links, Erfolg, Akzente und Grafiken. 5,4:1 auf Weiß, 4,5:1 auf Mint."
     }
   },
   "grau": {
@@ -114,8 +109,8 @@
     },
     "on-action": {
       "$type": "color",
-      "$value": "{neutral.900}",
-      "$description": "Schrift auf action-primary (5,8:1) und action-primary-hover (7,3:1)."
+      "$value": "{neutral.0}",
+      "$description": "Weiße Schrift auf action-primary (5,4:1, Entscheidung 87)."
     },
     "on-dark": {
       "$type": "color",
@@ -126,13 +121,13 @@
   "action": {
     "primary": {
       "$type": "color",
-      "$value": "{gruen.500}",
-      "$description": "CTA-Fläche. Höchstens eine Primäraktion je Bereich."
+      "$value": "{gruen.700}",
+      "$description": "CTA-Fläche, Dunkelgrün mit weißer Schrift. Höchstens eine Primäraktion je Bereich."
     },
     "primary-hover": {
       "$type": "color",
-      "$value": "{gruen.400}",
-      "$description": "CTA-Fläche bei Hover."
+      "$value": "{gruen.700}",
+      "$description": "CTA-Fläche bei Hover: gleiche Farbe, der Button hebt sich an und bekommt shadow-hover (Entscheidung 87, kein zweiter Grünton)."
     }
   },
   "border": {
@@ -155,8 +150,8 @@
   "brand": {
     "gruen": {
       "$type": "color",
-      "$value": "{gruen.500}",
-      "$description": "Nur Logo und Grafik."
+      "$value": "{gruen.700}",
+      "$description": "Grüne Akzente: Punkte, Linien, Balken und Grafiken (Entscheidung 87). Das Logo behält gruen-500."
     },
     "grau": {
       "$type": "color",

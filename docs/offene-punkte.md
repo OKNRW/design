@@ -153,3 +153,8 @@
 
 - [ ] `examples/startseite.html` und `examples/themen.html` zeigen noch die große Tabelle beziehungsweise die Feldverläufe; an die Entwürfe angleichen (Teaser „Zum Wissensarchiv“, Entscheidung 71) und `examples/wissensarchiv.html` anlegen.
 - [ ] Seite „Wissensarchiv“ (Entwurf 7070): Ort der älteren Protokolle ergänzen, SEO-Felder setzen, veröffentlichen; erst dann führen die Teaser auf /wissensarchiv/.
+
+## Ein Dunkelgrün (Version 0.20, Entscheidung 87)
+
+- Beitragsbilder der Blogbeiträge sind fertige Bilddateien mit dem hellen Grün (gruen-500). Sie ändern sich erst, wenn sie neu erzeugt werden.
+- Die Sessionboard-Snippets in `wordpress/sessionboard/` setzen eigene Farben (`--ok-green` #3AAA35, dunkle Buttonschrift). Für ein einheitliches Grün müssen sie angepasst und auf der Website neu eingesetzt werden.

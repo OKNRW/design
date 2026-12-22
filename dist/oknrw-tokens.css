@@ -3,9 +3,8 @@
  */
 
 :root {
-  --ok-gruen-400: #5bbc56; /** Hover-Ton der CTA-Fläche. Heller statt dunkler, damit text-on-action lesbar bleibt (7,3:1). */
-  --ok-gruen-500: #3aaa35; /** Starkes Grün, Logo-Grün (Satz A). CTA-Fläche. Nicht für Text auf Weiß oder Mint (3,0:1 bzw. 2,5:1). */
-  --ok-gruen-700: #287a25; /** Textgrün für Links und Erfolgsmeldungen: 5,4:1 auf Weiß, 4,5:1 auf Mint. */
+  --ok-gruen-500: #3aaa35; /** Logo-Grün (Satz A). Nur im Logo, nicht in der Oberfläche (Entscheidung 87). */
+  --ok-gruen-700: #287a25; /** Das eine kräftige Grün der Oberfläche (Entscheidung 87): Buttons mit weißer Schrift (5,4:1), Links, Erfolg, Akzente und Grafiken. 5,4:1 auf Weiß, 4,5:1 auf Mint. */
   --ok-grau-400: #8ea6b2; /** Markengrau (Satz A). Nur Logo und Grafik, nie für Text (2,6:1 auf Weiß). */
   --ok-grau-700: #4f6672; /** Sekundärtext und Formularrahmen: 6,0:1 auf Weiß, 5,1:1 auf Mint. */
   --ok-rot-500: #e30613; /** Logo-Rot (Satz A). Nur im Logo. */
@@ -78,14 +77,14 @@
   --ok-text-highlight: var(--ok-rot-700); /** Seltene Hervorhebung auf bg-base und bg-mint. */
   --ok-text-error: var(--ok-rot-700); /** Fehlermeldungen, immer mit Symbol und Text. */
   --ok-text-success: var(--ok-gruen-700); /** Erfolgsmeldungen, immer mit Symbol und Text. */
-  --ok-text-on-action: var(--ok-neutral-900); /** Schrift auf action-primary (5,8:1) und action-primary-hover (7,3:1). */
+  --ok-text-on-action: var(--ok-neutral-0); /** Weiße Schrift auf action-primary (5,4:1, Entscheidung 87). */
   --ok-text-on-dark: var(--ok-neutral-0); /** Schrift auf neutral-900 oder rot-700 (Badges). */
-  --ok-action-primary: var(--ok-gruen-500); /** CTA-Fläche. Höchstens eine Primäraktion je Bereich. */
-  --ok-action-primary-hover: var(--ok-gruen-400); /** CTA-Fläche bei Hover. */
+  --ok-action-primary: var(--ok-gruen-700); /** CTA-Fläche, Dunkelgrün mit weißer Schrift. Höchstens eine Primäraktion je Bereich. */
+  --ok-action-primary-hover: var(--ok-gruen-700); /** CTA-Fläche bei Hover: gleiche Farbe, der Button hebt sich an und bekommt shadow-hover (Entscheidung 87, kein zweiter Grünton). */
   --ok-border-subtle: var(--ok-mint-300); /** Dekorative Linien und Kartenränder. */
   --ok-border-control: var(--ok-grau-700); /** Rahmen von Formularfeldern (3:1 erforderlich, 5,1:1 auf Mint). */
   --ok-border-focus: var(--ok-neutral-900); /** Fokusrahmen: 2 px, 2 px Abstand. */
-  --ok-brand-gruen: var(--ok-gruen-500); /** Nur Logo und Grafik. */
+  --ok-brand-gruen: var(--ok-gruen-700); /** Grüne Akzente: Punkte, Linien, Balken und Grafiken (Entscheidung 87). Das Logo behält gruen-500. */
   --ok-brand-grau: var(--ok-grau-400); /** Nur Logo und Grafik. */
   --ok-brand-rot: var(--ok-rot-500); /** Nur Logo. */
 }

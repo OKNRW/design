@@ -49,7 +49,7 @@ body [tabindex]:focus-visible {
 
 /* ---- Teil 2: Betheme ---- */
 
-/* 2.1 Betheme-Variablen. Buttons: starkes Grün mit dunkler Schrift (Entscheidung 7), Ruhezustand flach. */
+/* 2.1 Betheme-Variablen. Buttons: Dunkelgrün mit weißer Schrift (Entscheidung 87, ersetzt 7), Ruhezustand flach. */
 body {
   --mfn-button-bg: var(--ok-action-primary);
   --mfn-button-bg-hover: var(--ok-action-primary-hover);

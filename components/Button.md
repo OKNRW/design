@@ -2,7 +2,7 @@
 
 Buttons lösen Handlungen aus; Links führen zu Seiten.
 
-- **Primär** (`action-primary`, Schrift `text-on-action`): höchstens eine Primäraktion je Bereich. Hover wird heller (`action-primary-hover`), nicht dunkler, damit die dunkle Schrift lesbar bleibt (5,8:1 und 7,3:1).
+- **Primär** (`action-primary`, Dunkelgrün, Schrift `text-on-action` weiß, 5,4:1): höchstens eine Primäraktion je Bereich. Hover in derselben Farbe (`action-primary-hover` = `gruen-700`); erkennbar am Anheben und am Schatten (Entscheidung 87).
 - **Sekundär**: weiße Fläche, 2 px Rahmen `text-primary`; Hover `bg-mint`.
 - Hover: Primär und Sekundär heben sich um 2 px an und bekommen `shadow-hover`; ein Pfeil am Ende gleitet 3 px nach rechts. Beim Klicken senkt sich der Button wieder ab. Bei `prefers-reduced-motion` entfällt die Bewegung.
 - Ecken `radius-base` (6 px); Icon-Buttons rund (`radius-full`).

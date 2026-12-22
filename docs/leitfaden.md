@@ -22,16 +22,16 @@ Die Palette leitet sich aus dem Logo ab: Grün, Grau und Rot der Buchstaben „N
 | --- | --- | --- |
 | Hintergrund | `--ok-bg-base`, `--ok-bg-mint` | Weiß und Mint sind die dominanten Flächen; Sektionen wechseln zwischen beiden. |
 | Trennfläche | `--ok-bg-subtle` | Dunkelmint für Hover und Trennflächen; darauf nur `--ok-text-primary`. |
-| Handlung | `--ok-action-primary` | Starkes Grün für Call to Actions, Schrift `--ok-text-on-action` (dunkel). Hover heller. |
+| Handlung | `--ok-action-primary` | Dunkelgrün (`gruen-700`) für Call to Actions, Schrift `--ok-text-on-action` (weiß, 5,4:1). Hover in derselben Farbe mit Anheben und Schatten (Entscheidung 87). |
 | Text | `--ok-text-primary`, `--ok-text-secondary` | Fast-Schwarz und Dunkelgrau. Markengrau nie für Text. |
 | Links | `--ok-text-link` | Dunkelgrün, immer mit feiner Linie; beim Hover wächst ein grüner Balken von links. |
 | Hervorhebung | `--ok-text-highlight` | Rot als Akzent: auf jeder Bildschirmseite genau eine kleine Stelle (Symbol, Punkt, Unterstreichung, „neu“), nie als Fläche oder Button (Entscheidung 44). |
 | Fehler und Erfolg | `--ok-text-error`, `--ok-text-success` | Immer mit Symbol und Text, nie Farbe allein. |
-| Marke | `--ok-brand-gruen`, `--ok-brand-grau`, `--ok-brand-rot` | Nur Logo und Grafik. |
+| Marke | `--ok-brand-gruen`, `--ok-brand-grau`, `--ok-brand-rot` | `brand-gruen` ist ab Entscheidung 87 das Dunkelgrün für Akzente und Grafiken; Grau und Rot nur Logo und Grafik. Das Logo behält sein helles Grün. |
 
 Grün und Rot dürfen nie als einziges Unterscheidungsmerkmal dienen; für Menschen mit Rot-Grün-Sehschwäche sind sie schwer zu unterscheiden.
 
-Nicht zulässige Paare (Kontrastprotokoll): `--ok-text-secondary`, `--ok-text-link` und `--ok-text-highlight` auf `--ok-bg-subtle`; starkes Grün als Textfarbe; weiße Schrift auf Grün. Grüne Buttonflächen erreichen auf Mint 2,5:1; das ist zulässig, weil die Beschriftung den Button erkennbar macht.
+Nicht zulässige Paare (Kontrastprotokoll): `--ok-text-secondary`, `--ok-text-link` und `--ok-text-highlight` auf `--ok-bg-subtle`; Logo-Grün als Textfarbe; dunkle Schrift auf Dunkelgrün. Die dunkelgrüne Buttonfläche erreicht auf Mint 4,5:1 und auf Weiß 5,4:1.
 
 ## Typografie
 

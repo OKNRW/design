@@ -192,15 +192,16 @@ body{margin:0;font-family:var(--ok-font-body);font-size:18px;line-height:1.6;col
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:1ms !important;animation-duration:1ms !important}.ok-btn:hover,.ok-card:hover,.ok-event:hover,.ok-card.is-hover,.ok-btn.is-hover,.ok-event.is-hover{transform:none}.ok-card:hover .ok-card__media svg{transform:none}}
 /* ---------- v0.3 ---------- */
 /* Hervorhebung wie Textmarker */
-.ok-mark{background:linear-gradient(transparent 62%,rgba(58,170,53,.38) 62%,rgba(58,170,53,.38) 92%,transparent 92%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Textmarker und Spotlight: halbtransparentes brand-gruen (gruen-700) per color-mix, Entscheidung 87. */
+.ok-mark{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--ok-brand-gruen) 30%,transparent) 62%,color-mix(in srgb,var(--ok-brand-gruen) 30%,transparent) 92%,transparent 92%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* Hero mit Verlauf und Muster */
 .ok-section--hero{position:relative;overflow:hidden;background:var(--ok-verlauf-hero)}
 .ok-section--hero>.ok-section__inner{position:relative;z-index:1}
 .ok-hero__pattern{position:absolute;top:0;right:0;width:72%;height:100%;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 70% 90% at 70% 40%,#000 35%,transparent 80%);mask-image:radial-gradient(ellipse 70% 90% at 70% 40%,#000 35%,transparent 80%)}
 .ok-hero__pattern .dot{fill:var(--ok-mint-300)}
-.ok-hero__pattern .trace{fill:none;stroke:var(--ok-gruen-500);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:.75;stroke-dasharray:6 10;animation:ok-flow 18s linear infinite}
-.ok-hero__pattern .node{fill:var(--ok-gruen-500);opacity:.7}
+.ok-hero__pattern .trace{fill:none;stroke:var(--ok-brand-gruen);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:.75;stroke-dasharray:6 10;animation:ok-flow 18s linear infinite}
+.ok-hero__pattern .node{fill:var(--ok-brand-gruen);opacity:.7}
 @keyframes ok-flow{to{stroke-dashoffset:-320}}
 .ok-hero__art{box-shadow:var(--ok-shadow-hover);border:1px solid var(--ok-border-subtle)}
 
@@ -223,7 +224,7 @@ body{margin:0;font-family:var(--ok-font-body);font-size:18px;line-height:1.6;col
 
 /* Spotlight: Lichtfleck folgt dem Zeiger (Position per oknrw.js) */
 .ok-spot{isolation:isolate;--mx:50%;--my:30%}
-.ok-spot::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(58,170,53,.18),transparent 45%);opacity:0;transition:opacity var(--ok-dur-slow) var(--ok-ease);pointer-events:none}
+.ok-spot::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(420px circle at var(--mx) var(--my),color-mix(in srgb,var(--ok-brand-gruen) 14%,transparent),transparent 45%);opacity:0;transition:opacity var(--ok-dur-slow) var(--ok-ease);pointer-events:none}
 .ok-spot:hover::before,.ok-spot.is-hover::before{opacity:1}
 
 /* Magnet-Button (Versatz per oknrw.js, höchstens 4 px) */
@@ -380,7 +381,8 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 .ok-verlauf__wert--0{background:var(--ok-bg-base);box-shadow:inset 0 0 0 1px var(--ok-border-subtle);color:var(--ok-text-secondary);font-weight:400}
 .ok-verlauf__wert--1{background:var(--ok-mint-100);color:var(--ok-text-primary)}
 .ok-verlauf__wert--2{background:var(--ok-mint-300);color:var(--ok-text-primary)}
-.ok-verlauf__wert--3{background:var(--ok-gruen-400);color:var(--ok-text-primary)}
+/* Stufe 3: gruen-700 zu 55 % auf Weiß gemischt (Entscheidung 87, kein eigener Grünton). */
+.ok-verlauf__wert--3{background:color-mix(in srgb,var(--ok-gruen-700) 55%,var(--ok-bg-base));color:var(--ok-text-primary)}
 .ok-verlauf__wert--4{background:var(--ok-gruen-700);color:var(--ok-text-on-dark)}
 .ok-verlauf.is-kompakt .ok-verlauf__weitere{display:none}
 .ok-verlauf__legende{display:flex;flex-wrap:wrap;gap:var(--ok-space-2) var(--ok-space-6);margin:var(--ok-space-4) 0 0;padding:0;list-style:none;font-size:14px}

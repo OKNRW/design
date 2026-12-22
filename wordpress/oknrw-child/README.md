@@ -70,12 +70,12 @@ Die Brücke setzt die Farben auch ohne diese Einträge durch. Die Optionen sind 
 
 | Zweck | Option in Betheme | bisher | Token | neu |
 |---|---|---|---|---|
-| Theme-Farbe (Links, Akzente) | [Name prüfen] | #00ad2c | `action-primary` | #3aaa35 |
-| Theme-Button Hintergrund | [Name prüfen] | #00ad2c | `action-primary` | #3aaa35 |
-| Theme-Button Hover | [Name prüfen] | #00a01f | `action-primary-hover` | #5bbc56 |
-| Theme-Button Schrift | [Name prüfen] | #ffffff | `text-on-action` | #1a1a1a |
-| Standard-Button Hintergrund | [Name prüfen] | #1ea64c | `action-primary` | #3aaa35 |
-| Standard-Button Schrift | [Name prüfen] | #ffffff | `text-on-action` | #1a1a1a |
+| Theme-Farbe (Links, Akzente) | [Name prüfen] | #00ad2c | `action-primary` | #287a25 |
+| Theme-Button Hintergrund | [Name prüfen] | #00ad2c | `action-primary` | #287a25 |
+| Theme-Button Hover | [Name prüfen] | #00a01f | `action-primary-hover` | #287a25 |
+| Theme-Button Schrift | [Name prüfen] | #ffffff | `text-on-action` | #ffffff |
+| Standard-Button Hintergrund | [Name prüfen] | #1ea64c | `action-primary` | #287a25 |
+| Standard-Button Schrift | [Name prüfen] | #ffffff | `text-on-action` | #ffffff |
 | Links | [Name prüfen] | #00ad2c | `text-link` | #287a25 |
 | Links Hover | [Name prüfen] | #303030 | `text-primary` | #1a1a1a |
 | Fließtext, Überschriften | [Name prüfen] | #020202 | `text-primary` | #1a1a1a |

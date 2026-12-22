@@ -5,7 +5,7 @@ import math
 
 INK = "#1a1a1a"      # neutral-900
 ROT = "#c20e1a"      # text-highlight (rot-700), nur ein Akzent je Grafik
-GRUEN = "#3aaa35"    # gruen-500
+GRUEN = "#287a25"    # gruen-700 (Entscheidung 87)
 WEISS = "#ffffff"
 LINIE = 4.5
 RAND = 5

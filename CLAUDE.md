@@ -25,10 +25,11 @@ Dieses Repository ist das Designsystem von Offene Kommunen.NRW Institut e.V. (OK
 ## Farbregeln (nicht verhandelbar ohne neue Entscheidung)
 
 - Hintergründe: Weiß (`--ok-bg-base`) und Mint (`--ok-bg-mint`) dominieren; Sektionen wechseln zwischen beiden. Dunkelmint (`--ok-bg-subtle`) nur für Hover und Trennflächen, darauf nur `--ok-text-primary`.
-- Call to Action: starkes Grün `--ok-action-primary` mit dunkler Schrift `--ok-text-on-action`. Nie weiße Schrift auf Grün (3,0:1). Hover wird heller (`--ok-action-primary-hover`), nicht dunkler.
+- Call to Action: Dunkelgrün `--ok-action-primary` (`gruen-700`) mit weißer Schrift `--ok-text-on-action` (5,4:1). Hover in derselben Farbe: Anheben und `--ok-shadow-hover`, kein zweiter Grünton (Entscheidung 87, ersetzt 7).
+- Nur ein kräftiges Grün: `gruen-700` für Buttons, Links, Akzente und Grafiken. `gruen-500` nur im Logo; Abstufungen nur als Mischung aus `gruen-700` (color-mix) oder Mint.
 - Rot (`--ok-text-highlight`, `--ok-text-error`) als Akzent: auf jeder Bildschirmseite genau eine kleine Stelle (Symbol, Punkt, Unterstreichung, „neu“), nie als Fläche oder Button (Entscheidung 44); Fehler immer mit Symbol und Text. `--ok-rot-500` nur im Logo.
 - Grün und Rot nie als einziges Unterscheidungsmerkmal (Rot-Grün-Sehschwäche).
-- Markengrau `--ok-grau-400` und starkes Grün sind keine Textfarben.
+- Markengrau `--ok-grau-400` und Logo-Grün `gruen-500` sind keine Textfarben.
 - Verläufe (`--ok-verlauf-*`) nur für Hero, Projektkacheln und Sektionsflächen (`ok-section--flaeche`, Entscheidung 45); Text darauf nur `--ok-text-primary`. Keine dunklen Kacheln (Entscheidung 47).
 - Bildsprache: Punktstil nur für Fotos; Grafiken flach, reduziert, durchsichtig (Entscheidungen 42 und 43). Keine Fotos von Menschen in diesem öffentlichen Repository.
 - Neue Farben nur nach Entscheidung und mit Eintrag in `scripts/check-contrast.mjs`.
