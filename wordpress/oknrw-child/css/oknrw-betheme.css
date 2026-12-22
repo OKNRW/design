@@ -2250,6 +2250,112 @@ body:not(.paged) .mcb-column.ok-bb-beitraege--hervor .post-item:first-child .ent
   }
 }
 
+/* 3.22 Hero „Bühne“ (ok-bb-buehne, Version 0.19, Entscheidung 86): wie .ok-buehne in den Komponenten.
+   Bereich: ok-section ok-section--hero ok-bb-buehne (ohne Punktfeld, Stil „Default“). Darin zwei Wraps 1/1:
+   – Wrap ok-bb-buehne__bild mit einem Image ohne Klasse (Panorama in Punktfassung, 2400 px breit).
+   – Wrap ok-bb-buehne__tafel mit Heading ok-bb-display (h1), Column ok-bb-lead und Buttons mit ok-bb-zeile.
+   Foto und Tafel treten über 50vw aus dem Raster von Betheme; der Bereich schneidet waagerecht ab (overflow von
+   .ok-section--hero). Die Textkante der Tafel bleibt auf der Kante der anderen Bereiche (Spaltenrand 12 px). Ab 1240 px
+   (Raster 1220 px) steht die Einleitung links neben den Buttons, darunter stehen die Buttons unter ihr. Der Name passt sich über cqi der Spaltenbreite an: ab 961 px eine
+   Zeile (höchstens 76 px), bis 960 px zwei Zeilen (höchstens 56 px). Keine Bewegung. */
+.section.ok-bb-buehne {
+  --ok-buehne-h: clamp(420px, 38vw, 760px);
+  --ok-buehne-oben: var(--ok-space-24);
+  --ok-buehne-ueber: var(--ok-space-24);
+  padding-top: var(--ok-buehne-oben);
+  padding-bottom: 0;
+  background: linear-gradient(var(--ok-bg-base) calc(var(--ok-buehne-oben) + var(--ok-buehne-h)), var(--ok-bg-mint) 0);
+}
+/* Als erster Bereich (2.13): Das Foto beginnt kurz über der Unterkante der Kopf-Karte und läuft oben weich aus. */
+#Content .mfn-builder-content > .mcb-section.ok-section--hero.ok-bb-buehne:first-child {
+  --ok-buehne-oben: calc(var(--ok-kopf-hoehe) - var(--ok-space-8));
+  padding-top: var(--ok-buehne-oben);
+}
+.section.ok-bb-buehne .mcb-wrap:is(.ok-bb-buehne__bild, .ok-bb-buehne__tafel) {
+  flex: none;
+  box-sizing: border-box;
+}
+.section.ok-bb-buehne .mcb-wrap.ok-bb-buehne__bild {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+.mcb-wrap.ok-bb-buehne__bild .mcb-column-inner {
+  margin: 0;
+}
+.mcb-wrap.ok-bb-buehne__bild .image_frame {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.mcb-wrap.ok-bb-buehne__bild .image_wrapper {
+  height: var(--ok-buehne-h);
+}
+.mcb-wrap.ok-bb-buehne__bild .image_wrapper img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+  -webkit-mask-image: linear-gradient(transparent, #000 22%); /* Maske, keine sichtbare Farbe */
+  mask-image: linear-gradient(transparent, #000 22%);
+}
+/* Tafel: 40 px vor der Textkante (28 px Einzug + 12 px Spaltenrand), bis zum rechten Fensterrand. */
+.section.ok-bb-buehne .mcb-wrap.ok-bb-buehne__tafel {
+  --ok-buehne-einzug: min(28px, calc(50vw - 50%));
+  position: relative;
+  z-index: 1;
+  width: calc(50% + 50vw + var(--ok-buehne-einzug));
+  margin: calc(-1 * var(--ok-buehne-ueber)) 0 0 calc(-1 * var(--ok-buehne-einzug));
+  padding: var(--ok-space-8) calc(50vw - 50%) var(--ok-space-8) var(--ok-buehne-einzug);
+  background: var(--ok-bg-mint);
+  border-radius: var(--ok-radius-lg) 0 0 0;
+}
+.section.ok-bb-buehne .mcb-column.ok-bb-display > .mcb-column-inner {
+  container-type: inline-size;
+}
+.section.ok-bb-buehne .mcb-column.ok-bb-display .title {
+  font-size: min(var(--ok-font-size-buehne), 6.4cqi);
+  text-wrap: wrap;
+  hyphens: manual;
+}
+@media (min-width: 1240px) {
+  .mcb-wrap.ok-bb-buehne__tafel > .mcb-wrap-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+  }
+  .mcb-wrap.ok-bb-buehne__tafel > .mcb-wrap-inner > .mcb-column {
+    grid-column: 1 / -1;
+  }
+  .mcb-wrap.ok-bb-buehne__tafel > .mcb-wrap-inner > .mcb-column.ok-bb-lead {
+    grid-column: 1;
+    padding-right: var(--ok-space-8);
+  }
+  .mcb-wrap.ok-bb-buehne__tafel > .mcb-wrap-inner > .mcb-column.ok-bb-zeile {
+    grid-column: auto;
+  }
+}
+@media (max-width: 960px) {
+  .section.ok-bb-buehne {
+    --ok-buehne-h: 330px;
+    --ok-buehne-ueber: var(--ok-space-6);
+  }
+  .mcb-wrap.ok-bb-buehne__bild .image_wrapper img {
+    object-position: 18% 60%;
+  }
+  .section.ok-bb-buehne .mcb-wrap.ok-bb-buehne__tafel {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding: var(--ok-space-6) calc(50vw - 50%) var(--ok-space-4);
+    border-radius: var(--ok-radius-lg) var(--ok-radius-lg) 0 0;
+  }
+  .section.ok-bb-buehne .mcb-column.ok-bb-display .title {
+    font-size: min(var(--ok-font-size-display), 8.3cqi);
+  }
+}
+
 /* ---- Teil 4: Beitragsansicht (Version 0.11, Entscheidung 68) ----
    Einzelbeiträge nutzen die Vorlage von Betheme. Die Brücke stellt sie auf die Lesespalte
    der Komponente Artikel (.ok-artikel) um. Den Abschluss mit Autorenzeile, weiteren Beiträgen
