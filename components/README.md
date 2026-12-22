@@ -38,7 +38,7 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Navigation | [Fussbereich](Fussbereich.md) · [Vorschau](Fussbereich.html) | Projekte, Institut, Rechtliches und Kanäle; ab 0.13 als Abschlussfläche (`ok-footer--karte`), ab 0.15 über die volle Breite, ab 0.16 ohne Logo, Buttons und Linien, ab 0.17 ohne Kante zum letzten Bereich |
 | Navigation | [Kopfbereich](Kopfbereich.md) · [Vorschau](Kopfbereich.html) | Logo, Hauptmenü, Suche und Primäraktion; ab 0.12 als schwebende Karte (`ok-header--karte`), ab 0.17 auf dem Verlauf des Seitenkopfs |
 | Navigation | [MobilesMenue](MobilesMenue.md) · [Vorschau](MobilesMenue.html) | Geschlossene Leiste und geöffnetes Menü |
-| Sektionen | [Hero](Hero.md) · [Vorschau](Hero.html) | Einstieg mit Verlauf, Muster, Textmarker und Magnet-Button |
+| Sektionen | [Hero](Hero.md) · [Vorschau](Hero.html) | Einstieg mit Verlauf, Muster, Textmarker und Magnet-Button; Variante Bühne mit Panorama und Mint-Tafel (ab 0.19) |
 | Sektionen | [Laufband](Laufband.md) · [Vorschau](Laufband.html) | Themen als langsam laufendes Band, anhaltbar |
 | Sektionen | [Matrixblock](Matrixblock.md) · [Vorschau](Matrixblock.html) | Einladung in den Matrix-Austausch |
 | Sektionen | [Newsletter](Newsletter.md) · [Vorschau](Newsletter.html) | Anmeldung zum Newsletter mit Datenschutzhinweis |

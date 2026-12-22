@@ -25,6 +25,11 @@
       "$value": "56px",
       "$description": "Nur im Hero der Startseite und von Kampagnenseiten; mobil 36 px."
     },
+    "buehne": {
+      "$type": "dimension",
+      "$value": "76px",
+      "$description": "Nur für den Namen im Hero „Bühne“ der Startseite (Entscheidung 86): höchstens 76 px, wächst mit der Fensterbreite (5,5 vw), damit der Name in einer Zeile steht; bis 960 px höchstens 56 px in zwei Zeilen."
+    },
     "h1": {
       "$type": "dimension",
       "$value": "44px",

@@ -43,6 +43,7 @@
   --ok-font-headline: Poppins, Arial, sans-serif; /** Überschriften, Poppins 600. */
   --ok-font-body: 'Open Sans', Arial, sans-serif; /** Fließtext, Open Sans 400/700. */
   --ok-font-size-display: 56px; /** Nur im Hero der Startseite und von Kampagnenseiten; mobil 36 px. */
+  --ok-font-size-buehne: 76px; /** Nur für den Namen im Hero „Bühne“ der Startseite (Entscheidung 86): höchstens 76 px, wächst mit der Fensterbreite (5,5 vw), damit der Name in einer Zeile steht; bis 960 px höchstens 56 px in zwei Zeilen. */
   --ok-font-size-h1: 44px; /** Eine je Seite. */
   --ok-font-size-h2: 35px; /** Überschriften */
   --ok-font-size-h3: 28px; /** Überschriften */

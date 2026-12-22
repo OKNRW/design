@@ -17,6 +17,7 @@ Die Brücke steht in `wordpress/oknrw-child/css/oknrw-betheme.css`, Teil 3. Die 
 | Weiß, 96 px oben und unten | `ok-section` |
 | Verlaufsfläche Weiß → Mint | `ok-section ok-section--flaeche` |
 | Hero mit Verlauf | `ok-section ok-section--hero` |
+| Hero „Bühne“ (Startseite, ab 0.19): Panorama über die volle Breite, Mint-Tafel mit dem Namen in einer Zeile | `ok-section ok-section--hero ok-bb-buehne`, Stil „Default“, ohne Punktfeld; Aufbau siehe unten |
 | Abschluss am Seitenende | `ok-section ok-section--flaeche ok-section--abschluss` |
 | Knapper Abstand (48 px) | zusätzlich `ok-section--knapp` |
 | Punktfeld Mint (Hero, Abschluss) | zusätzlich `ok-bb-punktfeld` |
@@ -57,6 +58,8 @@ Innerhalb eines `ok-section`-Bereichs haben Elemente 24 px Abstand nach unten; d
 | Karte (wie Beitragskarte) | Wrap | `ok-bb-karte` am Wrap | darin Image `ok-bb-foto`, Column `ok-bb-meta`, Heading h3, Column mit genau einem Pfeil-Link; die Karte ist als Ganzes klickbar |
 | Metazeile | Column | `ok-bb-meta` | Datum und Ort, 14 px gedämpft |
 | Shortcode über volle Breite | Plain Text | `ok-bb-vollbreit` | z. B. Laufband |
+| Bühne: Foto | Wrap 1/1 | `ok-bb-buehne__bild` am Wrap | darin ein Image ohne Klasse: Panorama in Punktfassung, 2400 px breit, Alternativtext; Höhe und Ausschnitt setzt die Brücke |
+| Bühne: Tafel | Wrap 1/1 | `ok-bb-buehne__tafel` am Wrap | nach dem Foto-Wrap; darin Heading `ok-bb-display` (h1, nur der Name), Column `ok-bb-lead`, Buttons mit `ok-bb-zeile`; ab 1240 px Einleitung links, Buttons rechts |
 
 Gleich hohe Kacheln, Kanäle, Partner und Stimmen in einer Reihe stellt die Brücke selbst her.
 

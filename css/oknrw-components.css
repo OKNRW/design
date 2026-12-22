@@ -652,3 +652,20 @@ body:has(.ok-section--abschluss) .ok-footer--karte{background:var(--ok-bg-mint)}
 .ok-footer--karte .ok-footer__hoch{margin-left:auto}
 .ok-footer__siegel+.ok-footer__hoch{margin-left:var(--ok-space-6)}
 @media (max-width:720px){.ok-footer--karte{padding-block:var(--ok-space-12) var(--ok-space-4)}.ok-footer--karte::before{background-size:760px auto;background-position:right -80px top -40px}.ok-footer--karte .ok-footer__cols{grid-template-columns:1fr 1fr;gap:var(--ok-space-8) var(--ok-space-4)}.ok-footer--karte .ok-footer__base{margin-top:var(--ok-space-8)}.ok-footer .ok-footer__siegel{margin-left:0}}
+
+/* ---- Hero-Variante Bühne (Version 0.19, Entscheidung 86) ----
+   Panoramafoto in Punktfassung über die volle Breite, oben weich ausgeblendet (Maske, keine sichtbare Farbe).
+   Darunter eine Mint-Tafel, die 96 px über das Foto reicht, 40 px vor der Textkante beginnt und bis zum rechten
+   Fensterrand läuft. Der Name steht ab 961 px in einer Zeile (font-size-buehne, abgestimmt auf „Offene Kommunen.NRW
+   Institut“ über cqi), bis 960 px in zwei Zeilen. Ab 1240 px stehen Einleitung und Buttons nebeneinander. Fläche oben
+   Weiß, unter dem Foto Mint. Keine Bewegung. */
+.ok-buehne{--ok-buehne-h:clamp(420px,38vw,760px);--ok-buehne-oben:var(--ok-space-24);--ok-buehne-rand:max(var(--ok-space-4),calc((100% - var(--ok-breite-inhalt))/2));padding-top:var(--ok-buehne-oben);background:linear-gradient(var(--ok-bg-base) calc(var(--ok-buehne-oben) + var(--ok-buehne-h)),var(--ok-bg-mint) 0)}
+.ok-buehne__bild{display:block;width:100%;height:var(--ok-buehne-h);object-fit:cover;object-position:50% 60%;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+.ok-buehne__tafel{position:relative;container-type:inline-size;margin:calc(-1 * var(--ok-space-24)) 0 0 max(0px,calc(var(--ok-buehne-rand) - 40px));padding:var(--ok-space-8) var(--ok-buehne-rand) var(--ok-space-16) min(40px,var(--ok-buehne-rand));background:var(--ok-bg-mint);border-radius:var(--ok-radius-lg) 0 0 0}
+.ok-buehne__titel{margin:0;font-family:var(--ok-font-headline);font-weight:var(--ok-font-weight-semibold);color:var(--ok-text-primary);font-size:min(var(--ok-font-size-buehne),6.4cqi);line-height:var(--ok-line-height-display);letter-spacing:var(--ok-tracking-display);hyphens:manual}
+.ok-buehne__titel span{white-space:nowrap}
+.ok-buehne__zeile{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--ok-space-6) var(--ok-space-12);align-items:center;margin-top:var(--ok-space-6)}
+.ok-buehne__zeile .ok-lead{max-width:720px}
+.ok-buehne__aktionen{display:flex;flex-wrap:wrap;gap:var(--ok-space-4)}
+@media (max-width:1239px){.ok-buehne__zeile{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:960px){.ok-buehne{--ok-buehne-h:330px;--ok-buehne-oben:70px}.ok-buehne__bild{object-position:18% 60%}.ok-buehne__tafel{margin:calc(-1 * var(--ok-space-6)) 0 0;padding:var(--ok-space-6) var(--ok-space-4) var(--ok-space-12);border-radius:var(--ok-radius-lg) var(--ok-radius-lg) 0 0}.ok-buehne__titel{font-size:min(var(--ok-font-size-display),8.3cqi)}.ok-buehne__titel span{display:block}}

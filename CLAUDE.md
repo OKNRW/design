@@ -36,7 +36,7 @@ Dieses Repository ist das Designsystem von Offene Kommunen.NRW Institut e.V. (OK
 ## Typografie und Form
 
 - Poppins 600 für Überschriften, Open Sans 400/700 für Text, selbst gehostet (`fonts/`). Keine weiteren Schriften, kein Google-Fonts-Abruf.
-- Grundgröße 18 px; Stufen 14 / 18 / 22 / 28 / 35 / 44 px, `display` 56 px nur im Hero. Kleinste Größe 14 px.
+- Grundgröße 18 px; Stufen 14 / 18 / 22 / 28 / 35 / 44 px, `display` 56 px nur im Hero, `buehne` 76 px nur für den Namen im Hero „Bühne“ (Entscheidung 86). Kleinste Größe 14 px.
 - Ecken: `--ok-radius-base` (6 px) für Buttons und Felder, `--ok-radius-lg` (12 px) für Karten und Flächen, `--ok-radius-full` für Badges und Icon-Buttons.
 - Schatten nur bei Hover und geöffneten Menüs (`--ok-shadow-hover`, `--ok-shadow-menu`). Ruhezustand flach.
 - Icons: Lucide (ISC), Strich 2, inline als SVG mit `stroke="currentColor"`; neben Text `aria-hidden="true"`, allein mit `aria-label` am Button.
