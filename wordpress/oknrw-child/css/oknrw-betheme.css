@@ -1423,7 +1423,8 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   background: var(--ok-bg-mint);
 }
 
-/* 3.8 Kanal (Element „Icon Box“ ohne eigenen Link): Mint-Fläche, Links im Text als Pfeil-Links. */
+/* 3.8 Kanal (Element „Icon Box“ ohne eigenen Link): Mint-Fläche, Links im Text als Pfeil-Links.
+   Bringt der Link schon ein Pfeilsymbol mit (ok-link--arrow), entfällt der zweite Pfeil (ab 0.18.3). */
 .mcb-column.ok-bb-kanal .icon_box {
   display: flex;
   flex-direction: column;
@@ -1459,7 +1460,7 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   gap: var(--ok-space-1);
   font-weight: var(--ok-font-weight-bold);
 }
-.mcb-column.ok-bb-kanal .desc a::after {
+.mcb-column.ok-bb-kanal .desc a:not(.ok-link--arrow)::after {
   content: "";
   flex: none;
   width: 18px;
@@ -1469,7 +1470,7 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   mask: url(../assets/icons/arrow-right.svg) center / contain no-repeat;
   transition: transform var(--ok-dur-base) var(--ok-ease);
 }
-.mcb-column.ok-bb-kanal .desc a:hover::after {
+.mcb-column.ok-bb-kanal .desc a:not(.ok-link--arrow):hover::after {
   transform: translateX(3px);
 }
 
@@ -1517,6 +1518,17 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
     width: 184px;
     max-width: 50%;
   }
+}
+/* Buttons nach den Logos (ok-bb-zeile) beginnen eine eigene Zeile, auch wenn neben der letzten
+   Logoreihe Platz wäre (ab 0.18.3): unsichtbarer Zeilenumbruch per Reihenfolge. */
+.mcb-wrap-inner:has(> .mcb-column.ok-bb-partner ~ .mcb-column.ok-bb-zeile)::after {
+  content: "";
+  flex: 0 0 100%;
+  order: 1;
+  height: 0;
+}
+.mcb-wrap-inner:has(> .mcb-column.ok-bb-partner) > .mcb-column.ok-bb-partner ~ .mcb-column.ok-bb-zeile {
+  order: 2;
 }
 @media (max-width: 767px) {
   .mcb-wrap-inner:has(> .mcb-column.ok-bb-partner) {
