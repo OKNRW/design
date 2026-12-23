@@ -1,0 +1,13 @@
+Der Hype um generative KI und große Sprachmodelle scheint nicht nachzulassen. IT-Dienstleister der öffentlichen Hand sehen sich allein aufgrund des Nachfragedrucks aus der Verwaltung genötigt, eigene Produkte und Handreichungen anzubieten. Dabei sind künstliche neuronale Netzwerke als Grundlage generativer KI nur eine der beiden großen Spielarten seit Beginn des Forschungsfelds. Ihr Gegenpart, die logik- oder regelbasierte KI, basiert derweil auf dem, was wir eigentlich haben möchten: Auf maschinenlesbaren, automatisiert bereitgestellten Informationen nicht nur der öffentlichen Hand.
+Wenn wir die Commons, digitale Gemeingüter und die Idee Freier Software als politische Ziele verstehen, müssen wir daraus Ableitungen für den Umgang mit generativer KI ziehen. Und daraus kann folgen, dass eine Fürsprache für generative KI – selbst wenn sie vordergründig und taktisch unseren Zielen zu nutzen scheint – die damit verbundenen negativen Folgen nicht wert ist.
+
+
+- Pfadabhängigkeiten: Generative KI wird überall verwendet -> schafft Abhängigkeiten (von Herstellern)
+- Tabellenkalkulationen (wie Excel) werden für viele Aufgaben genutzt, für die sie nicht gemacht sind
+- Organigramme -> Datei-Eigenschaften: das Standard-Tool ist PowerPoint (Suche nach Inhalten dann mit der Lupe, da Highlighting von Suchergebnissen kaum erkennbar)
+  - Inhalte als Daten speichern macht sie einfacher und leichter durchsuch- und aufbereitbar (Verwendung von Wissensgraphen)
+
+- Ausgangspunkt: Verhältnismäßigkeitsprinzip
+  - Ist das Ziel legitim? Ist genAI grundsätzlich geeignet oder überhaupt erforderlich? Sind die einzupreisenden Seiteneffekte für den erwarteten Erfolg angemessen?
+
+- Wikidata: https://www.wikidata.org/wiki/Wikidata:Main_Page

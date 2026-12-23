@@ -1,0 +1,53 @@
+Mit Open.NRW fördert die Landesregierung bereits seit 10 Jahren die Themen Transparenz, Partizipation und Zusammenarbeit in der öffentlichen Verwaltung von Nordrhein-Westfalen. Ein wichtiger Meilenstein zur Stärkung der digitalen Bürgerbeteiligung bildet der Start des zentralen Beteiligungsportals des Landes im Jahr 2022. In unsere Session geben wir Einblick in aktuelle Aktivtäten der Geschäftsstelle. Im Mittelpunkt stehen dabei die Erfahrungen und aktuelle Ausbaustrategie des Portals sowie die Open Government Academy, die Mitte des Jahres gestartet ist. Wir möchten mit Euch diskutieren: Welchen Beitrag kann die Digitalisierung zur Stärkung der Demokratie leisten? Wo steht NRW beim Thema digitale Bürgerbeteiligung? Wo seht Ihr Handlungsbedarfe und wichtige Zukunftsthemen?
+
+Infos unter: www.open.nrw; www.beteiligung.nrw.de
+
+https://open.nrw/
+
+https://beteiligung.nrw.de/portal/hauptportal/startseite
+
+	* Angebot des Ministeriums
+	* Lärmaktionsplanung (Übersicht Bürgerbeteiligung Kontext Umgebungslärm) - großer Erfolg
+	* Mängelmelder
+		* wilde Müllkippen, defekte Laternen,
+		* wichtig: schnelle Reaktion!
+	* große Beteiligung
+	* permanente Weiterentwicklung
+	* Neue Dienste:
+		* Anmeldung Einwohnerversammlung
+		* Anregungen und Beschwerden
+		* Bürgerbehren Anmeldung
+		* ...
+	* Genehmigung von Windkraftanlagen, etc.
+	* OpenGov Academy
+
+Rückfrage.
+	* Tool Open Source? - Bislang nicht
+	* Beteiligung bei der Entwicklung des Tools?
+		* Austauschnetzwerke bilden!
+	* Bürgerbeteiligung speziell für Gruppen, etwa Quartiere
+		* ist möglich, ja. Unterstützung für lokale Treffen
+	* Wuppertal hat ein eigenes Bürgerbeteiligungstool bei einem privaten Anbieter. Integration
+	* Austauschnetzwerk (NRW Koalitionsvertrag) Aber wie sieht es mit anderen Aspekten des Vertras aus? Noch nicht viel passiert.
+		* Ideen existieren, und werden kommuniziert
+	* Bürgerinbeteiligung, gibt es ein Feedback?
+		* Je nach Aktion wird darauf Wert gelegt.
+	* Open Data / Source Integration? Zusammenarbeit mit digitaler Souveränität
+		* Zukunftsthemen. Nachbarrefarat bringt OpenData voran, Bspw. Mängelmelder werden als Open data zur Verfügung gestellt
+	* Was ist gute Bürgerbeteiligung? Welches Nutzerverhalten beobachtet ihr? Inklusionsproblematik, viele werden nicht erreicht.Teilweise nur 80 Heavy User.
+		* Tracking zeigt. Engagement kommt aus Kommunen. Aachen hat alle Beteiligungen auf das Portal gezogen -> #1
+		* Reichweite:Thema wird debattiert, auch wenn nicht vollständig lösbarkeit
+		* Tach-auch-App (sp?)
+	* Das Portal alleine hilft nicht, Zusätzlich Presse, unterstützende Sichtbarkeit
+		* Öffentlichkeitsarbeit ist besonderes Anliegen, (sonst eher unüblich für Ministerien)
+	* Welche Stakeholder, können bspw. Auch Firmen das Tool Nutzen
+		* Unternehmen nicht direkt als Nutzer anvisiert, aber über Genehmigungsverfahren involviert.
+	* Bürgerräte: gleiches Problem nur ganz wenige Menschen werden konkret beteiligt. Kombination möglich mit Portal
+		* digitalcheck bsp spricht VHS, Bibliotheken an
+	* Anregung: bessere Kommunikation, zentrales Portal für information, welches Portal für die eigene Stadt genutzt wird, bottom-up Ansatz, Bürger können Forderungen für Beteiligung einreichen
+	* App-entwicklung
+		* Steht auf der Liste.
+	* Eintreichung an Gemeinderat überall geplant
+		* rechtlich besteht Anspruch ab 2028
+		* Junges Portal, Diskussionen dazu starten in den Kommunen
+	* Dank an OpenNRW! Lösung Par excellence, wie erwünscht in den Anfangstagen. Land hilft den Kommunen mit Tools und Kompetenz. Anregung "MyI

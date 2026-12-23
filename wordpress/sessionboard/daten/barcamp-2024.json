@@ -1,0 +1,312 @@
+{
+  "id": "oksp24",
+  "jahr": 2024,
+  "spalten": [
+    {
+      "titel": "Aula"
+    },
+    {
+      "titel": "Raum B127"
+    },
+    {
+      "titel": "Raum B131"
+    },
+    {
+      "titel": "Raum B132"
+    },
+    {
+      "titel": "Raum B220"
+    },
+    {
+      "titel": "Raum B222"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Generative KI und die Commons",
+      "untertitel": "Wie wir uns als Zivilgesellschaft zum Hype verhalten",
+      "gebende": "stk@chaos.social",
+      "hashtags": [
+        "#genAI-commons"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/generative_ki_und_die_commons_wie_wir_uns_als_zum",
+      "notizen": "2024/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "OKR & Open Gov",
+      "gebende": "André Claaßen",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/okr_opengov",
+      "notizen": "2024/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "11:00",
+      "spalte": 3,
+      "titel": "World-Café Transparenz & Öffentlichkeit",
+      "gebende": "Iris",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/world_cafe_transparenz_offentlichkeit"
+    },
+    {
+      "nr": 4,
+      "zeit": "11:00",
+      "spalte": 4,
+      "titel": "Stadtgrün & Bürgerbeteiligung",
+      "gebende": "Michael Felstau",
+      "hashtags": [
+        "#Grün&Bunt"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/stadtgrun_burgerbeteiligung",
+      "notizen": "2024/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "11:00",
+      "spalte": 5,
+      "titel": "Vorstellung Demokratie-Barcamps für Wuppertal 2025",
+      "untertitel": "Diskussion: Wie können breite Milieus mobilisiert werden? Wie können Initiativen besser zusammenarbeiten?",
+      "gebende": "Anni Roolf, Martin Ebendorff",
+      "hashtags": [
+        "#lokaleDemokratie",
+        "#Mobilisierung",
+        "#Barcamps"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/vorstellung_demokratie_barcamps_fur_wuppertal_2025",
+      "notizen": "2024/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "11:00",
+      "spalte": 6,
+      "titel": "Zurück zu X!",
+      "untertitel": "Können vernünftige oder lustige Menschen Social Media zurückkapern?",
+      "gebende": "@greveler",
+      "hashtags": [
+        "#X",
+        "#elon",
+        "#Strike_Back"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/zuruck_zu_x_konnen_vernunftige_oder_lustige_social",
+      "notizen": "2024/s06.txt"
+    },
+    {
+      "nr": 7,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Mehr digitale Bürgerbeteiligung in NRW",
+      "untertitel": "Open-NRW-Beteiligung",
+      "gebende": "@OpenNRW, Sandra & Simon",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/mehr_digitale_burgerbeteiligung_in_nrw",
+      "notizen": "2024/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "www.politik-in-wuppertal.de",
+      "gebende": "Jan + Clara",
+      "hashtags": [
+        "#endlich"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/www_politik_in_wuppertal_de",
+      "notizen": "2024/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Wie können Bedürfnisse von Familien besser eingebunden werden?",
+      "untertitel": "Wie können sich Eltern mehr Gehör verschaffen? Soziale Teilhabe + Gerechtigkeit",
+      "gebende": "Janna Prager",
+      "hashtags": [
+        "#Familienpolitik"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/wie_konnen_bedurfnisse_von_familien_besser_werden",
+      "notizen": "2024/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "12:00",
+      "spalte": 4,
+      "titel": "Was ist Wohlstand?",
+      "untertitel": "Mindesteinkommen, Bedürfnisse, Bildung",
+      "gebende": "Rainer Vohwinkel",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/was_ist_wohlstand_mindesteinkommen_bedurfnisse"
+    },
+    {
+      "nr": 11,
+      "zeit": "12:00",
+      "spalte": 5,
+      "titel": "Lokaler Aktivismus „Best Practices“",
+      "gebende": "@fedifreunde.de / @korporal",
+      "hashtags": [
+        "#Aktivismus",
+        "#Ehrenamt",
+        "#Netzaktivismus"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/lokaler_aktivismus_best_practices",
+      "notizen": "2024/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "12:00",
+      "spalte": 6,
+      "titel": "Gedenk- und Lernort Kemna",
+      "untertitel": "Infos, Fragen, Erwartungen, Wünsche",
+      "gebende": "Barbara Herfurth-Schlömer",
+      "hashtags": [
+        "#kemnaerinnern"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/gedenk_und_lernort_kemna"
+    },
+    {
+      "nr": 13,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Zukunft des Lokaljournalismus",
+      "gebende": "Martin Wosnitza",
+      "hashtags": [
+        "#Zeitungssterben",
+        "#FakeNews",
+        "#Recherche"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/zukunft_des_lokaljournlismus",
+      "notizen": "2024/s13.txt"
+    },
+    {
+      "nr": 14,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "#Freiflächen #Transparenz #Beteiligung",
+      "gebende": "westrad",
+      "hashtags": [
+        "#Freiflächen",
+        "#Transparenz",
+        "#Beteiligung"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/freiflachen_transparenz_beteiligung"
+    },
+    {
+      "nr": 15,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "Circular BUGA „Diskussion findet Stadt“",
+      "untertitel": "Gute Bürger*in-Demokratie-Kultur, Beteiligungs-Fahrplan, Design-Thinking",
+      "gebende": "Beate Petersen für Klimanetzwerk-W, Michael Felstau, Ella Bauer",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/circular_buga_diskussion_findet_stadt",
+      "notizen": "2024/s15.txt"
+    },
+    {
+      "nr": 16,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "Bürgerräte im Austausch",
+      "gebende": "Ludwig Weitz",
+      "hashtags": [
+        "#Bürgerräte",
+        "#Vision"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/burgerrate_im_austausch",
+      "notizen": "2024/s16.txt"
+    },
+    {
+      "nr": 17,
+      "zeit": "14:00",
+      "spalte": 5,
+      "titel": "KI in Smart Cities mit Open Innovation",
+      "gebende": "Peter Flesch",
+      "hashtags": [
+        "#smartcitizen"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/ki_in_smart_cities_mit_open_innovation",
+      "notizen": "2024/s17.txt"
+    },
+    {
+      "nr": 18,
+      "zeit": "14:00",
+      "spalte": 6,
+      "titel": "Quartiersarbeit",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/quartiersarbeit",
+      "notizen": "2024/s18.txt"
+    },
+    {
+      "nr": 19,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "Desinformation im politischen Diskurs",
+      "untertitel": "Eine Gefahr für die Demokratie? Wie kann ein KI-basierter Lösungsansatz aussehen?",
+      "gebende": "Philipp / @polityfy",
+      "hashtags": [
+        "#Desinformation",
+        "#Demokratie",
+        "#KünstlicheIntelligenz"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/desinformation_im_politischen_diskurs_eine_gefahr",
+      "notizen": "2024/s19.txt"
+    },
+    {
+      "nr": 20,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "„hard to reach“ oder „hard to reach out“?",
+      "gebende": "Sarah Kleinelsen",
+      "hashtags": [
+        "#alleMitnehmen"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/hard_to_reach_oder_hard_to_reach_out",
+      "notizen": "2024/s20.txt"
+    },
+    {
+      "nr": 21,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Freie Soziale Medien",
+      "gebende": "Christian Nähle",
+      "hashtags": [
+        "#Fediverse",
+        "#eXitHate"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/freie_soziale_medien",
+      "notizen": "2024/s21.txt"
+    },
+    {
+      "nr": 22,
+      "zeit": "15:00",
+      "spalte": 4,
+      "titel": "Keine AfD in Wuppertal",
+      "untertitel": "Organisierte Demokratiestärkung",
+      "gebende": "Petra Schaute",
+      "hashtags": [
+        "#Wuppertal"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/keine_afd_in_wuppertal",
+      "notizen": "2024/s22.txt"
+    },
+    {
+      "nr": 23,
+      "zeit": "15:00",
+      "spalte": 5,
+      "titel": "Frage: Wie hole ich die schweigende Mehrheit oder bildungsferne Schichten?",
+      "untertitel": "Motivation, Mitmachen",
+      "gebende": "Barbara Leibelt",
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/frage_wie_hole_ich_die_schweigende_mehrheit_oder",
+      "notizen": "2024/s23.txt"
+    },
+    {
+      "nr": 24,
+      "zeit": "15:00",
+      "spalte": 6,
+      "titel": "#Demokratie – Quo vadis?",
+      "gebende": "Britta Söntgerath",
+      "hashtags": [
+        "#Demokratie"
+      ],
+      "quelle": "https://barcamps.eu/oknrw-barcamp-24/events/070dc2a2-dd5a-4761-a670-a11e30e5116e/demokratie_quo_vadis"
+    }
+  ]
+}

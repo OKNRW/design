@@ -1,0 +1,73 @@
+Session-Geber: Christian Nähle (DO-FOSS)
+
+	* 2022: Club of Rome
+		* Fakten können nicht mehr von Fiktion unterschieden werden
+	* Demokratische Kommunikationsordnung
+	* Sozialmedien heutzutage:
+		* Zentralistisch
+		* Profit-getrieben
+		* Männlich geprägt
+	* Polarisierende Wirkung von Sozialmedien
+	* Ethikrat schlägt vor:
+		* Öffentlich-rechtlicher Socialmedia-Dienst
+	* JD Vance: Wenn die EU X reguliert, dann sollten die USA aus der NATO aussteigen
+	* Facebook: Whistle-Blowing
+		* Erinnert an die Tabak-Industrie
+	* Mastodon ist eine gGmbH
+	* In Deutschland als Stiftung organisieren?
+	* Fediverse:
+		* Ist Open Source
+		* Dezentral
+		* Föderiert
+		* Mediale Entsprechungen: Peertube (Youtube), Pixelfed (Instagram) etc.
+	* Ganz unterschiedliche Dimensionen
+		* Fediverse hat wenige Millionen
+		* Silicon Valley erreicht 100te Million
+		* Deshalb wird die Reichweite oft als Gegenargument gebracht (ist aber Blödsinn)
+	* Engagement-Rate ist im Fediverse sehr viel höher
+	* Nichts wird vorgefiltert
+	* Mit welcher Strategie komme ich ins Fediverse?
+		* Following nicht verlieren
+		* »Erinnerung« nicht verlieren
+		* Das eine hochfahren, das andere runterfahren
+		* Netzwerk-Effekt
+	* Das Fediverse findet in unserer Bubble statt
+	* »Klassische« Social Media Leute nutzen Tools die keine Schnittstelle zu Mastodon haben
+	* Activity Plugin für Wordpress ist total abgefahren aber vielleicht sogar zu komplex
+	* Es ist nicht wie die anderen Socialmedia-Dienste:
+		* Es gibt wirklich Interaktion
+			* Es ist dadurch anstrengender
+	* Fediverse ist mit Diaspora nicht vergleichbar
+	* [Name entfernt] hat bereits 2018 eine Session zum Thema »Social Media ist die Hölle« auf dem OKNRW Barcamp gemacht
+		* Fakenews, Hetze und Trolle auf der einen Seite.
+		* Datenmissbrauch, Monetarisierung und Megacorporations auf der anderen.
+		* Wir dazwischen.
+		* »Das Internet darf kein rechtsfreier Raum sein.« — zig Politiker seit 1996
+		* DSGVO
+		* Digitale Soziale Frage — Soziale Frage 2.0
+		* Eine Frage der Medienkompetenz.
+		* Open Government Manifest NRW — Punkt 4
+			* Gestaltbare Lebensräume
+			* Öffentliche Räume sind Lebensräume – sowohl urban als auch ländlich. Sie bilden die Grundlage von Begegnung und Kommunikation. Es gilt sie sowohl digital als auch physisch zu schützen, zu stärken und kontinuierlich weiter zu entwickeln.
+		* »Laß dich nicht erfassen!« — Zensus 1983
+		* Social Media in Bürgerhand
+		* Freie, offene, föderale Software
+		* https://fediverse.party
+		* Der Social Media Teufelskreis: keine Leute => keine Inhalte => keine Leute
+		* Es muss einen Grund geben. Aber welchen — lokalen Bezug, gemeinsame Interessen?
+	* Wer sich anmelden will, kann das kostenlos auf fedi.freu.de tun (Instanz wird von Datenpunks betrieben)
+	* Vorschlag von [Name entfernt]: Fedi-Wechselparty
+	* Für Städte:
+		* Die sind erst vor »ein paar Jahren« überhaupt zu Social Media zu kommen
+		* Sind träge
+		* Wäre super, um lokales Engagement zu stärken
+	* Universitäten sind schon auf dem Weg zum
+	* Radikal denken, evolutionär umsetzen
+	* Bundespresseamt vs. Bundesdatenschutz: Wird die Bundesregierung bei Facebook bleiben?
+		* Wird benötigt um eine Abmahnhierarchie zu erstellen
+		* Wenn keiner mehr bei Facebook bleiben darf, dann werden auch Kapazitäten frei
+		* DSGVO klingt keine Übergangsfristen
+		* Aus dem Verwaltungskontext könnten ggfs. circa 2 Jahre Übergang gegeben werden
+	* Als OKNRW eine Musterresolution für Kommunen erstellen
+	* Speicherplatz-Problematik könnte sich über Glasfaser lösen
+	* PM zum Thema Fediverse von OKNRW an das Land NRW: https://oknrw.de/nrw-ins-fediverse/
