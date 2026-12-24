@@ -1,6 +1,6 @@
 {
   "name": "oknrw-designsystem",
-  "version": "0.23.8",
+  "version": "0.23.9",
   "private": true,
   "type": "module",
   "description": "Designsystem von Offene Kommunen.NRW Institut e.V.: Tokens, CSS-Komponenten, Richtlinien",

@@ -29,6 +29,13 @@ a {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+/* .ok-link zeichnet seine Linie selbst (Hintergrund). Betheme unterstreicht Links in Spalten
+   zusätzlich (body.underline-links), dadurch lagen zwei Linien untereinander (ab 0.23.9). */
+body.underline-links .mfn-builder-content .column_column a.ok-link:not(.button),
+body.underline-links .the_content a.ok-link:not(.button),
+body.underline-links .widget_text a.ok-link:not(.button) {
+  text-decoration: none;
+}
 a:hover {
   color: var(--ok-text-primary);
 }
