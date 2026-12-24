@@ -8,7 +8,7 @@ Fragen (Welche Fragen / Probleme gibt es)?
 - Wer sind die Bausteine, die das Manifest tragen können?
 
 Ideen (Welche Lösungen wurden vorgeschlagen)?
-- Könnte man mit [Name entfernt] enger zusammen arbeiten und einfordern, dass er das Manifest mit in den Rat nimmt.
+- Könnte man mit P. Pascalis enger zusammen arbeiten und einfordern, dass er das Manifest mit in den Rat nimmt.
 - Zusätzlich braucht man Akteure, die das Manifest verbreiten / die Inhalte wieter trägt.
 - Es darf nicht zum Stillstand kommen, aber auch kleine Schritte sind wichtig. Vor allem weil es in der Arbeit mit Kommunen oftmals langsam geht.
 - Man sollte die BürgerInnen dazu bringen, das Manifest zu lesen, denn genau die braucht es. Je mehr Leute zu PolitikerInnen gehen und das einfordern, was im Manifest steht, desdo besser.
@@ -17,22 +17,22 @@ Ideen (Welche Lösungen wurden vorgeschlagen)?
 - Wenn nicht die Medien, dann vieleicht über Personen / Kampagnen. Da ist nur die Frage: wer? PolitikerInnen?
 - Man kann die Geschichte zum Manifest über Betroffenheiten vielleicht gut in die Medien tragen: in Wuppertal z.B. über das Einwohnermeldeamt, oder über den Ausgang der Wahlen in den USA
 - Kernbegriffe für eine Kampagne: Ängste überbrücken, aufeinander zugehen
-- [Name entfernt] schaut sich das Manifest noch einmal an und schaut wie sie diese Kernbegriffe in eine geschichte übersetzt.
+- Cathy schaut sich das Manifest noch einmal an und schaut wie sie diese Kernbegriffe in eine geschichte übersetzt.
 - Es werden noch finanzielle Mittel benötigt.
 - Es benötigt einen weiteren Haushaltsposten, den man mit einbringen muss: den digitalen Hauskümmerer digitalen Dorfkümmerer  in jeder Kommuen , so wie Gleichstellungsbeauftragte oder Demographiebeauftragte
-- Hearing im Landtag? >> [Name entfernt] fragen  > Ausschüsse des Landtags können Anhörung zu Anträgen beschließen, die von mind. einer Fraktion eingebracht wurden. Ein externes Anhörungsrecht ist nach der Geschäftsordnung nicht vorgesehen.
+- Hearing im Landtag? >> MB fragen  > Ausschüsse des Landtags können Anhörung zu Anträgen beschließen, die von mind. einer Fraktion eingebracht wurden. Ein externes Anhörungsrecht ist nach der Geschäftsordnung nicht vorgesehen.
 - >>> OGP-Beitritt als Aufhänger für ein Hearing im Landtag nehmen?
 - Bürgermeisterkonferenz
 - auf die Open Data-Städte zugehen
 - Bürgermeister abfragen_ Wie halten Sie es mit Open Government in Ihrer Kommune? Statements sammeln. Progressive Landkarte erstellen. Akteure und Fortschritt sichtbar machen. Wer macht was?
 - Fragenkatalog mit 3 oder 4 Fragen, um Vergleichbarkeit herzustellen?
-- Digitalpolitische Veranstaltung mit Fraktionsvertretern und Beus in Wuppertal noch vor der Landtagswahl? Moderation durch Beteiligungsdezernent? >>> Abklärung der landespolitischen Terminsituation durch [Name entfernt]; Optionen nach Karnelval und vor Ostern prüfen
+- Digitalpolitische Veranstaltung mit Fraktionsvertretern und Beus in Wuppertal noch vor der Landtagswahl? Moderation durch Beteiligungsdezernent? >>> Abklärung der landespolitischen Terminsituation durch Anke; Optionen nach Karnelval und vor Ostern prüfen
 
 - Bürgermeister: Anschreiben gemeinsam formulieren (kurz!) und 3 Fragen entwickeln
 - wir schreiben gemeinsam alle Bürgermeister an > zunächst mal nur 20 aus den Vorreiterkommunen, sobald wir von denen Statements haben, gehen wir mit einer Karte an die Öffentlichkeit
-- wir brauchen dazu eine digitale Landkarte (siehe den Link von [Name entfernt] zu OpenData-Map)
+- wir brauchen dazu eine digitale Landkarte (siehe den Link von Damian zu OpenData-Map)
 - Einbringen der Kollegen von CorrelAid
-- wer ist der Versender der Mail? >>> Wir Autoren des Manifestes? OGMNRW-Team
+- wer ist der Versender der Mail? >>> Dieter Wir Autoren des Manifestes? OGMNRW-Team
 
 Fragen an die Bürgermeister (Ideensammlung)
 - Haben Sie Interesse an einer Bürgermeisterkonferenz zu Open Government?
@@ -44,16 +44,16 @@ Fragen an die Bürgermeister (Ideensammlung)
 - Hier ein erstes Beispiel: [Kontaktangabe entfernt]
 
 >> Online-Survey
- http://survey.netzbewusst.de/     die Umfrage hatte [Name entfernt] fürs Colab gemacht. lief super!  [Name entfernt]
+ http://survey.netzbewusst.de/     die Umfrage hatte Damian fürs Colab gemacht. lief super!  @Damian
 
 - Timeline? Mai 2017 sind die Wahlen
 - Anfang des Jahres Fragen an Bürgermeister schicken (bis 15. Januar?)
-- [Name entfernt] und [Name entfernt] formulieren Fragen und Anschreibentext 10.01 - 14.01
+- Anke und Agnes formulieren Fragen und Anschreibentext 10.01 - 14.01
 - Absprache der Fragen im Pad - Alle beteiligten werden per Email benachrichtigt, wenn wir einen ersten Entwurf haben
-- mindestens 6 Bürgermeister müssen zum Start in die Karte AP nach Landkarte von [Name entfernt] indentifizieren
+- mindestens 6 Bürgermeister müssen zum Start in die Karte AP nach Landkarte von Damian indentifizieren
 - Umfrage Anfang 2017 rausschicken
 
-[Name entfernt]:
+Agnes:
 - Infokanal für die interessierte Öffentlichkeit entwickeln, z.B. Blog OKNRW,
 - Opengovernment-Manifest in die OKNRW-Kommunikation einbetten
 - #ogmnrw Tweets auf der Manifest-Seite einbetten
@@ -62,16 +62,16 @@ Fragen an die Bürgermeister (Ideensammlung)
 - Implementierung
 
 Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
-[Name entfernt]
+@CathyKlappert
 
 PRESSE
 
-DDJ-Stammtisch einladen bzw. sich einladen lassen
+Rainer Striewski: DDJ-Stammtisch einladen bzw. sich einladen lassen
 - Ist das: http://ddjnrw.de < ja Mailingliste http://medienweb.de/mailinglisten/ddjnrw/
 - Gibt auch noch: https://correctiv.org/bildung/ddj/
 
 Welche Journalisten in NRW interessieren sich für Open Government und Open Data?
-[Namen und Kontaktangaben entfernt]
+[Kontaktliste mit Medienleuten entfernt]
 
 Stichwort Datensicherheit für mögliche weitere Pressemitteilungen
 Transparenz über Fehler und wie man diese Fehler beheben kann

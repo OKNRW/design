@@ -1,7 +1,8 @@
 LO-Ra Sensoren für Waldgesundheit
 Mobile Umweltdaten via LORAWAN
 
-- [Namen entfernt]
+- Christopher Reinbothe
+- Wolfram Eberius
 
 Andreas stellt den Pax Counter vor. Eine Erklärung hierfür findet sicher hier: https://www.bjoerns-techblog.de/2018/10/paxcounter/
 
@@ -31,7 +32,7 @@ Ultraschall/Durchfluss, um zu messen, ob der Baum noch lebt.
 
 LoraWan ist ein Übertragungsmedium, das niederschwellig verwendet werden kann; dies wird zunächst für informatorische Zwecke verwendet. Die Technologie wird vor allem für StatusinforNationen von privaten Personen oder Bereich von Aktivisten ein.
 
-- [Name entfernt] als Ansprechpartner: https://www.armster.de/iot/
+- Casper Armster als Ansprechpartner: https://www.armster.de/iot/
 - LoRa geht auch durch Beton
 - Höhe ist wichtig zur guten Ausleuchtung
 - LoRa-Empfänger haben nichts mit IP zu tun

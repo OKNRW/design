@@ -20,43 +20,43 @@ Zielgruppe des Datenmarktplatzes sind die Bürger, weil die wollen mit den Daten
 Ontologiebasiertes Datenmanagement soll dabei helfen, mit den heterogenen Daten produktiv zu tun.
 
 Aus dem Chat:
-[Name entfernt]
+stk
 14:48
 ist das jetzt eher Mikroformat oder sowas wie Wikibase?
 
-[Name entfernt]
+Dieter Hofmann
 14:52
 Wer hat das Projekt/den Datenmarktplatz konzipiert? Mit welchen Communities wurde das im Vorfeld diskutiert?
 Antwort: Nicht bekannt
-[Name entfernt]
+Ernesto
 14:53
 Wie kommt man an die Daten denn dran? Und welche Lizenzen haben die? Ich hätte da ne sehr konkrete Frage nach euren Ladesäulen-Daten :)
 Antwort: Es gibt noch keine Lizenzform. Es ist ein Forschungsprojekt
-[Name entfernt]
+Dieter Hofmann
 14:53
 Primäre Anwenderzielgruppe sind die BürgerInnen, richtig?
 Antwort: Anwendung ist nicht ganz so einfach. Bürgerinnen und Bürger und Unternehmen, da ja Open Data
-[Name entfernt]
+stk
 14:56
-[Name entfernt], ich wuerde mal sagen, Zielgruppe sind Menschen, die mit Knowledge Graphs umgehen normalerweise so. Also z.B. Leute, die schon mit Wikidata firm sind
+@Dieter Hofmann, ich wuerde mal sagen, Zielgruppe sind Menschen, die mit Knowledge Graphs umgehen normalerweise so. Also z.B. Leute, die schon mit Wikidata firm sind
 
-[Name entfernt]
+stk
 14:53
 na welche Lizenzen ausser CC-0 waeren denn ueberhaupt fuer Faktendaten rechtlich haltbar? ^^
 
-[Name entfernt]
+Ernesto
 14:53
-[Name entfernt]: ist auch Ladenetz, und das könnte ... welll ... popcornig werden? ;D
+@stk: ist auch Ladenetz, und das könnte ... welll ... popcornig werden? ;D
 
-[Name entfernt]
+Thomas Schäfer
 14:53
-[Name entfernt] Lustige selbstgebaute Lizenzen ;)
+@stk Lustige selbstgebaute Lizenzen ;)
 
-[Name entfernt]
+stk
 14:54
-[Name entfernt]: Do you want Klagen wegen Schutzrechtsberuehmung? Because this is how you get Klagen wegen Schutzrechtsberuehmung :D
+@Thomas Schaefer: Do you want Klagen wegen Schutzrechtsberuehmung? Because this is how you get Klagen wegen Schutzrechtsberuehmung :D
 
-[Name entfernt]
+Ernesto
 14:56
 Wie habt ihr die Solinger TankE-Daten mit den Wuppertaler Ladenetz-Daten verschnitten so dass man die in irgendeiner Art weiterverwenden kann? *g
 

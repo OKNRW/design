@@ -22,7 +22,7 @@ Vorab:
     - Ideenskizze: https://www.open-government-deutschland.de/resource/blob/1591100/1870830/8abb4757932d7aabd8166ecf93a0c041/ideenskizze-data.pdf?download=1
     - Ideen und Stellungnahmen, max. 500 Zeichen, bis 29. März 2021 als Anhang per E-Mail an OGP-Konsultation@bk.bund.de senden
 - Aktivitäten in NRW: https://www.open.nrw/
-- Session im Anschluss (von [Name entfernt]): https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-2
+- Session im Anschluss (von Oliver Rack): https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-2
 
 Kollaborative Mitschrift:
     slides link
@@ -45,8 +45,8 @@ Kollaborative Mitschrift:
 
 - OGP Global Summit im Dezember in Seoul (und digital), schon mal vormerken ,Infos bei der OGP
 - ...
-- [Name entfernt]: Hier schonmal Vorschlag für NAP 3 im Bereich Open Data: Meilenstein 1-10: Daten veröffentlichen. :-)
-- geht unbedingt auch in die Session von [Name entfernt]
+- Christian "MrTopf" Scholz: Hier schonmal Vorschlag für NAP 3 im Bereich Open Data: Meilenstein 1-10: Daten veröffentlichen. :-)
+- geht unbedingt auch in die Session von Oli
 - Pad für NAP-Beteiligung und OGP Local später https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-2
 
 Fragen:
@@ -84,9 +84,9 @@ Teil 2: Sandra Schlesiger, OpenNRW
 - Im 3. NAP wird man sich weniger vornehmen.
 - Wie das Beteiligungsverfahren aussehen wird, ist noch offen
 
-Kommentar [Name entfernt]: Aus Klimaschutzgründen sollte ohnehin alle Veranstaltungen hybrid organisiert werden.
+Kommentar Christian Scholz: Aus Klimaschutzgründen sollte ohnehin alle Veranstaltungen hybrid organisiert werden.
 
-[Name entfernt]: Es ist schön zu sehen, was sich in NRW in den vergangenen 10 Jahren aufgebaut und etabliert hat, inkl. Projekte, Personal und Sachmittel. Ich erinnere mich noch an die frühe Skepsis und die ersten Veranstaltungen im Landtag in Düsseldorf.
+Jörn von Lucke: Es ist schön zu sehen, was sich in NRW in den vergangenen 10 Jahren aufgebaut und etabliert hat, inkl. Projekte, Personal und Sachmittel. Ich erinnere mich noch an die frühe Skepsis und die ersten Veranstaltungen im Landtag in Düsseldorf.
 Es gilt jetzt Thementreiber zu identifizieren, anzusprechen und Netzwerke aufzubauen!
 
 Fragen:
@@ -106,10 +106,10 @@ Community-Building rund um den NAP wäre schön. Also z.B. keine E-Mail.. Man wi
 
 NRW zeigt, wie wichtig Organisation und Strukturen sind. Daszu müssen auch Haushaltsmittel bereit und Stellen geschaffen werden.
 
-[Name entfernt]
+Christopher Reinbothe
 Daran anschließend: So ein Musterkatalog und diverse Standards in NRW sind ja schon gut, aber hat das Thema Redeployment auch irgendwo seinen Platz?
 
-[Name entfernt]
+Christian "MrTopf" Scholz
 Meine Frage ist bei einem Musterkatalog ja immer, ob auch die Daten drin sind, die ich brauche.
 
 Wie positionieren sich die Parteien zu den Themen in den Wahlprogrammen auf Landes- und auf Bundesebenen? Das ist doch entscheidend
@@ -117,17 +117,39 @@ Wie positionieren sich die Parteien zu den Themen in den Wahlprogrammen auf Land
 Es braucht Kümmerer und Thementreiber auch in der Verwaltung und in der Zivilgesellschaft!
 SS: Die gibt es in den Ministerien, z.B. im Verkehrsministerium
 
-[Name entfernt]: Die Zivilgesellschaft kann nur Hinweise geben. Die Verwaltung muss umsetzen!
+JvL: Die Zivilgesellschaft kann nur Hinweise geben. Die Verwaltung muss umsetzen!
 
-[Name entfernt]: Unsere Ergebnisse aus dem OGD DACHLI Austausch:
+JvL: Unsere Ergebnisse aus dem OGD DACHLI Austausch:
 Maßnahmen zum Aufbau einer Open Data-Kultur - https://www.data.gv.at/wp-content/uploads/2015/05/JvL-170210-TXT-OpenGovernmentDataKultur-V4.pdf
-[Name entfernt]: Da steckt auch eine umfangreiche Wunschliste für 3NAP OGPDE drin.
+Oliver Rack: Da steckt auch eine umfangreiche Wunschliste für 3NAP OGPDE drin.
 
-[Name entfernt]:
+JvL:
 Open Government, Open Data und Datenstrategie des Bundes und künftige Datenstrategie der Länder
 Zeitfenster #2021-23: Vernetzung von Open Government, Open Data und Smart City / IoT-Datenplattformen / urbane Datenräume
 
-Teilnehmende: [Namen entfernt]
+TNs
+
+Tobias Siebenlist
+Christopher Reinbothe
+Sam Zeini
+Doris Arianna Ahlgrimm
+Carsten Bieker
+Carsten Brechlin
+Christian mrTop Scolz
+Christine Meschede
+Dieter Hofmann
+Jnnis Kreis
+Jörg Weidmann
+Jörg Wuele
+Jörn von Lucke
+Katja Gollasch
+Oliver Rack
+Sandra Schlesiger
+Sebastian Haselbeck
+Sophie
+Sven Hense
+Thomas Schweppe
+Wolfram OKlab Kölbn
 
 Link zur Folgesession:
 https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-2

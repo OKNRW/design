@@ -22,12 +22,12 @@ https://offenerhaushalt.de
 - Als neutrale Plattform besser nicht in Firmenhand aufgehoben
 - Kernwahlrecht: Wurde ein Mann mit diesen gleichen Umständen verwaltet, sein Betrieb in keinster Weise sicher ist ist?
 
-[Name entfernt]: Tolle Projekte bei mFund
+Claus: Tolle Projekte bei mFund
 https://www.bmvi.de/DE/Themen/Digitales/mFund/Ueberblick/ueberblick.html
 Aber auch nicht verhaltenig
 -> Auch Erfahrung von Ernestro: Eigenanteile sorgen für Verluste, da es sich um eine gemeinwohlorientierte Plattform gehandelt hat, Förderprogramme so nicht geeignet
 
-[Name entfernt], sitze gerade in der Lounge und kann daher nicht online teinehmen. Fände es cool mal zu dem Thema die Köppe aller Intressierten zusammen zu stecken und zu überlegen ob es da aufh Dauer ne Idee gibt.....
+@Kalli, sitze gerade in der Lounge und kann daher nicht online teinehmen. Fände es cool mal zu dem Thema die Köppe aller Intressierten zusammen zu stecken und zu überlegen ob es da aufh Dauer ne Idee gibt.....
 
 C. Spengler/L.Scholten
 Zum Thema Digitale Plattformen für Bürger*innenprojekte liegen auch bereits Forschungsergebnisse vor...
@@ -37,7 +37,7 @@ https://www.vhw.de/nachricht/quartiere-neu-denken-online-tagung-mit-ueber-140-te
 
 Uwe Schneidewind: Überkommunale Projekte müssen möglich sein
 
-[Name entfernt]: Es benötigt erstmal politische oder strategische Ansätze — anstatt technische Lösungen
+Dietmar Szlagowski: Es benötigt erstmal politische oder strategische Ansätze — anstatt technische Lösungen
 Über Jahre hinweg auch intern in der Stadt keine Fortschritte; übergreifender Ansatz wäre willkommen
 
 Gemeinsame Softwareentwicklung als Institution gibt es bisher nicht wirklich? Anders strukturiert als es notwendig ist
@@ -55,7 +55,7 @@ Hier müsste klar kommuniziert werden, dass geförderte Leuchttürne schön sind
 Betrieb von Software bedeutet auch Weiterentwicklung, darauf sind Dienstleister nicht vorbereitet, ebenso wenig wie auf bestimmte Technologien
 Gemeinsamer Ort für solche Ideen und Bedürfnisse siehe vorheriger Punkt wäre gut
 
-[Name entfernt]:
+Peter König:
 
     - PPP/Gemeinwohl-Konzept (Bonn), bei dem Wirtschaft, Verwaltung, Politik und Politik auf einer Plattform an den Zukunftsfragen von Leben und Arbeiten arbeiten. Eine solche Plattform kann auch die Aufgabe der Pflege und stetigen Fortentwicklung (CI/CD) der Open-Data adressieren.
     - Initiative der Kommunen, um im Rahmen des europäischen Digital Service Act einheitliche Datenschnittstellen bei großen Plattformen einzufordern, um daraus sowohl Open Data relevante informationen über definierte Schnittstellen abfragen zu können und andererseits, wenn es die Bürger wünschen, auch Rückfluss von den großen Plattformenin kommunale  Plattformen fließen zu lassen.

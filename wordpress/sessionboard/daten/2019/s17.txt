@@ -3,7 +3,8 @@ Thema "ODI Deutschland"
 Brauchen wir ein deutsches Open-Data-Institut und - wenn ja - sollte dies in Berlin ansässig oder föderalistisch gestaltet sein? Wer würde mitmachen? Sollte dieses deutsche ODI vom Bund / von Ländern getragen werden oder rein zivilgesellschaftlich organisiert sein? Sollte es an einer oder mehreren Hochschulen eingerichtet werden? Brauchen wir öffentlich geförderte Kompetenzzentren in den Ländern? Oder haben wir schon ausreichend vieleStrukturen, so dass "noch ein neuer Verein" nur Overhead binden würde und damit eher schädlich wäre?
 Kontakt: @greveler (Twitter). Gerne können in der Session mehrere kurze Impulse gegeben werden.
 
-- [Namen entfernt]
+- Wolfram Eberius
+- Christopher Reinbothe
 
 - Es gibt ein Open Data Institut in London.
 - Es gibt große und kleine Player in Deutschland, denen etwas ähnliches vorschwebt

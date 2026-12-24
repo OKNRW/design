@@ -1,4 +1,5 @@
-- [Namen entfernt]
+- Wolfram Eberius
+- Christopher Reinbothe
 
 Eine OD-STrategie gibt es noch nicht, soll aber erarbeitet werden.
 Ausgangspunkt 2 Nationaler Aktionsplan

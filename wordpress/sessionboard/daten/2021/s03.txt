@@ -1,5 +1,5 @@
 - Sessiongeber: Andreas Helsper, Stadt Solingen
-- Protokoll: [Name entfernt] (OKNRW, Host)
+- Protokoll: Christopher Reinbothe (OKNRW, Host)
 - Stadt Solingen ist seit 2019 Modellstadt für Digitalisierung
 - Es gibt viele interne, städtische Daten, die aber auch für die Bürger*innen interessant sein können
 - Open Smart City Hub

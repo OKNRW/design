@@ -24,15 +24,15 @@ Erste Ansätze einer möglichen Kooperation mit der Open Data-Stelle der Stadt W
 WSW verstehen sich als Enabler und wollen wissen, was gebraucht wird.
 
 Kann man eine Community schaffen, die gemeinsam Wissen aufbaut und weitergibt?
-> [Name entfernt]: Die Community gibt es schon. Die wurde von WSW bisher nicht angesprochen.
+> Benny: Die Community gibt es schon. Die wurde von WSW bisher nicht angesprochen.
 
 S. Högel: Ich bin hier, um ansprechbar zu sein und ein Kooperationsangebot zu machen. Es hat einige Jahre gedauert, bis wir eigene Kompetenz und das Netz aufgebaut hatten. Wir haben es im Griff und es läuft. Jetzt geht es um die Weiterentwicklung.
 Es gibt seit einem Dreivierteljahr einen LoRaWAN Blog https://www.wsw-online.de/wsw-digital/digi-tal-blog/ und ein Kontaktformular, um Anregungen, Ideen und Fragen an die WSW zu richten.
 
 Ansprechbar via [Kontaktangabe entfernt]
 
-[Name entfernt]: LoRaWAN ist bisher nur ein Thema für einen kleinen Spezialistenkreis. Ziel sollte sein, dass man Angebote an die breite Stadtgesellschaft macht, um einfache Nutzungszugänge zu eröffnen.
+Dietmar Szlagowski: LoRaWAN ist bisher nur ein Thema für einen kleinen Spezialistenkreis. Ziel sollte sein, dass man Angebote an die breite Stadtgesellschaft macht, um einfache Nutzungszugänge zu eröffnen.
 
-[Name entfernt]: In Moers haben wir Workshops mit der Stadtbevölkerung gemacht. Was wollen die Bürger? Schneller Check up, was technisch geht. Beispiel: Anwendungen beim Moers Festival, Wassertemperatur-Überwachung im Freibad. Kommunales Rechenzentrum stellte Infrastruktur für den Datenfluss bereit.
+Caspar Armster: In Moers haben wir Workshops mit der Stadtbevölkerung gemacht. Was wollen die Bürger? Schneller Check up, was technisch geht. Beispiel: Anwendungen beim Moers Festival, Wassertemperatur-Überwachung im Freibad. Kommunales Rechenzentrum stellte Infrastruktur für den Datenfluss bereit.
 TTN könnte ein Weg in die Stadtgesellschaft sein, da damit Geräte einfach an das Netz angemeldet werden können. (https://blog-smartcountry.de/das-internet-der-dinge-in-moers/)
 Workshops sind ein effektives Instrument, um das Thema LoRaWAN in die Stadtgesellschaft zu tragen. Künftig noch einen Jedermann-Track zum OKNRW-Barcamp hinzufügen? OpenData-Day nutzen, um Ideen und Projekte zu entwickeln und Mitmacher zu finden.

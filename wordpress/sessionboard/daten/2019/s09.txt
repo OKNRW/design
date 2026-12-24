@@ -17,7 +17,7 @@ Große Datenmengen und lange Messreihein sind notwendig um statistisch signifika
 
 Es gibt bereits Datenreihen
 Düsseldorf: Phänologischer Garten: https://www.duesseldorf.de/umweltamt/umweltthemen-von-a-z/klimaschutz/phaenologischergarten.html
-Vorschlag [Name entfernt]: an Schulen herangehen, z.B. Setzlinge (Klons) in die Breite bringen und systematisch beobachten - Vergleichbarkeit durch genetische Einheitlichkeit.
+Vorschlag Dirk Nagels: an Schulen herangehen, z.B. Setzlinge (Klons) in die Breite bringen und systematisch beobachten - Vergleichbarkeit durch genetische Einheitlichkeit.
 
 Digitalisierung bereits geführter Reihen notwendig
 DWD ist restriktiv mit Daten, Daten sind teilweise nicht frei
@@ -44,7 +44,7 @@ Hamburg:
 https://www.smarticipate.eu/wp-content/uploads/20161003_Hamburg_Urban-Story_Strassenbaumkataster_GERMAN.pdf
 https://www.hamburg.de/mein-baum-meine-stadt/4127930/hintergrund/ (Datenbasis)
 
-Offizielle Kartierung wird angezweifelt. Hier prüfen Citizen-Science-Projekte nach ([Name entfernt], Köln).
+Offizielle Kartierung wird angezweifelt. Hier prüfen Citizen-Science-Projekte nach (Babara Burg, Köln).
 
 Kommunale Grüpflege findet nicht nach ökologischen Prinzipein statt, sondern nach wirtschaftlichen.
 

@@ -34,7 +34,7 @@ Dokumentation der Session
 
 Intro zu "Leuchttürmen" und wie diese oft "ausglühen" nach zu kurzer Zeit. Wie geht es nachhaltiger?
 
-siehe auch mal 1. Session von [Name entfernt] aus Münster
+siehe auch mal 1. Session von Tom aus Münster
 
 Idee: Digitale Spielwiese (e.V.?)
 Spielwiese ist das Koordinations-Gremium
@@ -67,7 +67,7 @@ Idee dazu: Pull-Request-Fund ++++++
 
 Landeseigene/kommunale/staatliche Betriebe brauchen ein Level-Up (z.B. Kubernetes, Docker, etc.) – Leider besteht dort ein gewisser Fachkräftemangel. Wenn nicht sogar ein erheblicher Fachkräftemangel.
 
-[Name entfernt] fragt nach dem »Warum?«
+Wolfram fragt nach dem »Warum?«
 »Ganz viel wie, ganz viel was, aber warum?«
 https://www.smartinsights.com/wp-content/uploads/2020/03/The-theory-of-Golden-Circle-model.png
 
@@ -81,17 +81,17 @@ Es gibt aber zu viele Beispiele, wo für teuer öffentliches Geld in Ignoranz be
 
 #OZG (Onlinezugangsgesetz) Thema Wahlergebnisse / Wahldatenstandard  (Antrag gestellt in NRW über das Thema OZG fördern zu lassen / spätere API , dann kann man sich die Ergebnisse rausziehen = auf Plattform bereit stellen und jedem zur Verfügung zu stellen (gerne Diskussion dazu, regt an: Kalli Pick)
 
-Ich bin da bei [Name entfernt] Beispiel von heute Mittag: es geht um die nachhaltige Bereitstellung der Abflussrohre, also eines funktionierenden offenen Unterbaus, auf dem Weiterentwicklungen aufsetzen können.
+Ich bin da bei Stefans Beispiel von heute Mittag: es geht um die nachhaltige Bereitstellung der Abflussrohre, also eines funktionierenden offenen Unterbaus, auf dem Weiterentwicklungen aufsetzen können.
 Die Frage ist halt wie die Leute die dann neue Apps/Prototypen schaffen auch erfahren das es bereits nen Abwassernetzt gibt, auf das sie aufsetzen können und sich nicht jeder immer seine eigene Campingtoilette mit bringt... (Das Bild, Community-getriebene Projekte mit Campingtoiletten zu versinnbildlichen, ist etwas problematisch, aber: ja!)
 
 Mitglied als Verwaltung über sowas wie die KGST nur eben in einer Struktur, die verbandsorientiert ist, gemeinwohlorientiert.
 
 aus dem Chat:
 
-[Name entfernt] 16:37
+stefan kaufmann 16:37
 Wie verhindert man dann aber an der Stelle, dass man zur naechsten KGSt® wird und Blockchainseminare macht? Oder was halt immer grad Hype ist?
 
-[Name entfernt] 16:37
+Jörn von Lucke 16:37
 https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html
 Beratung evtl. Über kommunale IT Dienstleister?
 

@@ -1,30 +1,35 @@
-Rahmen der Session
+# 00 Abschlusssession
 
-Autor Protokoll (Name / Twitter):
-[Namen entfernt]
+Dieter Hofmann - Abschlussveranstaltung
 
-Ausgangslage (Um was geht es in der Session?)
-- Single Topic
-- großes Öffentliches Interesse
-- Kommunen anfragen?
-- Steckdosenstandorte sammeln und eintragen?
-- Ist Streitthema
-- Brauchen Flüchtlinge öffentliche Steck dosen (in z.B. Wuppertal) überhaupt?
-- Fragestellung (muss konkret sein, bevor man anfängt): Braucht es mehr Infrastruktur oder muss man auf die bestehende hinweisen?
-- https://de.chargemap.com/stadt/wuppertal/ --> Es gibt eine Chargemap
-- An dieser Stelle sollte man anfragen, ob man die Daten bekommt.
-- Offener Datensatz?
-- http://www.openchargemap.org/site/
-- Offene USB Anschlüsse sollten auch mitdiskutiert werden.
+Protokoll 1 von Karen Schwane
 
-Ideen (Welche Lösungen wurden vorgeschlagen)?
-- Grade http://www.openchargemap.org/site/ ist als Quelle für Daten super.
-- Man muss schauen, wie aktuell und vollständig die Daten sind, nachfragen was die Kommunen beisteuern können
-- Man kann nachfragen, ob man mit den Machern in Kontakt tritt und darum bitten, den Ladepunkt Schuko mit aufnimmt.
-- https://plus.google.com/communities/112113799071360649945
-- Daten generieren (selber eintragen bzw. crowed source data)
-- Daten einfordern (öffentlicher Sektor, Wirtschaft)
+Veranstaltung soll über den Tag hinaus nachwirken, daher Idee: Open-Government-Manifest soll erarbeitet werden, aus Sicht der Kommunen und der Zivilgesellschaft
+Vorbild: in GB gibt es schon so ein Manifest
+Fokus auf NRW, Zusammenspiel zwischen Kommunen und Land
+Dazu gibt es ein Pad und eine Arbeitsgruppe für morgen
+Dokumentationspads können nachträglich noch ergänzt, kommentiert und bearbeitet werden
+Möglichkeit: Bestimmte Themen publizieren, Open Government-Wiki
 
-Links zur Session (Präsentationen, etc):
+Refugee-Hackathon morgen:
+Vier Hauptbereiche: Verlässliche Zahlen über Flüchtlinge, Familienzusammenführung, Übersetzungen mit Sprachausgabe, Volunteerkoordination
 
-Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):
+Vorschläge fürs nächste Jahr:
+* Slots aufnehmen (Audio)
+* Barcamp vielleicht Freitag/Samstag? Abstimmung: mehr für Samstag/Sonntag
+* Aktueller Stand der in den vergangenen Jahren vorgestellten Projekte sollte vorgestellt werden
+
+Protokoll 2
+(...)
+Es gibt die Möglichkeit, zusätzliche Informationen in die Pads einzutragen.
+
+Jonathan-Benedict Hütter stellte die Ideen der Refugee-Hackathon-Vorbereitungssession vor (http://www.unserpad.de/p/OKNRW2015-raum06-15uhr).
+
+Wie sieht die gesamte Datenbankstruktur einer Kommune aus? Wie können wir diese verknüpfen?
+
+Freitag und Samstag statt Samstag und Sonntag?
+Meinungsbild 1/3 Fr/Sa & 2/3 für Sa/So
+
+Barcamp morgen: Hackathon & Barcamp in Einem.
+
+Berichte zu vergangenen Barcamp-Ideen bei zukünftigen OKs erwünscht.

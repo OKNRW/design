@@ -1,4 +1,5 @@
-- [Namen entfernt]
+- Christopher Reinbothe
+- Tobias Siebenlist
 
 - Anknüpfung an Session vom letzten Jahr
 - Was ist Open Data? 3 Punkte: Frei nutzbar, diskriminierungsfrei erreichbar, maschinenlesbar (z.B. CSV, JSON; PDF bedingt maschinenlesbar, aber nicht offen und frei verarbeitbar)
@@ -8,9 +9,9 @@
 - Freaks/Nerds basteln gerne Prototypen, um etwas umzusetzen und zu zeigen; steht aber nicht längerfristig zur Verfügung; Wie lässt sich dieser Punkt verbessern?
 - Es ist oft eher als Proof of Concept zu verstehen
 - Mechanismus (über Belohnung?)
-- [Name entfernt] entwickelt bspw. Open Data Software
+- Ernesto Ruge entwickelt bspw. Open Data Software
 - Open Data as a Service
-- Standardisierung und Schnittstellen-Thematik ist ein anderes viel zu großes Thema - Nachträgliche Anmerkung: aber Grundlage dafür, dass OpenData funktionieren kann, ansonsten haben wir aus jeder Kommune andere Daten, mit denen man am Ende auch wieder nichts anfangen kann, weil eine Anwendung immer nur für eine einzige Kommune funktioniert ([Name entfernt])
+- Standardisierung und Schnittstellen-Thematik ist ein anderes viel zu großes Thema - Nachträgliche Anmerkung: aber Grundlage dafür, dass OpenData funktionieren kann, ansonsten haben wir aus jeder Kommune andere Daten, mit denen man am Ende auch wieder nichts anfangen kann, weil eine Anwendung immer nur für eine einzige Kommune funktioniert (Ernesto)
 - weniger weiteres Portal aufbauen, das Daten bereitstellt, sondern Schritt danach: wenn Entwickler in ihrer Freizeit Open-Data-Anwendungen erstellen und dann irgendwann aus Gründen wegfallen, wie kann man man solche Projekte weiterleben und weiterpflegen lassen
 - Problem besteht auch bei universitären Projekten, die nach Kursen oft in der Schublade landen und nicht öffentlich bekannt werden
 - Open Data Institut als eine Lösung

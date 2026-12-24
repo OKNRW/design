@@ -62,7 +62,7 @@ Gibt es eine Landkarte?
 
 - Vielzahl an Sensoren, Radarsensoren, Menschenerfassung (Zähler) – die Frage ist, was sinnvoll ist. Parksensoren "umdrehen", um zugeparkte Stellen zu ermitteln, dass das Ordnungsamt für die Feuerwehr abschleppen kann.
 
-- positiver Werbeblock: Workshop von [Name entfernt] zu dem Thema beim "Hackday in Moers" –18. & 19. März 2023
+- positiver Werbeblock: Workshop von Caspar zu dem Thema beim "Hackday in Moers" –18. & 19. März 2023
 - rpi-locator (als Einkaufsempfehlung) wenn man mal einen Raspi kaufen möchte.
 - Auf Rückfrage – Region für Oer-Erkenschwick? Recklinghausen – die evangelische Kirchengemeinde betreibt LoraWAN-Gateways
 - erste Überlegungen LoraWAN für die BUGA 2031

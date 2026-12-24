@@ -34,7 +34,7 @@ Notizen:
 - Idee: Urban Green Plan auf EU-Ebene
 - gewisse Menge "grün" in der Stadt; Vorgabe sieht vor, dass diese Menge/Anzahl nicht sinkt, sondern steigt
 - Tracking des Urban Green Planning; dazu Geodaten + Daten aus Fachverfahren als Basis
-- [Name entfernt] (Experte) könnte hier ein guter Ansprechpartner sein
+- Tobias Augsburger (Experte) könnte hier ein guter Ansprechpartner sein
 - Daten kommen zurück zur OSM, OSM bildet damit dann das Gesamtbild ab (damit auch private Bestände)
 - Idee: Bereich Sicherheit und Notfall
 - Notfallinformationen "zufällig" in Abfallkalender für 2026 gefunden

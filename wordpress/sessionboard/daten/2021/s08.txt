@@ -2,7 +2,7 @@
 Gemeinsam können wir Software Freiheit in der öffentlichen Verwaltung weiter voranbringen. Die "Public Money? Public Code!"-Initiative bietet dafür die passenden Werkzeuge und Materialien. Egal, ob ihr als Einzelperson oder als Gruppe aktiv sein wollt; ob ihr ein kleines oder großes Zeitbudget habt bei “Public Money? Public Code!“ ist für jede*n etwas dabei. In dem Workshop möchte ich mit euch gemeinsam besprechen, wie die "Public Money? Public Code!"-Kampagne genutzt werden kann, um Freie-Software-freundliche Politik voranzutreiben; sei es die lokale öffentliche Verwaltung, die eigene Universität, die eigene Stadt oder Region.
 
 - Sessiongeber: Bonnie Mehring (FSFE)
-- Protokoll: [Name entfernt] (OKNRW, Host)
+- Protokoll: Christopher Reinbothe (OKNRW, Host)
 - FSFE: Free Software Foundation Europe
     - https://publiccode.eu/de/
 - Warum Public Money? Public Code!

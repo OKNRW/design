@@ -1,7 +1,7 @@
 Diskussion / Inhalte / Notizen
-- [Name entfernt] möchte in Urlaub fahren
-- [Name entfernt] möchte gern ein Ingenieursbüro
-- [Name entfernt] möchte gerne Idealisten
+- Ernesto möchte in Urlaub fahren
+- Ernesto möchte gern ein Ingenieursbüro
+- Ernesto möchte gerne Idealisten
 - Open Data Service Center (ODSC)
   - Open Data Service Team (ODST)
 - Open as a Service
@@ -34,7 +34,7 @@ Diskussion / Inhalte / Notizen
 - Entwickler => ODST => Kommune/Kunde
 - Open Data Genossenschaft
 - Als Start Up hochziehen
-- [Name entfernt] als Prototypen
+- Ernesto als Prototypen
 - So viel zu coden, so wenig Zeit
 - In kleinen Modulen denken
 - IHK für Unternehmensgründung

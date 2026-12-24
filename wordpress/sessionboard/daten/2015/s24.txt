@@ -1,266 +1,57 @@
 Rahmen der Session
 
-Autor Protokoll (Name / Twitter): Matthias Bock @MatthiasBock1
+Autor Protokoll (Name / Twitter): Karen Schwane (@hi_i_am_karen)
 
-Verlauf / Inhalte der Session
-Vorstellung
-Ausgangslage (Um was geht es in der Session?)
-Motivationsabgleich und Formullierung von Zielvorstellungen für die Session
-
-* Wie kann Content erstellt werden? Wir kann er aktuell gehalten werden?
-* Wie erreicht man eine Mehrsprachigkeit? Bildsprache?
-* Wie vermeidet man Insellösungen?
-* Was können Stadtwikis leisten? (bzw. Was machen sie aktuell schon?)
-* Öffentliches Wiki vs. geschlossenes Wiki?
-* Projekt der Uni München, Name Integreat: http://integreat-app.de/
-* Schaffung von niederschwelligen Angeboten
-**verbunden mit einer stärkeren Beteiligung von Flüchtlingen direkt
-** bereits integrierte Personen, die den ganzen Prozess bereits durchlaufen haben
-** aktiven Flüchtlingshelfern
- * Hinweis auf www.wikivoyage.org
-
-Herausforderung:
-    Welche Zielgruppen haben wir bei der Informationsgewinnung und der Aufbereitung?
-    Welche Informationen werden prioritär benötigt?
-    Neben reiner Informationsabfrage auch Feedbackkanal mit Abfrage von Fragen (regionalisiert)
-    Patenschaften für Wikistrukturen(?)
-    Teilübersetzungen maschinell und anschließend "nach"-übersetzen zu lassen
-
-    Vorschläge von Flüchtlingen
-    Sprache für besondere und/oder Alltagssituationen (siehe Phrasebook)
-    Hinweise darauf was schön ist in der Stadt /Point of interest/
-    Aufbau einer Facebookseite in der jeweiligen Sprache zur Verbreitung von Hilfsangeboten
-
-Links
-
-Genannte Links:www.wikivoyage.org
-http://refugees.kiel-aktiv.de/wiki/Hauptseite
-http://www.refugeephrasebook.de/
-
-Links zur Session (Präsentationen, etc):
-
-Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):
-
-Optional:
-
-[Kontaktangabe entfernt]
-Fortsetzung: http://unserpad.de/p/OKNRW2015-tag2-b132-11uhr-Fortsetzung
-
-Rahmen der Session
-
-Autor Protokoll (Name / Twitter): Matthias Bock @MatthiasBock1
-
-Sessiongeber
-
-Kontaktdaten: [Namen und Kontaktangaben entfernt]
-
-Verlauf / Inhalte der Session
-Vorstellung
 Ausgangslage (Um was geht es in der Session?)
 
-Herausforderung:
+https://twitter.com/WupperJojo/status/665870461746741248
+
+Jojo berichtet von seinem Einsatz als freiwilliger Flüchtlingshelfer in einem
+Durchgangslager an der serbisch-kroatischen Grenze. Die Volunteers organisieren
+sich in einer nicht-hierarchischen Netzwerkstruktur, Informationen und Bedarf an
+Helfenden/Sachspenden wird über Social Media (Twitter) kommuniziert. Außerdem gibt es eine
+Google Maps-Karte der Balkan-Route, in der die Lager und andere Point of
+Interests eingetragen sind. Die Informationen werden dabei händisch von wenigen
+Einzelpersonen gepflegt und sind nicht immer aktuell.
+Wir überlegen, wie man technische Hilfmittel nutzen kann, um die Koordination einfacher zu machen.
+Es gibt schon diverse Tools, die sich der Organisation von Volunteers und/oder Sachspenden widmen:
+
+* Sahana Eden (wird von der UN z.B. im Disaster Management eingesetzt).
+  Open Source: Python/PostgreSQL/PostGIS
+  http://eden.sahanafoundation.org/
+* volunteer-planner (wird schon von freiwilligen Flüchtlingshelfern eingesetzt)
+  Open Source: Django/Python
+  https://volunteer-planner.org/
+* Engelsystem (vom CCC entwickelt, für Schichtenplanung. Wird auch in Flüchtlingshilfe eingesetzt)
+  Open Source: PHP/MySQL
+  https://github.com/engelsystem/engelsystem
+* Bedarfsliste.de (Organisation von Sach- und Zeitspenden mit Karte)
+  (anscheinend?) nicht Open Source, basiert auf WordPress
+  http://www.bedarfsliste.de/
 
 Ideen (Welche Lösungen wurden vorgeschlagen)?
 
-- Aufsetzen einer Struktur für ein Wiki
-**zweiter Schritt einer Maske zum Eintrag von Information
-**Defaultsprache / Sprache der 1. Programmierung
+  Der Volunteer Planner wurde als für die Arbeit am Balkan geeignet angesehen.
+  Es soll überlegt werden, welche Erweiterungen nötig sind und wie man den
+  Planner am besten deployen kann.
 
-Struktur
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
 
-Startseite
-** Eingabeformular
-***Abfrage:
-**** Timestamp
-**** Adresse
-- +++Adressdatum
-*   **** Stadt (Pflichtfeld) (Auswahl)
-*   **** Name (Arzt, Supermarkt, Sportverein, etc.) (Pflichtfeld)
-*   **** PLZ (optional)
-*   **** Straße (optional)
-*   **** Hausnummer (optional)
-*   **** Stadtteil (optional)
-*   **** Position (optional/auf einer Karten als Punkt markieren)
-*   **** Freitext/Sonstiges (als Ortsbeschreibung/optional)
-*  +++Adressart
-*  **** Kategorienauswahl (Select) / wahrscheinlich eher Tags
-- - Essen und Trinken
-- - Lebensmittel
-- - Wohnen
-- - Gesundheit
-- -- Geschlecht der Ärzte
-- - Freizeit
-- - Bildung
-- - Transport / Verkehr / ÖPNV
-- - Frauen / Gewalt gegen Frauen
-- - LGBTTI*
-- - Ämter
-- - NGOs / Vereine
-- - Points of Interest
-- - Beratung / Hilfsangebote
-- - religiöses Angebot
-- - Sport
-- - Arbeit
-- - Kinder
-- - Natur
-- .... muss noch ergänzt werden
+  Das OKLab Köln (Karen Schwane, @hi_i_am_karen und Wolfram Eberius
+  will anregen, gemeinsam mit Jonathan-Benedict Hütter (@WupperJojo) weiter an dem Tool zu
+  arbeiten. Eventuell kann auch im OKLab Wuppertal Raum dafür angeboten werden.
 
-- +++Termin/Zeiten
-***** Select: einmalig, wiederkehrend (wöchentlich, täglich...), Öffnungszeiten
-***** Öffnungszeiten: Freitext od. strukturierte Eingabe / tbd
-***** Datum  / tbd
-***** Freitext (Zusatzinfos wie beispielsweise Ferienzeiten)
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
 
-- +++ Kontaktmöglichkeiten
-***** Website (optional)
-***** Social Media (optional) (mehrfache Eingaben)
-***** Telefon (optional)
-***** Mail (optional)
-***** App (optional)
-
-+++Beschreibung
-***** Sprachen
-***** Preis (falls kostenpflichtig)
-***** kostenlos
-***** (Freitext)
-
-- Hinweise zur Nutzung der Daten
--- Feedbackkanal/Meldebutton, der auf den Datensatz aus dem Wiki verlinkt
--- Schnittstelle
--- Meldebutton auf der jeweilige Wikiseite direkt
+  Vorschlag der Verbesserung der Kommunikation zwischen hauptberuflichen und
+  freiwilligen Helfenden. Parallelstrukturen sind nicht sinnvoll, daher sollen
+  die Freiwilligen lernen, innerhalb der hierarchischen Strukturen der
+  Hilfsorganisationen zu navigieren. Es sollte bei der IHA (Intereuropean Human
+  Aid Association) angeregt werden, dass der Koordinator nicht von oben bestimmt
+  wird sondern aus den Reihen der Freiwilligen kommt. Wichtig ist es, auch bei
+  der hohen Fluktuation von Freiwilligen (meist nicht länger als eine Woche da)
+  eine korrekte Übergabe an die nächsten Freiwilligen zu organisieren.
 
 Links zur Session (Präsentationen, etc):
 
 Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):
-
-Optional:
-
-uid
-* created_date: timestamp (autofill)
-* id
-
-language
-* id: uid -> id
-* language: string
-
-lang_lbl
-* id: uid -> id
-* lang_id: language -> id
-* lbl_ref: [table] -> id
-* lbl_screen: string (angezeigter Text)
-
-lang_lbl_system
-* id: uid -> id
-* lang_id: language -> id
-** [id "deutsch"]
-* ref
-** lbl_url
-* screen
-** Website
-
-info_main
-* id: uid -> id
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* typ: selects -> select_id
-* comment_date: text [Hinweise zu den Daten und Öffnungszeiten]
-* comment: text [Hinweise zum Datensatz allgemein]
-* tags: string [comma seperated]
-
-lists
-* id: uid -> id
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-
-selects
-* id: uid -> id
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* list_id: lists -> id
-* value: string
-
-tags
-* id: uid
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* value: string
-
-[Datumsangabe]
-
-dates
-* id: uid
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* item_id: info_main -> id
-* typ: (0 -> onetime, 1 -> daily, 2 -> weekly, 3 -> monthly, 4 -> annual)
-* frequency: int [gibt an, in welchem Rhythmus bei typ = 1 -4)
-* start: date [opt.]
-* close: date [opt.]
-* weekday: (0 -> Mon,...6 -> Sun)
-* time_start: time
-* time_close: time
-
-contact
-* id: uid
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* item_id: info_main -> id
-* salutation: salutation_id [aus selects]
-* first_name: string
-* last_name: string
-* title: title_id [aus selects]
-
-contact_address
-* id: uid
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* item_id: info_main -> id
-* contact_id: contact -> id
-* address_1: string
-* address_2: string
-* address_3: string
-* postal_code: string
-* city: string
-* geo_code: [GPS]
-
-contact_data
-* id: uid
-* created_date: timestamp (autofill)
-* created_by: user_id
-* updated_date: datetime
-* updated_by: user_id
-* item_id: info_main -> id
-* contact_id: contact -> id
-* typ: (url -> lbl_url, email -> lbl_email, phone -> lbl_phone)
-* entry: string [Eingabeformat wird durch Formular sichergestellt, Verwendung Regex o.ä.]
-
-- Funktionsfragen
-
-* Tabelle selects: könnten zuerst über direkte Eingaben in der DB erfolgen, später ggf. Eingabeformular / Sprachdatei
-* Tabelle language: Eingabe in DB / Sprachdatei
-* Tabelle lang_lbl: Sprachdatei
-
-* uid -> Funktionsgruppe: entwirft eine ID, die unique ist, Speicherung in uid
-* Sprachdatei Import -> Funktionsgruppe
-* Bezüge werden allein über die uid ausgedrückt
-
-- Verknüpfungstypen
-* contact -> contact_address: 1 -> n
-* contact -> contact_data: 1 -> n
-* contact -> info_main: n -> n
-* language -> lang_lbl: 1 -> n
-* info_main -> dates: 1 -> n

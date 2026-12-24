@@ -14,21 +14,21 @@ Bürgerbeteiligung: : Kommunikationsschnittselle Stadt Bürger: Gestaltung der K
 Welche Plattform: Privat, Stadt (offiziell) Testphase mit provatem Account.
 Beteiligungsformate: Selektive Beteiligung?! Methodensuche zur Angemessen Beteiligung
 
-[Name entfernt]: Mobilitätsplattform, Daten beim Dienstleister, Zugriff auf die Daten: offenes Ökosystem. Nutzung der Daten. Beste Practice: Herrenberg, Umfeld Ulm. Infrastrukturdaten sind schlecht verfügbar.
+Ernesto: Mobilitätsplattform, Daten beim Dienstleister, Zugriff auf die Daten: offenes Ökosystem. Nutzung der Daten. Beste Practice: Herrenberg, Umfeld Ulm. Infrastrukturdaten sind schlecht verfügbar.
 
 https://stadtnavi.de/ - besagte Plattform. Ist ein OpenData und OpenSource Projekt mit ner recht aktiven Community.
 
-[Name entfernt]: Plattform der Kommunikation. Dahin gehen wo die Bürger sind. Auch Facebook. Wünsche mir Kommunikation über Twitter: Pest Practise: Dortmund, Köln Bürgermeisterin
+Dieter: Plattform der Kommunikation. Dahin gehen wo die Bürger sind. Auch Facebook. Wünsche mir Kommunikation über Twitter: Pest Practise: Dortmund, Köln Bürgermeisterin
 ans Bürgerkonto koppeln: eigene Infrastruktur -> Frankreich
 Sparkasse: Investorentage: Geld anlegen; nachhaltig in Wuppertal anlegen
 
-[Name entfernt] zum Thema Plattform: www.consulproject.org !!!
+Martin Renzler zum Thema Plattform: www.consulproject.org !!!
 
-[Name entfernt]: Nicht nur über Facebook (kritisches datensammeln), besser lokale Lösungen, Mastodon
+Jan Kirschbaum: Nicht nur über Facebook (kritisches datensammeln), besser lokale Lösungen, Mastodon
 
 Uwe: Bliggit , Twitter als Mittelweg. Verzicht auch faebook, instagramm ??!
 
-[Name entfernt], Köln Einzelhandelsplattform atalanta, Beispiel Siegen, Initiative IHK und Stadtsparkasse mit Lieferdienst: http://lozuka.com
+Manfred, Köln Einzelhandelsplattform atalanta, Beispiel Siegen, Initiative IHK und Stadtsparkasse mit Lieferdienst: http://lozuka.com
 https://siegen.lozuka.de/
 https://atalanda.com/wuppertal
 
@@ -36,7 +36,7 @@ Arrenberg, klimaneutrales Quartier, Stand der Dinge?
 Uwe: Kita in der Villa Media
 Parallelbetrieb Bürgerschaft und Politisch: besser Vernetzen beim OB-Büro, Strategiewechsel
 
-[Name entfernt]: IT-Digiatisierung der Stadt Wuppertal:
+Norbert: IT-Digiatisierung der Stadt Wuppertal:
 Zwei Stränge: verwaltungsintern hohes Niveau, Home-Office, Gute Prozesse nach innen
 Im OB-Büro: Smart City, schwächer ausgeprägt, externe Lösungen (bliggit) , Player: Stadtwerke, Sparkasse einbeziehen
 

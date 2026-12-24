@@ -25,11 +25,11 @@ Verfügbarkeit von Daten:
 
 - Rollenverteilung:
 
-    - [Name entfernt]: Freelancer und Kopf hinter Stadtnavi
-    - [Name entfernt] ist Freelancer und Experte für Stadtnavi Backend
-    - Ernesto hat eine GmbH, kümmert sich um Zulieferung bestimmter Daten (Ladesäulen, Fahrrad-Themen) und meldet sich bei [Name entfernt]
+    - Holger Bruch: Freelancer und Kopf hinter Stadtnavi
+    - Leonard ist Freelancer und Experte für Stadtnavi Backend
+    - Ernesto hat eine GmbH, kümmert sich um Zulieferung bestimmter Daten (Ladesäulen, Fahrrad-Themen) und meldet sich bei Christian
 
-Anregung: auch mit kommerziellen zusammenarbeiten, z.B. Atos, FIWARE... - [Name entfernt] kann evtl. vermitteln.
+Anregung: auch mit kommerziellen zusammenarbeiten, z.B. Atos, FIWARE... - Wolfgang Ksoll kann evtl. vermitteln.
 Wichtig ist, dass die Daten offen sind
 
 Welche Kommunen hat Lust auf das Stadtnavi?

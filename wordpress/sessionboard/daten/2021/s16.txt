@@ -19,14 +19,14 @@ https://github.com/iris-connect
 
 CIO hat einen Mitarbeiter, der als Treiber für Roll-out und Weiterentwicklung für andere anwendungsfälle fungiert. Er hält engen Kontakt zu den Gesundheitsämtern und hat einen AK zum Austausch der Anwender und Praktiker gegründet.
 
-[Name entfernt]: es gibt viele Möglichkeiten in der ÖV Daten via IRIS auszutauschen, nicht nur in Gesundheitsämtern.
+Bianca Kastl: es gibt viele Möglichkeiten in der ÖV Daten via IRIS auszutauschen, nicht nur in Gesundheitsämtern.
 
 M-F: Gewachsene Strukturen müssen so verändert werden, dass Datenaustausch problemlos möglich wird. Föderale Strukturen machen das nicht gerade leicht.
 
-[Name entfernt]: Die Kontaktnachverfolgung der Corona Warn App setzt auf einen Netzwerkeffekt, der durch die App-Vielfalt quasi unterbunden wird. War das eine bewußte Entscheidung?
+Marcus Drenger: Die Kontaktnachverfolgung der Corona Warn App setzt auf einen Netzwerkeffekt, der durch die App-Vielfalt quasi unterbunden wird. War das eine bewußte Entscheidung?
 Antwort: Zum Zeitpunkt der Entscheidung sah man die Notwendigkeit der persönlichen Identifikation für eine effektive Nachverfolgung.
 
-[Name entfernt]: Kann das Beteiligungsportal des Landes NRW ein Vorbild für künftige Lösungen sein? Das Land baut und betreibt und die Kommunen können es einfach nutzen.
+Marcus Drenger: Kann das Beteiligungsportal des Landes NRW ein Vorbild für künftige Lösungen sein? Das Land baut und betreibt und die Kommunen können es einfach nutzen.
 Antwort: IRIS wird vom Land NRW bezahlt und zur Verfügung gestellt. Dieses Modell gibt es auch bei anderen Portalen, die mandantenfähig sind und von den Kommunen genutzt werden können. Kommunen müssen und können selber entscheiden, ob sie die Lösung des Landes nutzen oder eine eigene entwickeln wollen.
 Das Land hilft den Gesundheitsämtern vor Ort bei der Installation des Clients.
 
@@ -35,4 +35,4 @@ M-F: Nein, die gibt es nicht.
 
 Learnings: Kooperation ist besser als Einzelkämpfertum. Kommunikativer Autausch und Offenheit schafft Vertrauen. Verwaltungen, die externes Know-how nutzen können - sei es eine lokale Community oder globale Konzerne - sind im Vorteil.
 
-[Name entfernt]: IRIS ist gute Schnittstelle zwischen Staat und Wirtschaft. Das ist eher selten und lobenswert.
+Marcus Drenger: IRIS ist gute Schnittstelle zwischen Staat und Wirtschaft. Das ist eher selten und lobenswert.
