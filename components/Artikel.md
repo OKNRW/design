@@ -4,6 +4,7 @@ Kopf und Lesespalte für einen einzelnen Blogbeitrag: Titel, Name und Datum link
 
 - Breite: Der Kopf ist so breit wie der Seiteninhalt (in WordPress wie die Kopf-Karte mit dem Menü). Text und Autorenzeile `breite-text` (720 px) beginnen auf seiner linken Kante, ohne Einrückung (ab 0.24, Entscheidung 96).
 - Kopf (`ok-beitragskopf`): `verlauf-hero` mit Punktfeld, nach unten zu Weiß auslaufend. Kicker „Blog“, Titel als `h1` in der Stufe `h2` (mobil `h3`), darunter Porträt (40 px), Name und Datum. Bis 959 px steht das Bild unter dem Titel; bis 767 px entfällt das Punktfeld.
+- Gastbeiträge: Ist im Editor das Feld „Gastautor*in“ ausgefüllt, nennen Kopf und Autorenzeile diesen Namen, ohne Porträt und Link; die Autorenzeile ergänzt „Gastbeitrag“ (ab 0.25, Entscheidung 97).
 - Beitragsbild ungeschnitten (16:9) mit `radius-lg` und feinem Rahmen; Alternativtext aus der Mediathek. Ohne Bild nutzt der Titel die ganze Breite (`ok-beitragskopf--ohne-bild`).
 - Text: Absätze mit Zeilenabstand 1,7 und 24 px Abstand; Zwischenüberschriften `h2` (28 px) und `h3` (22 px) mit mehr Abstand oben als unten; Listen mit Punkten und Zahlen in `text-secondary`; Zitat mit grüner Linie links auf Mint.
 - Links im Text unterstrichen in `text-link`; Hover macht die Linie kräftiger, Fokus zeigt 2 px `border-focus`.
