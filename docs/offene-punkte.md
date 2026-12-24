@@ -168,7 +168,7 @@
 
 ## Suche (Version 0.23, Entscheidung 90)
 
-- [ ] Nach dem Theme-Update an oknrw.de prüfen: Zahlen der Filter, Textstellen von BeBuilder-Seiten (Meta-Feld `mfn-page-items-seo`), interne Seiten nicht in den Ergebnissen und mit noindex, Lupe auf Desktop und Handy.
+- [ ] Nach dem Theme-Update an oknrw.de prüfen: Zahlen der Filter, Textstellen von BeBuilder-Seiten (Aufbau `mfn-page-items`, ab 0.23.2), interne Seiten nicht in den Ergebnissen und mit noindex, Lupe auf Desktop und Handy.
 - [ ] `[ok_suche]` in den Seitenkopf der Seite „Wissensarchiv“ einsetzen.
 - [ ] Der schwebende Kopf (Entscheidung 69) startete mit LiteSpeed nicht, weil das Skript vor `oknrw.js` lief; ab 0.23 behoben, live prüfen.
 

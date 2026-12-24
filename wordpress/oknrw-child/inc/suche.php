@@ -37,6 +37,7 @@ add_shortcode('ok_suche', function ($atts) {
  * IDs der internen Seiten: Seiten aus oknrw_suche_intern und alle Seiten darunter.
  */
 function oknrw_child_interne_seiten() {
+	global $wpdb;
 	static $ids = null;
 	if (null !== $ids) {
 		return $ids;
@@ -44,11 +45,13 @@ function oknrw_child_interne_seiten() {
 	$ids = array();
 	foreach ((array) apply_filters('oknrw_suche_intern', array('intern')) as $pfad) {
 		$seite = get_page_by_path($pfad);
-		if ($seite) {
-			$ids[] = (int) $seite->ID;
-			foreach (get_pages(array('child_of' => $seite->ID)) as $kind) {
-				$ids[] = (int) $kind->ID;
-			}
+		$ebene = $seite ? array((int) $seite->ID) : array();
+		// Unterseiten direkt aus der Datenbank, damit Filter von Plugins auf get_pages() keine auslassen.
+		while ($ebene) {
+			$ids   = array_merge($ids, $ebene);
+			$liste = implode(',', $ebene);
+			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- nur Ganzzahlen.
+			$ebene = array_diff(array_map('intval', $wpdb->get_col("SELECT ID FROM {$wpdb->posts} WHERE post_type = 'page' AND post_parent IN ({$liste})")), $ids);
 		}
 	}
 	return $ids;
@@ -87,6 +90,14 @@ add_filter('posts_clauses_request', function ($teile, $query) {
 		return $teile;
 	}
 	global $wpdb;
+	// Interne Seiten und Passwortinhalte an der fertigen Abfrage ausschließen: Mit post__not_in allein
+	// erschienen Unterseiten von /intern/ auf oknrw.de in den Ergebnissen (0.23.2).
+	$teile['where'] .= " AND {$wpdb->posts}.post_password = ''";
+	$intern = implode(',', array_map('absint', oknrw_child_interne_seiten()));
+	if ($intern) {
+		$teile['where'] .= " AND {$wpdb->posts}.ID NOT IN ({$intern})";
+	}
+
 	// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Bedingungen stammen aus WP_Query.
 	$zeilen = $wpdb->get_results("SELECT {$wpdb->posts}.post_type AS art, COUNT(DISTINCT {$wpdb->posts}.ID) AS n FROM {$wpdb->posts} {$teile['join']} WHERE 1=1 {$teile['where']} GROUP BY {$wpdb->posts}.post_type");
 	$zahlen = array('post' => 0, 'page' => 0);
@@ -134,12 +145,51 @@ function oknrw_child_suche_markieren($text) {
 }
 
 /**
- * Textstelle um den ersten Treffer, sonst der Anfang des Textes. BeBuilder-Seiten haben keinen post_content;
- * ihren reinen Text legt Betheme im Feld mfn-page-items-seo ab.
+ * Sichtbare Texte einer BeBuilder-Seite. Gelesen wird der Aufbau (mfn-page-items), weil das Textfeld von
+ * Betheme (mfn-page-items-seo) auch Klassen, Farben und Animationsnamen enthält. Ausgeblendete Bereiche
+ * bleiben außen vor.
+ */
+function oknrw_child_bebuilder_text($id) {
+	$aufbau = get_post_meta($id, 'mfn-page-items', true);
+	if (is_string($aufbau) && '' !== $aufbau) {
+		$dekodiert = base64_decode($aufbau, true);
+		$roh       = false !== $dekodiert && is_serialized($dekodiert) ? $dekodiert : $aufbau;
+		$aufbau    = is_serialized($roh) ? @unserialize($roh, array('allowed_classes' => false)) : null; // phpcs:ignore
+	}
+	if (!is_array($aufbau)) {
+		return '';
+	}
+	$texte   = array();
+	$sammeln = function ($knoten, $im_element) use (&$sammeln, &$texte) {
+		$felder = array();
+		foreach (array('attr', 'fields') as $name) {
+			if (isset($knoten[$name]) && is_array($knoten[$name])) {
+				$felder += $knoten[$name];
+			}
+		}
+		if (!empty($felder['hide'])) {
+			return;
+		}
+		// Titel von Bereichen und Spalten sind interne Bezeichnungen; Texte stehen nur in Elementen.
+		$im_element = $im_element || (!empty($knoten['type']) && $felder);
+		foreach ($knoten as $schluessel => $wert) {
+			if (is_array($wert)) {
+				$sammeln($wert, $im_element);
+			} elseif ($im_element && is_string($wert) && in_array($schluessel, array('title', 'subtitle', 'content', 'text'), true)) {
+				$texte[] = $wert;
+			}
+		}
+	};
+	$sammeln($aufbau, false);
+	return implode(' ', $texte);
+}
+
+/**
+ * Textstelle um den ersten Treffer, sonst der Anfang des Textes.
  */
 function oknrw_child_suche_ausschnitt($post) {
 	$laenge = 220;
-	$roh    = $post->post_content . ' ' . (string) get_post_meta($post->ID, 'mfn-page-items-seo', true);
+	$roh    = $post->post_content . ' ' . oknrw_child_bebuilder_text($post->ID);
 	$roh    = preg_replace('#<(script|style)\b.*?</\1>#is', ' ', $roh);
 	$text   = html_entity_decode(wp_strip_all_tags(str_replace('<', ' <', strip_shortcodes((string) $roh))), ENT_QUOTES, 'UTF-8');
 	// Übrige eckige Klammern mit Attributen: Shortcodes, die auf dieser Ansicht nicht angemeldet sind.
