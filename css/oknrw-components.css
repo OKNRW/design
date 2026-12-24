@@ -287,7 +287,8 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 
 /* Rotakzent: eine kleine Stelle je Bildschirmseite (Entscheidung 44) */
 .ok-akzent{color:var(--ok-text-highlight)}
-.ok-akzent-linie{text-decoration:underline;text-decoration-color:var(--ok-text-highlight);text-decoration-thickness:2px;text-underline-offset:5px}
+/* Keine roten Unterstreichungen mehr (Entscheidung 94); die Klasse bleibt für bestehende Seiten ohne Wirkung. */
+.ok-akzent-linie{text-decoration:none}
 .ok-neu{margin-left:var(--ok-space-2);font:700 14px/1 var(--ok-font-body);color:var(--ok-text-highlight)}
 .ok-neu:empty{display:none}
 
