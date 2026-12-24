@@ -1,0 +1,54 @@
+- Session 1, Track 4, Raum 206
+- Sessiongeber: Sam Zeini, OKNRW
+- Folien können bereitgestellt werden. TODO
+- Verwaltung möchte mit OpenSource Software arbeiten
+- Wie willst Du im Rahmen einer Ausschreibung eine Community erreichen?
+- Wie kann ich Key-Stakeholder identifizieren?
+- Community-Detection und Community-Engineering
+- NRWDesk und OpenDesk
+- Welche Verbindungen gibt es?
+- Welcher Austausch findet statt?
+- Wieviel Fluktuation gibt es?
+- Ab wann wird es instabil?
+- Wie nachhaltig ist es?
+- Proprietäre Software ist schwer zu analysieren
+- Nur schwache und spekulative
+- Es benötigt tatsächliche Commiter*innen
+- Analogie: Payed Mappers bei OSM (https://osmfoundation.org/wiki/Organised_Editing_Guidelines)
+- Wie findet eine Kommune eine Software, die zu ihrem Fachverfahren passt?
+- Ansatz von unten
+- Analyse von OpenSource Repositories
+- Publiccode.yaml
+- Wie heißt die Software, welche Kategorie etc.
+- Tags, Bilder für Übersichtsseiten
+- Generierte Softwareliste https://opencode.de/de/software?search=&categories=categories-document-management
+- Der Standard müsste erweitert werden (für bspw. Grünflächenamt und Sozialamt etc.)
+- https://www.opencode.de
+- Kommunales Open Source Board
+- Fachverfahrensliste auf OpenCode
+- Anschlußfähigkeit von Closed Source Software
+- Semantische Verknüpfung zwischen Kategorien der Publiccode.yaml
+- Leika-Codes
+- Leistungskatalog
+- 15.000 Einträge
+- Ist taxonomisch aufgebaut!
+- https://de.wikipedia.org/wiki/LeiKa
+- Nicht zu stark darauf versteifen, weil viele Smart-City-Apps bereits darüberhinausgehende Services
+- Es gibt angeblich eine verwaltungsinterne Alternative "VERENA" ..?
+- [Name entfernt] bei Hugging Face
+- OpenSource-Projektliste (KGSt)
+- Projekt des Kommunalen Open Source Board "KOSB"
+- Fraunhofer Institut Liste von Smart City Lösungen (600Mio wurde ausgegeben)
+- Softwareverzeichnis von Opencode https://opencode.de/de/software
+- Liste von Fachverfahren
+- Starpunkt vielleicht hier: https://gitlab.opencode.de/thlv/fachverfahren ?
+- https://www.kgst.de/dokumentdetails?path=/documents/20181/2377291/KGSt-Prozesskatalog.xlsx/f82c2fc7-a6cf-4d4a-7ced-8255c9e953a0?t=1732269161234
+- Fachkreis Digitale Souveränität im BVMW in Dortmund
+- Anderer Ansatz im Umgang mit der Verwaltung
+- https://www.bvmw.de/de/ruhrgebiet-ost-und-mitte/fachkreis-digitale-souveraenitaet
+- Deutschland Stack vs. GOV-Stack
+- Schnittstellen müssen standardisiert sein
+- Behörden kennen Open Data und Closed Data, dazwischen gibt es nichts
+- Die ganze Gesetzgebung muss mitgesteuert werden
+- Supply Chain muss geprüft sein
+- KDVZ (Kommunale Datenverarbeitungszentren) betreiben kleine Datenzentren und bieten Infrastruktur für mehrere Kommunen

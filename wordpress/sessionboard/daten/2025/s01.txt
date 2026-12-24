@@ -1,0 +1,31 @@
+Pro Peace, hat IT auf Vorderfrau gebracht, baut das genossenschaftlich auf, ist international unterwegs (13 Länder); Motivation: ethische Gründe, ABER gibt auch Probleme, zB bei Cloudanbindungen https://www.propeace.de/de
+
+Hostsharing ist Genossenschaft für Webhosting und Cloud, gibts seit 6.12.2000; Mitglieder sind KMU, Vereine, Institutionen, Einzelunternehmer und Co; eG betreibt Infrastruktur mit eigenem Rechenzentrum, bietet IaaS und PaaS, sowie SaaS (BBB Cluster + Mastodon) Motivation: Um digital souverän zu sein, muss mir die Technik gehören Genossenschaftsmitglieder tragen das Unternehmen
+
+https://www.hostsharing.net/
+
+Partnerprojekt von ProPeace und HostSharing:     Problem: Viel Personalwechsel (Onboarding-Arbeit)
+
+Samba RODC, lief bereits für User-Accounts, war noch nicht verknüpft mit Messenger/Dateisystem     drangestrickt: Mailinglisten, Nextcloud, Matrix, Projektmanagementsystem     jetzt möglich: 1-Klick-Onbaording, Identity Management via Keycloak; alle Accounts werden automatisch erstellt und User bekommen Zugang zu Ressourcen (OIDC)     dieses Setup löst das Problem, dass man versch. OSS-Lösungen ein gemeinsames Nutzerverwaltungssystem brauchen (Samba RODC) - von dort in Keycloak übernommen, der das zentrale Element zu allen OSS Systemen ist
+
+Learning: Partnerschaftsprojekt zwischen Genossenschaft und Mitglied von hohem Vertrauen geprägt, Arbeit auf Augenhöhe, gemeinsam viel Know How entwickelt; Wissen teilen schadet nicht, sondern hilft auch dem Teilenden
+
+Fragen: a) Lohnt sich das für kleinen Verein (aktuell Nextcloud auf Hetzner)? Ja, man zahlt die Ressourcen, die man nutzt je nach Datenmengen (bei sehr großen Mengen eher Managed Server zu buchen), Preisspanne ist sehr groß. Für Kleinere entsprechend günstiger. Muss man im Einzelfall überlegen. HostSharing macht aber auch kleine Projekte, zB Webmaster on Demand und as a Service (für Vereine teilweise sonst problematisch, wenn zuständige Person abtaucht) Migrationskosten: rund 20.000 Euro Arbeitsstunden Webmaster as a Serice Gebühr: 12.000 / Jahr für Pro Peace Case Servicelevel 2 Stunden
+
+b) Wenn man nicht schon Samba im Einsatz hat, sondern was kleineres, lohnt sich das? Antwort: Dann weglassen und direkt in Keycloak
+
+c) Warum so viele Softwares wie Matrix und Torc, auch wenn Nextcloud vieles bietet? Pro Peace hat bereits was woanders laufen, wollte nicht umziehen zu Nextcloud Talk. Nextcloud kann alles, aber vielleicht nicht alles richtig gut. Immer eine Abwägung, Einzelteile ersetzen zu können.
+
+d) Warum Genossenschaft statt Verein? Pro Peace wollte auch "in uns selbst investieren".; Antwort von Hostsharing: Keine Limitation bzgl. wirtschaftlicher Tätigkeit, steht im Wettbewerb. Intern demokratisch organistiert. Wer zu uns kommt, macht sich selbst mit größer, nicht einen anderen Besitzer.
+
+e) Wie werden Einverständniserklärungen DSGVO-konform eingesammelt? Antwort Pro Peace: Es handelt sich um Mitarbeiter, die im Arbeitsvertrag alles unterschrieben haben.; anderer Case, wenn externe Nutzer dabei sind. Idee: Nextcloud-Formular. Antwort Hostsharin: AVV und Co wird bei Aufnahme neuer Mitglieder eingeholt, ab da wird nix mit Mitgliederdaten gemacht, wäre gegen ethischen Grundsatz - daher nicht nötig, Zustimmungen upzudaten.
+
+f) Hat man Freiheiten bzgl Datenaustausch zwischen den Systemen, in welchen Sprachen die Skripte sind? Antwort Pro Peace: Da gibts Freiheitsgerade, gerade vermutlich alles Python, Pearl ginge zB auch - wir teilen die Skripte auch gerne. Antwort Hostsharing: Keycloak unterstützt bestimmte Protokolle (nicht), das ist die Limitation - dann wird anderes anderweitig angeschlossen
+
+g) In Wuppertal gründet sich ggf eine eG für Weltladen - ab wann würde es sich lohnen, da mitzumachen? Antwort Pro Peace: Traum wäre, dass vorbereitete Lösung für Datei, Mail, Nutzerverwaltung per Knopfdruck von Genossenschaft bereitgestellt wird für Preis X, da muss man hin - ohne dass Kunden die Systeme verstehen müssen.
+
+h) Idee, dass sich mehrere kleine Vereine mit mittelgroßen Anforderungen treffen, um Anforderung für ein solches Paket zu besprechen: Jan Ulrich Hasecke, [Kontaktangabe entfernt]; www.hostsharing.net
+
+Debatte: Sind OSS Lösungen für Vereinsmitglieder attraktiv? Oder wollen alle Microsoft, weil sie es von der Arbeit kennen, wirkt wie Software zweiter Klasse
+
+Achtung: Wenn man Nextcloud irgendwo einkauft, aupassen, dass man Datendump ziehen kann, um potenziell umziehen zu können

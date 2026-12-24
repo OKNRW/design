@@ -1,0 +1,53 @@
+- Sessiongeber:in: Markus
+- Deutschland Stack (D-Stack) wurde im Koalitionsvertrag festgelegt
+- Zwei Abteilungen wurden im BMDS gegründet
+- Beteiligung wurde gestartet
+- https://deutschland-stack.gov.de/
+- Es wird aktuell überlegt, welche Infrastruktur wie gebaut werden soll
+- Ziel: Einheitliche Infrastruktur/Lösung, die zentral festgelegt wird
+- Bisher: Jedes Projekt für sich selbst hat eine Insellösung geschaffen, bisher wenige Standards vorhanden
+- Viele Anbieter machen gerade Werbung für sichere Verwaltungsleistungen in einer privaten Cloud
+- Frage: Wie zentral/dezentral sollte ein Staat sein? Open Source oder proprietäre Software?
+
+*Diskussion
+
+- Ist ein zentralistischer Ansatz im föderalen Deutschland sinnvoll?
+- Wir haben sehr viele Behörden und Software, die sehr verschieden sind -> jede:r schafft eigene Lösungen
+- Ziel: Weniger Wildwuchs
+- Es besteht eine Zentralisierung von Datenfluss, das ist nicht zu umgehen
+- Wie gehören Gaia-X und der D-Stack zusammen?
+- https://gaia-x-hub.de/
+- Es wurde bisher eine Landkarte veröffentlich: Cloud native Foundation, usw.
+- https://technologie.deutschland-stack.gov.de/
+- Es ist aber noch keine Architekturplanung usw. vorhanden
+- Aktuell sehr große Beteiligung am Thema, die vermutlich auch versuchen zu beeinflussen (Unternehme, Lobby, …)
+- Mischt der ccc mit? -> Nein, aktuell wurde nur die Wirtschaft zu den geschlossen Workshops/Runden eingeladen
+- Beteiligung von Bürger:innen theoretisch über Kommentare auf Website möglich
+- Erwartung von Bürger:innen: Verfahren sollte transparent sein
+- Europa Ebene: Es gibt auch Euro-Stack als Schine, andere Schine sind europaweite Open Source Lösungen
+- Am problematischten empfunden: KI-Plattform für Anträge
+- Anragsbearbeitung muss nicht mit KI gelöst werden, hier kann properitäre Software fairer für die Antragsstellenden sein
+- Antragsdaten sind auch schützenswerte Daten
+- Verwaltung sollte auch in Krisenzeiten resilient sein
+- Resilienz: Öffene Stelle ist für sich selbst handlungsfähig, auch wenn externe Services wegfallen, lokale Datenhaltung
+- Es scheint so, dass gerade eher alles billig und zentral gemacht wird (Wirtschaftlicher Ansatz) -> Probleme fallen erst später auf und werden nicht von vornherein vermieden
+- Gibt es internationale Vorbilder, von denen Deutschland lernen kann?
+- Es gibt in vielen Teilen verschiedene Vorbilder
+- Estland wird immer gerne genannt
+- In Griechenland geht jede Zahlung inzwischen automatisch an das Finanzamt
+- Anreizsystem: Kassenbon mitnehmen, um an Gewinnspiel teilzunehmen
+- In einem kleinen zentral organisierten System ist es einfacher, als im föderalen Deutschland
+- Ein Beispiel ist Barcelona: Hier wird nur noch Open Source Software eingesetzt
+- Rund um Barcelona hat sich viel Open Source Ökosystem angesiedelt
+- Es gibt viel Software, die immer wieder die gleichen Lösungen für den eigenen Bereich schafft
+- Beispiel: Auto ummelden in Wupperal -> War kompliziert!
+- Beispiel Genossenschafft: öffentliche Behörden können kein Mitgleid werden, da die 64€ Mitgliedsbeitrag beim Land beantragt werden müssen -> sehr kompliziert
+- Gaia-X ohne Beteiligung von amerikanischen Firmen -> nicht sinnvolles Projekt
+- Wenn die Werte vom D-Stack stimmen, muss dann nicht auch der IT-Dienstleister danach handeln? Schaffen wir damit dann nicht auch sichere Systeme?
+- 10 Milliarden Ausgaben für properitäre Software-Lizenzen, die vom Staat jährlich ausgegeben werden -> Mit dem Geld würde sich auch sehr viel Open Source entwickeln lassen
+- Wenn von Steuergeldern Software gekauft wird -> ist es dann nicht sinnvoll, wenn der Code dann nicht auch frei verfügbar ist?
+- Warum nutzen wir nicht Open Source Software aus dem Ausland und übertragen es auf Deutschland? Beispiel: KFZ-Anmeldung aus Australien nutzen
+- "Werte" oft nur Begriffe, die irgendwo hingeschrieben werden. Zudem gibt es auch Zielkonflikte, die nicht immer leicht aufgelöst werden können
+- Beipspiel Windows 10 Ende -> Es muss hierdurch auch viel Hardware ausgetauscht werden, was riesige Schrottberge erzeugt
+- Verwaltung muss Sachen herstellen, das Kostet Geld: Erwartung als Bürger:innen, dass das Geld möglichst nutzbringend ausgegeben wird
+- Lizenzkosten, die nach Amerika fließen vs. Open-Source Software, die in Deutschland gebaut wird (Vorteil: Arbeitsplätze hier, Code kann weiterhin genutzt werden)

@@ -1,0 +1,39 @@
+Sessiongebende: Damian Paderta, Michael Lobeck
+
+- Der Bonn-o-mat ist "der kleine Bruder" vom Wahl-o-mat und soll(te) bei der Kommunalwahl helfen, eine Wahlentscheidung zu treffen.
+- Ziele: Politische Bildung, Wahlquote erhöhen, Diskurse fördern
+- Es soll Orientierung geben, soll informieren, aber keine direkte Wahlempfehlung geben.
+- "Ein niedrigschwelliges zur politischen Bildung."
+- Erarbeitet wurde der Bonn-o-mat von den beiden Sessiongebenden zusammen mit einem Team Freiwilliger (der Redaktion), die sich aus unterschiedlichen Bereichen zusammenstellen. Die Redaktion selbst sieht sich als zu wenig heterogen, aber das Team hat sich bemüht.
+- Es wurden 3 Workshops mit der Redaktion gemacht:
+- 1. Themen finden
+- 2. Thesen aus den Themen ableiten
+- danach haben die Parteien die 53 Thesen vorgelegt bekommen
+- 3. Aus den Antworten wurden 30 Thesen dann ausgewählt mit dem Kernkriterium: Wo unterscheiden sich die Parteien stark? (Sonst kann man keine vernünftige Auswahl bilden.)
+- Der gesamte Prozess ist auf der Website dokumentiert.
+- Statistik: 204.600 Seitenaurfude, 87.352 Besucher:innen (zum Vergleich: Bonn hat rund 320.000 Einwohner:innen). Die meisten Besuchenden kamen natürlich am Wahltag, weitere Peaks waren nach medialer Berichterstattung.
+- Werbung gab es per Social Media, außerdem hat Ströer Werbeflächen zur Verfügung gestellt.
+- Fazit/offene Fragen:
+- Hohe Zustimmung bei konstruktiver Kritik
+- Beispiel: Eine Partei findet die These wichtig, lehnt es aber aus Gründen der Finanzierung ab. Die andere Partei stimmt der These zu, weiß aber nicht, wie man es finanzieren soll.
+- Abgrenzung zur AfD
+- Soll man die Thesen abbilden? Sollen die Parteien bei den Thesen vorab mitsprechen?
+- Aufwand/Ertrag
+- Finanzierung durch Crowdfunding? Sachkosten lagen bei 500-1000 Euro. Arbeitszeit unermesslich mehr.
+
+*Offene Diskussion
+
+- Welche Parteien kommen in die Auswahl? – In Bonn kein Thema, es standen eh nur 14 Parteien zur Wahl und die wurden alle ausgewertet. Ist eher eine inhaltliche Frage, ob man eine Vorauswahl (freiwillig) treffen kann, darin sind sich die Macher noch nicht einig.
+- Wie ist der Austausch mit anderen Kommunen? – Es gibt Lokal-o-maten von der Uni Düsseldorf und es gibt Kommunalwahl-Wikis. Beim Lokal-o-maten gibt es keine Gruppe vor Ort, die Thesen werden von Erstwählenden erarbeitet → anderer Fokus, junge Menschen zum Wählen bewegen.
+- Es wird nie die perfekten Thesen, weil jede Person eine eigene Sicht auf die Stadt hat. Schwerpunkte werden anders gesetzt, manche Themen werden auch übergangen.
+- Beispiel: In einem Stadtteil wird eine Straße verkehrsberuhigt. Ist für die Menschen dort sehr relevant, in anderen Stadtteilen dagegen überhaupt nicht.
+- Thesen sollten nicht nur in eine "Richtung" formuliert werden, sondern auch einmal umgedreht werden, um die Vorwürfe zu entkräften, in eine Richtung zu tendieren und das Interesse hochzuhalten.
+- Thesen sollten möglichst nur Dinge abbilden, die die Kommune beeinflussen können.
+- Wie wurde das Redaktionsteam ausgewählt? – Damian/Michael haben selbst Leute ausgewählt, die sich (ggf. über eine Ecke) kannten, weil es pragmatisch einfacher war und weil man von den Leuten wusste, dass sie sich konstruktiv einbringen können.
+- Wurden Fragen rausgenommen, auf die alle Parteien gleich geantwortet haben? Warum? – Man musste sowieso Thesen rauswerfen, aber gab auch eine Frage zu NS-Gedenkstätten, die alle Parteien mit Ja beantwortet hatten, nur eine nicht, und die dann auch einen Unterschied darstellbar machte.
+- Ein schwieriger Prozess ist die Formulierung der Thesen. Sie müssen auf den Punkt und knackig sein, aber trotzdem nicht zu allgemein und für die Parteien zu beantworten.
+- SPD hat viele Fragen neutral beantwortet. Das war strategisch wahrscheinlich nicht so klug, weil in der Logik der Punktevergabe Parteien bevorzugt werden, die klarer Position beziehen.
+- Es wurden – außer den Zugriffszahlen – keine Daten erhoben. Deshalb kann man keine Schlüsse über Abstimm- und Anklickverhalten ziehen.
+- Thema Gewichtung von Thesen (man konnte als Nutzer:in einzelne doppelt gewichten): Wäre es nicht eine Idee, auch Parteien doppelt gewichten zu können? – Darüber gab es noch keine Gedanken. Befürchtung, dass das Tool/die Handhabung zu kompliziert wird.
+- Learning fürs nächste Mal: Vorher Regeln für die Antworten der Parteien bekanntgeben, damit beleidigende/rassistische/anders schlimme Aussagen nicht wiedergegeben werden müssen.
+- Damian hatte kurz Angst, dass es eine Sicherheitslücke gäbe. Wenn jemand Zugriff auf die Datei mit den Antworten hätte, könnte man politisch Einfluss nehmen.

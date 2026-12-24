@@ -1,0 +1,74 @@
+Reinhard Wacker - Verband Hessischer Ortsgerichte e.V.   https://verband-hessischer-ortsgerichte.de/
+
+Zum Thema "Vereinsgründung" gibt es zahlreiche Hilfestellungen.  z.B.: https://ordentliche-gerichtsbarkeit.hessen.de/sites/ordentliche-gerichtsbarkeit.hessen.de/files/2022-05/bfbg_1a_05.21_merkblatt_fuer_vereine.pdf https://die-zukunft-steuern.nrw/vereinsgruendung
+
+Viele kennen es: Der Verein ist gegründet und bekommt immer mehr Mitglieder.  Der Vorstand bekommt immer mehr Arbeit, muss sich professionell vernetzen und oft auch vertrauliche Inhalte austauschen.
+
+Mein Eindruck: Nach der Vereinsgründung treten viele Fragen auf - hier werden die gegründeten Vereine allein gelassen.
+
+Die digitalen Werkzeuge sind meistens nur Stückwerk. Jeder bringt seine eigene Software / Links / Tools mit, der bereits persönlich bekannt sind.  Oft wird dann mit Microsoft Word, Excel, Outlook - halb legal, halb privat, halb öffentlich gearbeitet.  Einige nutzen Google DOC, GMAIL. Dateien werden hin- und hergeschickt. Manche sind aktuell. Manche sind überholt.
+
+Wir wollen uns über unsere Erfahrungen sowie "BestPractise" austauschen.
+
+*DIGITALE GRUNDAUSRÜSTUNG FÜR VEREINE
+
+*Vereinsarbeit (allgemein)
+
+Anforderung: An Dokumenten kollaborativ arbeiten; Doppelarbeiten vermeiden; Daten aktuell halten.
+
+- Mitgliedsantrag online stellen: Daten werden direkt übermittelt und für die Mitgliederverwaltung verwendet.
+
+Eindruck: Verein ist einfach (gut so!) schnell gegründet, die eigentliche Orientierung nach Tools und Start der Arbeit beginnt danach.
+
+*Interne Arbeit (des Vorstandes untereinander)
+
+- WORD
+- EXCEL
+- E-Mail
+- Vereinsverwaltung (kommerzieller Anbieter: https://www.meinverein.de/ )
+- Datenschutzkonforme Datenhaltung der Mitgliederdaten
+
+Alternativen dazu ... (?) ...
+
+- Steuerliches
+- Verantwortliches Erstellen von Steuererklärung
+
+dazu gehört:
+
+- Kontenverwaltung (Online-Zugang über VR-Bank - verknüpft mit meinverein.de )
+- EÜR (Einnahmen-Überschuss-Rechnung) für Schatzmeister
+- Steuererklärung übermitteln (ELSTER)
+
+Mitgliederverwaltung wird als ein Beispiel mit WISO-Verein gemacht
+
+Dokumente über eine Nextcloud  Libreofffice und Nextcloud sind in der Regel in der Datei kompatibel Nextcloud bringt ein online-Office mit
+
+HiDrive von Ionos
+
+CiviCRM als Kontatkverwaltungssoftware
+
+es gibt eine längere Diskussion dazu, dass es eine Struktur (genossenschaftlich oder so) geben müsste, die einen IT-Stack mit Beratung für Vereine aufbauen kann.
+
+Beispiel: Anmeldeformulare für Kinderfreizeiten bisher nicht digitalisiert.
+
+*Mitglieder für Zusammenarbeit motivieren
+
+- Beispiele:
+
+Umfragen erstellen. (kommerzieller Anbieter: https://www.survio.com/de/
+
+- Alternative: https://nuudel.digitalcourage.de/
+
+Wer BigBlueButton mal ausprobieren will. Senfcall
+
+IT NRW     Für Videoplattformen: Jitsi oder Opentalk
+
+Tool: HumHub als Facebook/Intranet für Vereine     Als Plattform: WeChange e.G.     Deutsche Stiftung Engagement im Ehrenamt      https://www.deutsche-stiftung-engagement-und-ehrenamt.de/foerderung/
+
+In St. Augustin ist die FrosCon ist eine interessante Veranstaltung um Techniker*innen zusammenzubringen.
+
+Kommunikation / Diskussion der Mitglieder untereinander (...)      Newsletter  (kommerzieller Anbieter:  https://www.brevo.com/de/
+
+https://www.deutsche-stiftung-engagement-und-ehrenamt.de/
+
+Wuppertal Ehrenamtskarte     https://www.engagiert-in-nrw.de/system/files/media/document/file/eak_antrag_wuppertal.pdf

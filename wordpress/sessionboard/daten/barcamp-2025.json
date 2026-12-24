@@ -1,0 +1,345 @@
+{
+  "id": "oksp25",
+  "jahr": 2025,
+  "spalten": [
+    {
+      "titel": "Raum A106",
+      "zusatz": "Track 1"
+    },
+    {
+      "titel": "Raum A108",
+      "zusatz": "Track 2"
+    },
+    {
+      "titel": "Raum A203",
+      "zusatz": "Track 3"
+    },
+    {
+      "titel": "Raum A206",
+      "zusatz": "Track 4"
+    },
+    {
+      "titel": "Raum A207",
+      "zusatz": "Track 5"
+    },
+    {
+      "titel": "Raum A204",
+      "zusatz": "Track 6"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "11:15",
+      "spalte": 1,
+      "titel": "Zivilgesellschaftliche Organisationen + Genossenschaften",
+      "untertitel": "technologisch solidarisch",
+      "gebende": "Benedikt Kaleß (IT Pro Peace) und Jan Ulrich Hasecke (Hostsharing eG)",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "11:15",
+      "spalte": 2,
+      "titel": "PC retten, verstehen, nutzen",
+      "gebende": "Frank Gerich",
+      "hashtags": [
+        "#digitaleSouveränität",
+        "#Linux",
+        "#VHS",
+        "#Endof10"
+      ]
+    },
+    {
+      "nr": 3,
+      "zeit": "11:15",
+      "spalte": 3,
+      "titel": "Reconnect",
+      "untertitel": "UGP, KN-W, Zukunftsreise … Abpflastern",
+      "gebende": "Beate Petersen, Ella Bauer für KN-W (Klimanetzwerk-W)",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "11:15",
+      "spalte": 4,
+      "teile": [
+        {
+          "titel": "Open Source für / in die Verwaltung",
+          "gebende": "Thomas",
+          "hashtags": [
+            "#opencode"
+          ]
+        },
+        {
+          "titel": "Identifizierung von und Kooperation mit OS-Communities aus der Sicht der Verwaltung",
+          "untertitel": "Open Source in der öffentlichen Verwaltung",
+          "gebende": "Sam Zeini"
+        }
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "11:15",
+      "spalte": 5,
+      "titel": "Dialogformat „Sprechen & Zuhören“",
+      "untertitel": "Zu der Frage: „Einsamkeit zwischen WLAN & Wirklichkeit: Was bewegt mich gerade?“",
+      "gebende": "Mareike + Eike, Mehr Demokratie e.V.",
+      "hashtags": [
+        "#demokratischeDialogkultur",
+        "#Zuhören",
+        "#Gehörtwerden"
+      ]
+    },
+    {
+      "nr": 6,
+      "zeit": "11:15",
+      "spalte": 6,
+      "titel": "Erweiterung des Wahlrechts für weitere Zielgruppen",
+      "untertitel": "Diskussion Chancen & Risiken",
+      "gebende": "Mimon & Anni / Passt uns allen Demokratietal",
+      "hashtags": [
+        "#Wahlrecht",
+        "#Innovation",
+        "#Einwanderungsgesellschaft"
+      ]
+    },
+    {
+      "nr": 7,
+      "zeit": "12:15",
+      "spalte": 1,
+      "teile": [
+        {
+          "titel": "#Bildet Banden",
+          "untertitel": "Erfahrungsaustausch zu Strategien & Tools",
+          "gebende": "Dirk & Sapi, datenpunks.de"
+        },
+        {
+          "titel": "Bedrängte aller Arten vereinigt euch!"
+        }
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "12:15",
+      "spalte": 2,
+      "titel": "Social Media ↔ Demokratie",
+      "untertitel": "Ein pragmatischer Lösungsansatz!",
+      "gebende": "Stefan De Greef",
+      "hashtags": [
+        "#I-AM-REAL",
+        "#digitaleSouveränität"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "12:15",
+      "spalte": 3,
+      "titel": "Kommunale Finanzen",
+      "untertitel": "Steuergerechtigkeit",
+      "gebende": "Kai",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "12:15",
+      "spalte": 4,
+      "titel": "KERN, Barrierefreiheit und Community",
+      "untertitel": "Einblick in den Open-Source-Design-Standard für die deutsche Verwaltung",
+      "gebende": "Jana Pahlkötter",
+      "hashtags": [
+        "#Nutzerorientierung"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s10.txt"
+    },
+    {
+      "nr": 11,
+      "zeit": "12:15",
+      "spalte": 5,
+      "titel": "Zukunft der Arbeit trotz oder mit KI",
+      "gebende": "Kirsten Dahm",
+      "hashtags": [
+        "#Quantenwirtschaft"
+      ]
+    },
+    {
+      "nr": 12,
+      "zeit": "12:15",
+      "spalte": 6,
+      "titel": "Coopcloud, Genossenschaft, Commons",
+      "gebende": "Jan Ulrich Hasecke",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s12.txt"
+    },
+    {
+      "nr": 13,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "DStack – Deutschland Stack",
+      "untertitel": "CivicTech, eGov, Linked Data",
+      "gebende": "Markus",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s13.txt"
+    },
+    {
+      "nr": 14,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Vereinsarbeit digital",
+      "untertitel": "Vorstand + Mitglieder",
+      "gebende": "Reinhard Wacker, Verband Hessischer Ortsgerichte e.V.",
+      "hashtags": [
+        "#Verein",
+        "#Online",
+        "#Mitgliedermotivation"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s14.txt"
+    },
+    {
+      "nr": 15,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "Entfremdung im Techno-Kapitalismus",
+      "untertitel": "Sind wir Disconnected?",
+      "gebende": "Philipp von @Polityfy",
+      "hashtags": [
+        "#Disconnected"
+      ]
+    },
+    {
+      "nr": 16,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "Für transparente „KI“ braucht es freie Texte der Kommunen",
+      "untertitel": "FreeYourData",
+      "gebende": "Marc",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s16.txt"
+    },
+    {
+      "nr": 17,
+      "zeit": "14:00",
+      "spalte": 5,
+      "titel": "Demokratie Fitness",
+      "gebende": "Achim Wölfel",
+      "hashtags": [
+        "#Mobilisierung",
+        "#Meinungsverschiedenheit"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s17.txt"
+    },
+    {
+      "nr": 18,
+      "zeit": "14:00",
+      "spalte": 6,
+      "titel": "F-Droid App-Store-Wechselparty",
+      "gebende": "Dirk & Sapi, datenpunks.de",
+      "hashtags": [
+        "#opensource"
+      ]
+    },
+    {
+      "nr": 19,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "Inklusion von introvertierten Personen",
+      "untertitel": "Retrospektive als Methode",
+      "gebende": "Markus Sobotta",
+      "hashtags": [
+        "#Partizipation",
+        "#Retro"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s19.txt"
+    },
+    {
+      "nr": 20,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "bonn-o-mat",
+      "untertitel": "Ehrenamtlich organisierte politische Bildung",
+      "gebende": "Michael Lobeck + Damian Paderta",
+      "hashtags": [
+        "#bonnomat",
+        "#Kommunalwahl"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s20.txt"
+    },
+    {
+      "nr": 21,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Solarpunk",
+      "gebende": "Christopher Reinbothe",
+      "hashtags": [
+        "#solarpunk"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s21.txt"
+    },
+    {
+      "nr": 22,
+      "zeit": "15:00",
+      "spalte": 4,
+      "titel": "P2D2 – Public Data Public DNA",
+      "untertitel": "Verzahnen von offenen Verwaltungsdaten mit unseren offenen Daten",
+      "gebende": "Peter König",
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s22.txt"
+    },
+    {
+      "nr": 23,
+      "zeit": "15:00",
+      "spalte": 5,
+      "titel": "Wie ziehen Kommunen, Gesellschaft, Wirtschaft und Forschung an einem Strang?",
+      "gebende": "Kai Glasenapp",
+      "hashtags": [
+        "#Gemeinsam",
+        "#HochwasserKI"
+      ]
+    },
+    {
+      "nr": 24,
+      "zeit": "15:00",
+      "spalte": 6,
+      "titel": "Social Media neu denken",
+      "untertitel": "Das Fediverse am Beispiel Bonn",
+      "gebende": "Sascha Foerster",
+      "hashtags": [
+        "#Fediverse"
+      ],
+      "quelle": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "quellentext": "Rückblende 2025 öffnen",
+      "notizen": "2025/s24.txt"
+    }
+  ]
+}
