@@ -19,7 +19,7 @@
   {"jahr": 2023, "motto": "Offene Ökosysteme, von der Open-Source-Tomate zur digitalen Souveränität", "ort": "Wuppertal", "runden": 12, "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2023/"},
   {"jahr": 2024, "motto": "Von der Ohnmacht zum Handeln", "ort": "Wuppertal", "runden": 24, "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2024/"},
   {"jahr": 2025, "motto": "Dis/connected, was uns trennt, was uns verbindet", "ort": "Wuppertal", "runden": 24, "seite": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/"},
-  {"jahr": 2026, "motto": "Gemeinsam (un)abhängig? Demokratie und Technik zum Selbermachen", "ort": "Wuppertal", "runden": 15, "seite": "https://oknrw.de/veranstaltungen/offene-kommunen-nrw-2026/"}
+  {"jahr": 2026, "motto": "Gemeinsam (un)abhängig? Demokratie und Technik zum Selbermachen", "ort": "Wuppertal", "runden": 15, "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2026/"}
  ],
  "themen": [
   {"gruppe": "kern", "name": "Offene Verwaltung und Transparenz", "kurz": "Offene Verwaltung und Transparenz", "anker": "offene-verwaltung", "icon": "eye", "akzent": false, "text": "Menschen können nur mitreden, wenn sie wissen, was entschieden wird und warum.", "runden": 80, "hinweis": "", "neu": false, "anteile": [14, 53, 25, 23, 26, 22, 20, 21, 27, 10, 17, 21, 17, 13]},
