@@ -70,8 +70,17 @@ function oknrw_beitrag_karte( $post ) {
 	return $o . '</div></article>';
 }
 
-/** Autorenzeile mit Bild, Name und Beschreibung aus dem Benutzerprofil. */
+/** Name aus dem Feld „Gastautor*in“ (inc/gastautor.php); leer, wenn das WordPress-Konto gilt. */
+function oknrw_beitrag_gastautor( $post ) {
+	return trim( (string) get_post_meta( $post->ID, '_oknrw_gastautor', true ) );
+}
+
+/** Autorenzeile mit Bild, Name und Beschreibung aus dem Benutzerprofil; bei Gastbeiträgen nur der Name. */
 function oknrw_beitrag_autor( $post ) {
+	$gast = oknrw_beitrag_gastautor( $post );
+	if ( '' !== $gast ) {
+		return '<div class="ok-autor"><div><p class="ok-autor__name">' . esc_html( $gast ) . '</p><p class="ok-autor__text">Gastbeitrag</p></div></div>';
+	}
 	$id   = (int) $post->post_author;
 	$name = get_the_author_meta( 'display_name', $id );
 	if ( '' === $name ) {
@@ -120,7 +129,8 @@ function oknrw_beitrag_abschluss( $post ) {
 /** Kopf des Beitrags (.ok-beitragskopf): Titel, Name und Datum, daneben das Beitragsbild. */
 function oknrw_beitrag_kopf( $post ) {
 	$autor = (int) $post->post_author;
-	$name  = get_the_author_meta( 'display_name', $autor );
+	$gast  = oknrw_beitrag_gastautor( $post );
+	$name  = '' !== $gast ? $gast : get_the_author_meta( 'display_name', $autor );
 	// data-no-lazy: Das Bild steht im sichtbaren Bereich, LiteSpeed soll es sofort laden.
 	$bild  = get_the_post_thumbnail(
 		$post,
@@ -135,7 +145,7 @@ function oknrw_beitrag_kopf( $post ) {
 	$o  = '<header class="ok-beitragskopf' . ( $bild ? '' : ' ok-beitragskopf--ohne-bild' ) . '"><div class="ok-punktfeld" aria-hidden="true"></div>';
 	$o .= '<div class="ok-beitragskopf__inner"><div><p class="ok-kicker">Blog</p>';
 	$o .= '<h1 class="ok-beitragskopf__titel">' . wp_kses_post( get_the_title( $post ) ) . '</h1><div class="ok-beitragskopf__meta">';
-	if ( '' !== $name ) {
+	if ( '' === $gast && '' !== $name ) { // Gastbeiträge ohne Porträt: Das Bild gehört zum Konto.
 		$o .= get_avatar( $autor, 40, '', '', array( 'extra_attr' => 'data-no-lazy="1"' ) );
 	}
 	$o .= '<div>';

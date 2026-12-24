@@ -37,6 +37,7 @@ inc/suche.php           Suche (ab 0.23): Lupe und Suchleiste im Kopf, Shortcode 
 search.php              Suchergebnisse (ab 0.23), ersetzt die Vorlage von Betheme
 inc/zwischenspeicher.php  HTML-Seiten nicht im Browser zwischenspeichern (ab 0.23.1); Filter oknrw_html_nicht_zwischenspeichern
 inc/beitrag.php         Kopf über (ab 0.24) und Abschluss unter Blogbeiträgen (ab 0.11)
+inc/gastautor.php       Feld „Gastautor*in“ im Beitragseditor (ab 0.25)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
                         ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6;
                         ok_veranstaltungen ab 0.21)
