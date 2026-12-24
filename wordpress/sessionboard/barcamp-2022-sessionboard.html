@@ -1,0 +1,1862 @@
+<div class="oksp" id="oksp22" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp22{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp22 .oksp-grid{grid-template-columns:64px repeat(3,minmax(0,1fr))}
+#oksp22 .oksp-btn,#oksp22 .oksp-filter[aria-pressed="true"],#oksp22 .oksp-onlynotes[aria-pressed="true"],#oksp22 .oksp-tag.is-on,#oksp22 .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp22 .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp22 .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp22 .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp22 .oksp-btn,#oksp22 .oksp-search,#oksp22 .oksp-view,#oksp22 .oksp-d-nav{min-height:48px}
+#oksp22 .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp22 .oksp-filters .oksp-tag,#oksp22 .oksp-moretoggle,#oksp22 .oksp-reset{min-height:48px;font-size:14px}
+#oksp22 .oksp-count,#oksp22 .oksp-head-r,#oksp22 .oksp-slot-h small,#oksp22 .oksp-meta,#oksp22 .oksp-num,#oksp22 .oksp-sub,#oksp22 .oksp-host,#oksp22 .oksp-tags .oksp-tag,#oksp22 .oksp-flag,#oksp22 .oksp-d-pos{font-size:14px}
+#oksp22 .oksp-d-body .oksp-sub,#oksp22 .oksp-d-body .oksp-host{font-size:16px}
+#oksp22 .oksp-notes-body,#oksp22 .oksp-d-notes{tab-size:2}
+@media (prefers-reduced-motion:reduce){#oksp22 .oksp-btn:hover,#oksp22 .oksp-card:hover{transform:none}}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp22-q">Sessions durchsuchen</label>
+    <input id="oksp22-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <div class="oksp-views" role="group" aria-label="Ansicht">
+    <button type="button" class="oksp-view" data-view="grid" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Raster</button>
+    <button type="button" class="oksp-view" data-view="list" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>Liste</button>
+  </div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<div class="oksp-grid">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Raum A203</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">Raum A204</span></div><div class="oksp-head" style="grid-row:1;grid-column:4" aria-hidden="true"><span class="oksp-head-t">Raum A206</span></div>
+<section class="oksp-slot" aria-labelledby="oksp22-slot-1100"><h3 class="oksp-slot-h" id="oksp22-slot-1100" style="grid-row:2;grid-column:1"><span>11:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp22-s1" data-id="s1" data-lane="1" data-tags="" data-notes="1" data-search="session 1 mobilität fahrrad-abstellmöglichkeiten oder e-auto-ladesäulen ernesto ruge mobilität
+
+sessiongeber: ernesto
+protokoll: [name entfernt]
+
+  * betrieb wird irgendwie vergessen
+    * kommunen haben wenig geld
+  * fahrradboxen sind prinzipiell dumm
+    * ziemlich wartungsfrei
+  * bedürfnisse beißen sich
+  * »nicht-gewinnbringende-infrastruktur«
+  * forum freie lastenräder
+    * kostenlos ausleihen
+    * ehrenamt
+    * commons-booking wordpress-plugin
+      * passwort
+      * abwicklung mit privatperson
+    * fienchen in wuppertal
+    * ausleihe ist ein zunehmendes problem
+    * software erlaubt nur tageweise ausleihe (blockiert)
+    * macht das thema-einweisung überhaupt sinn?
+      * grobe verifizierung
+      * e-lastenrad ist ein teures, großes gerät
+  * bücherei der dinge
+    * nutzt auch commons-booking
+    * es gibt keine anderen tools
+    * kommerzielle anforderung fallen weg
+  * opendata ulm hatte ein cooles konzept
+    * free-floating ansatz
+    * opendata ulm leider nicht mehr aktiv
+  * open-bike-box
+    * python-system für ressourcen-management mit anbindung an woo-commerce
+  * »die probleme der kommunen haben auch die ehrenamtlichen« (ernesto)
+  * live-öffnen, freischaltung
+    * sim-karten-problematik
+    * online
+  * low-profile
+    * schwierig mit großem tech-stack
+  * docker-clients für nrw-kommunen
+    * it-dienstleister (regioit etc.) können die kommunen mitschleppen
+    * wichtigste punkte:
+      * »so kann ichs monitoren«
+      * »so kann ichs updaten«
+      * aufwendig: heranführen und einrichten
+    * schmerzvolles handling von roll-out und on-boarding muss kommuniziert sein
+    * schulung ist wichtig
+  * geschwindigkeit wird auch unterschiedlich verstanden
+    * technik vs. kunden
+    * performance vs. klickpfade
+  * im ehrenamt ist es wichtig ein direktes ergebnis zu haben und nicht die optimale lösung
+  * wie schafft man eine replizierbare verleih-plattform ohne wp-plugin?
+  * skallierung und use-case sind entscheidend
+    * risikoabschätzung
+    * prototypische implementierung wächst über die eigentlichen einsatzzweck hinaus und verselbstständigt sich
+    * ressourcenknappheit
+  * geld macht nur ärger!
+  * wäre ressource-management as a service eine lösung?
+    * irgendwer müsste dauerhaft dafür bezahlt werden
+    * kann nicht bastelig gelöst werden
+  * die diskussion ist an so vielen stellen die gleiche
+  * fahrradbox-daten in opendata bei der ausschreibung" data-pad="https://barcamps.eu/_pads/p/oknrw-barcamp-22-auf-augenhoehe_mobilitat" style="grid-row:2;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 1</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Mobilität öffnen</button><div class="oksp-part"><h4 class="oksp-title">Mobilität</h4><p class="oksp-sub">Fahrrad-Abstellmöglichkeiten oder E-Auto-Ladesäulen</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ernesto Ruge</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Mobilität
+
+Sessiongeber: Ernesto
+Protokoll: [Name entfernt]
+
+  * Betrieb wird irgendwie vergessen
+    * Kommunen haben wenig Geld
+  * Fahrradboxen sind prinzipiell dumm
+    * Ziemlich wartungsfrei
+  * Bedürfnisse beißen sich
+  * »Nicht-Gewinnbringende-Infrastruktur«
+  * Forum Freie Lastenräder
+    * kostenlos ausleihen
+    * Ehrenamt
+    * Commons-Booking Wordpress-Plugin
+      * Passwort
+      * Abwicklung mit Privatperson
+    * Fienchen in Wuppertal
+    * Ausleihe ist ein zunehmendes Problem
+    * Software erlaubt nur tageweise Ausleihe (blockiert)
+    * Macht das Thema-Einweisung überhaupt Sinn?
+      * grobe Verifizierung
+      * E-Lastenrad ist ein teures, großes Gerät
+  * Bücherei der Dinge
+    * nutzt auch Commons-Booking
+    * Es gibt keine anderen Tools
+    * Kommerzielle Anforderung fallen weg
+  * OpenData Ulm hatte ein cooles Konzept
+    * Free-Floating Ansatz
+    * OpenData Ulm leider nicht mehr aktiv
+  * Open-Bike-Box
+    * Python-System für Ressourcen-Management mit Anbindung an Woo-Commerce
+  * »Die Probleme der Kommunen haben auch die Ehrenamtlichen« (Ernesto)
+  * Live-Öffnen, Freischaltung
+    * SIM-Karten-Problematik
+    * Online
+  * Low-Profile
+    * Schwierig mit großem Tech-Stack
+  * Docker-Clients für NRW-Kommunen
+    * IT-Dienstleister (RegioIT etc.) können die Kommunen mitschleppen
+    * Wichtigste Punkte:
+      * »So kann ichs monitoren«
+      * »So kann ichs updaten«
+      * Aufwendig: heranführen und einrichten
+    * Schmerzvolles Handling von Roll-Out und On-Boarding muss kommuniziert sein
+    * Schulung ist wichtig
+  * Geschwindigkeit wird auch unterschiedlich verstanden
+    * Technik vs. Kunden
+    * Performance vs. Klickpfade
+  * Im Ehrenamt ist es wichtig ein direktes Ergebnis zu haben und nicht die optimale Lösung
+  * Wie schafft man eine replizierbare Verleih-Plattform ohne WP-Plugin?
+  * Skallierung und Use-Case sind entscheidend
+    * Risikoabschätzung
+    * Prototypische Implementierung wächst über die eigentlichen Einsatzzweck hinaus und verselbstständigt sich
+    * Ressourcenknappheit
+  * Geld macht nur Ärger!
+  * Wäre Ressource-Management as a Service eine Lösung?
+    * Irgendwer müsste dauerhaft dafür bezahlt werden
+    * Kann nicht bastelig gelöst werden
+  * Die Diskussion ist an so vielen Stellen die gleiche
+  * Fahrradbox-Daten in OpenData bei der Ausschreibung</div></details></article><article class="oksp-card" id="oksp22-s2" data-id="s2" data-lane="2" data-tags="" data-notes="1" data-search="session 2 mit bürgerräten auf augenhöhe thorsten sterk - einleitung von thorsten sterk
+
+– abfrage, wer bürgerräte kennt?
+
+*folienvortrag
+- was ist ein bürgerrat?
+
+- bürgerräte beraten räte und parlamente
+- formulierung von empfehlungen
+- feedback der bevölkerung
+- befassung im rat/parlament
+- bürgerräte behandeln nur ein thema – und lösen sich dann wieder auf
+- sie formulieren empfehlungen
+- bürgerräte werden zufällig ausgelost
+
+- losverfahren
+- ziehung per zufallszahl aus dem einwohnermelderegister
+- postalische einladung – zu dem thema
+- zusammenstellung der versammlung – es gibt keine teilnahmepflicht
+
+- geschichtetes losverfahren (details)
+- alter, geschlecht, bildungsstand, wohnort, migrationshintergrund (ein elternteil als ausgangsbasis)
+
+- bürgerräte erhalten unterstützung
+- aufwandsentschädigung
+- reisekosten-
+- verpflegung
+- betreuung (bspw. kinder)
+- barrierefreiheit
+
+bürgerräte, teilnehmende, größe, dauer
+- teilnehmer:innen – potenziell alle einwohner
+- größe 20–500 teilnehmende
+- dauer – variiert, tag/wochenende bis zu mehreren monaten
+
+- werden von externen fachleuten beraten
+- vorträge &amp; diskussionen
+- pro &amp; kontra
+- aufzeichnung
+- live-stream
+
+- bürgerräte im austausch
+- diskussionen in kleingruppen
+- wechselnde zusammensetzung
+- moderation
+- dokumentation
+
+- kooperation und konsens
+- zusammenarbeit
+- suche nach gemeinsamkeiten
+- empfehlungen auf breiter basis
+- konsensorientiert
+
+- verfahren prägt die entscheidungsqualität
+- problemlösung am besten bei verschiedenen perspektiven
+- sicherheit und wertschätzung sind wichtige faktoren (nicht gedultet, rassismus, etc)
+
+bürgerräte: profis am werk
+- beteiligungsunternehmen
+- ifok, iku – die dialoggestalter, ips, nexus, zebralog
+
+- themenauswahl für bürgerräte
+- regierung
+- parlament
+- umfragen
+- bürger (vorarlberg - bspw. 1000 unterschriften)
+- gelostes gremium (belgien – bürgerversammlungen)
+
+- warum bürgerräte
+- diversität
+- keine statusunterschiede (augenhöhe)
+- keinen fraktionsbildung
+- angstfreier raum
+- auflösung von filterbasen
+
+- bürgerräte verbinden wähler und gewählte
+- für politiker, einblick in die haltung der bevölkerung
+- für bürgerinnen und bürger: einblick und verständnis für politische entscheidungsverfahren
+
+- verwaltungen profitieren von bürgerräten
+- sachlichkeit statt emotionalität
+- anerkennung von fachwissen
+- beratungsqualität
+- verständnis für verwaltungsarbeit
+
+- beispiel irland
+- 2012–2016 verfassungskonvent
+- seit 2016 drei bürgerräte
+- themen u.a. abtreibungen, ehe für alle, klima
+- vier referenden (zur bestätigung)
+
+- von hass zu freundschaft (beispiel aus irland)
+- finnbar o'brien hasst schwule
+- chris lyons, schwul
+- entdecken gemeinsamkeiten
+- o'brien stimmt für die ehe für alle
+
+- america in one room
+- vier tage diskussion
+- themen: einwanderung, wirtschaft, gesundheitswesen, außenpolitik und umwelt
+
+- bürgerrat bewegt
+- teilnehmer bewegen sich zur mitte
+- respekt ggü. anderen menschen wuchs um ca. 20%
+
+beispiel corona-bürgerforen
+- bw, sachsen &amp; thüringen
+- austausch von bürgern
+- empfehlungen an die politik
+
+- beispiel amberg
+- bauprojekt abgelehnt per bürgerentscheid
+- bürgerrat eingerichtet
+- beirat aus interessengruppen inkl. initatoren des bürgerentscheids
+
+- beispiel klimaforum bonn
+- bonn4future 70 initiativen &amp; organisationen
+- vier klimaforen
+- zusammenarbeit mit bürgerforen
+- klimaentscheid
+
+- beispiel klima-aufbruch erlangen
+- bürgerrat 25 teilnehmer für ein klimaentscheid (positiv ausgefallen)
+
+- beispiel wahlkreisräte
+- aus bundestagswahlkreisen
+. kooperation mit abgeordneten (cdu/grüne)
+- aufsuchendes losverfahren
+- thomas heilmann, cdu – &quot;ohne das verfahren wäre das nicht passiert.&quot;
+
+- losdemokratie
+- praxis seit 1976
+- rund 80 verfahren
+- stadtentwicklung
+- energie
+- verkehr
+
+- lokale bürgerräte
+- 72 verfahren seit 2019
+- energie, klima, stadtentwicklung, verkehr, lokales
+- 52 initiativen
+- arnsberg in nrw aktuell
+(grün bürgerräte, (blau initiativen)
+
+- weltweit
+- die meisten in australien
+
+- koalitionsvereinbarungen in ländern
+- nrw hat es im koalitionsvertrag
+
+- nrw will mind. 2 bürgerräte ewinrichten
+
+- aachen hat eine dauerhafte einrchtung
+- themenvorschläge aus der bevölkerung
+- gelostes begleitgremium
+
+- bundesweit noch keins aus dem bund heraus
+- 7 verfahren seit 2019
+themen, bildung demokratie…
+
+- ampel für bürgerräte
+- ausschriebungsverfahren – evtl. 2023 erster bürgerrat
+3mio.€
+4 mitarbeiterinnen im bundestag
+
+- eu-bürgerräte
+- zukunftskonferenz
+- ebenso vor wichtigen gesetzesvorschlägen
+- &quot;fester bestandteil&quot; werden
+
+- zudsammengfasst
+- wirksam
+- konsensfördernd
+- befrieden
+- aktivierend
+- sollten häufiger genutzt werden
+
+mehr infos
+https://www.buergerrat.de
+
+*diskussion
+- planungszelle (pz) vs. bürgerrat (br)?
+- pz bspw. keine moderierten tischgruppen, um von geschultem personal nicht beeinflusst zu werden
+- pz trennt nur nach alter, geschlecht
+
+- wie konkret sind die empfehlungen? wirkung/verbindlichkeit im rückblick? (bspw. freiburg hat ergebnis auf bundesebene wegmoderiert)
+- die fragestellung für einen bürgerrat muss konkret sein. es muss umsetzbar sein.
+- die ergebnisse sind unverbindlich (verfassung) – ein schwäche ist, dass es keine umsetzungsberichte gibt
+- bspw. erlangen hat kapazitätsengpässe in der verwaltung – und kann daher nur teilweise umsetzen (thema kommunaler klimaschutz)
+- 6 von 55 bürgerräte hatten keine effektive nachwirkung
+- es wird nicht viel in medien berichtet
+
+- wovon hängt es ab, dass positive auswirkungen erreicht werden? gibt es spezifische ressourcen für den gesamten prozess für die politische legitimation?
+- wahrnehmbarkeit schaffen – ressourcen für öffentlichkeitsarbeit in der lokalpresse
+- internetseite auch für vorschläge
+- parallelveranstaltungen für &quot;nicht-ausgeloste&quot; schon für information und diskussion
+- bei problemen &quot;feigenblatt&quot; weniger – eher ressourcenproblem
+- negativbeispiel – im bund (wissenschaftsbürgerrat) keine abschlusspressemitteilung/pressekonferenz
+
+- es gibt keine kontrollinstanz?
+- es sollten entsprechende regularien gesetzlich aufgestellt werden. bspw. belgien hat es auch zur nachverfolgung der ergebnisse und umsetzungsberichte der verwaltung &amp; politik
+- nachfolgende veranstaltungen zwischen ausgelosten und politik und umsetzungsproblemen
+
+- gibt es bürgerräte auch für unternehmen/verbände/vereine?
+- lässt sich bspw. überall einsetzen – auch im öffentlich-rechtlichen rundfunk – siehe diskussion um rundfunkräte zur stärkung der akzeptanz des örr
+- beispiel bolivien – schülerinnensprecherwahl ausgelost – gibt &quot;stilleren&quot; auch eine chance schon in der schule.
+- kassel hat br zu smartcity – um bürgerliche interessen besser einzusammeln.
+
+- gibt es einen unterschied zwischen bürgerlicher initiative und politischer initiative
+- man überzeugt stadträte, einen bürgerrat einzurichten, freiburg, stuttgart
+- ohne anbindung an den stadtrat wird das interesse nicht entsprechend groß sein
+- fördermittelklärung
+
+- perspektiven für die zukunft?
+- es fehlt noch eine systematische zusammenstellung &quot;was braucht es?&quot;
+- kommunen beraten
+- leitfaden entwicklen, wie ein bürgerrat ein- und umgesetzt werden kann.
+- es gibt evtl. landesmittel zur einrichtung von br für kommunen
+
+- wann gibt es finanzen in nrw?
+- man kann es vllt direkt an grüne/cdu herantragen, um entsprechend aufmerksamkeit zu schaffen
+
+- und finanzen auf bundesebene?
+- 3 mio. € für bundesweite bürgerräte
+- föderalismus – kommunen besser ausstatten anstatt als bittsteller immer an das land treten zu müssen
+
+- finanzbedarfe?
+- abhängig von den eingangskriterien – dauer, anzahl, moderation
+- grobe schätzung 1.000–1.500€ pro person,p 4 tage
+- bonn: 700.000€ für klimaforum
+
+- software-produkte zur unterstützung?
+- &quot;es geht los&quot; – ein verein, der sich nur für bürgerräte einsetzt
+- für das losverfahren (bspw. &quot;sortition&quot;)
+
+- wie verwaltet das verfahren die verwaltung?
+- da ist keine konkrete lösung bekannt
+- vielleicht etwas für softwareentwicklung-/-hersteller geeignet" data-pad="https://barcamps.eu/_pads/p/9f32cd7db26e1f9c79128668d95ff2d8dd4c0fa4" style="grid-row:2;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 2</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Mit Bürgerräten auf Augenhöhe öffnen</button><div class="oksp-part"><h4 class="oksp-title">Mit Bürgerräten auf Augenhöhe</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Thorsten Sterk</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- Einleitung von Thorsten Sterk
+
+– Abfrage, wer Bürgerräte kennt?
+
+*Folienvortrag
+- Was ist ein Bürgerrat?
+
+- Bürgerräte beraten Räte und Parlamente
+- Formulierung von empfehlungen
+- Feedback der Bevölkerung
+- Befassung im Rat/Parlament
+- Bürgerräte behandeln nur ein Thema – und lösen sich dann wieder auf
+- Sie formulieren Empfehlungen
+- Bürgerräte werden zufällig ausgelost
+
+- Losverfahren
+- Ziehung per Zufallszahl aus dem Einwohnermelderegister
+- postalische Einladung – zu dem Thema
+- Zusammenstellung der Versammlung – es gibt keine Teilnahmepflicht
+
+- Geschichtetes Losverfahren (Details)
+- Alter, Geschlecht, Bildungsstand, Wohnort, Migrationshintergrund (ein Elternteil als Ausgangsbasis)
+
+- Bürgerräte erhalten Unterstützung
+- Aufwandsentschädigung
+- Reisekosten-
+- Verpflegung
+- Betreuung (bspw. Kinder)
+- Barrierefreiheit
+
+Bürgerräte, Teilnehmende, Größe, Dauer
+- Teilnehmer:innen – potenziell alle Einwohner
+- Größe 20–500 Teilnehmende
+- Dauer – variiert, Tag/Wochenende bis zu mehreren Monaten
+
+- Werden von externen Fachleuten beraten
+- Vorträge &amp; Diskussionen
+- Pro &amp; KOntra
+- Aufzeichnung
+- Live-Stream
+
+- Bürgerräte im Austausch
+- Diskussionen in Kleingruppen
+- wechselnde Zusammensetzung
+- Moderation
+- Dokumentation
+
+- Kooperation und Konsens
+- Zusammenarbeit
+- Suche nach Gemeinsamkeiten
+- Empfehlungen auf breiter Basis
+- konsensorientiert
+
+- Verfahren prägt die entscheidungsqualität
+- Problemlösung am besten bei verschiedenen Perspektiven
+- Sicherheit und Wertschätzung sind wichtige Faktoren (nicht gedultet, rassismus, etc)
+
+Bürgerräte: Profis am Werk
+- Beteiligungsunternehmen
+- ifok, IKU – Die dialoggestalter, IPS, nexus, zebralog
+
+- Themenauswahl für Bürgerräte
+- Regierung
+- Parlament
+- Umfragen
+- Bürger (Vorarlberg - bspw. 1000 Unterschriften)
+- Gelostes Gremium (Belgien – Bürgerversammlungen)
+
+- Warum Bürgerräte
+- Diversität
+- keine statusunterschiede (Augenhöhe)
+- keinen Fraktionsbildung
+- angstfreier Raum
+- Auflösung von Filterbasen
+
+- Bürgerräte verbinden Wähler und Gewählte
+- für Politiker, Einblick in die Haltung der Bevölkerung
+- Für Bürgerinnen und Bürger: Einblick und Verständnis für politische Entscheidungsverfahren
+
+- Verwaltungen profitieren von Bürgerräten
+- Sachlichkeit statt Emotionalität
+- Anerkennung von Fachwissen
+- Beratungsqualität
+- Verständnis für Verwaltungsarbeit
+
+- Beispiel Irland
+- 2012–2016 Verfassungskonvent
+- Seit 2016 drei Bürgerräte
+- Themen u.a. Abtreibungen, Ehe für alle, Klima
+- Vier Referenden (zur Bestätigung)
+
+- Von Hass zu Freundschaft (Beispiel aus Irland)
+- Finnbar O'Brien hasst Schwule
+- Chris Lyons, schwul
+- Entdecken Gemeinsamkeiten
+- O'Brien stimmt für die Ehe für Alle
+
+- America in one room
+- vier Tage Diskussion
+- themen: einwanderung, Wirtschaft, Gesundheitswesen, Außenpolitik und Umwelt
+
+- Bürgerrat bewegt
+- Teilnehmer bewegen sich zur Mitte
+- Respekt ggü. anderen Menschen wuchs um ca. 20%
+
+Beispiel Corona-Bürgerforen
+- BW, Sachsen &amp; Thüringen
+- Austausch von Bürgern
+- Empfehlungen an die Politik
+
+- Beispiel Amberg
+- Bauprojekt abgelehnt per Bürgerentscheid
+- Bürgerrat eingerichtet
+- Beirat aus Interessengruppen inkl. Initatoren des Bürgerentscheids
+
+- Beispiel Klimaforum Bonn
+- Bonn4Future 70 Initiativen &amp; Organisationen
+- vier Klimaforen
+- Zusammenarbeit mit Bürgerforen
+- Klimaentscheid
+
+- Beispiel Klima-Aufbruch Erlangen
+- Bürgerrat 25 Teilnehmer für ein Klimaentscheid (positiv ausgefallen)
+
+- Beispiel Wahlkreisräte
+- aus Bundestagswahlkreisen
+. Kooperation mit Abgeordneten (CDU/Grüne)
+- Aufsuchendes Losverfahren
+- Thomas Heilmann, CDU – &quot;Ohne das Verfahren wäre das nicht passiert.&quot;
+
+- Losdemokratie
+- Praxis seit 1976
+- rund 80 Verfahren
+- Stadtentwicklung
+- Energie
+- Verkehr
+
+- Lokale Bürgerräte
+- 72 Verfahren seit 2019
+- Energie, Klima, Stadtentwicklung, Verkehr, Lokales
+- 52 Initiativen
+- Arnsberg in NRW aktuell
+(grün Bürgerräte, (blau Initiativen)
+
+- Weltweit
+- die meisten in Australien
+
+- Koalitionsvereinbarungen in Ländern
+- NRW hat es im Koalitionsvertrag
+
+- NRW will mind. 2 Bürgerräte ewinrichten
+
+- Aachen hat eine dauerhafte einrchtung
+- Themenvorschläge aus der Bevölkerung
+- gelostes Begleitgremium
+
+- Bundesweit noch keins aus dem Bund heraus
+- 7 Verfahren seit 2019
+Themen, Bildung Demokratie…
+
+- Ampel für Bürgerräte
+- Ausschriebungsverfahren – evtl. 2023 erster Bürgerrat
+3Mio.€
+4 Mitarbeiterinnen im Bundestag
+
+- EU-Bürgerräte
+- Zukunftskonferenz
+- ebenso vor wichtigen Gesetzesvorschlägen
+- &quot;Fester Bestandteil&quot; werden
+
+- Zudsammengfasst
+- wirksam
+- konsensfördernd
+- befrieden
+- aktivierend
+- sollten häufiger genutzt werden
+
+Mehr Infos
+<a href="https://www.buergerrat.de" target="_blank" rel="noopener">https://www.buergerrat.de</a>
+
+*Diskussion
+- Planungszelle (PZ) vs. Bürgerrat (BR)?
+- PZ bspw. keine moderierten Tischgruppen, um von geschultem Personal nicht beeinflusst zu werden
+- PZ trennt nur nach Alter, Geschlecht
+
+- Wie konkret sind die Empfehlungen? Wirkung/Verbindlichkeit im Rückblick? (Bspw. Freiburg hat Ergebnis auf Bundesebene wegmoderiert)
+- Die Fragestellung für einen Bürgerrat muss konkret sein. Es muss umsetzbar sein.
+- Die Ergebnisse sind unverbindlich (Verfassung) – ein Schwäche ist, dass es keine Umsetzungsberichte gibt
+- bspw. Erlangen hat Kapazitätsengpässe in der Verwaltung – und kann daher nur teilweise umsetzen (Thema kommunaler Klimaschutz)
+- 6 von 55 Bürgerräte hatten keine effektive Nachwirkung
+- es wird nicht viel in Medien berichtet
+
+- Wovon hängt es ab, dass positive Auswirkungen erreicht werden? Gibt es spezifische Ressourcen für den gesamten Prozess für die politische Legitimation?
+- Wahrnehmbarkeit schaffen – Ressourcen für Öffentlichkeitsarbeit in der Lokalpresse
+- Internetseite auch für Vorschläge
+- Parallelveranstaltungen für &quot;Nicht-Ausgeloste&quot; schon für Information und Diskussion
+- Bei Problemen &quot;Feigenblatt&quot; weniger – eher Ressourcenproblem
+- Negativbeispiel – im Bund (Wissenschaftsbürgerrat) keine Abschlusspressemitteilung/Pressekonferenz
+
+- Es gibt keine Kontrollinstanz?
+- Es sollten entsprechende Regularien gesetzlich aufgestellt werden. Bspw. Belgien hat es auch zur Nachverfolgung der Ergebnisse und Umsetzungsberichte der Verwaltung &amp; Politik
+- Nachfolgende Veranstaltungen zwischen Ausgelosten und Politik und Umsetzungsproblemen
+
+- Gibt es Bürgerräte auch für Unternehmen/Verbände/Vereine?
+- Lässt sich bspw. überall einsetzen – auch im Öffentlich-Rechtlichen Rundfunk – siehe Diskussion um Rundfunkräte zur Stärkung der Akzeptanz des ÖRR
+- Beispiel Bolivien – Schülerinnensprecherwahl ausgelost – gibt &quot;Stilleren&quot; auch eine chance schon in der Schule.
+- Kassel hat BR zu SmartCity – um bürgerliche Interessen besser einzusammeln.
+
+- Gibt es einen Unterschied zwischen bürgerlicher Initiative und politischer Initiative
+- Man überzeugt Stadträte, einen Bürgerrat einzurichten, Freiburg, Stuttgart
+- ohne Anbindung an den Stadtrat wird das Interesse nicht entsprechend groß sein
+- Fördermittelklärung
+
+- Perspektiven für die Zukunft?
+- Es fehlt noch eine systematische Zusammenstellung &quot;Was braucht es?&quot;
+- Kommunen beraten
+- Leitfaden entwicklen, wie ein Bürgerrat ein- und umgesetzt werden kann.
+- Es gibt evtl. Landesmittel zur Einrichtung von BR für Kommunen
+
+- Wann gibt es Finanzen in NRW?
+- Man kann es vllt direkt an Grüne/CDU herantragen, um entsprechend Aufmerksamkeit zu schaffen
+
+- Und Finanzen auf Bundesebene?
+- 3 Mio. € für bundesweite Bürgerräte
+- Föderalismus – Kommunen besser ausstatten anstatt als Bittsteller immer an das Land treten zu müssen
+
+- Finanzbedarfe?
+- Abhängig von den Eingangskriterien – Dauer, Anzahl, Moderation
+- grobe Schätzung 1.000–1.500€ pro Person,p 4 Tage
+- Bonn: 700.000€ für Klimaforum
+
+- Software-Produkte zur Unterstützung?
+- &quot;Es geht los&quot; – ein Verein, der sich nur für Bürgerräte einsetzt
+- Für das Losverfahren (bspw. &quot;Sortition&quot;)
+
+- Wie verwaltet das Verfahren die Verwaltung?
+- Da ist keine konkrete Lösung bekannt
+- Vielleicht etwas für Softwareentwicklung-/-Hersteller geeignet</div></details></article><article class="oksp-card" id="oksp22-s3" data-id="s3" data-lane="3" data-tags="" data-notes="1" data-search="session 3 enkeltauglich z. b. nachhaltige &amp; klimafreundliche(s) leben, energiewechsel, buga, … beate petersen enkeltaugliche stadtentwicklung.
+&quot;ist das wohlstand oder kann das weg ?&quot;
+
+richtung buga kriterien
+
+teilnehmer: [namen entfernt]
+
+impuls
+bürgerenergie und steckersolar
+
+bürgerenergie und
+
+literatur
+- der energetische imperativ buch von hermann scheer
+- die klimaschutzlobby
+
+das denken in schubladen von der bewegung aufbrechen und themenübergreifend kooperieren.
+
+wir müssen in den ökologischen grenzen handeln
+tortendiagramm modell
+earth overshoot day von der bund jugend
+
+these: anreizmodell für die wirtschaft
+these: hoffen auf disruptiver welle. z.b. bürgerenergie
+
+literatur und podcastempfehlung:
+ulrike herrmann über das ende des kapitalismus - jung &amp; naiv: folge 605
+https://www.youtube.com/watch?v=x7p3o3brpww
+t.a.z. artikel: &quot;ist das wohlstand oder kann das weg ?&quot;
+
+positiv diskussion:
+- investition an klimaschutz: vermeidung von folgekosten
+- weniger ist mehr
+
+ob in wuppertal: buga als transformationspfad
+bürgerentscheid positiv, da die transformation versprochen wurde
+transformation der stadt. buga als datum und feierstunde und rückschau, wie die transformation gelang.
+
+exkurs: gemeinwohl bilanz
+in dortmund wird das jetzt auch gestartet.
+kreis höchster hat die bilanz schon.
+münster, aachen, köln sind auf dem weg.
+
+berührungsgruppen aktivieren und beteiligungsformen schaffen von organen (vereine, gemeinden, unternehmen)
+- lieferanten
+- eigentümer*innen
+- mitarbeitende
+- kundinnen
+- gesellschaftliches umfeld
+
+primat der politik.
+nicht die berater die gesetze für die ministerien schreiben, die diese dann ins parlament einbringen.
+koordiniertes vorgehen von verbänden um da gegen zu wirken
+
+politik und verwaltung müssen ihren bürgern vertrauen und rahmung für gestaltungsfreiheiten bilden.
+
+für die buga wurde eine gemeinnütziger gmbh gegründet die jetzt die koordinierung übernehmen soll (wirtschaftlicher teil).
+stadtgesellschaft muss sich jetzt parallel koordinieren
+
+buga+ idee: gesamtstädtische buga
+- buga für die menschen
+- - saniereung für die menschen fußgänger und fahrräder, öpnv)
+- - die alte bergbahn reaktivieren
+- - bürgergärten
+- - für die bewohner
+-&gt; mit dem konzept nach vorne vorgehen und nicht auf die machbarkeitsstudie warten
+-&gt; ort schaffen, wo man sich informieren kann.
+--&gt; auch digitale plattform, wo die beteiligungen sichtbar werden und beteiligungsmöglichkeiten aufgezeigt werden.
+--&gt; niederschwellige angebote.
+
+ideen der stadtverwaltung
+- seilbahn über den zoo
+- hängebrücke übers tal: königshöhe &lt;-&gt; nützenberg" data-pad="https://barcamps.eu/_pads/p/oknrw-barcamp-22-auf-augenhoehe_enkeltauglich" style="grid-row:2;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 3</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A206</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: Enkeltauglich öffnen</button><div class="oksp-part"><h4 class="oksp-title">Enkeltauglich</h4><p class="oksp-sub">z. B. nachhaltige &amp; klimafreundliche(s) Leben, Energiewechsel, BUGA, …</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Beate Petersen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Enkeltaugliche Stadtentwicklung.
+&quot;Ist das Wohlstand oder kann das weg ?&quot;
+
+Richtung Buga Kriterien
+
+Teilnehmer: [Namen entfernt]
+
+Impuls
+Bürgerenergie und Steckersolar
+
+Bürgerenergie und
+
+Literatur
+- Der Energetische Imperativ Buch von Hermann Scheer
+- Die Klimaschutzlobby
+
+Das Denken in Schubladen von der Bewegung aufbrechen und Themenübergreifend kooperieren.
+
+Wir müssen in den Ökologischen Grenzen Handeln
+Tortendiagramm Modell
+Earth Overshoot Day von der BUND Jugend
+
+These: Anreizmodell für die Wirtschaft
+These: Hoffen auf Disruptiver Welle. z.B. Bürgerenergie
+
+Literatur und Podcastempfehlung:
+Ulrike Herrmann über das Ende des Kapitalismus - Jung &amp; Naiv: Folge 605
+<a href="https://www.youtube.com/watch?v=x7p3o3bRpWw" target="_blank" rel="noopener">https://www.youtube.com/watch?v=x7p3o3bRpWw</a>
+T.A.Z. Artikel: &quot;Ist das Wohlstand oder kann das weg ?&quot;
+
+Positiv Diskussion:
+- Investition an Klimaschutz: Vermeidung von Folgekosten
+- Weniger ist Mehr
+
+OB in Wuppertal: Buga als Transformationspfad
+Bürgerentscheid positiv, da die Transformation versprochen wurde
+Transformation der Stadt. Buga als Datum und Feierstunde und Rückschau, wie die Transformation gelang.
+
+Exkurs: Gemeinwohl Bilanz
+In Dortmund wird das jetzt auch gestartet.
+Kreis Höchster hat die Bilanz schon.
+Münster, Aachen, Köln sind auf dem Weg.
+
+Berührungsgruppen aktivieren und Beteiligungsformen schaffen von Organen (Vereine, Gemeinden, Unternehmen)
+- Lieferanten
+- Eigentümer*innen
+- Mitarbeitende
+- Kundinnen
+- Gesellschaftliches Umfeld
+
+Primat der Politik.
+Nicht die Berater die Gesetze für die Ministerien schreiben, die diese dann ins Parlament einbringen.
+Koordiniertes Vorgehen von Verbänden um da gegen zu wirken
+
+Politik und Verwaltung müssen ihren Bürgern vertrauen und Rahmung für Gestaltungsfreiheiten bilden.
+
+Für die BuGa wurde eine gemeinnütziger GmbH gegründet die jetzt die Koordinierung übernehmen soll (Wirtschaftlicher Teil).
+Stadtgesellschaft muss sich jetzt parallel Koordinieren
+
+Buga+ Idee: Gesamtstädtische BuGa
+- Buga für die Menschen
+- - Saniereung für die Menschen Fußgänger und Fahrräder, ÖPNV)
+- - die alte Bergbahn reaktivieren
+- - Bürgergärten
+- - Für die Bewohner
+-&gt; Mit dem Konzept nach Vorne Vorgehen und nicht auf die Machbarkeitsstudie warten
+-&gt; Ort schaffen, wo man sich informieren kann.
+--&gt; Auch digitale Plattform, wo die Beteiligungen sichtbar werden und Beteiligungsmöglichkeiten aufgezeigt werden.
+--&gt; Niederschwellige Angebote.
+
+Ideen der Stadtverwaltung
+- Seilbahn über den Zoo
+- Hängebrücke übers Tal: Königshöhe &lt;-&gt; Nützenberg</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp22-slot-1200"><h3 class="oksp-slot-h" id="oksp22-slot-1200" style="grid-row:3;grid-column:1"><span>12:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp22-s4" data-id="s4" data-lane="1" data-tags="" data-notes="1" data-search="session 4 twitter-untergang: mastodon für anfänger christopher reinbothe community ist/war bei twitter
+
+* account vom &quot;von der heydt museum&quot; gesperrt, da nicht offiziell
+* schweberingbahn
+* mastodon ist nicht twitter
+* twitter mitarbeiter haben eine eigene instanz, um frei über twitter zu reden
+* nur opensource und denzentral ist nicht direkt gut
+* wer moderiert mastodon?
+* socaial.coop ist genopssenschaft
+* vivaldi.social ist vom brwoser hesteller
+* digitalcourage haben eine instanz und kostet 1€ pro monat
+* ruhr.social sehr frühe inszanz aus der region
+* vhs.socila
+*
+
+activity pub: standard für fediverse, der dafür sorgt, dass verschiedene server miteinander kommunizieren können (wie ich mails zwischen verschiedenen mailprovidern senden kann)
+
+mit im activity sind pixelfed, peertube, bookwyrm
+
+*kann man unterneinander kommunizieren? ja, unter den fediverse instanzen, aber nicht zu twitter
+* vor und nachteil ist, dass es nicht mehr die eine instanz/client gibt
+* instanz moderator kann/muss instanzen blocken
+* wie geht es mit dem oknrw twitter account weiter?
+** account oder gar eigene instanz?
+* wie kann ich die follower mit nehmen? es gibt tools, die versuchen die alten follower zu erreichen.
+* will man crossposten? in beide richtungen?
+* kann ich meine follower auf eine andere instanz umziehen? ja, mastodon kann follower mit nehmen
+* was passiert, wenn auch mastodon eingestellt wird? instanzen können schließen, aber man kann die daten mit nehmen
+* barrierefreiheit bei mastodon
+** es gibt content warning
+** man soll bildbeschreibungen pflegen
+* twitter nutzen auch menschen die gehört werden müssen (z.b: menschenrechte,iran, etc)
+* mastodon ist nicht twitter
+* keine werbung
+* chronologisch und nicht durch einen algo generierte timeline
+* mastodon im experten modus ist wie tweetdeck
+* oknrw anmeldung noch auf twitter
+* eine instanz für alle kommunen? würde auch verifizierung ermöglichen
+
+link: screencasts zur einrichtung von mastodon von nele hirsch @ebildungslabor https://twitter.com/ebildungslabor/status/1591566716261244930?s=46&amp;t=ch_3bw9hyyaua1i6r6dn3a" data-pad="https://barcamps.eu/_pads/p/279b7ba457e7036a5ff9b20d19afdf6993312715" style="grid-row:3;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 4</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: Twitter-Untergang: Mastodon für Anfänger öffnen</button><div class="oksp-part"><h4 class="oksp-title">Twitter-Untergang: Mastodon für Anfänger</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Christopher Reinbothe</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Community ist/war bei Twitter
+
+* Account vom &quot;von der Heydt Museum&quot; gesperrt, da nicht offiziell
+* Schweberingbahn
+* Mastodon ist nicht Twitter
+* Twitter Mitarbeiter haben eine eigene Instanz, um frei über Twitter zu reden
+* Nur OpenSource und denzentral ist nicht direkt gut
+* Wer moderiert Mastodon?
+* socaial.coop ist Genopssenschaft
+* vivaldi.social ist vom Brwoser Hesteller
+* Digitalcourage haben eine Instanz und kostet 1€ pro Monat
+* ruhr.social sehr frühe Inszanz aus der Region
+* vhs.socila
+*
+
+Activity pub: standard für FeDiverse, der dafür sorgt, dass verschiedene Server miteinander kommunizieren können (wie ich Mails zwischen verschiedenen Mailprovidern senden kann)
+
+Mit im Activity sind Pixelfed, Peertube, Bookwyrm
+
+*Kann man unterneinander Kommunizieren? Ja, unter den Fediverse Instanzen, aber nicht zu Twitter
+* Vor und Nachteil ist, dass es nicht mehr die eine Instanz/Client gibt
+* Instanz Moderator kann/muss Instanzen blocken
+* Wie geht es mit dem oknrw Twitter Account weiter?
+** Account oder gar eigene Instanz?
+* Wie kann ich die Follower mit nehmen? Es gibt Tools, die versuchen die alten Follower zu erreichen.
+* Will man crossposten? In beide Richtungen?
+* Kann ich meine Follower auf eine andere Instanz umziehen? Ja, Mastodon kann Follower mit nehmen
+* Was passiert, wenn auch Mastodon eingestellt wird? Instanzen können schließen, aber man kann die Daten mit nehmen
+* Barrierefreiheit bei Mastodon
+** Es gibt Content Warning
+** Man soll Bildbeschreibungen pflegen
+* Twitter nutzen auch Menschen die gehört werden müssen (z.B: Menschenrechte,Iran, etc)
+* Mastodon ist nicht Twitter
+* keine werbung
+* chronologisch und nicht durch einen Algo generierte Timeline
+* Mastodon im Experten modus ist wie Tweetdeck
+* oknrw anmeldung noch auf Twitter
+* Eine Instanz für alle Kommunen? Würde auch verifizierung ermöglichen
+
+Link: Screencasts zur Einrichtung von Mastodon von Nele Hirsch @ebildungslabor <a href="https://twitter.com/ebildungslabor/status/1591566716261244930?s=46&amp;t=CH_3BW9hyYAuA1i6R6Dn3A" target="_blank" rel="noopener">https://twitter.com/ebildungslabor/status/1591566716261244930?s=46&amp;t=CH_3BW9hyYAuA1i6R6Dn3A</a></div></details></article><article class="oksp-card" id="oksp22-s5" data-id="s5" data-lane="2" data-tags="" data-notes="1" data-search="session 5 unternehmen in offener/öffentlicher infrastruktur lösung und problem zugleich? ernesto ruge thema &quot;kulturwandel&quot;
+
+welche rolle haben unternehmen? vor allem in öffentlicher infrastruktur
+auslöser war einladung bundesverkehrsministerium an die okfn
+
+starke regelungen – aber auch mit zivilgesellschaft aber halt auch unternehmen
+
+punkt der zivilgesellschaft: unterschied leuchttürme vs. infrastrukturbetrieb
+wer hat kontrolle, wie funktioniert so ein prozess?
+
+der vdv hat sich eher für &quot;geheimhalten&quot; ausgesprochen – &quot;google nimmt uns alles weg&quot;.
+
+die öffentliche hand weiß oft nicht, was sie eigentlich möchte und kauft es extern ein – hierbei ist es natürlich der &quot;job&quot; des unternehmens, geld zu machen.
+
+unternehmen führen hoheitliche dinge aus.
+
+frage der rollen(definition): wer macht eigentlich was und warum? unternehmen vs. öffentliche hand
+
+möglichkeit der schaffung von aör: fragen von besetzung und kontrolle
+zweite variante aus bürgerlicher sicht: stiftungswesen (hier spielen auch parteien eine rolle), gesellschaftlice orientierung
+dritte form: gründung einer ggmbh, ausschließlich gemeinnütziger zweck (diese form bisher recht unbekannt)
+es gibt ansätze: diese sind oft nicht bekannt oder vielleicht politisch nicht gewollt - und daher &quot;bewusst nicht bekannt&quot;
+
+das wissen innerhalb der öffentlichen verwaltung ist häufig nicht gegeben – gerade in kleineren kommunen und auch in kreistagen.  das ozg ist ein schönes beispiel für ein entsprechendes zielscheitern. man nimmt das, was da ist. da kennt man das ökosystem. microsoft und sap sind etabliert. die ressourcen sind endlic. qualifiziertes personal ist das nächste problem auch für umsetzungen.
+
+daneben zu betrachten: sachverständigenwesen!
+vor gericht z.b. schon gelöst, über sachverständige etc.
+nachdenken über eine art beirat oder digitalen aufsichtsrat
+was heißt &quot;infraktruktur&quot;? auch im bereich daten und (open source) software
+repository von software, die man in kommunen in deutschland verteilen kann
+gesetze von eu zur abrechnung von streuobstwiesen -&gt; ergebnis: jedes land entwickelt dafür selbst eine lösung, die alle anders sind
+digitale koordinierungsstelle, die sachverständige einlädt
+normierung: datenpakete, softwarebausteine, etc.
+exkurs: gaia-x, ganz viel papier schwarz gemacht werden, aber nichts konkretes umgesetzt
+unternehmen haben sich diese themen dann geschnappt und damit auch den kommunen weggeschnappt
+
+referenz – postillon-artikel &quot;bezahlung für die nutzung der ampel&quot; – und in der echten welt muss für die daten der ampel gezahlt werden.
+
+frage des kulturwandels und hierarchien in verwaltungen
+es geht um mehrheiten
+in der ausbildung muss im bereich der haltung und der kultur etwas passieren, damit es in zukunft besser werden kann.
+
+&quot;guten tag, ich arbeite in der kommune – ich kenne das bild von der anderen seite.&quot;
+hierbei entsteht eine abhängigkeit. sachverständige sind auch nicht neutral. verbände, die es sich leisten können, themen durchgehend zu platzieren. du musst leute bezahlen können, dies kontinuierlich machen zu können. anhörungstermin, stellungnahme – das ist nur ganz wenigen vorbehalten, um hier aktiv mitmachen zu können. beurteilungskompetenz seitens der verwaltung fehlt. gerade auch auf technischer ebene (vergleich &quot;blockchain&quot; und &quot;ki&quot;). die verwaltung muss sich digitale kompetenz selber raufschaffen. aber sie erkennt es nicht, als herausforderung.
+einwurf &quot;ausbildungsvorgaben&quot;
+das technische ist schneller als die rechtsgebung.
+
+viele sogenannte sachverständige haben doppelrolle, z.b. beratungsgesellschaften die an gesetzen mitarbeiten und ihre klienten dann sehr passgenau beraten (können).
+entweder-oder schaffen und doppelrolle auflösen.
+aber: wer hat zeit, das zu tun? also nur das eine oder das andere?
+unternehmehmen? zivilgesellschaft? hier wird es problematisch.
+
+die kommune kann die menschen nicht bezahlen, die &quot;wirklich&quot; das wissen haben. man müsste sich als berater finanziell halbieren. respekt an die fitko – aber das gibt es halt nicht auf der kommunalen ebene. um beigeordneter zu werden, muss man jurist sein. da sind keine itler, keine sozialpädagogen. persönlich ist man zeitlich und finanziell stark begrenzt. bei landkreisen wird beratung denkbar.
+
+wo versammelt sich die kompetenz? wohl eher auf landesebene. was wäre wünschenswert? cio des landes? wo man sich andocken könnte? ähnlich wie mal angedacht beim ozg (ja, das ist ein schmerzpunkt). also, wie kommt man da raus und kann in kleinen schritten vorankommen. ideenentwicklung auch aus der zivilgesellschaft für die politik.
+
+thema zivilgesellschaft ist sehr wichtig, z.b. über gemeinwohlorientierte unternehmen
+[name entfernt] macht das beruflich und auch privat - doppelrolle; und möchte da eigentlich raus
+govtech-firma, civictech -&gt; idee entsteht, firma setzt das um; diskussion: bürger:innen bekommen das, was im gesetz steht und nicht das, was sie brauchen
+zivilgesellschaft ganz am ende der nahrungskette
+&quot;oligarchen unserer demokratie&quot;, was jetzt aber nicht negativ gemeint ist!
+gesetz -&gt; geld --&gt; ok, ich mache das so. bürger:innen können damit dann aber nichts anfangen.
+civictech-firmen (gemeinwohlorientiert) werden platt gemacht, überleben nicht lange (z.b. unternehmen zu terminvergabe in berlin)
+civictech-firma heißt ja nicht, dass man sich als ceo o.ä. kein gutes gehalt auszahlen kann
+doppelrollen sind zumutung und kompromiss, den wir hier erleben
+man hofft aus der zivilgesellschaft etwas bewegen und beitragen zu können.
+man kommt aber zu keiner lösung auf die frage: wie könnte man in deutschland neben govtech auch civictech etablieren? was können hier ansätze sein?
+
+bestätigung zur änderung, mehr flexibilität nötig. es muss konzeptionell in die verwaltung kommen, um in der lehre ausgerollt zu werden.
+
+schmerzpunkt ozg. wo können unternehmen gut mitwirken, ggf. auch zivilgesellschaft und was ist staatsaufgabe?
+ozg hat alles falsch gemacht. bis ende 2022 werden wir nicht so weit kommen, wie wir wollen.
+problem, was dabei entstanden ist: was müsste man eigentlich bereitstellen, damit es funktioniert?
+es entstanden eigentlich sinnvolle konzepte/ideen, z.b. efa.
+rahmenbedingungen wurden nicht geschaffen, um es vernünftig umzusetzen.
+wir haben efa-lösungen, wissen aber nicht, wie wir sie in verwaltungen einsetzen sollen.
+häufig proprietär oder rechtlich komplex weiterzuverwenden.
+wenn wir schon geld dafür zahlen, wollen wir es offen und wiederverwendbar haben (sicht der zivilgesellschaft). die change zur zusammenarbeit mit der zivilgesellschaft hat das ozg versemmelt.
+gemeinsame arbeit an lösungen als chance wurde verpasst.
+da die basis jetzt fehlt, könnte man auch wieder von vorne anfangen.
+
+(seiteneinwand zur ausbildung)
+konzepte zur ausbildung in der verwaltung? wie kann man das ändern?
+
+auf die nutzerführung/freundlichkeit zu gehen, sei ja im wesen der verwaltung. wir müssen etwas ändern, sonst fährt der laden vor die wand. solche leute gibt es, man muss ihnen den raum geben. das ist jedoch individuell. strukturell geht es nur gesetzlich. es gibt aktuell jedoch keinen konzeptionellen ansatz auch nicht im entwurf.
+
+wir brauchen auf jeden fall unternehmen für die digitalisierung der verwaltungen, weil einfach viel zu viel zu tun ist. ohne geht's nicht.
+civictech kann das nicht komplett abbilden, nicht in dem maße, wie wir das brauchen.
+wo sind sinnvolle punkte, wo civictech eingesetzt werden kann und welche verantwortlichkeiten bestehen da?
+was wir vermutlich wirklich brauchen: gezielte, bessere beauftragung. verwaltungen müssen nicht alles selbst können, sondern aufgaben und aufträge vergeben können.
+dazu gehört ein verständnis für die probleme und die kompetenz, die richtigen fragen stellen zu können.
+benutzerorientierung und gebrauchstauglichkeit: z.b. barrierefreiheit auch ein sehr wichtiges thema, was zu wenig betrachtet wird.
+lösungen müssen verstanden werden können und einfach nutzbar sein.
+das verständnis dafür ist bei verwaltungen kaum oder nicht vorhanden.
+keine ahnung, wie man das anpacken kann. aber es ist sehr wichtig.
+dokumentation von anforderungen, software, etc. wichtig. und am besten open source.
+
+innovation in diesem komplex unterbringen ist auch die herausforderung der art der beauftragung: fehlende nutzerfeedbacks, es passt ales nicht in den auftragsrahmen hinein. begrenzten wettbewerb aufmachen, sofern es gewisse standards gibt. um einen prozess mitzugeben. vielleicht auch mit zertifizierung.
+
+es gibt standards. diese beschränken sich aber derzeit auf die daten (fachanwendungen, portale, etc.).
+verwaltungen können nichts mit anforderungen an definierte datenfelder anfangen (als beispiel handelsregister). sprechen verschiedener sprachen auf den unterschiedlichen seiten. warum werden feste datenfelder gebraucht anstatt freitextfelder?! solche gespräche ziehen sich über wochen und monate.
+
+kurzfazit: die verwaltung benötigt mehr kompetenzen – auch noch der aspekt civitech – zertifikate sind nicht unbedingt &quot;super&quot; – aber der grundaspekt dahinter, wen man wie beauftragen könnte (auch bei ausschreibungen) kann es hilfreich sein. ähnlich bei stadtwerken – wem die daten gehören." data-pad="https://barcamps.eu/_pads/p/2a5beabc7b45669eec88462fe167b12f619d9f79" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 5</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: Unternehmen in offener/öffentlicher Infrastruktur öffnen</button><div class="oksp-part"><h4 class="oksp-title">Unternehmen in offener/öffentlicher Infrastruktur</h4><p class="oksp-sub">Lösung und Problem zugleich?</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ernesto Ruge</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Thema &quot;Kulturwandel&quot;
+
+Welche Rolle haben Unternehmen? Vor allem in öffentlicher Infrastruktur
+Auslöser war Einladung Bundesverkehrsministerium an die OKFN
+
+Starke Regelungen – aber auch mit Zivilgesellschaft aber halt auch Unternehmen
+
+Punkt der Zivilgesellschaft: Unterschied Leuchttürme vs. Infrastrukturbetrieb
+Wer hat Kontrolle, wie funktioniert so ein Prozess?
+
+Der VDV hat sich eher für &quot;Geheimhalten&quot; ausgesprochen – &quot;Google nimmt uns alles weg&quot;.
+
+Die öffentliche Hand weiß oft nicht, was sie eigentlich möchte und kauft es extern ein – hierbei ist es natürlich der &quot;Job&quot; des Unternehmens, Geld zu machen.
+
+Unternehmen führen hoheitliche Dinge aus.
+
+Frage der Rollen(definition): Wer macht eigentlich was und warum? Unternehmen vs. öffentliche Hand
+
+Möglichkeit der Schaffung von AöR: Fragen von Besetzung und Kontrolle
+Zweite Variante aus bürgerlicher Sicht: Stiftungswesen (hier spielen auch Parteien eine Rolle), gesellschaftlice Orientierung
+Dritte Form: Gründung einer gGmbh, ausschließlich gemeinnütziger Zweck (diese Form bisher recht unbekannt)
+Es gibt Ansätze: diese sind oft nicht bekannt oder vielleicht politisch nicht gewollt - und daher &quot;bewusst nicht bekannt&quot;
+
+Das Wissen innerhalb der öffentlichen Verwaltung ist häufig nicht gegeben – gerade in kleineren Kommunen und auch in Kreistagen.  Das OZG ist ein schönes Beispiel für ein entsprechendes Zielscheitern. Man nimmt das, was da ist. Da kennt man das Ökosystem. Microsoft und SAP sind etabliert. Die Ressourcen sind endlic. Qualifiziertes Personal ist das nächste Problem auch für Umsetzungen.
+
+Daneben zu betrachten: Sachverständigenwesen!
+Vor Gericht z.B. schon gelöst, über Sachverständige etc.
+Nachdenken über eine Art Beirat oder digitalen Aufsichtsrat
+Was heißt &quot;Infraktruktur&quot;? Auch im Bereich Daten und (Open Source) Software
+Repository von Software, die man in Kommunen in Deutschland verteilen kann
+Gesetze von EU zur Abrechnung von Streuobstwiesen -&gt; Ergebnis: jedes Land entwickelt dafür selbst eine Lösung, die alle anders sind
+Digitale Koordinierungsstelle, die Sachverständige einlädt
+Normierung: Datenpakete, Softwarebausteine, etc.
+Exkurs: GAIA-X, ganz viel Papier schwarz gemacht werden, aber nichts Konkretes umgesetzt
+Unternehmen haben sich diese Themen dann geschnappt und damit auch den Kommunen weggeschnappt
+
+Referenz – Postillon-Artikel &quot;Bezahlung für die Nutzung der Ampel&quot; – und in der echten Welt muss für die Daten der Ampel gezahlt werden.
+
+Frage des Kulturwandels und Hierarchien in Verwaltungen
+es geht um Mehrheiten
+In der Ausbildung muss im Bereich der Haltung und der Kultur etwas passieren, damit es in Zukunft besser werden kann.
+
+&quot;Guten Tag, ich arbeite in der Kommune – ich kenne das Bild von der anderen Seite.&quot;
+Hierbei entsteht eine Abhängigkeit. Sachverständige sind auch nicht neutral. Verbände, die es sich leisten können, Themen durchgehend zu platzieren. Du musst Leute bezahlen können, dies kontinuierlich machen zu können. Anhörungstermin, Stellungnahme – das ist nur ganz wenigen vorbehalten, um hier aktiv mitmachen zu können. Beurteilungskompetenz seitens der Verwaltung fehlt. Gerade auch auf technischer Ebene (Vergleich &quot;Blockchain&quot; und &quot;KI&quot;). Die Verwaltung muss sich digitale Kompetenz selber raufschaffen. Aber sie erkennt es nicht, als Herausforderung.
+Einwurf &quot;Ausbildungsvorgaben&quot;
+Das Technische ist schneller als die Rechtsgebung.
+
+Viele sogenannte Sachverständige haben Doppelrolle, z.B. Beratungsgesellschaften die an Gesetzen mitarbeiten und ihre Klienten dann sehr passgenau beraten (können).
+Entweder-oder schaffen und Doppelrolle auflösen.
+Aber: Wer hat Zeit, das zu tun? Also nur das eine oder das andere?
+Unternehmehmen? Zivilgesellschaft? Hier wird es problematisch.
+
+Die Kommune kann die Menschen nicht bezahlen, die &quot;WIRKLICH&quot; das Wissen haben. Man müsste sich als Berater finanziell halbieren. Respekt an die FITKO – aber das gibt es halt nicht auf der kommunalen Ebene. Um Beigeordneter zu werden, muss man Jurist sein. Da sind keine ITler, keine Sozialpädagogen. Persönlich ist man zeitlich und finanziell stark begrenzt. Bei Landkreisen wird Beratung denkbar.
+
+Wo versammelt sich die Kompetenz? Wohl eher auf Landesebene. Was wäre wünschenswert? CIO des Landes? Wo man sich andocken könnte? Ähnlich wie mal angedacht beim OZG (Ja, das ist ein Schmerzpunkt). Also, wie kommt man da raus und kann in kleinen Schritten vorankommen. Ideenentwicklung auch aus der Zivilgesellschaft für die Politik.
+
+Thema Zivilgesellschaft ist sehr wichtig, z.B. über gemeinwohlorientierte Unternehmen
+[Name entfernt] macht das beruflich und auch privat - Doppelrolle; und möchte da eigentlich raus
+GovTech-Firma, CivicTech -&gt; Idee entsteht, Firma setzt das um; Diskussion: Bürger:innen bekommen das, was im Gesetz steht und nicht das, was sie brauchen
+Zivilgesellschaft ganz am Ende der Nahrungskette
+&quot;Oligarchen unserer Demokratie&quot;, was jetzt aber nicht negativ gemeint ist!
+Gesetz -&gt; Geld --&gt; Ok, ich mache das so. Bürger:innen können damit dann aber nichts anfangen.
+CivicTech-Firmen (gemeinwohlorientiert) werden platt gemacht, überleben nicht lange (z.B. Unternehmen zu Terminvergabe in Berlin)
+CivicTech-Firma heißt ja nicht, dass man sich als CEO o.ä. kein gutes Gehalt auszahlen kann
+Doppelrollen sind Zumutung und Kompromiss, den wir hier erleben
+Man hofft aus der Zivilgesellschaft etwas bewegen und beitragen zu können.
+Man kommt aber zu keiner Lösung auf die Frage: Wie könnte man in Deutschland neben GovTech auch CivicTech etablieren? Was können hier Ansätze sein?
+
+Bestätigung zur Änderung, mehr Flexibilität nötig. Es muss konzeptionell in die Verwaltung kommen, um in der Lehre ausgerollt zu werden.
+
+Schmerzpunkt OZG. Wo können Unternehmen gut mitwirken, ggf. auch Zivilgesellschaft und was ist Staatsaufgabe?
+OZG hat alles falsch gemacht. Bis Ende 2022 werden wir nicht so weit kommen, wie wir wollen.
+Problem, was dabei entstanden ist: Was müsste man eigentlich bereitstellen, damit es funktioniert?
+Es entstanden eigentlich sinnvolle Konzepte/Ideen, z.B. EfA.
+Rahmenbedingungen wurden nicht geschaffen, um es vernünftig umzusetzen.
+Wir haben EfA-Lösungen, wissen aber nicht, wie wir sie in Verwaltungen einsetzen sollen.
+Häufig proprietär oder rechtlich komplex weiterzuverwenden.
+Wenn wir schon Geld dafür zahlen, wollen wir es offen und wiederverwendbar haben (Sicht der Zivilgesellschaft). Die Change zur Zusammenarbeit mit der Zivilgesellschaft hat das OZG versemmelt.
+Gemeinsame Arbeit an Lösungen als Chance wurde verpasst.
+Da die Basis jetzt fehlt, könnte man auch wieder von vorne anfangen.
+
+(Seiteneinwand zur Ausbildung)
+Konzepte zur Ausbildung in der Verwaltung? wie kann man das ändern?
+
+Auf die Nutzerführung/Freundlichkeit zu gehen, sei ja im Wesen der Verwaltung. Wir müssen etwas ändern, sonst fährt der Laden vor die Wand. Solche Leute gibt es, man muss ihnen den Raum geben. Das ist jedoch individuell. Strukturell geht es nur gesetzlich. Es gibt aktuell jedoch keinen konzeptionellen Ansatz auch nicht im Entwurf.
+
+Wir brauchen auf jeden Fall Unternehmen für die Digitalisierung der Verwaltungen, weil einfach viel zu viel zu tun ist. Ohne geht's nicht.
+CivicTech kann das nicht komplett abbilden, nicht in dem Maße, wie wir das brauchen.
+Wo sind sinnvolle Punkte, wo CivicTech eingesetzt werden kann und welche Verantwortlichkeiten bestehen da?
+Was wir vermutlich wirklich brauchen: gezielte, bessere Beauftragung. Verwaltungen müssen nicht alles selbst können, sondern Aufgaben und Aufträge vergeben können.
+Dazu gehört ein Verständnis für die Probleme und die Kompetenz, die richtigen Fragen stellen zu können.
+Benutzerorientierung und Gebrauchstauglichkeit: z.B. Barrierefreiheit auch ein sehr wichtiges Thema, was zu wenig betrachtet wird.
+Lösungen müssen verstanden werden können und einfach nutzbar sein.
+Das Verständnis dafür ist bei Verwaltungen kaum oder nicht vorhanden.
+Keine Ahnung, wie man das anpacken kann. Aber es ist sehr wichtig.
+Dokumentation von Anforderungen, Software, etc. wichtig. Und am besten Open Source.
+
+Innovation in diesem Komplex unterbringen ist auch die Herausforderung der Art der Beauftragung: fehlende Nutzerfeedbacks, es passt ales nicht in den Auftragsrahmen hinein. Begrenzten Wettbewerb aufmachen, sofern es gewisse Standards gibt. Um einen Prozess mitzugeben. Vielleicht auch mit Zertifizierung.
+
+Es gibt Standards. Diese beschränken sich aber derzeit auf die Daten (Fachanwendungen, Portale, etc.).
+Verwaltungen können nichts mit Anforderungen an definierte Datenfelder anfangen (als Beispiel Handelsregister). Sprechen verschiedener Sprachen auf den unterschiedlichen Seiten. Warum werden feste Datenfelder gebraucht anstatt Freitextfelder?! Solche Gespräche ziehen sich über Wochen und Monate.
+
+Kurzfazit: die Verwaltung benötigt mehr Kompetenzen – auch noch der Aspekt CiviTech – Zertifikate sind nicht unbedingt &quot;super&quot; – aber der Grundaspekt dahinter, wen man wie beauftragen könnte (auch bei Ausschreibungen) kann es hilfreich sein. Ähnlich bei Stadtwerken – wem die Daten gehören.</div></details></article><div class="oksp-gap" style="grid-row:3;grid-column:4" aria-hidden="true"></div></section>
+<section class="oksp-slot" aria-labelledby="oksp22-slot-1400"><h3 class="oksp-slot-h" id="oksp22-slot-1400" style="grid-row:4;grid-column:1"><span>14:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp22-s6" data-id="s6" data-lane="1" data-tags="" data-notes="1" data-search="session 6 smart urban gardening – augenhöhe auf bodenhöhe sam zeini es gibt technische probleme zwischen apple und dem hdmi-eingang des fernsehers. ein thinkpad schafft abhilfe.
+
+grundlagen lorawan. als handreichung wird ein feuchtigkeitssensor mit angeschlossenem lorawan-adapter durch die reihen gereicht.
+
+&quot;gartenlust&quot;  – ein grafana-dashboard zeigt die aktuelle bodenfeuchtigkeit der chili-pflanze, die ca. 2 straßen weiter in einer wohnung platziert ist.
+
+ei lokaler landwirt stellt 80qm parzellen zur verfügung. dort wird gemüse angebaut. dieses jahr wieder bei der dürre muss gegossen werden, aber häufig wird zu oft gegossen. der boden dort hält normalerweise viel wasser. bevor die leute mit dem auto aus elberfeld nac hvohwinkel fahren und viel sprit verbrennen, lässt sich die bodenfeuchtigkeit vor ort messen und festellen ob überhaupt ein giessen notwendig ist.
+
+mittels &quot;nodered&quot;  als &quot;low-code&quot;-plattform sind aktuell sehr &quot;hip&quot; – dies für iot-geräte angedacht ist. die abrufe und datenübernahmen in datenbanken erfolgen also nicht &quot;händisch&quot; programmiert, sondern über ein grafisches interface &quot;zusammengeklickt&quot;.
+
+es lassen sich informationen per e-mail übertragen oder auch über telegram oder direkt twitter.
+
+die stadt wuppertal könnte sich freuen, wenn sie heute hier vor ort wären – aber dann muss die stadt im nachhinein informiert werden.
+
+gemüsediebstahl ist ein problem – aber ein diebstahl der sensoren kommt nict vor, denn die sensoren lassen sich ja angeschlossen auch im netz identifizieren.
+
+im nächsten schritt geht es darum die &quot;urbanen gärten&quot; hier mit anzubinden – neue sichere plätze mit schutz vor vandalismus sind erstrebenswert.
+
+*diskussion
+
+(&quot;oh, die pflanze muss jetzt dringend gegossen werden.&quot;)
+
+fördermittel beantragen? wie?
+- über die stabstelle bürgerbeteiligung &quot;2000 x 1000€&quot; für mikroprojekte der stadt wuppertal bzw. &quot;deutsche ehrenamtsstiftung&quot;. und es ist freizeitliches engagement.
+
+- engagiert in nrw – ab 1. januar 2023 wird es in nrw entsprechend neue fördertöpfe geben.
+
+frage zu hardware
+- hardware leider chinesisch. ttn als hersteller bekommt technisch die identifizierung des gerätes nach anschluss übermittelt.
+- seiteneinwurf – der chipsatz lässt sich &quot;befreien&quot; (flashen) – / arduino-umgebung
+
+kosten für software?
+- regulär opensource bzw. &quot;free&quot;-editions
+- grafana – in der communityedition – https://grafana.com/
+- nodered – https://nodered.org/
+- influxdb – https://www.influxdata.com/get-influxdb/
+
+raspberrys waren beantragt, sind aber nicht preis-/leistungstechnisch tragbar aktuell – ärgerlicherweise war &quot;raspberry&quot; wörtlich im antrag.
+
+bei lorawan ist datensparsamkeit pflicht – die datenrate liegt bei max. 50kb/s – und nach möglichkeit so wenig wie möglich daten übertragen, jedes byte muss eingespart werden. alle unnötigen metadaten werden vor versand verworfen. die zeitlichen abfragen sollten möglichst selten sein. um die 2 minuten.
+
+andere bereiche wären bspw. parkplätze, hochwasser.
+
+es gibt auch fertige datenbanken über böden und pflanzen in kombination mit ph-wert, um bessere &quot;gärtnerei-ergebnisse&quot; zu erzielen.
+
+gibt es eine landkarte?
+- &quot;the things network map&quot; wird gezeigt und explizit wuppertal rausgesucht. die stadt wuppertal betreibt selber lorawan-gateway, gefördert über das land nrw aus der letzten legislatur. (wuppertal ist eine der modellkommunen).
+
+&quot;lorawan ist das &quot;freifunk&quot; der iot&quot; – &quot;und man braucht keine lizenz, um selber ein gateway bauen zu dürfen.&quot;
+
+- &quot;bürgerbudget&quot; – lorawan als &quot;wanderbudget&quot;? um gezielt pflanzen wechselnd überwachen, um grenzwerte zu ermitteln. und hierbei vllt. größer aufziehen auch für die &quot;urbanen gärten&quot;.
+
+- &quot;bits und bäume&quot; als feststehender begriff, um bäume zu schützen (ph-werte, feuchtigkeit…)
+
+- smarte landwirtschaft und agrarbereiche sind grundsätzlich parteiübergreind (also nicht nur einfach cdu/grüne)
+
+- ag umweltschutz schwelm – leitfaden &quot;zukunft stadtbau&quot; – bevor ich pflanze, ob das erdrecih überhaupt für pflanzen geeignet ist. https://agu-schwelm.de (aktuell http error 500)
+
+- parkplatzüberwachung auch eine möglichkeit.
+
+- grünflächenamt mit einbezogen – unsicher. die machen nur das notwendigste. es gibt bürgerinitiativen, patenschften, die hier mithelfen.
+
+- vielzahl an sensoren, radarsensoren, menschenerfassung (zähler) – die frage ist, was sinnvoll ist. parksensoren &quot;umdrehen&quot;, um zugeparkte stellen zu ermitteln, dass das ordnungsamt für die feuerwehr abschleppen kann.
+
+- positiver werbeblock: workshop von [name entfernt] zu dem thema beim &quot;hackday in moers&quot; –18. &amp; 19. märz 2023
+- rpi-locator (als einkaufsempfehlung) wenn man mal einen raspi kaufen möchte.
+- auf rückfrage – region für oer-erkenschwick? recklinghausen – die evangelische kirchengemeinde betreibt lorawan-gateways
+- erste überlegungen lorawan für die buga 2031" data-pad="https://barcamps.eu/_pads/p/874a744194acb21561cd3837a469baa423358bdb" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 6</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Smart Urban Gardening – Augenhöhe auf Bodenhöhe öffnen</button><div class="oksp-part"><h4 class="oksp-title">Smart Urban Gardening – Augenhöhe auf Bodenhöhe</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sam Zeini</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Es gibt technische Probleme zwischen Apple und dem HDMI-Eingang des Fernsehers. Ein ThinkPad schafft Abhilfe.
+
+Grundlagen LoraWAN. Als Handreichung wird ein Feuchtigkeitssensor mit angeschlossenem LoraWAN-Adapter durch die Reihen gereicht.
+
+&quot;Gartenlust&quot;  – ein Grafana-Dashboard zeigt die aktuelle Bodenfeuchtigkeit der Chili-Pflanze, die ca. 2 Straßen weiter in einer Wohnung platziert ist.
+
+Ei lokaler Landwirt stellt 80qm Parzellen zur Verfügung. Dort wird Gemüse angebaut. Dieses Jahr wieder bei der Dürre muss gegossen werden, aber häufig wird zu oft gegossen. Der Boden dort hält normalerweise viel Wasser. Bevor die Leute mit dem auto aus Elberfeld nac hVohwinkel fahren und viel Sprit verbrennen, lässt sich die Bodenfeuchtigkeit vor Ort messen und festellen ob überhaupt ein Giessen notwendig ist.
+
+Mittels &quot;NodeRed&quot;  als &quot;Low-Code&quot;-Plattform sind aktuell sehr &quot;hip&quot; – dies für IoT-Geräte angedacht ist. Die Abrufe und Datenübernahmen in Datenbanken erfolgen also nicht &quot;händisch&quot; programmiert, sondern über ein grafisches Interface &quot;zusammengeklickt&quot;.
+
+Es lassen sich Informationen per E-Mail übertragen oder auch über Telegram oder direkt Twitter.
+
+Die Stadt Wuppertal könnte sich freuen, wenn Sie heute hier vor Ort wären – aber dann muss die Stadt im Nachhinein informiert werden.
+
+Gemüsediebstahl ist ein Problem – aber ein Diebstahl der Sensoren kommt nict vor, denn die Sensoren lassen sich ja angeschlossen auch im Netz identifizieren.
+
+Im nächsten Schritt geht es darum die &quot;Urbanen Gärten&quot; hier mit anzubinden – neue sichere Plätze mit Schutz vor Vandalismus sind erstrebenswert.
+
+*Diskussion
+
+(&quot;Oh, die Pflanze muss jetzt dringend gegossen werden.&quot;)
+
+Fördermittel beantragen? Wie?
+- Über die Stabstelle Bürgerbeteiligung &quot;2000 x 1000€&quot; für Mikroprojekte der Stadt Wuppertal bzw. &quot;Deutsche Ehrenamtsstiftung&quot;. Und es ist freizeitliches Engagement.
+
+- Engagiert in NRW – ab 1. Januar 2023 wird es in NRW entsprechend neue Fördertöpfe geben.
+
+Frage zu Hardware
+- Hardware leider chinesisch. TTN als Hersteller bekommt technisch die Identifizierung des Gerätes nach Anschluss übermittelt.
+- Seiteneinwurf – der Chipsatz lässt sich &quot;befreien&quot; (flashen) – / Arduino-Umgebung
+
+Kosten für Software?
+- regulär OpenSource bzw. &quot;free&quot;-Editions
+- Grafana – in der CommunityEdition – <a href="https://grafana.com/" target="_blank" rel="noopener">https://grafana.com/</a>
+- NodeRed – <a href="https://nodered.org/" target="_blank" rel="noopener">https://nodered.org/</a>
+- InFluxDB – <a href="https://www.influxdata.com/get-influxdb/" target="_blank" rel="noopener">https://www.influxdata.com/get-influxdb/</a>
+
+Raspberrys waren beantragt, sind aber nicht preis-/leistungstechnisch tragbar aktuell – ärgerlicherweise war &quot;Raspberry&quot; wörtlich im Antrag.
+
+Bei LoraWAN ist Datensparsamkeit Pflicht – die Datenrate liegt bei max. 50kb/s – und nach Möglichkeit so wenig wie möglich Daten übertragen, jedes Byte muss eingespart werden. Alle unnötigen Metadaten werden vor Versand verworfen. Die zeitlichen Abfragen sollten möglichst selten sein. Um die 2 Minuten.
+
+Andere Bereiche wären bspw. Parkplätze, Hochwasser.
+
+Es gibt auch fertige Datenbanken über Böden und Pflanzen in Kombination mit pH-Wert, um bessere &quot;Gärtnerei-Ergebnisse&quot; zu erzielen.
+
+Gibt es eine Landkarte?
+- &quot;The things network Map&quot; wird gezeigt und explizit Wuppertal rausgesucht. Die Stadt Wuppertal betreibt selber LoraWAN-Gateway, gefördert über das Land NRW aus der letzten Legislatur. (Wuppertal ist eine der Modellkommunen).
+
+&quot;LoraWan ist das &quot;Freifunk&quot; der IoT&quot; – &quot;Und man braucht keine Lizenz, um selber ein Gateway bauen zu dürfen.&quot;
+
+- &quot;Bürgerbudget&quot; – LoraWan als &quot;Wanderbudget&quot;? Um gezielt Pflanzen wechselnd überwachen, um Grenzwerte zu ermitteln. Und hierbei vllt. größer aufziehen auch für die &quot;Urbanen Gärten&quot;.
+
+- &quot;Bits und Bäume&quot; als feststehender Begriff, um Bäume zu schützen (pH-werte, Feuchtigkeit…)
+
+- Smarte Landwirtschaft und Agrarbereiche sind grundsätzlich parteiübergreind (also nicht nur einfach CDU/Grüne)
+
+- AG Umweltschutz Schwelm – Leitfaden &quot;Zukunft Stadtbau&quot; – bevor ich pflanze, ob das erdrecih überhaupt für Pflanzen geeignet ist. <a href="https://agu-schwelm.de" target="_blank" rel="noopener">https://agu-schwelm.de</a> (aktuell HTTP ERROR 500)
+
+- Parkplatzüberwachung auch eine Möglichkeit.
+
+- Grünflächenamt mit einbezogen – unsicher. Die machen nur das Notwendigste. Es gibt Bürgerinitiativen, Patenschften, die hier mithelfen.
+
+- Vielzahl an Sensoren, Radarsensoren, Menschenerfassung (Zähler) – die Frage ist, was sinnvoll ist. Parksensoren &quot;umdrehen&quot;, um zugeparkte Stellen zu ermitteln, dass das Ordnungsamt für die Feuerwehr abschleppen kann.
+
+- positiver Werbeblock: Workshop von [Name entfernt] zu dem Thema beim &quot;Hackday in Moers&quot; –18. &amp; 19. März 2023
+- rpi-locator (als Einkaufsempfehlung) wenn man mal einen Raspi kaufen möchte.
+- Auf Rückfrage – Region für Oer-Erkenschwick? Recklinghausen – die evangelische Kirchengemeinde betreibt LoraWAN-Gateways
+- erste Überlegungen LoraWAN für die BUGA 2031</div></details></article><article class="oksp-card" id="oksp22-s7" data-id="s7" data-lane="2" data-tags="" data-notes="1" data-search="session 7 leihbarbonn – eine bibliothek der dinge selber bauen damian paderta konzept &quot;bibliothek der dinge&quot; -&gt; dinge ausleihen (können), die man nicht dauernd braucht (z.b. dampfreiniger, instrumente, etc.)
+daneben: es passiert etwas im quartier
+wenn menschen auf andere menschen angewiesen sind, kommen sie in kontakt
+mittlerweile kann man im arbeitsalltag komplett ohne direkten kontakt zu menschen auskommen.
+verantwortung für das eigene viertel, soziale issues angehen
+idee auf fest: alle wollen es machen, aber wer macht/organisiert es denn dann?
+eines der probleme: welche software wird für das management von dingen verwendet?
+im open source umfeld nichts spezifisch dafür gefunden. daher: wordpress als basis.
+weiteres problem: wo werden die dinge gelagert? dinge müssen getaggt werden können, zugang eingeschränkt, etc.
+das alles geht mit geld: ort mieten, software schreiben lassen, etc.
+nicht technisch lösbar bzw. nicht gewollt: öffnungszeiten/ausgabe
+händische arbeit
+gilt das nur für bonner oder dürfen auch auswärtige ausleihen?
+keine große, komplizierte kontrolle. keine betrugsprävention.
+vor ort wird geprüft, ob der registrierte name mit dem im ausweis übereinstimmt. zumindest eine art von absicherung. komplett abgesichert hätte man es nicht umgesetzt.
+gruppe von 6 leuten hat gestartet, derzeit über 20 personen.
+derzeit ca. 140 gegenstäne, die der initiative gehören, die jedoch keine juristische person hat.
+auf der suche nach einer dachorganisation, die haftung etc. abdecken kann.
+derzeit gespräch mit einem verein, der sowas abdecken kann.
+in ersten zwei jahren kein eigener verein geplant. erstmal über 2 jahre schauen, ob das projekt überhaupt bestand hat.
+
+schaffung eines zentralen oder dezentralen dienstes?
+es gibt solche dienste schon, dazu nicht unbedingt konkurrenz aufbauen.
+der ort schafft die begegnung, nicht unbedingt der austausch zwischen einzelnen.
+keine expansionspläne! nur leichtes flimmern in der nähe mit z.b. flyern.
+soll ehrenamtlich bleiben, keine großen aufgaben.
+schulungen etc. z.b. anbieten für weitere &quot;instanzen&quot; in z.b. anderen stadtteil, die dann aber jeweils wieder eigenständig sind.
+im prinzip auf der suche nach der grundidee wie bei einem repair-cafe.
+bestrebung, eher auf viertel-ebene zu agieren, nicht unbedingt auf stadtebene auch wenn es gerade keine andere leihbar in bonn gibt,
+pfand für dinge. derzeit pfand von 1,- euro pro ding. plündern lohnt sich also!
+bei größeren dingen (dampfreiniger!) teilweise auch ca. 10% des wertes als pfand.
+schlechte erfahrungen einkalkuliert, keine großen schranken einführen, keinen overhead erzeugen; bisher wird damit ganz gut gefahren.
+häufig werden dinge zu spät abgegeben. wer zu spät abgibt, zahlt einen euro pro tag überschreitung.
+
+reputationssystem?
+derzeit nicht, wäre eine skalenfrage. ohne skalierung bleibt es netzwerk des vertrauens, &quot;man kennt sich&quot;.
+bei skalierung wird vertrauensbasis schwieriger.
+
+&quot;wer langeweile zu hause hat, kann sich einen leihdrachen holen&quot;.
+
+örtlichkeit: keller der caritas, wo dinge gelagert werden können.
+5.000 euro förderung bei bonner haushaltsvorstellung, 2. platz, viele fanden es toll.
+
+kein problem, gute gegenstände zu bekommen; eher problem, ungewollte gegenstände abzulehnen (z.b. friteusen)
+
+tagging/wie heißt das ding und wo sortiere ich das ein? qr-code für dinge?
+5.000 euro verwendet, um besonders hochwertige gegenstände zu kaufen und anzubieten.
+
+sehr viele dinge im katalog. mit commons-booking geht das soweit noch ganz gut.
+breaking news: gar kein dampfreiniger vorhanden, nur ein hochdruckreiniger!
+
+lagerraum bestimmt auch mit, ob noch und welche gegenstände aufgenommen werden können/sollen/wollen. aber: woher weiß man eigentlich, was tatsächlich so gebraucht wird?
+häufig tatsächlich: küchengeräte, gartengeräte.
+
+wird heimliches ziel auch befördert? kontakt unter personen aufzubauen, zu verbessern.
+540 registrierte nutzer:innen.
+pro öffnungszeiten-tag gibt es vielleicht 3 leute, die etwas abholen. mehr oder weniger ist aber immer mal jemand da.
+
+gründung während pandemie bedingte auch langsames wachstum, sukzessives aufbau und damit aber auch zeit und die möglichkeit, suboptimale prozesse anzupassen. insofern ganz gut, dass es langsam gestartet hat und sich entwickelt hat.
+leute begegnen sich immer dann, wenn etwas nicht funktioniert.
+automatisierter zugang hätten skaleneffekt, effizienzvorteile, etc. aber ziel der kommunikation und des zusammentreffens wird nicht mehr gefördert. das war/ist nicht gewollt.
+viele expats in bonn, die gute motivation haben, um sich dinge auszuleihen. gleichzeitig kann man sich mit den leuten von der leihbar gut unterhalten, smalltalk etablieren. das ist aber auch teil der sache.
+effizienz-gedanke nur bei technischen admins, bei den anderen nicht.
+
+wuppertal: frühjahr und herbst saatguttauschbörse, was gut läuft und viele leute erreicht werden
+durch verschiedene förderungen etc. ganz viel equipment in gärten rumstehen, die man manchmal nur einmal im jahr oder seltener braucht. zudem weiß kaum jemand, dass diese dinge da sind und ggf. verfügbar sind. dafür wäre eine solche leihbar auch eine gute lösung. wäre interssant, wenn es da ein paket gäbe, das man einfach aufsetzen/nutzen kann.
+
+ziel: einfachheit, auch dass leute leicht dinge eintragen/einpflegen können und sich nicht großartig in etwas einarbeiten müssen. zudem anderen hilfestellung geben, es selbst zu machen und gar nicht selbst zu machen und somit größer zu werden.
+
+besser wäre: software für management der dinge, die auch updates übersteht etc. nur dann können andere das auch gut selbstständig betreiben.
+
+es wird für jeden anwendungszweck / jede community immer andere bedürfnisse geben. für weitergabe/austausch wichtig: was sind denn gemeinsamkeiten, die quasi alle brauchen und man als grundlage nehmen kann. unabhängig davon, ob man etwas eigenes als system entwickelt oder man das wordpress-plugin entsprechend weiterentwickelt.
+
+auch organisationsformen und -regeln können sehr unterschiedlich sein und auch diese sollten im besten fall einstellbar sein in einem solchen, möglichst allgemeinen system.
+erfahrungen und sichten aus einer externen perspektive wichtig und wertvoll, die mehr auf prozesse und softwareentwicklung achtet und nicht aus einer speziellen community kommt.
+
+bevor man anfängt loszuhacken und software zu entwickeln, sollte man die anforderungen tatsächlich einmal erheben und formulieren und das dann als basis verwenden, um in eine entwicklung zu gehen.
+
+stadtbibliothek verleiht jetzt auch dinge, funktioniert über barcodes und ausleihgeräte wie auch bei büchern. online konnten eine übersicht der ausleihbaren dinge bisher nicht gefunden werden.
+stadtbüchereien wollen sich zu dritten orten entwickeln. andere dinge passen nicht in die üblichen kataloge von bibliotheken, die speziell für deren produkte gemacht sind.
+
+bibliotheken sind in diesem zuge viel weiter als andere institutionen - bezogen auf mindset, gemeinsames gut zu haben, jedoch spezialisiert auf bücher und ähnliches. strukturierung und standardisierung sind aber vorhanden. zugang und verwendung von 3d-druckern sind ein beispiel. insofern immer mehr gleicher schmerz bei bibliotheken, ein solches (erweitertes) system zu haben und verwenden zu können.
+
+gespräche mit vhs in bonn haben stattgefunden, bisher keine lösung gefunden. ziel das zu einem späteren zeitpunkt z.b. der kommune zu übergeben. z.b. caritas-personal könnte das zusätzlich, &quot;nebenbei&quot; machen." data-pad="https://barcamps.eu/_pads/p/5801d67e83cfc02c4a45fcf5ebfaa707aab7a162" style="grid-row:4;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 7</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: LeihbarBonn – Eine Bibliothek der Dinge selber bauen öffnen</button><div class="oksp-part"><h4 class="oksp-title">LeihbarBonn – Eine Bibliothek der Dinge selber bauen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Damian Paderta</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Konzept &quot;Bibliothek der Dinge&quot; -&gt; Dinge ausleihen (können), die man nicht dauernd braucht (z.B. Dampfreiniger, Instrumente, etc.)
+daneben: es passiert etwas im Quartier
+Wenn Menschen auf andere Menschen angewiesen sind, kommen sie in Kontakt
+Mittlerweile kann man im Arbeitsalltag komplett ohne direkten Kontakt zu Menschen auskommen.
+Verantwortung für das eigene Viertel, soziale Issues angehen
+Idee auf Fest: alle wollen es machen, aber wer macht/organisiert es denn dann?
+Eines der Probleme: Welche Software wird für das Management von Dingen verwendet?
+Im Open Source Umfeld nichts spezifisch dafür gefunden. Daher: Wordpress als Basis.
+Weiteres Problem: Wo werden die Dinge gelagert? Dinge müssen getaggt werden können, Zugang eingeschränkt, etc.
+Das alles geht mit Geld: Ort mieten, Software schreiben lassen, etc.
+Nicht technisch lösbar bzw. nicht gewollt: Öffnungszeiten/Ausgabe
+Händische Arbeit
+Gilt das nur für Bonner oder dürfen auch Auswärtige ausleihen?
+Keine große, komplizierte Kontrolle. Keine Betrugsprävention.
+Vor Ort wird geprüft, ob der registrierte Name mit dem im Ausweis übereinstimmt. Zumindest eine Art von Absicherung. Komplett abgesichert hätte man es nicht umgesetzt.
+Gruppe von 6 Leuten hat gestartet, derzeit über 20 Personen.
+Derzeit ca. 140 Gegenstäne, die der Initiative gehören, die jedoch keine juristische Person hat.
+Auf der Suche nach einer Dachorganisation, die Haftung etc. abdecken kann.
+Derzeit Gespräch mit einem Verein, der sowas abdecken kann.
+In ersten zwei Jahren kein eigener Verein geplant. Erstmal über 2 Jahre schauen, ob das Projekt überhaupt Bestand hat.
+
+Schaffung eines zentralen oder dezentralen Dienstes?
+Es gibt solche Dienste schon, dazu nicht unbedingt Konkurrenz aufbauen.
+Der Ort schafft die Begegnung, nicht unbedingt der Austausch zwischen Einzelnen.
+Keine Expansionspläne! Nur leichtes Flimmern in der Nähe mit z.B. Flyern.
+Soll ehrenamtlich bleiben, keine großen Aufgaben.
+Schulungen etc. z.B. Anbieten für weitere &quot;Instanzen&quot; in z.B. anderen Stadtteil, die dann aber jeweils wieder eigenständig sind.
+Im Prinzip auf der Suche nach der Grundidee wie bei einem Repair-Cafe.
+Bestrebung, eher auf Viertel-Ebene zu agieren, nicht unbedingt auf Stadtebene auch wenn es gerade keine andere Leihbar in Bonn gibt,
+Pfand für Dinge. Derzeit Pfand von 1,- Euro pro Ding. Plündern lohnt sich also!
+Bei größeren Dingen (Dampfreiniger!) teilweise auch ca. 10% des Wertes als Pfand.
+Schlechte Erfahrungen einkalkuliert, keine großen Schranken einführen, keinen Overhead erzeugen; bisher wird damit ganz gut gefahren.
+Häufig werden Dinge zu spät abgegeben. Wer zu spät abgibt, zahlt einen Euro pro Tag Überschreitung.
+
+Reputationssystem?
+Derzeit nicht, wäre eine Skalenfrage. Ohne Skalierung bleibt es Netzwerk des Vertrauens, &quot;man kennt sich&quot;.
+Bei Skalierung wird Vertrauensbasis schwieriger.
+
+&quot;Wer Langeweile zu Hause hat, kann sich einen Leihdrachen holen&quot;.
+
+Örtlichkeit: Keller der Caritas, wo Dinge gelagert werden können.
+5.000 Euro Förderung bei Bonner Haushaltsvorstellung, 2. Platz, viele fanden es toll.
+
+kein Problem, gute Gegenstände zu bekommen; eher Problem, ungewollte Gegenstände abzulehnen (z.B. Friteusen)
+
+Tagging/Wie heißt das Ding und wo sortiere ich das ein? QR-Code für Dinge?
+5.000 Euro verwendet, um besonders hochwertige Gegenstände zu kaufen und anzubieten.
+
+Sehr viele Dinge im Katalog. Mit Commons-Booking geht das soweit noch ganz gut.
+Breaking News: gar kein Dampfreiniger vorhanden, nur ein Hochdruckreiniger!
+
+Lagerraum bestimmt auch mit, ob noch und welche Gegenstände aufgenommen werden können/sollen/wollen. Aber: Woher weiß man eigentlich, was tatsächlich so gebraucht wird?
+Häufig tatsächlich: Küchengeräte, Gartengeräte.
+
+Wird heimliches Ziel auch befördert? Kontakt unter Personen aufzubauen, zu verbessern.
+540 registrierte Nutzer:innen.
+Pro Öffnungszeiten-Tag gibt es vielleicht 3 Leute, die etwas abholen. Mehr oder weniger ist aber immer mal jemand da.
+
+Gründung während Pandemie bedingte auch langsames Wachstum, sukzessives Aufbau und damit aber auch Zeit und die Möglichkeit, suboptimale Prozesse anzupassen. Insofern ganz gut, dass es langsam gestartet hat und sich entwickelt hat.
+Leute begegnen sich immer dann, wenn etwas nicht funktioniert.
+Automatisierter Zugang hätten Skaleneffekt, Effizienzvorteile, etc. ABER Ziel der Kommunikation und des Zusammentreffens wird nicht mehr gefördert. Das war/ist nicht gewollt.
+Viele ExPats in Bonn, die gute Motivation haben, um sich Dinge auszuleihen. Gleichzeitig kann man sich mit den Leuten von der Leihbar gut unterhalten, Smalltalk etablieren. Das ist aber auch Teil der Sache.
+Effizienz-Gedanke nur bei technischen Admins, bei den anderen nicht.
+
+Wuppertal: Frühjahr und Herbst Saatguttauschbörse, was gut läuft und viele Leute erreicht werden
+Durch verschiedene Förderungen etc. ganz viel Equipment in Gärten rumstehen, die man manchmal nur einmal im Jahr oder seltener braucht. Zudem weiß kaum jemand, dass diese Dinge da sind und ggf. verfügbar sind. Dafür wäre eine solche Leihbar auch eine gute Lösung. Wäre interssant, wenn es da ein Paket gäbe, das man einfach aufsetzen/nutzen kann.
+
+Ziel: Einfachheit, auch dass Leute leicht Dinge eintragen/einpflegen können und sich nicht großartig in etwas einarbeiten müssen. Zudem anderen Hilfestellung geben, es selbst zu machen und gar nicht selbst zu machen und somit größer zu werden.
+
+Besser wäre: Software für Management der Dinge, die auch Updates übersteht etc. Nur dann können andere das auch gut selbstständig betreiben.
+
+Es wird für jeden Anwendungszweck / jede Community immer andere Bedürfnisse geben. Für Weitergabe/Austausch wichtig: was sind denn Gemeinsamkeiten, die quasi alle brauchen und man als Grundlage nehmen kann. Unabhängig davon, ob man etwas eigenes als System entwickelt oder man das Wordpress-Plugin entsprechend weiterentwickelt.
+
+Auch Organisationsformen und -regeln können sehr unterschiedlich sein und auch diese sollten im besten Fall einstellbar sein in einem solchen, möglichst allgemeinen System.
+Erfahrungen und Sichten aus einer externen Perspektive wichtig und wertvoll, die mehr auf Prozesse und Softwareentwicklung achtet und nicht aus einer speziellen Community kommt.
+
+Bevor man anfängt loszuhacken und Software zu entwickeln, sollte man die Anforderungen tatsächlich einmal erheben und formulieren und das dann als Basis verwenden, um in eine Entwicklung zu gehen.
+
+Stadtbibliothek verleiht jetzt auch Dinge, funktioniert über Barcodes und Ausleihgeräte wie auch bei Büchern. Online konnten eine Übersicht der ausleihbaren Dinge bisher nicht gefunden werden.
+Stadtbüchereien wollen sich zu dritten Orten entwickeln. Andere Dinge passen nicht in die üblichen Kataloge von Bibliotheken, die speziell für deren Produkte gemacht sind.
+
+Bibliotheken sind in diesem Zuge viel weiter als andere Institutionen - bezogen auf Mindset, gemeinsames Gut zu haben, jedoch spezialisiert auf Bücher und ähnliches. Strukturierung und Standardisierung sind aber vorhanden. Zugang und Verwendung von 3D-Druckern sind ein Beispiel. Insofern immer mehr gleicher Schmerz bei Bibliotheken, ein solches (erweitertes) System zu haben und verwenden zu können.
+
+Gespräche mit VHS in Bonn haben stattgefunden, bisher keine Lösung gefunden. Ziel das zu einem späteren Zeitpunkt z.B. der Kommune zu übergeben. Z.B. Caritas-Personal könnte das zusätzlich, &quot;nebenbei&quot; machen.</div></details></article><article class="oksp-card" id="oksp22-s8" data-id="s8" data-lane="3" data-tags="" data-notes="1" data-search="session 8 vhs-programm auf augenhöhe @talonaut was muss / kann eine vhs an wissen weitergeben?
+welche themen und formate
+- holen alte zielgruppem zurück
+- erschließen neue
+
+mit wem vernetzen?
+
+best practice moers zu digital literacy: zusammenarbeit zivilgesellschaft, vhs, stadtverwaltung, uni rhein-waal, schulen
+
+anhaltspunkte:
+    - upskilling
+    - wechselnde arbeitswelt / digitalisierung
+    - politische bildung fin schulen und bei lehrkräften
+    - zertifizierende kurse, die gut für den lebenslauf sind oder spgar von arbeitgebern/ berufs- oder wirtschaftsverbänden bezahlt werden
+
+    - problem: tarif für die lehrkräfte für viele gebiete weit unter marktüblich, weiterer spielraum für honorare nur durch drittmittel möglich
+
+    intergenerationales lernen
+    die curricula so gestalten, dass themen, die gewisse zielgruppen abschrecken (z.b. digitalisierung), in andere lehrpläne einzubauen, die besser laufen (z.b. bei gesundheits-themen auch das thema smart watch behandeln und dadurch datenschutzkompetenz vermitteln)
+
+    zielgruppe vereine
+    ehrenamts-akademie
+    - z.b. akquise und umgang mit fördermitteln
+
+auch: wirtschaftsförderung / start-up
+
+in dortmund ist hier etwas entstanden
+
+    die vhs ist bildungsurlaub-fähig" data-pad="https://barcamps.eu/_pads/p/82873729ce4469808754bfd5c31e89c8502ee7bc" style="grid-row:4;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 8</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A206</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: VHS-Programm auf Augenhöhe öffnen</button><div class="oksp-part"><h4 class="oksp-title">VHS-Programm auf Augenhöhe</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>@talonaut</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">was muss / kann eine VHS an Wissen weitergeben?
+welche Themen und Formate
+- holen alte Zielgruppem zurück
+- erschließen neue
+
+mit wem vernetzen?
+
+Best Practice Moers zu Digital Literacy: Zusammenarbeit Zivilgesellschaft, VHS, Stadtverwaltung, Uni Rhein-Waal, Schulen
+
+Anhaltspunkte:
+    - Upskilling
+    - wechselnde Arbeitswelt / Digitalisierung
+    - politische Bildung fin Schulen und bei Lehrkräften
+    - zertifizierende Kurse, die gut für den Lebenslauf sind oder spgar von Arbeitgebern/ Berufs- oder Wirtschaftsverbänden bezahlt werden
+
+    - Problem: Tarif für die Lehrkräfte für viele Gebiete weit unter marktüblich, weiterer Spielraum für Honorare nur durch Drittmittel möglich
+
+    intergenerationales Lernen
+    die Curricula so gestalten, dass Themen, die gewisse Zielgruppen abschrecken (z.B. Digitalisierung), in andere Lehrpläne einzubauen, die besser laufen (z.B. Bei Gesundheits-Themen auch das Thema Smart Watch behandeln und dadurch Datenschutzkompetenz vermitteln)
+
+    Zielgruppe Vereine
+    Ehrenamts-Akademie
+    - z.B. Akquise und Umgang mit Fördermitteln
+
+Auch: Wirtschaftsförderung / Start-up
+
+in Dortmund ist hier etwas entstanden
+
+    die VHS ist Bildungsurlaub-fähig</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp22-slot-1500"><h3 class="oksp-slot-h" id="oksp22-slot-1500" style="grid-row:5;grid-column:1"><span>15:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp22-s9" data-id="s9" data-lane="1" data-tags="" data-notes="1" data-search="session 9 ux impro – hands-on bianca kastl ux impro
+
+session: bianca kastl
+protokoll: [name entfernt]
+
+  * ozg-konforrme rechnungseingangsplattforrm
+    * zuständigkeit ist nicht offensichtlich
+    * infotexte sind nicht hilfreich
+    * passworte sind fehleranfällig (geht 🤪?)
+    * abbrechen-buttons absichern
+    * xrechnung
+    * fly-by-prozess wäre eine sehr gute alternative
+  * nutzungsgruppen sind sehr divers, verhalten sich sehr unterschiedlich und dadurch anders als man denkt
+  * beamtendeutsch
+  * barrierefreiheit
+  * positiv beispiele:
+    * https://www.gov.uk
+      * https://design-system.service.gov.uk/patterns/
+    * https://www.elster.de/eportal/start
+  * mustererkennung und mentales modell sind wichtig
+    * es braucht vertraute anker
+  * geforderte passwort-änderung führt dazu, dass nutzer*innen sich brücken bauen, die entgegen der sicherheit arbeiten
+  * naiven blick bei der erstellung von formularen einnehmen
+  * ofmals ein reines interface-problem, weil die standards entsprechend umfangreich eigentlich alles abbilden könnten" data-pad="https://barcamps.eu/_pads/p/oknrw-barcamp-22-auf-augenhoehe_ux_impro_hands_on" style="grid-row:5;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 9</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: UX Impro – Hands-on öffnen</button><div class="oksp-part"><h4 class="oksp-title">UX Impro – Hands-on</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Bianca Kastl</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">UX IMPRO
+
+Session: Bianca Kastl
+Protokoll: [Name entfernt]
+
+  * OZG-konforrme Rechnungseingangsplattforrm
+    * Zuständigkeit ist nicht offensichtlich
+    * Infotexte sind nicht hilfreich
+    * Passworte sind fehleranfällig (Geht 🤪?)
+    * Abbrechen-Buttons absichern
+    * XRechnung
+    * Fly-by-Prozess wäre eine sehr gute Alternative
+  * Nutzungsgruppen sind sehr divers, verhalten sich sehr unterschiedlich und dadurch anders als man denkt
+  * Beamtendeutsch
+  * Barrierefreiheit
+  * Positiv Beispiele:
+    * <a href="https://www.gov.uk" target="_blank" rel="noopener">https://www.gov.uk</a>
+      * <a href="https://design-system.service.gov.uk/patterns/" target="_blank" rel="noopener">https://design-system.service.gov.uk/patterns/</a>
+    * <a href="https://www.elster.de/eportal/start" target="_blank" rel="noopener">https://www.elster.de/eportal/start</a>
+  * Mustererkennung und mentales Modell sind wichtig
+    * Es braucht vertraute Anker
+  * Geforderte Passwort-Änderung führt dazu, dass Nutzer*innen sich Brücken bauen, die entgegen der Sicherheit arbeiten
+  * Naiven Blick bei der Erstellung von Formularen einnehmen
+  * Ofmals ein reines Interface-Problem, weil die Standards entsprechend umfangreich eigentlich alles abbilden könnten</div></details></article><article class="oksp-card" id="oksp22-s10" data-id="s10" data-lane="2" data-tags="" data-notes="1" data-search="session 10 bürgerbeteiligung statt bürgerbeschäftigung dieter hofmann &quot;wie kann man beim thema bürgerbeteiligung die ermüdungserscheinungen vermeiden?&quot; – es geht gefühlt nur um das verfahren und nicht um die ziele der veränderung.
+
+(anmerkung – wuppertal ist hier der kernort der debatte)
+
+in wuppertal gibt es seit 6 jahren die stabstelle bürgerbeteiligung (inkl. leitlinien und beratungen), online-formate, physische formate – aber &quot;gefühlt&quot; passiert nichts. gibt es evtl. mangelnde kommunikation was konsultationsprozesse betrifft?
+
+- beteiligung und engagement – noch ist es hauptsächlich &quot;top-down&quot; verstanden. die verwaltung eröffnet einen gestaltungsspielraum. bürger bringen sich ein. der raum wird wieder greschlossen – in ganz kurz.
+
+neu sollte sein – wie bekommt man den bottom-up-ansatz eher rein – also hier aus diesem raum – schon vor konsultationsprozessen. es ist viel strategieprozess, die wenig direkte wirkung erzielen – mehr meta-ebene. dies ist auch für die verwaltung unbefriedigend. verwaltungsintern ist es auch schwierig, rückhalte zu generieren. es muss viel überzeugungsarbeit geleistet werden.
+
+es gibt eine diskrepanz zwischen &quot;sehr erfahrenen&quot; (wie den leuten hier) und den leuten in der stadt, die noch gar nicht erreicht wurden, wie man sich überhaupt beteiligen kann.
+
+die leitlinien sind ja gut entwickelt – da steht ja bereits drin, dass die bürgerinnen bereits bei grundsätzlicher planung mit einzubeziehen sein sollten – ein &quot;co-produktionsprozess&quot; wenn es um konkrete projekte geht. aber wird es gelebt? und wenn nicht, wie kommen wir dahin?
+
+die entwicklung des mobilitätskonzepts der stadt w als &quot;kooperative umsetzung&quot; war seitens der stadt abgelehnt worden – es gäbe zu wenig ressourcen – bürgerbeteiligung heißt (gefühlt) die verwaltung bestimmt, wann die gesellschaft involviert wird.
+
+es gibt aktuell nicht die möglichkeit, der verwaltung &quot;folgeformate&quot; vorzuschreiben. die ressourcen sind tatsächlich ein problem. die leitlinien müssen auch mal extern evaluiert werden.
+
+&quot;externe evaluation&quot; hat irritation ausgelöst – hauptsache es wird mal evaluiert.
+
+als beispiel: für buga wurde eine ggmbh gegründet – gewünscht ist auch eine klimaneutrale buga – da wird es spannend und es ist eine herausforderung, wie nach dem bürgerentscheid zur buga, noch mehr leute abgeholt werden können.
+
+überlegungen, wie man rat und bürgerinnen zusammenbringt.
+
+positives beispiel – mehr information – auch offline – bei kurzfristiger baustelle eine information im briefkasten der anwohner:innen.
+
+frage zu &quot;extern&quot; – was ist unter &quot;extern&quot; zu verstehen?
+das ist aktuell noch nicht zuende gedacht. es kkönnen ja auch die &quot;externen&quot; bürgerinnen und bürger sein und nicht zwangsläufig eine firma oder eine ngo.
+
+&quot;leitlinien&quot;? warum nicht direkt ein standardisiertes verfahren?
+die leitlinien geben vor, in großen stadtprägenden projekten wird die bürgerschaft mit einbezogen – dies wurde aber bisher nicht gemacht. der gewählte stadtrat befindet sich hier ja logischerweise in einem spannungsfeld.
+
+fehlt eine echte zusammenarbeit? es wurde erwähnt, ein prozess wird geöffnet und geschlossen und es gibt ein kurzes ergebnis. die nachhaltigkeitsstrategie wurde angesprochen.
+
+beispiel &quot;kultur&quot; wurde ein manifest für nachhaltigkeit unterschrieben – jedoch ohne rücksprache mit &quot;der kultur&quot;. es gab keine rücksprache mit dem beirat für bürgerbeteiligung. hier ist die kulturverwaltung nochmal etwas eigenes. oper, theater, museum sind alle einzeln und auch die &quot;freie kultur&quot; – es fehlt das übergreifende.
+
+wenn man es runterbricht, ist es eine machtfrage. gleichstellungscharta der eu – kann es nicht eine möglichkeit geben, vor einem ratsbeschluss – eine meinung betroffener einzuholen. vielleicht sogar ein &quot;einschiebendes veto&quot;.  nur so als gedankengang.
+
+&quot;sachkundige bürger&quot; in ihrer benennung für die beratung innerhalb des rates – vielleicht erweitert um &quot;sachkundige bürger für ein projekt&quot;?
+
+beim thema klima wurde ähnlich ein beirat geschaffen – er war gewünscht von der verwaltung und wurde von verbänden besetzt.
+
+anderes beispiel: der neue nahverkehrsplan – ein 10er-gremium – auch zufällig gelost. einmal im quartal getroffen.
+
+also das gibt es bei fast allen großen prozessen mittlerweile immer – es wird halt nur nicht sichtbar.
+
+warum war der &quot;beirat&quot; schwer zu etablieren?
+- &quot;wir sind die gewählten&quot;, sagt der rat. also wurde inoffiziell einfach losgelegt und vorgearbeitet und letztlich ein beschluss im rat herbeigeführt. gewachsene strukturen und hirarchien sind hier die bremsen.
+
+kommunalpolitik ist ehrenamt – die tage sind voll von 4–5 abenden pro woche. und wie bekommt man das zeitlich auch übereinander? und die ratsarbeit zusätzlich zur bürgerbeteiligungsarbeit ist zeitlich kaum hinzubekommen – ratsleute müssen ja auch regulär arbeiten.
+
+eine zusammenarbeit sollte institutionalisiert werden. politik ist teil des verfahrens der bürgerbeteiligung. (die kommune) brüssel hat diesen prozess institutionalisiert. auch wie bürgerausschüsse arbeiten und wie ergebnisse veröffentlicht werden.
+
+werden hierbei &quot;unwichtige&quot; themen für bürgerrunden 'bevorzugt' und wichtige themen bleiben im rat?
+
+- negativbeispiel: seilbahn im wuppertaler rat.
+
+mangelndes verständnis für pr/transparenz?
+- die verwaltung selber muss in den fachbereichen mehr kompetenzen im medienumgang erhalten.
+- politik spricht eher &quot;wo sie gerade waren&quot; und nicht &quot;was wurde entschieden&quot;. nicht zu viele details ansprechen, weil die sorge besteht, dass hier missverständnisse entstehen.
+
+ein verbesserungsprozess muss angeschoben werden – und nicht was neues erfinden.
+
+wir laden seit jahren die politik zum ok.nrw ein – die resonanz ist entsprechend &quot;bescheiden&quot;. beispiele bürgerhaushalt – im rat – wurde immer abgeschmettert.  also &quot;neue räume&quot; öffnen, dass die inhalte des haushalts in bürgerrunden besprochen werden konnten. daraus folgt, dass der rat sich entschloss doch einen bürgerhaushalt anzudenken. und das wurde wieder begraben. das thema hat eine große schleife gedreht und war letzte woche wieder auf dem tisch.
+
+auf politik zugehen – die verwaltung ist auch abhängig, themen zu bekommen. die verwaltung braucht auch räume, um scheitern zu können auch mit bürgerbeteiligung. die politik muss hier der verwaltung auch mehr spielräume ermöglichen.
+
+noch zum beirat:
+die debattenkultur im beirat hat sich deutlich gebessert. aber es fehlt die möglichkeit empfehlungen an den rat zu geben. der beirat ist insgesamt aber emanzipierter geworden." data-pad="https://barcamps.eu/_pads/p/cc82e1c1a74098d8d570f23d880d2603dc19feec" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 10</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: Bürgerbeteiligung statt Bürgerbeschäftigung öffnen</button><div class="oksp-part"><h4 class="oksp-title">Bürgerbeteiligung statt Bürgerbeschäftigung</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Dieter Hofmann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">&quot;Wie kann man beim Thema Bürgerbeteiligung die Ermüdungserscheinungen vermeiden?&quot; – es geht gefühlt nur um das Verfahren und nicht um die Ziele der Veränderung.
+
+(Anmerkung – Wuppertal ist hier der Kernort der Debatte)
+
+In Wuppertal gibt es seit 6 Jahren die Stabstelle Bürgerbeteiligung (inkl. Leitlinien und Beratungen), online-formate, physische Formate – aber &quot;gefühlt&quot; passiert nichts. Gibt es evtl. mangelnde Kommunikation was Konsultationsprozesse betrifft?
+
+- Beteiligung und Engagement – noch ist es hauptsächlich &quot;Top-Down&quot; verstanden. Die Verwaltung eröffnet einen Gestaltungsspielraum. Bürger bringen sich ein. Der Raum wird wieder greschlossen – in ganz kurz.
+
+Neu sollte sein – wie bekommt man den Bottom-Up-Ansatz eher rein – also hier aus diesem Raum – schon VOR Konsultationsprozessen. Es ist viel Strategieprozess, die wenig direkte wirkung erzielen – mehr Meta-Ebene. Dies ist auch für die Verwaltung unbefriedigend. Verwaltungsintern ist es auch schwierig, Rückhalte zu generieren. Es muss viel Überzeugungsarbeit geleistet werden.
+
+Es gibt eine Diskrepanz zwischen &quot;sehr Erfahrenen&quot; (wie den Leuten hier) und den Leuten in der Stadt, die noch gar nicht erreicht wurden, wie man sich überhaupt beteiligen kann.
+
+Die Leitlinien sind ja gut entwickelt – da steht ja bereits drin, dass die Bürgerinnen bereits bei grundsätzlicher Planung mit einzubeziehen sein sollten – ein &quot;Co-Produktionsprozess&quot; wenn es um konkrete Projekte geht. Aber wird es gelebt? Und wenn nicht, wie kommen wir dahin?
+
+Die Entwicklung des Mobilitätskonzepts der Stadt W als &quot;Kooperative Umsetzung&quot; war seitens der Stadt abgelehnt worden – es gäbe zu wenig Ressourcen – Bürgerbeteiligung heißt (gefühlt) die Verwaltung bestimmt, wann die Gesellschaft involviert wird.
+
+Es gibt aktuell nicht die Möglichkeit, der Verwaltung &quot;Folgeformate&quot; vorzuschreiben. Die Ressourcen sind tatsächlich ein Problem. Die Leitlinien müssen auch mal extern evaluiert werden.
+
+&quot;Externe Evaluation&quot; hat Irritation ausgelöst – Hauptsache es wird mal evaluiert.
+
+Als Beispiel: Für BUGA wurde eine gGmbH gegründet – gewünscht ist auch eine klimaneutrale Buga – da wird es spannend und es ist eine Herausforderung, wie nach dem Bürgerentscheid zur Buga, noch mehr Leute abgeholt werden können.
+
+Überlegungen, wie man Rat und Bürgerinnen zusammenbringt.
+
+Positives Beispiel – mehr Information – auch offline – bei kurzfristiger Baustelle eine Information im Briefkasten der Anwohner:innen.
+
+Frage zu &quot;extern&quot; – was ist unter &quot;extern&quot; zu verstehen?
+Das ist aktuell noch nicht zuende gedacht. Es kkönnen ja auch die &quot;externen&quot; Bürgerinnen und Bürger sein und nicht zwangsläufig eine Firma oder eine NGO.
+
+&quot;Leitlinien&quot;? Warum nicht direkt ein standardisiertes Verfahren?
+Die Leitlinien geben vor, in großen stadtprägenden Projekten wird die Bürgerschaft mit einbezogen – dies wurde aber bisher nicht gemacht. Der gewählte Stadtrat befindet sich hier ja logischerweise in einem Spannungsfeld.
+
+Fehlt eine echte Zusammenarbeit? Es wurde erwähnt, ein Prozess wird geöffnet und geschlossen und es gibt ein kurzes Ergebnis. Die Nachhaltigkeitsstrategie wurde angesprochen.
+
+Beispiel &quot;Kultur&quot; wurde ein Manifest für NAchhaltigkeit unterschrieben – jedoch ohne Rücksprache mit &quot;der Kultur&quot;. Es gab keine Rücksprache mit dem Beirat für Bürgerbeteiligung. Hier ist die Kulturverwaltung nochmal etwas eigenes. Oper, Theater, Museum sind alle einzeln und auch die &quot;Freie Kultur&quot; – es fehlt das Übergreifende.
+
+Wenn man es runterbricht, ist es eine Machtfrage. Gleichstellungscharta der EU – kann es nicht eine Möglichkeit geben, vor einem Ratsbeschluss – eine Meinung Betroffener einzuholen. Vielleicht sogar ein &quot;einschiebendes Veto&quot;.  Nur so als Gedankengang.
+
+&quot;Sachkundige Bürger&quot; in ihrer Benennung für die Beratung innerhalb des Rates – vielleicht erweitert um &quot;Sachkundige Bürger für ein Projekt&quot;?
+
+Beim Thema Klima wurde ähnlich ein Beirat geschaffen – er war gewünscht von der Verwaltung und wurde von Verbänden besetzt.
+
+Anderes Beispiel: Der neue Nahverkehrsplan – ein 10er-Gremium – auch zufällig gelost. Einmal im Quartal getroffen.
+
+Also das gibt es bei fast allen großen Prozessen mittlerweile immer – es wird halt nur nicht sichtbar.
+
+Warum war der &quot;Beirat&quot; schwer zu etablieren?
+- &quot;Wir sind die Gewählten&quot;, sagt der Rat. Also wurde inoffiziell einfach losgelegt und vorgearbeitet und letztlich ein Beschluss im Rat herbeigeführt. Gewachsene Strukturen und Hirarchien sind hier die Bremsen.
+
+Kommunalpolitik ist Ehrenamt – die Tage sind voll von 4–5 Abenden pro Woche. Und wie bekommt man das zeitlich auch übereinander? Und die Ratsarbeit zusätzlich zur Bürgerbeteiligungsarbeit ist zeitlich kaum hinzubekommen – Ratsleute müssen ja auch regulär arbeiten.
+
+Eine Zusammenarbeit sollte institutionalisiert werden. Politik ist Teil des Verfahrens der Bürgerbeteiligung. (die Kommune) Brüssel hat diesen Prozess institutionalisiert. Auch wie Bürgerausschüsse arbeiten und wie Ergebnisse veröffentlicht werden.
+
+Werden hierbei &quot;unwichtige&quot; Themen für Bürgerrunden 'bevorzugt' und wichtige Themen bleiben im Rat?
+
+- Negativbeispiel: Seilbahn im Wuppertaler Rat.
+
+Mangelndes Verständnis für PR/Transparenz?
+- Die Verwaltung selber muss in den Fachbereichen mehr Kompetenzen im Medienumgang erhalten.
+- Politik spricht eher &quot;wo sie gerade waren&quot; und nicht &quot;was wurde entschieden&quot;. Nicht zu viele Details ansprechen, weil die Sorge besteht, dass hier Missverständnisse entstehen.
+
+Ein Verbesserungsprozess muss angeschoben werden – und nicht was Neues erfinden.
+
+Wir laden seit Jahren die Politik zum OK.NRW ein – die resonanz ist entsprechend &quot;bescheiden&quot;. Beispiele BürgerHaushalt – im Rat – wurde immer abgeschmettert.  Also &quot;neue Räume&quot; öffnen, dass die Inhalte des Haushalts in Bürgerrunden besprochen werden konnten. Daraus folgt, dass der Rat sich entschloss doch einen Bürgerhaushalt anzudenken. Und das wurde wieder begraben. Das Thema hat eine große Schleife gedreht und war letzte Woche wieder auf dem Tisch.
+
+Auf Politik zugehen – die Verwaltung ist auch abhängig, Themen zu bekommen. Die Verwaltung braucht auch Räume, um scheitern zu können auch mit Bürgerbeteiligung. Die Politik muss hier der Verwaltung auch mehr Spielräume ermöglichen.
+
+Noch zum Beirat:
+Die Debattenkultur im Beirat hat sich deutlich gebessert. Aber es fehlt die Möglichkeit Empfehlungen an den Rat zu geben. Der Beirat ist insgesamt aber emanzipierter geworden.</div></details></article><div class="oksp-gap" style="grid-row:5;grid-column:4" aria-hidden="true"></div></section>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp22-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp22');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp22-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp22-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    if(mt)mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp22-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp22-s5 */
+    if(/^#oksp22-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

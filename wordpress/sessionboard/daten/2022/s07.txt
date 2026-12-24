@@ -1,0 +1,84 @@
+Konzept "Bibliothek der Dinge" -> Dinge ausleihen (können), die man nicht dauernd braucht (z.B. Dampfreiniger, Instrumente, etc.)
+daneben: es passiert etwas im Quartier
+Wenn Menschen auf andere Menschen angewiesen sind, kommen sie in Kontakt
+Mittlerweile kann man im Arbeitsalltag komplett ohne direkten Kontakt zu Menschen auskommen.
+Verantwortung für das eigene Viertel, soziale Issues angehen
+Idee auf Fest: alle wollen es machen, aber wer macht/organisiert es denn dann?
+Eines der Probleme: Welche Software wird für das Management von Dingen verwendet?
+Im Open Source Umfeld nichts spezifisch dafür gefunden. Daher: Wordpress als Basis.
+Weiteres Problem: Wo werden die Dinge gelagert? Dinge müssen getaggt werden können, Zugang eingeschränkt, etc.
+Das alles geht mit Geld: Ort mieten, Software schreiben lassen, etc.
+Nicht technisch lösbar bzw. nicht gewollt: Öffnungszeiten/Ausgabe
+Händische Arbeit
+Gilt das nur für Bonner oder dürfen auch Auswärtige ausleihen?
+Keine große, komplizierte Kontrolle. Keine Betrugsprävention.
+Vor Ort wird geprüft, ob der registrierte Name mit dem im Ausweis übereinstimmt. Zumindest eine Art von Absicherung. Komplett abgesichert hätte man es nicht umgesetzt.
+Gruppe von 6 Leuten hat gestartet, derzeit über 20 Personen.
+Derzeit ca. 140 Gegenstäne, die der Initiative gehören, die jedoch keine juristische Person hat.
+Auf der Suche nach einer Dachorganisation, die Haftung etc. abdecken kann.
+Derzeit Gespräch mit einem Verein, der sowas abdecken kann.
+In ersten zwei Jahren kein eigener Verein geplant. Erstmal über 2 Jahre schauen, ob das Projekt überhaupt Bestand hat.
+
+Schaffung eines zentralen oder dezentralen Dienstes?
+Es gibt solche Dienste schon, dazu nicht unbedingt Konkurrenz aufbauen.
+Der Ort schafft die Begegnung, nicht unbedingt der Austausch zwischen Einzelnen.
+Keine Expansionspläne! Nur leichtes Flimmern in der Nähe mit z.B. Flyern.
+Soll ehrenamtlich bleiben, keine großen Aufgaben.
+Schulungen etc. z.B. Anbieten für weitere "Instanzen" in z.B. anderen Stadtteil, die dann aber jeweils wieder eigenständig sind.
+Im Prinzip auf der Suche nach der Grundidee wie bei einem Repair-Cafe.
+Bestrebung, eher auf Viertel-Ebene zu agieren, nicht unbedingt auf Stadtebene auch wenn es gerade keine andere Leihbar in Bonn gibt,
+Pfand für Dinge. Derzeit Pfand von 1,- Euro pro Ding. Plündern lohnt sich also!
+Bei größeren Dingen (Dampfreiniger!) teilweise auch ca. 10% des Wertes als Pfand.
+Schlechte Erfahrungen einkalkuliert, keine großen Schranken einführen, keinen Overhead erzeugen; bisher wird damit ganz gut gefahren.
+Häufig werden Dinge zu spät abgegeben. Wer zu spät abgibt, zahlt einen Euro pro Tag Überschreitung.
+
+Reputationssystem?
+Derzeit nicht, wäre eine Skalenfrage. Ohne Skalierung bleibt es Netzwerk des Vertrauens, "man kennt sich".
+Bei Skalierung wird Vertrauensbasis schwieriger.
+
+"Wer Langeweile zu Hause hat, kann sich einen Leihdrachen holen".
+
+Örtlichkeit: Keller der Caritas, wo Dinge gelagert werden können.
+5.000 Euro Förderung bei Bonner Haushaltsvorstellung, 2. Platz, viele fanden es toll.
+
+kein Problem, gute Gegenstände zu bekommen; eher Problem, ungewollte Gegenstände abzulehnen (z.B. Friteusen)
+
+Tagging/Wie heißt das Ding und wo sortiere ich das ein? QR-Code für Dinge?
+5.000 Euro verwendet, um besonders hochwertige Gegenstände zu kaufen und anzubieten.
+
+Sehr viele Dinge im Katalog. Mit Commons-Booking geht das soweit noch ganz gut.
+Breaking News: gar kein Dampfreiniger vorhanden, nur ein Hochdruckreiniger!
+
+Lagerraum bestimmt auch mit, ob noch und welche Gegenstände aufgenommen werden können/sollen/wollen. Aber: Woher weiß man eigentlich, was tatsächlich so gebraucht wird?
+Häufig tatsächlich: Küchengeräte, Gartengeräte.
+
+Wird heimliches Ziel auch befördert? Kontakt unter Personen aufzubauen, zu verbessern.
+540 registrierte Nutzer:innen.
+Pro Öffnungszeiten-Tag gibt es vielleicht 3 Leute, die etwas abholen. Mehr oder weniger ist aber immer mal jemand da.
+
+Gründung während Pandemie bedingte auch langsames Wachstum, sukzessives Aufbau und damit aber auch Zeit und die Möglichkeit, suboptimale Prozesse anzupassen. Insofern ganz gut, dass es langsam gestartet hat und sich entwickelt hat.
+Leute begegnen sich immer dann, wenn etwas nicht funktioniert.
+Automatisierter Zugang hätten Skaleneffekt, Effizienzvorteile, etc. ABER Ziel der Kommunikation und des Zusammentreffens wird nicht mehr gefördert. Das war/ist nicht gewollt.
+Viele ExPats in Bonn, die gute Motivation haben, um sich Dinge auszuleihen. Gleichzeitig kann man sich mit den Leuten von der Leihbar gut unterhalten, Smalltalk etablieren. Das ist aber auch Teil der Sache.
+Effizienz-Gedanke nur bei technischen Admins, bei den anderen nicht.
+
+Wuppertal: Frühjahr und Herbst Saatguttauschbörse, was gut läuft und viele Leute erreicht werden
+Durch verschiedene Förderungen etc. ganz viel Equipment in Gärten rumstehen, die man manchmal nur einmal im Jahr oder seltener braucht. Zudem weiß kaum jemand, dass diese Dinge da sind und ggf. verfügbar sind. Dafür wäre eine solche Leihbar auch eine gute Lösung. Wäre interssant, wenn es da ein Paket gäbe, das man einfach aufsetzen/nutzen kann.
+
+Ziel: Einfachheit, auch dass Leute leicht Dinge eintragen/einpflegen können und sich nicht großartig in etwas einarbeiten müssen. Zudem anderen Hilfestellung geben, es selbst zu machen und gar nicht selbst zu machen und somit größer zu werden.
+
+Besser wäre: Software für Management der Dinge, die auch Updates übersteht etc. Nur dann können andere das auch gut selbstständig betreiben.
+
+Es wird für jeden Anwendungszweck / jede Community immer andere Bedürfnisse geben. Für Weitergabe/Austausch wichtig: was sind denn Gemeinsamkeiten, die quasi alle brauchen und man als Grundlage nehmen kann. Unabhängig davon, ob man etwas eigenes als System entwickelt oder man das Wordpress-Plugin entsprechend weiterentwickelt.
+
+Auch Organisationsformen und -regeln können sehr unterschiedlich sein und auch diese sollten im besten Fall einstellbar sein in einem solchen, möglichst allgemeinen System.
+Erfahrungen und Sichten aus einer externen Perspektive wichtig und wertvoll, die mehr auf Prozesse und Softwareentwicklung achtet und nicht aus einer speziellen Community kommt.
+
+Bevor man anfängt loszuhacken und Software zu entwickeln, sollte man die Anforderungen tatsächlich einmal erheben und formulieren und das dann als Basis verwenden, um in eine Entwicklung zu gehen.
+
+Stadtbibliothek verleiht jetzt auch Dinge, funktioniert über Barcodes und Ausleihgeräte wie auch bei Büchern. Online konnten eine Übersicht der ausleihbaren Dinge bisher nicht gefunden werden.
+Stadtbüchereien wollen sich zu dritten Orten entwickeln. Andere Dinge passen nicht in die üblichen Kataloge von Bibliotheken, die speziell für deren Produkte gemacht sind.
+
+Bibliotheken sind in diesem Zuge viel weiter als andere Institutionen - bezogen auf Mindset, gemeinsames Gut zu haben, jedoch spezialisiert auf Bücher und ähnliches. Strukturierung und Standardisierung sind aber vorhanden. Zugang und Verwendung von 3D-Druckern sind ein Beispiel. Insofern immer mehr gleicher Schmerz bei Bibliotheken, ein solches (erweitertes) System zu haben und verwenden zu können.
+
+Gespräche mit VHS in Bonn haben stattgefunden, bisher keine Lösung gefunden. Ziel das zu einem späteren Zeitpunkt z.B. der Kommune zu übergeben. Z.B. Caritas-Personal könnte das zusätzlich, "nebenbei" machen.

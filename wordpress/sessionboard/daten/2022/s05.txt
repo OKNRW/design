@@ -1,0 +1,103 @@
+Thema "Kulturwandel"
+
+Welche Rolle haben Unternehmen? Vor allem in öffentlicher Infrastruktur
+Auslöser war Einladung Bundesverkehrsministerium an die OKFN
+
+Starke Regelungen – aber auch mit Zivilgesellschaft aber halt auch Unternehmen
+
+Punkt der Zivilgesellschaft: Unterschied Leuchttürme vs. Infrastrukturbetrieb
+Wer hat Kontrolle, wie funktioniert so ein Prozess?
+
+Der VDV hat sich eher für "Geheimhalten" ausgesprochen – "Google nimmt uns alles weg".
+
+Die öffentliche Hand weiß oft nicht, was sie eigentlich möchte und kauft es extern ein – hierbei ist es natürlich der "Job" des Unternehmens, Geld zu machen.
+
+Unternehmen führen hoheitliche Dinge aus.
+
+Frage der Rollen(definition): Wer macht eigentlich was und warum? Unternehmen vs. öffentliche Hand
+
+Möglichkeit der Schaffung von AöR: Fragen von Besetzung und Kontrolle
+Zweite Variante aus bürgerlicher Sicht: Stiftungswesen (hier spielen auch Parteien eine Rolle), gesellschaftlice Orientierung
+Dritte Form: Gründung einer gGmbh, ausschließlich gemeinnütziger Zweck (diese Form bisher recht unbekannt)
+Es gibt Ansätze: diese sind oft nicht bekannt oder vielleicht politisch nicht gewollt - und daher "bewusst nicht bekannt"
+
+Das Wissen innerhalb der öffentlichen Verwaltung ist häufig nicht gegeben – gerade in kleineren Kommunen und auch in Kreistagen.  Das OZG ist ein schönes Beispiel für ein entsprechendes Zielscheitern. Man nimmt das, was da ist. Da kennt man das Ökosystem. Microsoft und SAP sind etabliert. Die Ressourcen sind endlic. Qualifiziertes Personal ist das nächste Problem auch für Umsetzungen.
+
+Daneben zu betrachten: Sachverständigenwesen!
+Vor Gericht z.B. schon gelöst, über Sachverständige etc.
+Nachdenken über eine Art Beirat oder digitalen Aufsichtsrat
+Was heißt "Infraktruktur"? Auch im Bereich Daten und (Open Source) Software
+Repository von Software, die man in Kommunen in Deutschland verteilen kann
+Gesetze von EU zur Abrechnung von Streuobstwiesen -> Ergebnis: jedes Land entwickelt dafür selbst eine Lösung, die alle anders sind
+Digitale Koordinierungsstelle, die Sachverständige einlädt
+Normierung: Datenpakete, Softwarebausteine, etc.
+Exkurs: GAIA-X, ganz viel Papier schwarz gemacht werden, aber nichts Konkretes umgesetzt
+Unternehmen haben sich diese Themen dann geschnappt und damit auch den Kommunen weggeschnappt
+
+Referenz – Postillon-Artikel "Bezahlung für die Nutzung der Ampel" – und in der echten Welt muss für die Daten der Ampel gezahlt werden.
+
+Frage des Kulturwandels und Hierarchien in Verwaltungen
+es geht um Mehrheiten
+In der Ausbildung muss im Bereich der Haltung und der Kultur etwas passieren, damit es in Zukunft besser werden kann.
+
+"Guten Tag, ich arbeite in der Kommune – ich kenne das Bild von der anderen Seite."
+Hierbei entsteht eine Abhängigkeit. Sachverständige sind auch nicht neutral. Verbände, die es sich leisten können, Themen durchgehend zu platzieren. Du musst Leute bezahlen können, dies kontinuierlich machen zu können. Anhörungstermin, Stellungnahme – das ist nur ganz wenigen vorbehalten, um hier aktiv mitmachen zu können. Beurteilungskompetenz seitens der Verwaltung fehlt. Gerade auch auf technischer Ebene (Vergleich "Blockchain" und "KI"). Die Verwaltung muss sich digitale Kompetenz selber raufschaffen. Aber sie erkennt es nicht, als Herausforderung.
+Einwurf "Ausbildungsvorgaben"
+Das Technische ist schneller als die Rechtsgebung.
+
+Viele sogenannte Sachverständige haben Doppelrolle, z.B. Beratungsgesellschaften die an Gesetzen mitarbeiten und ihre Klienten dann sehr passgenau beraten (können).
+Entweder-oder schaffen und Doppelrolle auflösen.
+Aber: Wer hat Zeit, das zu tun? Also nur das eine oder das andere?
+Unternehmehmen? Zivilgesellschaft? Hier wird es problematisch.
+
+Die Kommune kann die Menschen nicht bezahlen, die "WIRKLICH" das Wissen haben. Man müsste sich als Berater finanziell halbieren. Respekt an die FITKO – aber das gibt es halt nicht auf der kommunalen Ebene. Um Beigeordneter zu werden, muss man Jurist sein. Da sind keine ITler, keine Sozialpädagogen. Persönlich ist man zeitlich und finanziell stark begrenzt. Bei Landkreisen wird Beratung denkbar.
+
+Wo versammelt sich die Kompetenz? Wohl eher auf Landesebene. Was wäre wünschenswert? CIO des Landes? Wo man sich andocken könnte? Ähnlich wie mal angedacht beim OZG (Ja, das ist ein Schmerzpunkt). Also, wie kommt man da raus und kann in kleinen Schritten vorankommen. Ideenentwicklung auch aus der Zivilgesellschaft für die Politik.
+
+Thema Zivilgesellschaft ist sehr wichtig, z.B. über gemeinwohlorientierte Unternehmen
+[Name entfernt] macht das beruflich und auch privat - Doppelrolle; und möchte da eigentlich raus
+GovTech-Firma, CivicTech -> Idee entsteht, Firma setzt das um; Diskussion: Bürger:innen bekommen das, was im Gesetz steht und nicht das, was sie brauchen
+Zivilgesellschaft ganz am Ende der Nahrungskette
+"Oligarchen unserer Demokratie", was jetzt aber nicht negativ gemeint ist!
+Gesetz -> Geld --> Ok, ich mache das so. Bürger:innen können damit dann aber nichts anfangen.
+CivicTech-Firmen (gemeinwohlorientiert) werden platt gemacht, überleben nicht lange (z.B. Unternehmen zu Terminvergabe in Berlin)
+CivicTech-Firma heißt ja nicht, dass man sich als CEO o.ä. kein gutes Gehalt auszahlen kann
+Doppelrollen sind Zumutung und Kompromiss, den wir hier erleben
+Man hofft aus der Zivilgesellschaft etwas bewegen und beitragen zu können.
+Man kommt aber zu keiner Lösung auf die Frage: Wie könnte man in Deutschland neben GovTech auch CivicTech etablieren? Was können hier Ansätze sein?
+
+Bestätigung zur Änderung, mehr Flexibilität nötig. Es muss konzeptionell in die Verwaltung kommen, um in der Lehre ausgerollt zu werden.
+
+Schmerzpunkt OZG. Wo können Unternehmen gut mitwirken, ggf. auch Zivilgesellschaft und was ist Staatsaufgabe?
+OZG hat alles falsch gemacht. Bis Ende 2022 werden wir nicht so weit kommen, wie wir wollen.
+Problem, was dabei entstanden ist: Was müsste man eigentlich bereitstellen, damit es funktioniert?
+Es entstanden eigentlich sinnvolle Konzepte/Ideen, z.B. EfA.
+Rahmenbedingungen wurden nicht geschaffen, um es vernünftig umzusetzen.
+Wir haben EfA-Lösungen, wissen aber nicht, wie wir sie in Verwaltungen einsetzen sollen.
+Häufig proprietär oder rechtlich komplex weiterzuverwenden.
+Wenn wir schon Geld dafür zahlen, wollen wir es offen und wiederverwendbar haben (Sicht der Zivilgesellschaft). Die Change zur Zusammenarbeit mit der Zivilgesellschaft hat das OZG versemmelt.
+Gemeinsame Arbeit an Lösungen als Chance wurde verpasst.
+Da die Basis jetzt fehlt, könnte man auch wieder von vorne anfangen.
+
+(Seiteneinwand zur Ausbildung)
+Konzepte zur Ausbildung in der Verwaltung? wie kann man das ändern?
+
+Auf die Nutzerführung/Freundlichkeit zu gehen, sei ja im Wesen der Verwaltung. Wir müssen etwas ändern, sonst fährt der Laden vor die Wand. Solche Leute gibt es, man muss ihnen den Raum geben. Das ist jedoch individuell. Strukturell geht es nur gesetzlich. Es gibt aktuell jedoch keinen konzeptionellen Ansatz auch nicht im Entwurf.
+
+Wir brauchen auf jeden Fall Unternehmen für die Digitalisierung der Verwaltungen, weil einfach viel zu viel zu tun ist. Ohne geht's nicht.
+CivicTech kann das nicht komplett abbilden, nicht in dem Maße, wie wir das brauchen.
+Wo sind sinnvolle Punkte, wo CivicTech eingesetzt werden kann und welche Verantwortlichkeiten bestehen da?
+Was wir vermutlich wirklich brauchen: gezielte, bessere Beauftragung. Verwaltungen müssen nicht alles selbst können, sondern Aufgaben und Aufträge vergeben können.
+Dazu gehört ein Verständnis für die Probleme und die Kompetenz, die richtigen Fragen stellen zu können.
+Benutzerorientierung und Gebrauchstauglichkeit: z.B. Barrierefreiheit auch ein sehr wichtiges Thema, was zu wenig betrachtet wird.
+Lösungen müssen verstanden werden können und einfach nutzbar sein.
+Das Verständnis dafür ist bei Verwaltungen kaum oder nicht vorhanden.
+Keine Ahnung, wie man das anpacken kann. Aber es ist sehr wichtig.
+Dokumentation von Anforderungen, Software, etc. wichtig. Und am besten Open Source.
+
+Innovation in diesem Komplex unterbringen ist auch die Herausforderung der Art der Beauftragung: fehlende Nutzerfeedbacks, es passt ales nicht in den Auftragsrahmen hinein. Begrenzten Wettbewerb aufmachen, sofern es gewisse Standards gibt. Um einen Prozess mitzugeben. Vielleicht auch mit Zertifizierung.
+
+Es gibt Standards. Diese beschränken sich aber derzeit auf die Daten (Fachanwendungen, Portale, etc.).
+Verwaltungen können nichts mit Anforderungen an definierte Datenfelder anfangen (als Beispiel Handelsregister). Sprechen verschiedener Sprachen auf den unterschiedlichen Seiten. Warum werden feste Datenfelder gebraucht anstatt Freitextfelder?! Solche Gespräche ziehen sich über Wochen und Monate.
+
+Kurzfazit: die Verwaltung benötigt mehr Kompetenzen – auch noch der Aspekt CiviTech – Zertifikate sind nicht unbedingt "super" – aber der Grundaspekt dahinter, wen man wie beauftragen könnte (auch bei Ausschreibungen) kann es hilfreich sein. Ähnlich bei Stadtwerken – wem die Daten gehören.

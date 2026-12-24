@@ -129,7 +129,10 @@ const sortiert = [...zahl].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]
 const knopf = ([t, n]) => `<button type="button" class="oksp-tag oksp-filter" data-tag="${esc(t)}" aria-pressed="false">${esc(t)}<span class="oksp-count">${n}</span></button>`;
 const vorn = sortiert.filter(([, n]) => n > 1);
 const rest = sortiert.filter(([, n]) => n === 1);
-const wolke = `${vorn.map(knopf).join('')}<span class="oksp-more" id="${id}-more">${rest.map(knopf).join('')}</span><button type="button" class="oksp-moretoggle" aria-expanded="false" aria-controls="${id}-more" data-n="${rest.length}">+ ${rest.length} weitere Hashtags</button>`;
+const mehr = rest.length
+  ? `<span class="oksp-more" id="${id}-more">${rest.map(knopf).join('')}</span><button type="button" class="oksp-moretoggle" aria-expanded="false" aria-controls="${id}-more" data-n="${rest.length}">+ ${rest.length} weitere Hashtags</button>`
+  : '';
+const wolke = vorn.map(knopf).join('') + mehr;
 
 const rasterStart = muster.indexOf('<div class="oksp-grid">');
 const dialogStart = muster.indexOf('<dialog class="oksp-dialog"');
@@ -141,7 +144,8 @@ oben = ersetze(oben, '</style>', `${anpassung}</style>`);
 oben = ersetze(oben, 'for="oksp-q"', `for="${id}-q"`);
 oben = ersetze(oben, 'id="oksp-q"', `id="${id}-q"`);
 const w = oben.match(/(<div class="oksp-tagcloud"[^>]*>)[\s\S]*?(<\/div>\s*<button type="button" class="oksp-reset")/);
-oben = ersetze(oben, w[0], w[1] + wolke + w[2]);
+// Ohne Hashtags entfällt die ganze Gruppe.
+oben = ersetze(oben, w[0], wolke ? w[1] + wolke + w[2] : w[2].replace(/^<\/div>\s*/, ''));
 
 unten = ersetze(unten, 'aria-labelledby="oksp-d-title"', `aria-labelledby="${id}-d-title"`);
 unten = ersetze(unten, 'id="oksp-d-title"', `id="${id}-d-title"`);
@@ -151,6 +155,7 @@ unten = ersetze(unten, "getItem('oksp-view'", `getItem('${id}-view'`);
 unten = ersetze(unten, '/^#oksp-/', `/^#${id}-/`);
 unten = ersetze(unten, '#oksp-s5', `#${id}-s5`);
 unten = ersetze(unten, '>Pad öffnen<svg', `>'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg`);
+if (!mehr) unten = ersetze(unten, 'mt.addEventListener', 'if(mt)mt.addEventListener');
 if (unten.includes('\\')) throw new Error('Das Skript enthält einen Backslash; WordPress kann ihn entfernen.');
 
 const ziel = join(ordner, `barcamp-${jahr}-sessionboard.html`);

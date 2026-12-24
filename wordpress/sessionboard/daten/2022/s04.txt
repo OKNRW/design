@@ -1,0 +1,40 @@
+Community ist/war bei Twitter
+
+* Account vom "von der Heydt Museum" gesperrt, da nicht offiziell
+* Schweberingbahn
+* Mastodon ist nicht Twitter
+* Twitter Mitarbeiter haben eine eigene Instanz, um frei über Twitter zu reden
+* Nur OpenSource und denzentral ist nicht direkt gut
+* Wer moderiert Mastodon?
+* socaial.coop ist Genopssenschaft
+* vivaldi.social ist vom Brwoser Hesteller
+* Digitalcourage haben eine Instanz und kostet 1€ pro Monat
+* ruhr.social sehr frühe Inszanz aus der Region
+* vhs.socila
+*
+
+Activity pub: standard für FeDiverse, der dafür sorgt, dass verschiedene Server miteinander kommunizieren können (wie ich Mails zwischen verschiedenen Mailprovidern senden kann)
+
+Mit im Activity sind Pixelfed, Peertube, Bookwyrm
+
+*Kann man unterneinander Kommunizieren? Ja, unter den Fediverse Instanzen, aber nicht zu Twitter
+* Vor und Nachteil ist, dass es nicht mehr die eine Instanz/Client gibt
+* Instanz Moderator kann/muss Instanzen blocken
+* Wie geht es mit dem oknrw Twitter Account weiter?
+** Account oder gar eigene Instanz?
+* Wie kann ich die Follower mit nehmen? Es gibt Tools, die versuchen die alten Follower zu erreichen.
+* Will man crossposten? In beide Richtungen?
+* Kann ich meine Follower auf eine andere Instanz umziehen? Ja, Mastodon kann Follower mit nehmen
+* Was passiert, wenn auch Mastodon eingestellt wird? Instanzen können schließen, aber man kann die Daten mit nehmen
+* Barrierefreiheit bei Mastodon
+** Es gibt Content Warning
+** Man soll Bildbeschreibungen pflegen
+* Twitter nutzen auch Menschen die gehört werden müssen (z.B: Menschenrechte,Iran, etc)
+* Mastodon ist nicht Twitter
+* keine werbung
+* chronologisch und nicht durch einen Algo generierte Timeline
+* Mastodon im Experten modus ist wie Tweetdeck
+* oknrw anmeldung noch auf Twitter
+* Eine Instanz für alle Kommunen? Würde auch verifizierung ermöglichen
+
+Link: Screencasts zur Einrichtung von Mastodon von Nele Hirsch @ebildungslabor https://twitter.com/ebildungslabor/status/1591566716261244930?s=46&t=CH_3BW9hyYAuA1i6R6Dn3A
