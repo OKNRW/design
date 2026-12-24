@@ -1,0 +1,19 @@
+- kurze Vorstellung von Damian des Urban Gardening Projektes StadtFrüchtchen aus Bonn
+- Damian bekommt von Menschen oft zu hören, dass ihnne Open Data nichts bis wenig sagt und sie damit in ihrem Alltag nichts zu tun haben
+- er kontert mit dem Projekt StadtFrüchtchen, als klassisches Urban-Gardening-Projekt
+- immer wieder die gleiche Fragestellung der Bürger: Ich will so etwas auch machen, an wen muss ich mich wenden?
+- ergo: Der Interessierte muss einfach an die Daten kommen, also u.a. an die Orte, an denen Urban Gardening möglich ist
+- Daten offenlegen, wie hier im Beispiel einer Karte: https://www.stadtfruechtchen.de/mitmachen/karte/
+- Daten der Standorte sollten von den Kommunen zugespielt werden - wie hier am Beispiel der Stadt Bonn
+- der Bürger informiert sich scheinbar ungern auf einer langweiligen Seite der Stadtverwaltung, heißt auch, dass Open Data positiver aufgefasst wird und die Bürger daraus ihren Nutzen ziehen können
+- Open Data ist ein Werkzeug um Dinge zu vereinfachen
+- Vorraussetzung für gute Open Data ist die Aktualliserung
+- durch Open Data kann man viele negative Vorurteile entkräften
+- Open Data sorgt für eine positive Netzwerk-Überlappung
+- Projekte, wie das Urban Gardening brauchen wenig bis gar kein Geld, sondern vor allem Menschen, die sich darum engagiert kümmern
+- Open Data als Erleichterung des Ehrenamts
+- Open Data ist bequem und motiviert so mehr Menschen zu mobilisieren, ergo mehr Ehrenamt
+
+Die Stadt Bonn betreibt selbst ein interaktives Anliegen-Portal, bei dem man Patenschaften für öffentliches Grün anfragen kann. Ein verstecktes und nicht sehr ansprechendes Angebot mit keinem passenden Framing: Mängelmelder.
+Die Software dahinter ist zwar Opensource, hat aber mit DRUPAL als CMS eine hohe Lernkurve und Provider-Anforderungen, Dokumentationen oder Anleitungen zum selbst installieren fehlen.
+Hier ein noch nicht abgeschlossenes Projekt, das System für Wuppertal "umzubiegen": http://paradiesflecken.de/ich-will-gaertnern

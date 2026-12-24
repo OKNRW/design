@@ -1,0 +1,389 @@
+{
+  "id": "oksp19",
+  "jahr": 2019,
+  "tage": [
+    {
+      "titel": "Samstag",
+      "zusatz": "16. November",
+      "ende": {
+        "11:45": "12:30",
+        "12:45": "13:30",
+        "14:30": "15:20",
+        "15:30": "16:20",
+        "16:30": "17:20"
+      },
+      "spalten": [
+        {
+          "titel": "Raum A201",
+          "zusatz": "Sessionraum 1"
+        },
+        {
+          "titel": "Raum A202",
+          "zusatz": "Sessionraum 2"
+        },
+        {
+          "titel": "Raum A203",
+          "zusatz": "Sessionraum 3"
+        },
+        {
+          "titel": "Raum A204",
+          "zusatz": "Sessionraum 4"
+        },
+        {
+          "titel": "Raum A206",
+          "zusatz": "Sessionraum 5"
+        },
+        {
+          "titel": "Raum B218",
+          "zusatz": "Sessionraum 6"
+        }
+      ]
+    },
+    {
+      "titel": "Sonntag",
+      "zusatz": "17. November",
+      "ende": {
+        "11:00": "11:50",
+        "12:00": "12:50",
+        "14:00": "14:50",
+        "15:00": "15:50"
+      },
+      "spalten": [
+        {
+          "titel": "Raum A201",
+          "zusatz": "Sessionraum 1"
+        },
+        {
+          "titel": "Raum A202",
+          "zusatz": "Sessionraum 2"
+        },
+        {
+          "titel": "Raum A203",
+          "zusatz": "Sessionraum 3"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "tag": 1,
+      "zeit": "11:45",
+      "spalte": 1,
+      "titel": "Offene öffentliche Einkaufsdaten in Deutschland",
+      "untertitel": "Potentiale und Risiken",
+      "gebende": "Britte Reuter",
+      "quelle": "https://barcamps.eu/_pads/p/db035e9e24ccffc83894ccc5e4dfdc70c252c017"
+    },
+    {
+      "nr": 2,
+      "tag": 1,
+      "zeit": "11:45",
+      "spalte": 2,
+      "titel": "PV-Anlagen",
+      "untertitel": "Solar, erneuerbare Energien",
+      "gebende": "Michael Widemann",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_pv_anlagen",
+      "notizen": "2019/s02.txt"
+    },
+    {
+      "nr": 3,
+      "tag": 1,
+      "zeit": "11:45",
+      "spalte": 3,
+      "titel": "O-Mat-NRW",
+      "gebende": "Damian Paderta",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_o_mat_nrw",
+      "notizen": "2019/s03.txt"
+    },
+    {
+      "nr": 4,
+      "tag": 1,
+      "zeit": "11:45",
+      "spalte": 4,
+      "titel": "Prima Klima durch Bürgerräte",
+      "gebende": "@thorstensterk",
+      "hashtags": [
+        "#bürgerrat"
+      ],
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_prima_klima_durch_burgerrate",
+      "notizen": "2019/s04.txt"
+    },
+    {
+      "nr": 5,
+      "tag": 1,
+      "zeit": "11:45",
+      "spalte": 6,
+      "titel": "Film Crew – Wer was sagen möchte, kann gerne kommen",
+      "quelle": "https://barcamps.eu/_pads/p/734b931c560dc18a37970b948ab0a20741ec1b83"
+    },
+    {
+      "nr": 6,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 1,
+      "titel": "Mehr Beteiligung der Gesellschaft / Multikulturell",
+      "gebende": "Van-Lang",
+      "quelle": "https://barcamps.eu/_pads/p/aa6ee17a78851d4dbb6a271c76264c93932094f8",
+      "notizen": "2019/s06.txt"
+    },
+    {
+      "nr": 7,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 2,
+      "titel": "Klimaschutz einfach machen",
+      "gebende": "Beate Petersen",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_klimaschutz_einfach_machen",
+      "notizen": "2019/s07.txt"
+    },
+    {
+      "nr": 8,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 4,
+      "titel": "Open-Data-Strategien der Bundesregierung",
+      "gebende": "CCOD, Marie Jansen",
+      "hashtags": [
+        "#opendata",
+        "#ideen",
+        "#input"
+      ],
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_open_data_strategien_der_bundesregierung",
+      "notizen": "2019/s08.txt"
+    },
+    {
+      "nr": 9,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 5,
+      "titel": "CitizenScience: Klimawandel erlebbar machen",
+      "untertitel": "mit biologischen Daten",
+      "gebende": "@ak_text",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_citizenscience_klimawandel_erlebbar_machen",
+      "notizen": "2019/s09.txt"
+    },
+    {
+      "nr": 10,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "Open-Data im Tourismus",
+      "untertitel": "Was läuft da aktuell? Wie kann Vernetzung erzielt werden?",
+      "gebende": "@kristinehonig",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_open_data_im_tourismus",
+      "notizen": "2019/s10.txt"
+    },
+    {
+      "nr": 11,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Gemeinwohlorientierung – lokal handeln, global vernetzen",
+      "gebende": "Harald Franz",
+      "quelle": "https://barcamps.eu/_pads/p/90dfd2e4816192cb9ccc3414ec371e349edbd04a",
+      "notizen": "2019/s11.txt"
+    },
+    {
+      "nr": 12,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 3,
+      "titel": "Open Data & Urban Gardening",
+      "gebende": "Damian Paderta",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_open_data_urban_gardening",
+      "notizen": "2019/s12.txt"
+    },
+    {
+      "nr": 13,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 4,
+      "titel": "Open Government Partnership + Govtech-Initiative",
+      "hashtags": [
+        "#open.nrw"
+      ],
+      "quelle": "https://barcamps.eu/_pads/p/37654d2bb835b9966e4fd88028dfc88609ba1499",
+      "notizen": "2019/s13.txt"
+    },
+    {
+      "nr": 14,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 5,
+      "titel": "Offene Umweltdaten aus Düsseldorf",
+      "untertitel": "Daten-Treffen Anwender",
+      "gebende": "Sabine Manz, Dirk Nagels",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_offene_umweltdaten_aus_dusseldorf",
+      "notizen": "2019/s14.txt"
+    },
+    {
+      "nr": 15,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 1,
+      "titel": "Soziale und ökologische Mobilität durch etuktuk",
+      "quelle": "https://barcamps.eu/_pads/p/88949709958b59291c8dff372d6394f3e750dc5f",
+      "notizen": "2019/s15.txt"
+    },
+    {
+      "nr": 16,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 2,
+      "titel": "Freie Software für Kommunen",
+      "untertitel": "Kommunen für freie Software; kommunale Open Government-Konferenz",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_freie_software_fur_kommunen",
+      "notizen": "2019/s16.txt"
+    },
+    {
+      "nr": 17,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 4,
+      "titel": "Open-Data-Institut Deutschland",
+      "untertitel": "#nocheinverein?",
+      "gebende": "@greveler",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_open_data_institut_deutschland",
+      "notizen": "2019/s17.txt"
+    },
+    {
+      "nr": 18,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 5,
+      "titel": "Bürgerrechte in der smarten Stadt / autonomes Fahren und Datenschutz",
+      "untertitel": "Digitale Rechte",
+      "gebende": "@herrfrankmann",
+      "quelle": "https://barcamps.eu/_pads/p/eb7135a2344898e1fd9df2bda266445a7f3e2a29",
+      "notizen": "2019/s18.txt"
+    },
+    {
+      "nr": 19,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 1,
+      "titel": "Klimafolgenanpassung – Stadtgrün",
+      "untertitel": "Meine Idee ist, die Klimafolgenanpassung für und in den Gärten im nächsten Jahr in Wuppertal zum Thema zu machen.",
+      "gebende": "Michael Felstau",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_klimafolgenanpassung_stadtgrun",
+      "notizen": "2019/s19.txt"
+    },
+    {
+      "nr": 20,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 2,
+      "titel": "Kooperation zu Living Labs",
+      "untertitel": "Living Lab; Open Innovation",
+      "gebende": "Peter Flesch",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_kooperation_zu_living_labs"
+    },
+    {
+      "nr": 21,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 4,
+      "titel": "Kommunales Klimawatch",
+      "untertitel": "Klimaschutzkonzept einfach zugänglich machen",
+      "gebende": "Thomas Terstiege",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_kommunales_klimawatch",
+      "notizen": "2019/s21.txt"
+    },
+    {
+      "nr": 22,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 5,
+      "titel": "OKNRW – offene Mitgliederversammlung",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_oknrw_offene_mitgliederversammlung"
+    },
+    {
+      "nr": 23,
+      "tag": 1,
+      "zeit": "17:30",
+      "plenum": true,
+      "titel": "Abschlusssession im Forum EG",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_abschlusssession_im_forum_eg",
+      "notizen": "2019/s23.txt"
+    },
+    {
+      "nr": 24,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Digitaler Bolzplatz, aber wie?",
+      "untertitel": "Wie kommt man an etwas wie Utopiastadt in anderen Städten, am besten durch Politik unterstützt. Zentrale digitale Anlaufstelle",
+      "gebende": "Nagels",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_digitaler_bolzplat_aber_wie",
+      "notizen": "2019/s24.txt"
+    },
+    {
+      "nr": 25,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Open Data konkret",
+      "untertitel": "Wie kann man aus den Daten Dinge machen, die den Bürgern wirklich helfen.",
+      "gebende": "@eberius",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_open_data_konkret",
+      "notizen": "2019/s25.txt"
+    },
+    {
+      "nr": 26,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Lo-Ra Sensoren für Waldgesundheit / mobile Umweltdaten via LoRaWan",
+      "untertitel": "Ist das sinnvoll oder nicht? Ist die Reichweite ausreichend usw; Diskussion",
+      "quelle": "https://barcamps.eu/_pads/p/139ac2af201a267f333e1eaad22eb587a0db5803",
+      "notizen": "2019/s26.txt"
+    },
+    {
+      "nr": 27,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Open Data + SDGs 17 Ziele",
+      "gebende": "Tobias Siebenlist",
+      "hashtags": [
+        "#sdg",
+        "#17ziele"
+      ],
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_open_data_sdgs_17_ziele",
+      "notizen": "2019/s27.txt"
+    },
+    {
+      "nr": 28,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "Open Source und Selbermachen / Bits und Bäume",
+      "untertitel": "Gemeingüter, Commons, Nachhaltigkeit",
+      "gebende": "Christian Nähle",
+      "quelle": "https://barcamps.eu/_pads/p/21f0ed75efd38d30ac3006c30b3de2300c45a1aa",
+      "notizen": "2019/s28.txt"
+    },
+    {
+      "nr": 29,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "Fragen zum Bürgerticket",
+      "gebende": "Arnim",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_fragen_zum_burgerticket",
+      "notizen": "2019/s29.txt"
+    },
+    {
+      "nr": 30,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "10. OKNRW-Barcamp",
+      "untertitel": "Diskussion, ob es irgendwie speziell sein soll, was man da machen will.",
+      "gebende": "@homobil",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw19_10_oknrw_barcamp",
+      "notizen": "2019/s30.txt"
+    }
+  ]
+}

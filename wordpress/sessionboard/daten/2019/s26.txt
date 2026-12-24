@@ -1,0 +1,50 @@
+LO-Ra Sensoren für Waldgesundheit
+Mobile Umweltdaten via LORAWAN
+
+- [Namen entfernt]
+
+Andreas stellt den Pax Counter vor. Eine Erklärung hierfür findet sicher hier: https://www.bjoerns-techblog.de/2018/10/paxcounter/
+
+Luftqualitäts Informationen:
+- Woher kommen die Sensoren, des Projektes https://luftdaten.info
+
+- Es geht in Richtung Internet of Things:
+www.lora-wan.de
+https://www.umwelt-campus.de/iot-werkstatt/Tutorials/mitmachklima-lorawan-als-offenes-netz-zur-daseinsvorsorge/
+- Es sollen überall Geräte und Infrastruktur zur Verfügung stehen
+- LoRa: 868Mhz
+- www.thethingsnetwork.org
+- Es gibt viele verschiedene Sensoren (Temperatur, Feinstaub, CO2, Bewegung, Feuchtigkeit etc.)
+- Die Sensoren müssen geeicht werden
+- Ein wichtiges Beispiel ist in Hennef: http://www.ttn-hennef.de/
+- Frühwarnsystem für Hochwasser in Bächen
+- Stadt Herrenberg: www.herrenberg.de/smart-herrenberg
+- Es geht um digitale Souveränität
+- Uni Münster: SenseBox (https://sensebox.de/en/products)
+- Wollen wir nur beobachten oder schalten?
+- Verschiedene Beispiele:
+Gewicht von Bienenstöcken,
+Bewegungen an Vogelkästen,
+Bodenfeuchte,
+Grünwert mit Farbsensoren für Waldlaub
+Ultraschall/Durchfluss, um zu messen, ob der Baum noch lebt.
+
+LoraWan ist ein Übertragungsmedium, das niederschwellig verwendet werden kann; dies wird zunächst für informatorische Zwecke verwendet. Die Technologie wird vor allem für StatusinforNationen von privaten Personen oder Bereich von Aktivisten ein.
+
+- [Name entfernt] als Ansprechpartner: https://www.armster.de/iot/
+- LoRa geht auch durch Beton
+- Höhe ist wichtig zur guten Ausleuchtung
+- LoRa-Empfänger haben nichts mit IP zu tun
+- Es ist ein Funkstandard
+- Der Datendurchsatz ist extrem schmalbandig
+- Ist auch für die Landwirtschaft interessant
+
+- Wie stellt man sicher, dass die Sensoren nicht als Elektronikschrott im Wald liegen bleiben?
+- Es gibt in Wuppertal regelmäßig treffen zum Thema in Utopiastadt (Stadt, WSW und Ehrenamtler)
+- Die Stadt Wuppertal möchte das Thema nach vorne bringen und eine verlässlich, technische Infrastruktur aufbauen
+
+Es ist wichtig, dass sich die Menschen sich austauschen, die Frage ist nur, wie der Überblick darüber gewonnen wird.
+Lorawan Community in Wuppertal:
+https://www.thethingsnetwork.org/community/wuppertal/
+https://confluence.utopiastadt.eu/display/LOR
+http://lists.devtal.de/mailman/listinfo/lorawan - am besten mail an lorawan-join@lists.devtal.de senden, dann bist du in der Mailingliste mit deiner Mailadresse registriert.

@@ -1,0 +1,54 @@
+Protokoll von:
+- [Namen entfernt]
+
+Neue Zielgruppen? Neue Formen der Kooperation? Neue Formen des Lernens?
+
+Erwartung: 2020 Barcamp wieder im November in der VHS
+
+VHS sehr passend, Barcamp ebenfalls positiv, generelles Thema gut für das Barcamp - wird dieses auch aufgegriffen?
+Hashtags der Personen, Sessions, etc. "messbar" machen, Bsp. Hat das Thema Klima Auswirkungen auf die tatsächlichen Inhalte des Barcamps?
+Vertreter der Städte teilweise vertreten, OK.NRW, OK Labs usw. anwesend.
+
+Weitere Elemente einbringen? z.B. Keynote; aber: Leute kommen schon wegen des Barcamps
+Idee: Am Abend anderes Event, losgekoppelt vom Barcamp
+In die Pads der Sessions schauen (auch der letzten Jahre), was hat sich getan etc.
+
+Erster Tag genau so belassen, denn die Kernkundschaft ist da sowieso da.
+Weiteres Event eher nicht auf den Abend des ersten Tages legen, da es dann zu voll wird.
+Daher eher am 2. Tag Feier o.ä. einbringen.
+
+Dokumentation der Veranstaltung über die Pads der Sessions hinaus - "konsumierbares, aufbereitetes Dokument"
+Im Rahmen des Jubiläums? 10 Jahre OKNRW Barcamp Wuppertal verdient historische Betrachtung.
+
+Was nehmen wir uns für die nächsten 10 Jahre vor?
+
+Was wünschen wir uns von Akteuren der Gesellschaft und welche Angebote können wir für welche Zielgruppen in der Zukunft machen?
+Sonntags, z.B. Matineé oder Frühschoppen nutzen, damit Input von außen kommt (z.B. ODI UK); Feier-/Festveranstaltung mit Leuten, die man sonst nicht bekommt und mit einer Vision nach vorne betraut
+Rückblick und Blick nach vorne widersprechen sich nicht, gut kombinierbar; z.B. 1/3 nach hinten, 2/3 nach vorne
+Sonntag z.B. nicht so stark auf OpenData fokussiert, sondern eher auf Stadtentwicklung/Digitalisierung/andere Innovatoren, Schnittstelle Verwaltung und Bürger
+Zitat: "Es kann keine Zukunft ohne Vergangenheit geben!"
+Hands-on Session mit Technik (z.B. Raspberry Pis, etc.), müsste vorgeplant sein, mit Integration der anwesenden Menschen
+Beispiel von einem anderen Barcamp: Ukulelen-Session (Spielen von Songs auf Ukulelen, ohne Vorkenntnisse, hat funktioniert)
+Erfahrung mit Integration von CREATIVE.NRW: wirkte eher wie ein Fremdkörper, verblasste neben anderen Sessions
+Vorschlag von [Name entfernt]: wissenschaftlicher Track für Personen, die sich wissenschaftlich mit Open Data / Open Government beschäftigen, was später ggf. publiziert wird und in Kombination mit OKNRW verwertet wird
+
+Hackathons nebenbei laufen lassen und zum Abschluss präsentieren, was aus den Daten gemacht wurde.
+Evtl. in Absprache mit Open NRW, die zu dem Hackathon einladen + Organisation übernehmen.
+Andere Formate mit deutlich stärkerer Zielsetzung, konkrete Problemstellungen
+Vorschlag: "Open Source Orphanage" - Projekte, die so wieder zum Leben erweckt werden können, OKNRW könnte dafür eine Infrastruktur schaffen bzw. bereitstellen, außerdem mindestens Aufmerksamkeit für das Projekt schaffen
+Konkrete Problemstellungen als Aufhänger um mit Studierenden in Kontakt zu treten.
+Evtl. auch Preisgelder o.ä, um diese Dinge attraktiver zu machen, Anreize schaffen, dass Projekte weitergeführt werden
+Welche Vorarbeit kann von oknrw geleistet werden? Da sonst zu wenig Zeit für Umsetzung bleibt.
+Idee: Thema steht schon vorher fest und kann vorbereitet werden, Ressourcen werden bereitgestellt, beim Barcamp/Hackathon dann nur noch Finalisierung bzw. Präsentation (ähnlich wie bei Coding da Vinci)
+
+Weitere Idee: Code for Summit auf den Sonntag legen: Code for trifft auf "echte" Zivilgesellschaft
+
+Kooperation mit Stadtarchiven?
+Luftaufnahmen zuordnen?
+mein-stadtarchiv.de ([Name entfernt] -> Nachfrage nach Aufwand, sowas umzusetzen (ggf. die Software verwenden oder in das Portal integrieren)
+200 Jahre Friedrich Engels nächstes Jahr - Kann man da ggf. anknüpfen? Ist Open Knowledge der Sozialismus der Zukunft?
+Engels-Bot, der die komplette Marx-Engels-Gesamtausgabe zitieren kann
+
+Weiteres Thema: 17 SDGs, können mit allen Themen verknüpft werden, Konzeptionalisierung
+
+Weitere Idee: Nächstes Jahr Kommunalwahl, Auswertung o-maten

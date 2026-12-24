@@ -1,0 +1,52 @@
+"Städtekoalition für Digitale Rechte" und ihre Grundsatzerklärung
+vorgestellt @herrfrankmann
+
+Homepage: https://citiesfordigitalrights.org/
+
+Grundsatzerklärung im englischen Original: https://citiesfordigitalrights.org/#declaration
+
+Deutsche Übersetzung (@herrfrankmann/deepl, nicht offiziell):
+
+Wir, die unterzeichnenden Städte, schließen uns formell zur Städtekoalition für Digitale Rechte zusammen. Rechte, um die Menschenrechte im Internet auf lokaler und globaler Ebene zu schützen und zu wahren.
+
+Das Internet ist untrennbar mit unserem täglichen Leben verbunden. Doch jeden Tag gibt es neue Fälle von Missbrauch, Missbrauch und Fehlinformation digitaler Rechte und Machtkonzentration auf der ganzen Welt: Zensur der Meinungsfreiheit; personenbezogene Daten, einschließlich unserer Bewegungen und Kommunikationen, werden ohne Zustimmung überwacht, weitergegeben und verkauft; Black-Box-Algorithmen werden verwendet, um unverantwortliche Entscheidungen zu treffen; soziale Medien werden als Instrument der Belästigung und Hassrede eingesetzt; demokratische Prozesse und die öffentliche Meinung werden untergraben.
+
+Als Städte, die den Menschen am nächsten stehen, sind wir bestrebt, Hindernisse zu beseitigen, um technologische Möglichkeiten zu nutzen, die das Leben unserer Wähler verbessern, und vertrauenswürdige und sichere digitale Dienste und Infrastrukturen bereitzustellen, die unsere Gemeinschaften unterstützen. Wir sind fest davon überzeugt, dass Menschenrechtsgrundsätze wie Privatsphäre, Meinungsfreiheit und Demokratie designorientiert in digitale Plattformen integriert werden müssen, angefangen bei lokal kontrollierten digitalen Infrastrukturen und Diensten.
+
+Als Koalition und mit Unterstützung des Programms für menschliche Siedlungen der Vereinten Nationen (UN-Habitat) werden wir bewährte Praktiken austauschen, von den Herausforderungen und Erfolgen des anderen lernen und gemeinsame Initiativen und Aktionen koordinieren. Inspiriert von der Internet Rights and Principles Coalition (IRPC), der Arbeit von 300 internationalen Interessengruppen in den letzten zehn Jahren, haben wir uns den folgenden fünf sich weiterentwickelnden Prinzipien verschrieben:
+
+1. Universeller und gleichberechtigter Zugang zum Internet und digitale Kompetenz
+Alle sollten Zugang zu erschwinglichen und zugänglichen Internet- und digitalen Diensten zu gleichen Bedingungen haben, ebenso wie die digitalen Fähigkeiten, um diesen Zugang zu nutzen und die digitale Kluft zu überwinden.
+
+2. Privatsphäre, Datenschutz und Sicherheit
+Alle sollten die Privatsphäre und die Kontrolle über ihre persönlichen Daten durch den Datenschutz sowohl an physischen als auch an virtuellen Orten haben, um digitale Vertraulichkeit, Sicherheit, Würde und Anonymität sowie die Souveränität über ihre Daten zu gewährleisten, einschließlich des Rechts zu wissen, was mit ihren Daten geschieht, wer sie verwendet und für welche Zwecke.
+
+3. Transparenz, Rechenschaftspflicht und Nichtdiskriminierung von Daten, Inhalten und Algorithmen
+Alle sollten Zugang zu verständlichen und genauen Informationen über die technologischen, algorithmischen und künstlichen Intelligenzsysteme haben, die sich auf ihr Leben auswirken, und die Fähigkeit, unfaire, voreingenommene oder diskriminierende Systeme zu hinterfragen und zu verändern.
+
+4. Partizipative Demokratie, Vielfalt und Integration
+Alle sollten im Internet umfassend vertreten sein und die Fähigkeit haben, gemeinsam mit der Stadt durch offene, partizipative und transparente digitale Prozesse in Kontakt zu treten. Alle sollten die Möglichkeit haben, sich an der Gestaltung lokaler digitaler Infrastrukturen und Dienste und ganz allgemein an der Politikgestaltung der Städte zum Wohle der Allgemeinheit zu beteiligen.
+
+5. Offene und ethische Standards für digitale Dienstleistungen
+Alle sollten in der Lage sein, die Technologien ihrer Wahl zu nutzen, und ein gleiches Maß an Interoperabilität, Integration und Möglichkeiten in ihren digitalen Diensten erwarten. Die Städte sollten ihre eigenen technologischen Infrastrukturen, Dienste und Programme durch offene und ethische digitale Dienstleistungsstandards und -daten definieren, um sicherzustellen, dass sie dieses Versprechen einhalten.
+
+Aus der Diskussion:
+- positiv bemerkenswert ist, das die Städte den Schutz der Menschenrechte in der digitalen Welt an den Anfang ihrer Erklärung stellen.
+- sie verstehen es auch als ihre Aufgabe, zusammen mit anderen, diesen Schutz zu gewährleisten
+- es ist eine weltweite Initiative, gestartet in 2018 von den Städten Amsterdam, Barcelona und New York City und eine wachsende Zahl von Städten weltweit beteiligt sich. In Deutschland im Moment München https://citiesfordigitalrights.org/munich und Berlin https://citiesfordigitalrights.org/berlin
+
+- BürgerInnen sollte ihre Städte/Kommunen auf diese Initiative aufmerksam machen, gerade aufgrund der vielen 'Smart-City'-Projekte
+- wer macht die Stadt 'smart'?
+- welche Unternehmensinteressen stecken dahinter?
+- welche Unternehmen schaffen Abhängigkeiten?
+- wie transparent werden BürgerInnen informiert?
+
+F: Sind nicht schon ausreichend Rechte für die Bürgerinnen und Bürger vorhanden?
+A: Im Prinzip ja...Allgemeine Menschenrechte, das Grundgesetz, deutsche und europäische Rechte und Gesetze zu Datenschutz und Privatsphäre gelten natürlich auch in den Städten. Das Problem ist oft die Abgrenzung, gerade bei 'neuen' Techniken ("Neuland"!), wann welche Rechte betroffen sind bzw. wer sich betroffen fühlt. Da geht es dann im Definitionen, die oft erst von Gerichten getroffen werden.
+Beispiel Bluetooth: kaum jemand, der/die Bluetooth-Kopfhörer am Smartphone benutzt, weiß und/oder denkt daran, dass das Smartphone damit ständig Signale aussendet, die auch von fremden/unbekannten Empfängern registriert werden können. Geschäfte können damit die Bewegung von BesucherInnen im Laden analysieren und Städte machen damit u.a. Verkehrszählungen, auch in Fußgängerzonen. Die Städtekoalition will zumindest informieren, wenn derartige Techniken benutzt werden.
+
+- Problem ist die Durchsetzung von Rechten
+- 'Politikebene'/Regierung/Verwaltung ist verantwortlich, hat aber oft eigene Interessen
+- die Bildung/KnowHow der BürgerInnen ist wichtig und die Städtekoalition sieht es als ihre Aufgabe an, hierzu Unterstützung zu leisten.++
+
+Im Anschluß Vorstellung von "Autonomes Fahren und Datenschutz" durch H.F. und Diskussion

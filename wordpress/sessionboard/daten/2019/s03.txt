@@ -1,0 +1,41 @@
+Protokoll von:
+- [Namen entfernt]
+Beginn: 11:52
+
+1. Generelle Vorstellung des o-mat Prinzips
+2. Technik fuer o-mat steht zur freien Verfuegung
+3. Bonn-O-Mat zur Buergermeisterwahl 2015 zum ersten mal erstellt
+4. Initiales Feedback der Parteien war überraschend positiv. Alle Parteien haben die versendeten Thesen / Fragen beantwortet
+5. Bei der Erstellung eines O-Maten sollte auf Ausgewogenheit der Thesen geachtet werden.
+6. Tal-O-Mat fuer Wuppertal 2014/2015 gestartet - Initial mit über 100 Fragen, die hinterher auf 40 Fragen reduziert wurden. Postkarten zur Theseneinsendung.
+7. Bislang noch kein Prüfverfahren um sicherzustellen, dass neutrale Thesen verwendet werden
+8. CDU hatte zunächst die meisten vorbehalte gegen den Tal-O-Mat
+9. Feedback durch die Parteien war hilfreich bei Thesenoptimierung
+10. O-mat.nrw domain live registriert. :D
+11. Vorschlag: O-Maten zu Spezialthemen
+12. Wichtig um Nutzungsverhalten zu tracken: Zugrifsstatistiken
+13. Ansprechendes design ist notwendig um usererlebnis zu verbessern. --> Von auslaendischen Angeboten lernen.
+14. Bei der technischen Installation kann von seiten OKNRW geholfen werden, der gesamte fachliche Bereich muss von Ehrenamtlichen vor Ort betrieben werden.
+
+Ansprechpartner:
+- [Name entfernt], Talomat, Wuppertal) http://www.talomat.de/
+- Damian Paderta (@paderta, Bonn-o-mat, Bonn) https://bonn-o-mat.de/
+
+Links:
+
+# Wahlpositionsvergleichswerkzeuge## Software
+- mahlowat: https://github.com/hszemi/mahlowat
+- mat-o-wahl: http://www.mat-o-wahl.de/ -> Favorisierter O-MAT für NRW
+- digital-o-mat: https://gitlab.com/jengeb/digital-o-mat##
+
+Anwendungen### mahlowat
+- Wahlchilli (Freiburg): https://wahlchilli.sbamueller.com
+- Kommunal-O-Mat (Mannheim):
+- https://www.mzes.uni-mannheim.de/komomat/
+- Tüb-O-Mat (Tübingen): https://tueb-o-mat.de/
+- Mahlowat (Modell Bundestagswahl(???)): http://wahlomat.bplaced.net/### mahlowat (ältere Version)
+- Prophet-O-Mat (Bundestagswahl): http://pro-medienmagazin.de/prophetomat/
+- Wahl/Digital check (Bundestagswahl): https://wahldigitalcheck.eco.de
+- EUromat (Bundestagswahl): https://eurom.at/
+- OB-Mat (Ulm): https://github.com/UlmApi/mahlowat/### mat-o-wahl
+- mobil-o-mat (Ulm): https://www.ulmapi.de/mobil-o-mat/

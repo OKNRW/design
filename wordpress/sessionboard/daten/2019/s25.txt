@@ -1,0 +1,35 @@
+- [Namen entfernt]
+
+- Anknüpfung an Session vom letzten Jahr
+- Was ist Open Data? 3 Punkte: Frei nutzbar, diskriminierungsfrei erreichbar, maschinenlesbar (z.B. CSV, JSON; PDF bedingt maschinenlesbar, aber nicht offen und frei verarbeitbar)
+- Was ist nicht Open Data? Personenbezogen, sicherheitsrelevant
+- ggf. Ausnahme: Personen des öffentlichen Lebens, Besetzung von Personen/Beiräten/etc.
+- Kenntnisse im Umgang mit Daten müssen ausreichen
+- Freaks/Nerds basteln gerne Prototypen, um etwas umzusetzen und zu zeigen; steht aber nicht längerfristig zur Verfügung; Wie lässt sich dieser Punkt verbessern?
+- Es ist oft eher als Proof of Concept zu verstehen
+- Mechanismus (über Belohnung?)
+- [Name entfernt] entwickelt bspw. Open Data Software
+- Open Data as a Service
+- Standardisierung und Schnittstellen-Thematik ist ein anderes viel zu großes Thema - Nachträgliche Anmerkung: aber Grundlage dafür, dass OpenData funktionieren kann, ansonsten haben wir aus jeder Kommune andere Daten, mit denen man am Ende auch wieder nichts anfangen kann, weil eine Anwendung immer nur für eine einzige Kommune funktioniert ([Name entfernt])
+- weniger weiteres Portal aufbauen, das Daten bereitstellt, sondern Schritt danach: wenn Entwickler in ihrer Freizeit Open-Data-Anwendungen erstellen und dann irgendwann aus Gründen wegfallen, wie kann man man solche Projekte weiterleben und weiterpflegen lassen
+- Problem besteht auch bei universitären Projekten, die nach Kursen oft in der Schublade landen und nicht öffentlich bekannt werden
+- Open Data Institut als eine Lösung
+- Stipendien ggf. als Lösung, wenn Leute nach einem Projekt darüber hinaus daran interessiert sind oder sich erst dadurch für das Thema interessieren
+- Anwendungen verwaisen
+- Börse für verwaiste Applikationen, Adoptieren von Anwendungen ermöglichen
+- Software-Qualität, Dokumentation ist wichtig
+- Qualitätssicherung kostet in Firmen immens viel Zeit und Geld, das muss bedacht werden bei Idee einer "Börse"
+- Gamification hat zu UNIX geführt
+- Pull-Requests und andere Regeln sind auch grundlegend
+- GItHub mit Statistifizierung der Aktivitäten zur Vernetzung mit anderen Leuten und auch zur Selbstdarstellung
+- Haben Menschen, die sich IT-Systemen beschäftigen, andere Anreizsysteme, die angesprochen werden können/müssten?
+- Daten und die Fähigkeit, damit umzugehen, sind eine wichtige Voraussetzung
+- Herrschaftswissen: Daten sind auch politisch
+- Von wem wird das genutzt?
+- OSM ist vielleicht ein besseres Beispiel als LINUX
+- Gemeinwohl-Kaggle: Kopfgeld für Open Data
+- Utopie: Suche nach dem Buchdruck für Software, Open-Data-Mönche schreiben im Datenkloster und warten auf einen neuen Gutenberg
+- Kurzerkärung GitHub: kollaborative Software-Entwicklung, Teilen von Quellcode und Möglichkeiten zum Bewundern, Verändern und Nutzen von Quellcode anderer Leute
+- Das Ganze ist ein Infrastruktur-Thema: Wieviel Infrastruktur brauchen wir (im Digitalen), die systematisch durch die Gemeinschaft den Menschen zur Verfügung gestellt werden, damit alle über das Gleiche sprechen
+- Damit Daten kein Herrschaftswissen bleiben
+- Open Source ist Daseinsvorsorge!

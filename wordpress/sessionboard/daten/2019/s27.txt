@@ -1,0 +1,30 @@
+[Name entfernt]
+
+Nachhaltigkeitsziele der Vereinten Nationen wurden 2015 im Rahmen der Agenda 2030 ins Leben gerufen: https://www.un.org/sustainabledevelopment/sustainable-development-goals/
+
+Den Zielen sind 169 Unterziele untergeordnet, die durch über 200 konkrete Indikatoren messbar gemacht.
+Welche Daten werden benötigt, um das messbar zu machen.
+
+Die Bertelsmann Stiftung hat die Situation für die Städt bereits untersucht (SDG-Portal). Die hier zugrunde liegenden Daten kommen vom statistischen Bundesamt. Es fehlt allerdings die Verbindung zu offenen Daten. Außerdem drängt sich nach kurzen stichprobenartigen Kontrollen die Befürchtung auf, dass die Daten nicht richtig sind.
+
+Die Frage ist daher: wo und wie wird die Erreichung der SDG durch Offene Daten wäre ich nachvollziehbar.
+Offene DAten hätten würden hier die MÖglichkeit bieten, die Daten nachvollziehbar zu machen. Durch die große Anzahl der Ziele ist der Ansatz die Erreichung der SDGs über Open Data zu ermitteln sehr aufwendig.
+
+In Irland wird bereits die Verwendung von Open Data erhoben.
+Die Bedeutung der jeweiligen SDGs auf einzelne Länder oder Stadte ist ggf. Von unterschiedlicher Bedeutung.
+
+Ziel ist es, die bisher eher theoretischen Erkenntnisse in konkrete. Ergebnisse umzusetzen.
+
+Vorschlag: Erstellung eines Atlas
+
+Das Projekt benötigt Unterstützung.
+
+Die Frage ist weiterhin, wie die Ergebnisse open zur Verfügung gestellt werden können.
+
+Links
+
+https://sustainabledevelopment-germany.github.io/en/1/
+https://odin.opendatawatch.com/
+https://sdg-portal.de/
+https://irelandsdg.geohive.ie/
+https://www.2030-watch.de/ (wird im Juni 2020 aus dem Netz genommen)
