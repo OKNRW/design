@@ -1,0 +1,28 @@
+- Verwaltungssoftware ist oft nicht quelloffen
+- Herstellerunabhängige Software
+- Open Government ist eine Haltungsfrage, keine technische Diskussion
+- Öffentliche Software in öffentliche Hand überführen
+- Smartcity: Ein riesiger Datenfluss, wie kann die Verwaltung dort Verantwortung übernehmen, ohne die Hoheit über die Software zu haben
+- Gemeinsamnutzbare offene Infrastruktur schaffen
+
+- Übertragbarkeit in andere Kommunen wird in DO mitgedacht
+- Digitale Anschlussfähgikeit der Bürgerinnen und Bürger
+- Entscheidungshoheit der Stadt als Institution stärken
+- Schnittstellen sind in proprietärer Software oft sehr verzahnt und deshalb schlecht zu lösen
+- Closed-Shop ist wettbewerbsrechtlich fraglich
+- DO macht es Schritt für Schritt
+
+- Lobbydruck ist sehr groß
+- Browserbasierte Applikationen als Vorreiter
+- »Wenn jemand heiratet, dann ist es immer die gleiche Software.«
+- Verlässliche Partner finden
+  - Größenordnung
+  - Support
+  - Offenheit in den Schnittstellen
+- »Es gibt hammerschlechte Verwaltungssoftware.«
+- Freie Software ist nicht kostenlos
+- Consul-Projekt: über Kontinente hinweg arbeiten Kommunen zusammen
+
+- Digitalisierung ist eine gesamtgesellschaftliche Aufgabe
+- Public money — public code
+- Anpassung, Wartung, Support ist auch ein Geschäftsmodell

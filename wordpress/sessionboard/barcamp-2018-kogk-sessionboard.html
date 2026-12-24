@@ -1,0 +1,454 @@
+<div class="oksp" id="oksp18kogk" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp18kogk{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp18kogk .oksp-grid{grid-template-columns:64px repeat(6,minmax(0,1fr))}
+#oksp18kogk .oksp-btn,#oksp18kogk .oksp-filter[aria-pressed="true"],#oksp18kogk .oksp-onlynotes[aria-pressed="true"],#oksp18kogk .oksp-tag.is-on,#oksp18kogk .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp18kogk .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp18kogk .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp18kogk .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp18kogk .oksp-btn,#oksp18kogk .oksp-search,#oksp18kogk .oksp-view,#oksp18kogk .oksp-d-nav{min-height:48px}
+#oksp18kogk .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp18kogk .oksp-filters .oksp-tag,#oksp18kogk .oksp-moretoggle,#oksp18kogk .oksp-reset{min-height:48px;font-size:14px}
+#oksp18kogk .oksp-count,#oksp18kogk .oksp-head-r,#oksp18kogk .oksp-slot-h small,#oksp18kogk .oksp-meta,#oksp18kogk .oksp-num,#oksp18kogk .oksp-sub,#oksp18kogk .oksp-host,#oksp18kogk .oksp-tags .oksp-tag,#oksp18kogk .oksp-flag,#oksp18kogk .oksp-d-pos{font-size:14px}
+#oksp18kogk .oksp-d-body .oksp-sub,#oksp18kogk .oksp-d-body .oksp-host{font-size:16px}
+#oksp18kogk .oksp-notes-body,#oksp18kogk .oksp-d-notes{tab-size:2}
+#oksp18kogk .oksp-sub,#oksp18kogk .oksp-host span{overflow-wrap:anywhere;hyphens:auto}
+#oksp18kogk .oksp-tags .oksp-tag{max-width:100%;overflow-wrap:anywhere;text-align:left}
+@media (prefers-reduced-motion:reduce){#oksp18kogk .oksp-btn:hover,#oksp18kogk .oksp-card:hover{transform:none}}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp18kogk-q">Sessions durchsuchen</label>
+    <input id="oksp18kogk-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <div class="oksp-views" role="group" aria-label="Ansicht">
+    <button type="button" class="oksp-view" data-view="grid" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Raster</button>
+    <button type="button" class="oksp-view" data-view="list" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>Liste</button>
+  </div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<div class="oksp-grid">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Großer Saal</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">VHS006</span></div><div class="oksp-head" style="grid-row:1;grid-column:4" aria-hidden="true"><span class="oksp-head-t">VHS007</span></div><div class="oksp-head" style="grid-row:1;grid-column:5" aria-hidden="true"><span class="oksp-head-t">BeSprRaum 1</span></div><div class="oksp-head" style="grid-row:1;grid-column:6" aria-hidden="true"><span class="oksp-head-t">UMS ECK</span></div><div class="oksp-head" style="grid-row:1;grid-column:7" aria-hidden="true"><span class="oksp-head-t">Garderobe</span></div>
+<section class="oksp-slot" aria-labelledby="oksp18kogk-slot-1200"><h3 class="oksp-slot-h" id="oksp18kogk-slot-1200" style="grid-row:2;grid-column:1"><span>12:00</span><small>Uhr</small></h3><article class="oksp-card oksp-card--empty" id="oksp18kogk-s1" data-id="s1" data-lane="1" data-tags="" data-notes="0" data-search="session 1 zusammenarbeit land – kommunen hartmut beuß" data-pad="https://barcamps.eu/_pads/p/63ea29f924651d96770a8d9975b2a6d2d24a664e" style="grid-row:2;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 1</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Großer Saal</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Zusammenarbeit Land – Kommunen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Zusammenarbeit Land – Kommunen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Hartmut Beuß</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><div class="oksp-gap" style="grid-row:2;grid-column:3" aria-hidden="true"></div><article class="oksp-card" id="oksp18kogk-s2" data-id="s2" data-lane="3" data-tags="" data-notes="1" data-search="session 2 neue technologien, neue raumwahrnehmung axel häusler offene daten &amp; tools für die stadt- und regionalentwicklung
+
+feststellungen:
+
+- es exisitiert generell eine wissenslücke bei den interprations- und kombinations- und verwertungsmöglichkeiten von (kommunalen) daten.
+- nicht jede kommune besitzt das know-how oder die personellen ressourcen zur entwicklung eigener datenwerkzeuge.
+- mit der veröffentlichung raumbezogener daten und der einbettung in nutzbare anwendungen wird oftmals eine unmittelbare reaktion und rückkopplung seitens der anwender erzeugt (z.b. feedback-loop bei echtzeitverkehrsdaten im staufall).
+- die diskussion innerhalb kommunen darüber, welche fachdaten und infomationen unter die opendata-lizenz gestellt werden, ist ein &quot;täglicher kampf&quot; gegen unwissenheit und bedenken bei gleichzeitiger abwägung der chancen.
+- opendata kann nicht ohne open-source in den anwendungen gedacht werden.
+
+anregungen und diskutierte handlungsempfehlungen:
+
+- kommunen könnten in kleinem rahmen auch mal datenbasierte exoerimente im realen kontext im sinne eines vorgeschaltenen &quot;proof-of-concept&quot; wagen.
+- wir brauchen ein verständnis darüber, was kommunale &quot;must-have&quot;-datensätze und was ein &quot;nice-to-have&quot;-daten sind.
+- es müsste möglich sein, daten auch nach verwertungshierarchien einzuschätzen.
+- es werden neue formate benötigt, die den informationsaustauch mit und in kommunen ermöglicht.
+- möglicherweise können die deutschlandweiten &quot;ok labs&quot; als berater, gesprächspartner und weiterdenker eine partnerschaftliche wissens-infrastruktur bieten." data-pad="https://barcamps.eu/_pads/p/d1bcb5cec0168c8ca4724384be1089eaa143dd25" style="grid-row:2;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 2</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS007</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Neue Technologien, neue Raumwahrnehmung öffnen</button><div class="oksp-part"><h4 class="oksp-title">Neue Technologien, neue Raumwahrnehmung</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Axel Häusler</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Offene Daten &amp; Tools für die Stadt- und Regionalentwicklung
+
+Feststellungen:
+
+- Es exisitiert generell eine Wissenslücke bei den Interprations- und Kombinations- und Verwertungsmöglichkeiten von (kommunalen) Daten.
+- Nicht jede Kommune besitzt das Know-How oder die personellen Ressourcen zur Entwicklung eigener Datenwerkzeuge.
+- Mit der Veröffentlichung raumbezogener Daten und der Einbettung in nutzbare Anwendungen wird oftmals eine unmittelbare Reaktion und Rückkopplung seitens der Anwender erzeugt (z.B. Feedback-Loop bei Echtzeitverkehrsdaten im Staufall).
+- Die Diskussion innerhalb Kommunen darüber, welche Fachdaten und Infomationen unter die OpenData-Lizenz gestellt werden, ist ein &quot;täglicher Kampf&quot; gegen Unwissenheit und Bedenken bei gleichzeitiger Abwägung der Chancen.
+- OpenData kann nicht ohne Open-Source in den Anwendungen gedacht werden.
+
+Anregungen und diskutierte Handlungsempfehlungen:
+
+- Kommunen könnten in kleinem Rahmen auch mal datenbasierte Exoerimente im realen Kontext im Sinne eines vorgeschaltenen &quot;proof-of-concept&quot; wagen.
+- Wir brauchen ein Verständnis darüber, was kommunale &quot;Must-have&quot;-Datensätze und was ein &quot;Nice-to-have&quot;-Daten sind.
+- Es müsste möglich sein, Daten auch nach Verwertungshierarchien einzuschätzen.
+- Es werden neue Formate benötigt, die den Informationsaustauch mit und in Kommunen ermöglicht.
+- Möglicherweise können die deutschlandweiten &quot;OK Labs&quot; als Berater, Gesprächspartner und Weiterdenker eine partnerschaftliche Wissens-infrastruktur bieten.</div></details></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s3" data-id="s3" data-lane="4" data-tags="" data-notes="0" data-search="session 3 meine projekte und meine geschichte lennart fischer" data-pad="https://barcamps.eu/_pads/p/95ebc7c62a17c5fd862fbd75025a220f6969edd8" style="grid-row:2;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 3</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>BeSprRaum 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: Meine Projekte und meine Geschichte öffnen</button><div class="oksp-part"><h4 class="oksp-title">Meine Projekte und meine Geschichte</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Lennart Fischer</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s4" data-id="s4" data-lane="5" data-tags="" data-notes="0" data-search="session 4 open government in mittelstädten jens peter saik" data-pad="https://barcamps.eu/_pads/p/a4eca6ad3a31487dbfeddf191b3726d270ec1259" style="grid-row:2;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 4</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>UMS ECK</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: Open Government in Mittelstädten öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Government in Mittelstädten</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Jens Peter Saik</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp18kogk-s5" data-id="s5" data-lane="6" data-tags="" data-notes="1" data-search="session 5 politik bei uns ernesto ruge die webseite:
+www.politik-bei-uns.de
+
+der standard:
+www.oparl.de
+
+- verständnisschwierigkeiten:
+  - sollen ris durch politik-bei-uns ersetzt werden? — nein.
+  - ein system für alle? — ja, aber daran angeschlossen die möglichkeit der granularen individualisierung
+- oparl ist ein publikationsstandard
+- design-thinking-workshop in köln für ein angepasstes portal
+- konsequent von der nutzersicht
+- was sucht der bürger?" data-pad="https://barcamps.eu/_pads/p/c609cf6f8a21f9d3765f296ba9b038cbbab922cc" style="grid-row:2;grid-column:7"><div class="oksp-meta"><span class="oksp-num">Session 5</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Garderobe</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: Politik bei uns öffnen</button><div class="oksp-part"><h4 class="oksp-title">Politik bei uns</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ernesto Ruge</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Die Webseite:
+www.politik-bei-uns.de
+
+Der Standard:
+www.oparl.de
+
+- Verständnisschwierigkeiten:
+  - Sollen RIS durch Politik-bei-uns ersetzt werden? — Nein.
+  - Ein System für alle? — Ja, aber daran angeschlossen die Möglichkeit der granularen Individualisierung
+- OParl ist ein Publikationsstandard
+- Design-Thinking-Workshop in Köln für ein angepasstes Portal
+- Konsequent von der Nutzersicht
+- Was sucht der Bürger?</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp18kogk-slot-1330"><h3 class="oksp-slot-h" id="oksp18kogk-slot-1330" style="grid-row:3;grid-column:1"><span>13:30</span><small>Uhr</small></h3><article class="oksp-card oksp-card--empty" id="oksp18kogk-s6" data-id="s6" data-lane="1" data-tags="" data-notes="0" data-search="session 6 demografischer wandel und digitalisierung wie bekommen wir die notwendigen veränderungen in der verwaltung hin? ingrid schöll, andre schwartzau" data-pad="https://barcamps.eu/_pads/p/e408430e3375e521eb4f4be350695bd19c1ccbf2" style="grid-row:3;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 6</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Großer Saal</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Demografischer Wandel und Digitalisierung öffnen</button><div class="oksp-part"><h4 class="oksp-title">Demografischer Wandel und Digitalisierung</h4><p class="oksp-sub">Wie bekommen wir die notwendigen Veränderungen in der Verwaltung hin?</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ingrid Schöll, Andre Schwartzau</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s7" data-id="s7" data-lane="2" data-tags="" data-notes="0" data-search="session 7 was kann man mit offenen daten tun? plus ok labs michael peters" data-pad="https://barcamps.eu/_pads/p/6514d7942b54273691738336b52525502c047018" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 7</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS006</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: Was kann man mit offenen Daten tun? plus OK Labs öffnen</button><div class="oksp-part"><h4 class="oksp-title">Was kann man mit offenen Daten tun? plus OK Labs</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Michael Peters</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s8" data-id="s8" data-lane="3" data-tags="" data-notes="0" data-search="session 8 offener haushalt okfn anna anders" data-pad="https://barcamps.eu/_pads/p/2950312b57ebeebfe1110f05e9cb2059a9bded7c" style="grid-row:3;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 8</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS007</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: Offener Haushalt OKFN öffnen</button><div class="oksp-part"><h4 class="oksp-title">Offener Haushalt OKFN</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Anna Anders</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s9" data-id="s9" data-lane="4" data-tags="" data-notes="0" data-search="session 9 open data, wikipedia, wikidata raimond spekking" data-pad="https://barcamps.eu/_pads/p/8bd02ba8f0a87773ae3d4b6c71fdfeacbe4a220e" style="grid-row:3;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 9</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>BeSprRaum 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: Open Data, Wikipedia, Wikidata öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Data, Wikipedia, Wikidata</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Raimond Spekking</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><div class="oksp-gap" style="grid-row:3;grid-column:6" aria-hidden="true"></div><article class="oksp-card oksp-card--empty" id="oksp18kogk-s10" data-id="s10" data-lane="6" data-tags="" data-notes="0" data-search="session 10 was passiert in den kommunen zum thema digitalisierung?" data-pad="https://barcamps.eu/_pads/p/ff8b2041609a5ab9e1bb738d0d9bee97bf725f09" style="grid-row:3;grid-column:7"><div class="oksp-meta"><span class="oksp-num">Session 10</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Garderobe</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: Was passiert in den Kommunen zum Thema Digitalisierung? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Was passiert in den Kommunen zum Thema Digitalisierung?</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article></section>
+<section class="oksp-slot" aria-labelledby="oksp18kogk-slot-1415"><h3 class="oksp-slot-h" id="oksp18kogk-slot-1415" style="grid-row:4;grid-column:1"><span>14:15</span><small>Uhr</small></h3><article class="oksp-card" id="oksp18kogk-s11" data-id="s11" data-lane="1" data-tags="" data-notes="1" data-search="session 11 umgang mit karten stefan sander - geo-portale sind wie große, unbewegliche öltanker
+- wuppertal hat angefangen »schnellbootkarten« zu entwickeln:
+  - klein
+  - schnell erstellt und
+  - nicht perfekt
+  - aber spezialisiert
+- die karten sollen egovernment-anschlussaktivitäten erzeugen
+- leaflet
+- mashup aus osm und städtischen daten
+- alles sind opendata-datensätze
+- musteranwendungen erleichtern die erstellung von zukünftigen applikationen
+- verwaltungen gehen gern auf nummer sicher und investieren in die größten entwickler
+- kleine, open-source-basierte lösungen lasten den verwaltungen gefühlt zu viel selbst-verantwortung auf
+- die stadt stellt pull-requests an den dienstleister
+- die osm überlädt sich und wird so zu einem gleichen unbeweglichen tanker wie die geo-portale
+- eingebette karten erweitern das storytelling — es entsteht eine journalistische komponennte
+- es gibt angst, dass die karten missverstanden werden (vor allem bei simulationen) … deshalb mehr kontext
+- opendata muss man tief in die gene von verwaltungen einbringen" data-pad="https://barcamps.eu/_pads/p/1e1a277710d7a4c46820e14c43e40a47fb94f809" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 11</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Großer Saal</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:15 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 11: Umgang mit Karten öffnen</button><div class="oksp-part"><h4 class="oksp-title">Umgang mit Karten</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Stefan Sander</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- GEO-Portale sind wie große, unbewegliche Öltanker
+- Wuppertal hat angefangen »Schnellbootkarten« zu entwickeln:
+  - Klein
+  - schnell erstellt und
+  - nicht perfekt
+  - aber spezialisiert
+- Die Karten sollen eGovernment-Anschlussaktivitäten erzeugen
+- Leaflet
+- Mashup aus OSM und städtischen Daten
+- Alles sind Opendata-Datensätze
+- Musteranwendungen erleichtern die Erstellung von zukünftigen Applikationen
+- Verwaltungen gehen gern auf Nummer sicher und investieren in die größten Entwickler
+- Kleine, open-source-basierte Lösungen lasten den Verwaltungen gefühlt zu viel Selbst-Verantwortung auf
+- Die Stadt stellt Pull-Requests an den Dienstleister
+- Die OSM überlädt sich und wird so zu einem gleichen unbeweglichen Tanker wie die GEO-Portale
+- Eingebette Karten erweitern das Storytelling — es entsteht eine journalistische Komponennte
+- Es gibt Angst, dass die Karten missverstanden werden (vor allem bei Simulationen) … deshalb mehr Kontext
+- Opendata muss man tief in die Gene von Verwaltungen einbringen</div></details></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s12" data-id="s12" data-lane="2" data-tags="" data-notes="0" data-search="session 12 internet der dinge auf kommunaler ebene casper armster" data-pad="https://barcamps.eu/_pads/p/606a23a0a75d2858cbbeda8353fea0f699feec74" style="grid-row:4;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 12</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS006</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:15 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 12: Internet der Dinge auf kommunaler Ebene öffnen</button><div class="oksp-part"><h4 class="oksp-title">Internet der Dinge auf kommunaler Ebene</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Casper Armster</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s13" data-id="s13" data-lane="3" data-tags="" data-notes="0" data-search="session 13 daten visualisieren im dashboard" data-pad="https://barcamps.eu/_pads/p/40506e328cf12f7aef68756decc2d505a056d5e7" style="grid-row:4;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 13</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS007</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:15 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 13: Daten visualisieren im Dashboard öffnen</button><div class="oksp-part"><h4 class="oksp-title">Daten visualisieren im Dashboard</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s14" data-id="s14" data-lane="4" data-tags="" data-notes="0" data-search="session 14 beteiligung nach innen, menschen für den wandel fit machen bettina jäkel-schmidt" data-pad="https://barcamps.eu/_pads/p/458546d5908f88573921b7d67701199a81ed0eb2" style="grid-row:4;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 14</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>BeSprRaum 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:15 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 14: Beteiligung nach innen, Menschen für den Wandel fit machen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Beteiligung nach innen, Menschen für den Wandel fit machen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Bettina Jäkel-Schmidt</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s15" data-id="s15" data-lane="5" data-tags="" data-notes="0" data-search="session 15 archivierung von daten und dokumenten" data-pad="https://barcamps.eu/_pads/p/89cb9ea1abfa3d371cf650c8d9e68b5ba18aed3c" style="grid-row:4;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 15</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>UMS ECK</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:15 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 15: Archivierung von Daten und Dokumenten öffnen</button><div class="oksp-part"><h4 class="oksp-title">Archivierung von Daten und Dokumenten</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><div class="oksp-gap" style="grid-row:4;grid-column:7" aria-hidden="true"></div></section>
+<section class="oksp-slot" aria-labelledby="oksp18kogk-slot-1530"><h3 class="oksp-slot-h" id="oksp18kogk-slot-1530" style="grid-row:5;grid-column:1"><span>15:30</span><small>Uhr</small></h3><div class="oksp-gap" style="grid-row:5;grid-column:2" aria-hidden="true"></div><article class="oksp-card oksp-card--empty" id="oksp18kogk-s16" data-id="s16" data-lane="2" data-tags="" data-notes="0" data-search="session 16 offene daten und kollaboration (merzenich) herr fehlhausen" data-pad="https://barcamps.eu/_pads/p/54acfbcef84f83f198862b2c3564cb53f5f9caed" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 16</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS006</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 16: Offene Daten und Kollaboration (Merzenich) öffnen</button><div class="oksp-part"><h4 class="oksp-title">Offene Daten und Kollaboration (Merzenich)</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Herr Fehlhausen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s17" data-id="s17" data-lane="3" data-tags="" data-notes="0" data-search="session 17 jugend hackt / hello, world praxis-workshop mit löten" data-pad="https://barcamps.eu/_pads/p/9d005b1a08583b541cb1a18780c17279b517f601" style="grid-row:5;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 17</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>VHS007</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 17: Jugend Hackt / Hello, World Praxis-Workshop öffnen</button><div class="oksp-part"><h4 class="oksp-title">Jugend Hackt / Hello, World Praxis-Workshop</h4><p class="oksp-sub">mit Löten</p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp18kogk-s18" data-id="s18" data-lane="4" data-tags="" data-notes="1" data-search="session 18 herstellerunabhängige software im primat der politik bericht aus dortmund christian nähle - verwaltungssoftware ist oft nicht quelloffen
+- herstellerunabhängige software
+- open government ist eine haltungsfrage, keine technische diskussion
+- öffentliche software in öffentliche hand überführen
+- smartcity: ein riesiger datenfluss, wie kann die verwaltung dort verantwortung übernehmen, ohne die hoheit über die software zu haben
+- gemeinsamnutzbare offene infrastruktur schaffen
+
+- übertragbarkeit in andere kommunen wird in do mitgedacht
+- digitale anschlussfähgikeit der bürgerinnen und bürger
+- entscheidungshoheit der stadt als institution stärken
+- schnittstellen sind in proprietärer software oft sehr verzahnt und deshalb schlecht zu lösen
+- closed-shop ist wettbewerbsrechtlich fraglich
+- do macht es schritt für schritt
+
+- lobbydruck ist sehr groß
+- browserbasierte applikationen als vorreiter
+- »wenn jemand heiratet, dann ist es immer die gleiche software.«
+- verlässliche partner finden
+  - größenordnung
+  - support
+  - offenheit in den schnittstellen
+- »es gibt hammerschlechte verwaltungssoftware.«
+- freie software ist nicht kostenlos
+- consul-projekt: über kontinente hinweg arbeiten kommunen zusammen
+
+- digitalisierung ist eine gesamtgesellschaftliche aufgabe
+- public money — public code
+- anpassung, wartung, support ist auch ein geschäftsmodell" data-pad="https://barcamps.eu/_pads/p/e0b5859a20667a74b44e88b5b51f5c60b061db5a" style="grid-row:5;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 18</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>BeSprRaum 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 18: herstellerunabhängige Software im Primat der Politik öffnen</button><div class="oksp-part"><h4 class="oksp-title">herstellerunabhängige Software im Primat der Politik</h4><p class="oksp-sub">Bericht aus Dortmund</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Christian Nähle</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- Verwaltungssoftware ist oft nicht quelloffen
+- Herstellerunabhängige Software
+- Open Government ist eine Haltungsfrage, keine technische Diskussion
+- Öffentliche Software in öffentliche Hand überführen
+- Smartcity: Ein riesiger Datenfluss, wie kann die Verwaltung dort Verantwortung übernehmen, ohne die Hoheit über die Software zu haben
+- Gemeinsamnutzbare offene Infrastruktur schaffen
+
+- Übertragbarkeit in andere Kommunen wird in DO mitgedacht
+- Digitale Anschlussfähgikeit der Bürgerinnen und Bürger
+- Entscheidungshoheit der Stadt als Institution stärken
+- Schnittstellen sind in proprietärer Software oft sehr verzahnt und deshalb schlecht zu lösen
+- Closed-Shop ist wettbewerbsrechtlich fraglich
+- DO macht es Schritt für Schritt
+
+- Lobbydruck ist sehr groß
+- Browserbasierte Applikationen als Vorreiter
+- »Wenn jemand heiratet, dann ist es immer die gleiche Software.«
+- Verlässliche Partner finden
+  - Größenordnung
+  - Support
+  - Offenheit in den Schnittstellen
+- »Es gibt hammerschlechte Verwaltungssoftware.«
+- Freie Software ist nicht kostenlos
+- Consul-Projekt: über Kontinente hinweg arbeiten Kommunen zusammen
+
+- Digitalisierung ist eine gesamtgesellschaftliche Aufgabe
+- Public money — public code
+- Anpassung, Wartung, Support ist auch ein Geschäftsmodell</div></details></article><article class="oksp-card oksp-card--empty" id="oksp18kogk-s19" data-id="s19" data-lane="5" data-tags="" data-notes="0" data-search="session 19 sprachassistenten auf basis von offenen daten" data-pad="https://barcamps.eu/_pads/p/8ed05773bb0cfc71f4014a0a3d46e6ae685bd7f2" style="grid-row:5;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 19</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>UMS ECK</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 19: Sprachassistenten auf Basis von offenen Daten öffnen</button><div class="oksp-part"><h4 class="oksp-title">Sprachassistenten auf Basis von offenen Daten</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp18kogk-s20" data-id="s20" data-lane="6" data-tags="" data-notes="1" data-search="session 20 dsgvo und offene daten thema der runde: dsgvo und opendata
+ca. 10 personen
+nach der klärung der begriffe und der feststellung, das die dsgvo den umgang mit personenbezogenen daten regelt, während opendata daten ohne personenbezug sind, diskutierte die gruppe interessiert über einzelne fragen aus dem fachbereich. bis 16:15 uhr." data-pad="https://barcamps.eu/_pads/p/750a1730b62d0c9071a1041cb74e6ec65c776894" style="grid-row:5;grid-column:7"><div class="oksp-meta"><span class="oksp-num">Session 20</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Garderobe</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 20: DSGVO und offene Daten öffnen</button><div class="oksp-part"><h4 class="oksp-title">DSGVO und offene Daten</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Thema der Runde: DSGVO und OpenData
+ca. 10 Personen
+nach der Klärung der Begriffe und der Feststellung, das die DSGVO den Umgang mit personenbezogenen Daten regelt, während OpenData Daten ohne personenbezug sind, diskutierte die Gruppe interessiert über einzelne Fragen aus dem Fachbereich. Bis 16:15 Uhr.</div></details></article></section>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp18kogk-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp18kogk');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp18kogk-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp18kogk-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    if(mt)mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp18kogk-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp18kogk-s5 */
+    if(/^#oksp18kogk-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

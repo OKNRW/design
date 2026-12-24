@@ -1,0 +1,17 @@
+Offene Daten & Tools für die Stadt- und Regionalentwicklung
+
+Feststellungen:
+
+- Es exisitiert generell eine Wissenslücke bei den Interprations- und Kombinations- und Verwertungsmöglichkeiten von (kommunalen) Daten.
+- Nicht jede Kommune besitzt das Know-How oder die personellen Ressourcen zur Entwicklung eigener Datenwerkzeuge.
+- Mit der Veröffentlichung raumbezogener Daten und der Einbettung in nutzbare Anwendungen wird oftmals eine unmittelbare Reaktion und Rückkopplung seitens der Anwender erzeugt (z.B. Feedback-Loop bei Echtzeitverkehrsdaten im Staufall).
+- Die Diskussion innerhalb Kommunen darüber, welche Fachdaten und Infomationen unter die OpenData-Lizenz gestellt werden, ist ein "täglicher Kampf" gegen Unwissenheit und Bedenken bei gleichzeitiger Abwägung der Chancen.
+- OpenData kann nicht ohne Open-Source in den Anwendungen gedacht werden.
+
+Anregungen und diskutierte Handlungsempfehlungen:
+
+- Kommunen könnten in kleinem Rahmen auch mal datenbasierte Exoerimente im realen Kontext im Sinne eines vorgeschaltenen "proof-of-concept" wagen.
+- Wir brauchen ein Verständnis darüber, was kommunale "Must-have"-Datensätze und was ein "Nice-to-have"-Daten sind.
+- Es müsste möglich sein, Daten auch nach Verwertungshierarchien einzuschätzen.
+- Es werden neue Formate benötigt, die den Informationsaustauch mit und in Kommunen ermöglicht.
+- Möglicherweise können die deutschlandweiten "OK Labs" als Berater, Gesprächspartner und Weiterdenker eine partnerschaftliche Wissens-infrastruktur bieten.

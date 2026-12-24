@@ -1,0 +1,18 @@
+- GEO-Portale sind wie große, unbewegliche Öltanker
+- Wuppertal hat angefangen »Schnellbootkarten« zu entwickeln:
+  - Klein
+  - schnell erstellt und
+  - nicht perfekt
+  - aber spezialisiert
+- Die Karten sollen eGovernment-Anschlussaktivitäten erzeugen
+- Leaflet
+- Mashup aus OSM und städtischen Daten
+- Alles sind Opendata-Datensätze
+- Musteranwendungen erleichtern die Erstellung von zukünftigen Applikationen
+- Verwaltungen gehen gern auf Nummer sicher und investieren in die größten Entwickler
+- Kleine, open-source-basierte Lösungen lasten den Verwaltungen gefühlt zu viel Selbst-Verantwortung auf
+- Die Stadt stellt Pull-Requests an den Dienstleister
+- Die OSM überlädt sich und wird so zu einem gleichen unbeweglichen Tanker wie die GEO-Portale
+- Eingebette Karten erweitern das Storytelling — es entsteht eine journalistische Komponennte
+- Es gibt Angst, dass die Karten missverstanden werden (vor allem bei Simulationen) … deshalb mehr Kontext
+- Opendata muss man tief in die Gene von Verwaltungen einbringen
