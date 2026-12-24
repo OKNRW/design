@@ -2741,3 +2741,143 @@ body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose :is(h4, h5) {
 body #Content .ok-login a {
   text-decoration: none;
 }
+
+/* ---- Teil 6: Suche (Version 0.23, Entscheidung 90) ----
+   6.1 Lupe im Kopf. Ab 1008 px ist sie der Menüpunkt „Suche“ (inc/kopf.php) als Icon-Button vor „Mitmachen“, darunter ein
+   eigener Button links vom Menü-Button (inc/suche.php). Im Seitenmenü bleibt „Suche“ ein Menüpunkt mit Text. */
+.ok-kopf-lupe,
+.ok-kopf-lupe[hidden] {
+  display: none;
+}
+.ok-menu-suche .ok-icon {
+  display: none;
+}
+@media only screen and (min-width: 1008px) {
+  #Header #Top_bar .menu > li.ok-menu-suche > a > span:not(.description) {
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+  #Top_bar .ok-menu-suche .ok-menu-suche__text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #Top_bar .ok-menu-suche .ok-icon {
+    width: 22px;
+    height: 22px;
+  }
+  #Top_bar .ok-menu-suche > a:not([aria-expanded="true"]) .ok-icon:first-child,
+  #Top_bar .ok-menu-suche > a[aria-expanded="true"] .ok-icon:nth-child(2) {
+    display: block;
+  }
+  #Top_bar .menu > li.ok-menu-suche > a[aria-expanded="true"] > span {
+    background: var(--ok-bg-mint);
+  }
+  #Top_bar .menu > li.ok-menu-suche + li.ok-menu-cta {
+    margin-left: var(--ok-space-2);
+  }
+  html.ok-kopf-schwebt #Header #Top_bar .menu > li.ok-menu-suche > a > span:not(.description) {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+  }
+}
+@media only screen and (max-width: 1007px) {
+  #Top_bar .ok-kopf-lupe:not([hidden]) {
+    position: absolute;
+    top: 50%;
+    right: calc(var(--ok-space-3) + 48px + var(--ok-space-2));
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-top: -24px;
+    border-radius: var(--ok-radius-full);
+    color: var(--ok-text-primary);
+  }
+  #Top_bar .ok-kopf-lupe:hover {
+    background: var(--ok-bg-subtle);
+  }
+  #Top_bar .ok-kopf-lupe[aria-expanded="true"] {
+    background: var(--ok-bg-mint);
+  }
+  #Top_bar .ok-kopf-lupe .ok-icon {
+    width: 24px;
+    height: 24px;
+  }
+  #Top_bar .ok-kopf-lupe:not([aria-expanded="true"]) .ok-icon:last-child,
+  #Top_bar .ok-kopf-lupe[aria-expanded="true"] .ok-icon:first-child {
+    display: none;
+  }
+  html.ok-kopf-schwebt #Header #Top_bar .top_bar_left {
+    padding-right: 116px;
+  }
+  html.ok-kopf-schwebt #Top_bar .ok-kopf-lupe:not([hidden]) {
+    right: 58px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #Header #Top_bar .column {
+    padding-right: 124px;
+  }
+}
+#Top_bar .ok-kopf-lupe:focus-visible {
+  outline: 2px solid var(--ok-border-focus);
+  outline-offset: 2px;
+}
+
+/* 6.2 Suchleiste unter der Karte, so breit wie die Karte: ab 768 px ist .top_bar_left die Karte, darunter #Top_bar. */
+@media only screen and (min-width: 768px) {
+  #Header #Top_bar .top_bar_left {
+    position: relative;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #Header #Top_bar .top_bar_left {
+    position: static;
+  }
+}
+#Top_bar .ok-suchleiste {
+  position: absolute;
+  top: calc(100% + var(--ok-space-2));
+  left: 0;
+  right: 0;
+  z-index: 40;
+  line-height: var(--ok-line-height-fliesstext);
+}
+
+/* 6.3 Suchfeld und Ergebnisseite (search.php). Betheme setzt für Felder feste Breite, Außenabstand, eckige Kanten und
+   15 px Schrift und unterstreicht Links im Inhalt; hier gelten die Maße der Komponente (wie 5.5). */
+.ok-suchfeld .ok-input {
+  width: 100%;
+  margin: 0;
+  border-radius: var(--ok-radius-base);
+  font-size: var(--ok-font-size-fliesstext);
+}
+.ok-suchfeld .ok-label,
+.ok-suchfeld .ok-btn {
+  margin: 0;
+}
+body #Content :is(.ok-filter, .ok-seiten) a {
+  text-decoration: none;
+}
+.ok-suchkopf .ok-h1 {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.ok-suche-leer ul {
+  margin: 0 0 var(--ok-space-4);
+  padding-left: var(--ok-space-6);
+  list-style: disc;
+}
+@media (max-width: 720px) {
+  .ok-suchkopf .ok-h1 {
+    font-size: var(--ok-font-size-h2);
+  }
+}

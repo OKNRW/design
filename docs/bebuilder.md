@@ -81,6 +81,7 @@ In ein Element „Plain Text“ mit eingeschaltetem Shortcode-Parser setzen. Die
 | `[ok_chronik]` | Mottos der Barcamps | `von`, `bis` (Jahre), `links="1"` (Motto verlinkt auf die Seite des Jahres); `zahlen="nein"` zeigt nur den Ort ohne Zahl der Sessions (Startseite, Entscheidung 85); endet die Reihe vor dem jüngsten Jahr, entfällt der rote Punkt |
 | `[ok_veranstaltungen]` | Jahresliste mit Verweisen je Veranstaltung | `von`, `bis` (Jahre); Daten in `daten/veranstaltungen.json` (Entscheidung 88) |
 | `[ok_login]` | Anmeldefeld für WordPress, angemeldet mit „Abmelden“ | `ziel="/intern/"` (Adresse nach der Anmeldung, sonst Dashboard); auch im Block-Editor im Block „Shortcode“ (Entscheidung 89) |
+| `[ok_suche]` | Suchfeld für die ganze Website | `label="Website durchsuchen"` (sichtbare Beschriftung); Ergebnisse zeigt `search.php` (Entscheidung 90) |
 | `[ok_kalenderblatt datum="2027-11-20" notiz="VHS Wuppertal, Anmeldung folgt"]` | Kalenderblatt mit Notiz | `datum` (JJJJ-MM-TT), `kicker`, `notiz`; das Datum gehört zusätzlich in den Text |
 
 Neue Jahre oder Themen kommen in `daten/barcamp-auswertung.json`; die Seiten bleiben unverändert.

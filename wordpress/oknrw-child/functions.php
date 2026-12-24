@@ -32,6 +32,9 @@ require_once __DIR__ . '/inc/seitenkopf.php';
 // Anmeldefeld für WordPress als Shortcode ok_login (Version 0.22).
 require_once __DIR__ . '/inc/anmeldung.php';
 
+// Suche: Lupe im Kopf, Shortcode ok_suche, Abfrage für search.php, interne Seiten ausgenommen (Version 0.23).
+require_once __DIR__ . '/inc/suche.php';
+
 /**
  * Designsystem nach Betheme laden, damit die Brücken-Datei bei gleicher Spezifität gewinnt.
  * Betheme-Handles (be.min.css, static.css) werden nur als Abhängigkeit gesetzt, wenn sie

@@ -21,7 +21,9 @@ function oknrw_child_kopf_bereich() {
 	$standard = 'Offene Kommunen.NRW';
 	$bereich  = $standard;
 
-	if (is_home() || is_archive() || is_search() || is_singular('post')) {
+	if (is_search()) {
+		$bereich = 'Suche';
+	} elseif (is_home() || is_archive() || is_singular('post')) {
 		$bereich = 'Blog';
 	} elseif (is_page()) {
 		$id        = get_queried_object_id();

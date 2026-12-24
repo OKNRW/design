@@ -165,3 +165,9 @@
 - [ ] `sessions` in `daten/veranstaltungen.json` ergänzen, sobald die Sessionpläne auf oknrw.de stehen (bisher ohne Ziel: 2014 bis 2016, 2018, 2019, 2022 bis 2024 und die Konferenz 2018).
 - [ ] `rueckblende` für 2026 ergänzen, sobald der Rückblick veröffentlicht ist.
 - [ ] Rückverweis von Rückblenden und Beiträgen auf ihre Veranstaltung aus derselben Datei ausgeben.
+
+## Suche (Version 0.23, Entscheidung 90)
+
+- [ ] Nach dem Theme-Update an oknrw.de prüfen: Zahlen der Filter, Textstellen von BeBuilder-Seiten (Meta-Feld `mfn-page-items-seo`), interne Seiten nicht in den Ergebnissen und mit noindex, Lupe auf Desktop und Handy.
+- [ ] `[ok_suche]` in den Seitenkopf der Seite „Wissensarchiv“ einsetzen.
+- [ ] Der schwebende Kopf (Entscheidung 69) startete mit LiteSpeed nicht, weil das Skript vor `oknrw.js` lief; ab 0.23 behoben, live prüfen.

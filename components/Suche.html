@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suche – OKNRW Designsystem</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+<style>body{margin:0;padding:24px;background:var(--ok-bg-base)}section{max-width:900px;margin:0 0 48px}section>h2{font:700 16px/1.4 var(--ok-font-body);color:var(--ok-text-secondary)}</style>
+</head>
+<body>
+<section><h2>Suchleiste</h2><div class="ok-suchleiste"><form class="ok-suchfeld" role="search" method="get" action="#"><div class="ok-field"><label class="ok-label" for="suche-1">Website durchsuchen</label><input class="ok-input" id="suche-1" type="search" name="s" value="" placeholder="z. B. Open Data" required></div><button class="ok-btn ok-btn--primary" type="submit"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Suchen</span></button></form></div></section>
+<section><h2>Suchfeld, Fokus</h2><form class="ok-suchfeld" role="search" method="get" action="#"><div class="ok-field"><label class="ok-label" for="suche-2">Website durchsuchen</label><input class="ok-input is-focus" id="suche-2" type="search" name="s" value="Souveränität" placeholder="z. B. Open Data" required></div><button class="ok-btn ok-btn--primary" type="submit"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Suchen</span></button></form></section>
+<section><h2>Filter: Auswahl, Normal, Hover, Fokus</h2><ul class="ok-filter" aria-label="Ergebnisse eingrenzen"><li><a href="#" aria-current="true">Alle (25)</a></li><li><a href="#">Beiträge (15)</a></li><li><a href="#" class="is-hover">Seiten (10)</a></li><li><a href="#" class="is-focus">Seiten (10)</a></li></ul></section>
+<section><h2>Treffer: Normal, Hover, Fokus</h2><ol class="ok-treffer"><li><p class="ok-treffer__meta"><span class="ok-badge">Seite</span></p><h2 class="ok-treffer__titel"><a href="#">Themen</a></h2><p class="ok-treffer__text">… Digitale <mark>Souveränität</mark>, freie Software und Gemeingüter …</p></li><li class="is-hover"><p class="ok-treffer__meta"><span class="ok-badge">Beitrag</span><time datetime="2020-11-13">13. November 2020</time></p><h2 class="ok-treffer__titel"><a href="#">Open Source in Kommunen</a></h2><p class="ok-treffer__text">[Textstelle mit Suchwort]</p></li><li class="is-focus"><p class="ok-treffer__meta"><span class="ok-badge">Beitrag</span><time datetime="2021-04-06">6. April 2021</time></p><h2 class="ok-treffer__titel"><a href="#">Dortmund stellt um auf Open Source</a></h2><p class="ok-treffer__text">[Textstelle mit Suchwort]</p></li></ol></section>
+<section><h2>Seitenzahlen</h2><nav aria-label="Ergebnisseiten"><ul class="ok-seiten"><li><span aria-current="page">1</span></li><li><a href="#">2</a></li><li><a href="#" class="is-hover">3</a></li><li><a href="#">Weiter</a></li></ul></nav></section>
+</body>
+</html>

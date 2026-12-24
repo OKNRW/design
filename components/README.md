@@ -37,6 +37,7 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Inhaltsbausteine | [Veranstaltungskarte](Veranstaltungskarte.md) · [Vorschau](Veranstaltungskarte.html) | Termin mit Datum, Ort und Anmeldung |
 | Inhaltsbausteine | [Zitat](Zitat.md) · [Vorschau](Zitat.html) | Hervorgehobenes Zitat mit Quelle |
 | Navigation | [Brotkrumen](Brotkrumen.md) · [Vorschau](Brotkrumen.html) | Pfad zur aktuellen Seite |
+| Navigation | [Suche](Suche.md) · [Vorschau](Suche.html) | Suchfeld, Suchleiste unter der Kopf-Karte, Filter, Trefferliste und Seitenzahlen |
 | Navigation | [Fussbereich](Fussbereich.md) · [Vorschau](Fussbereich.html) | Projekte, Institut, Rechtliches und Kanäle; ab 0.13 als Abschlussfläche (`ok-footer--karte`), ab 0.15 über die volle Breite, ab 0.16 ohne Logo, Buttons und Linien, ab 0.17 ohne Kante zum letzten Bereich |
 | Navigation | [Kopfbereich](Kopfbereich.md) · [Vorschau](Kopfbereich.html) | Logo, Hauptmenü, Suche und Primäraktion; ab 0.12 als schwebende Karte (`ok-header--karte`), ab 0.17 auf dem Verlauf des Seitenkopfs |
 | Navigation | [MobilesMenue](MobilesMenue.md) · [Vorschau](MobilesMenue.html) | Geschlossene Leiste und geöffnetes Menü |
