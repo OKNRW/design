@@ -1,0 +1,64 @@
+Basiert auf Open Trip Planner, kommt ursprünglich aus Skandinavien
+
+zum Testen - bitte gerne vor allem Radler*innen:
+
+- https://hamburg.bike-and-ride.de/
+- https://stadtnavi.de/
+
+Im ländlichen Raum sind solche Angebote umso wichtiger! --> "Speckgürtelnavi" statt Stadtnavi ;-)
+
+Verfügbarkeit von Daten:
+    Mobilitätsdaten sollten laut EU-PSI-Richtlinie verfügbar sein.
+    Negativbeispiele:
+
+- Bahn, BVG, BMVI - oft keine Daten (nichtmal statische) trotz öffentlicher Förderung! :-(
+- Bund fördert 20 Städte für Mobilität, Wuppertal ist dabei
+- bei GaiaX und Mobilitätsdaten wird das teilw. schon von der Autoindustrie gekapert über "Diital Rights Management". Stadtnavi kann hier ein Gegenmodell sein.
+
+    Positivbeispiele?
+
+- Raderkehr ist in NRW von 2% auf 8% gestiegen!
+- Wuppertal ist sehr interessiert!
+
+    - Ladesäulendaten aus Wuppertal sind schon vorhanden
+    - Wuppertal möchte diesim Sinne intermodaler Mobilität nachhaltig machen.
+
+- Rollenverteilung:
+
+    - [Name entfernt]: Freelancer und Kopf hinter Stadtnavi
+    - [Name entfernt] ist Freelancer und Experte für Stadtnavi Backend
+    - Ernesto hat eine GmbH, kümmert sich um Zulieferung bestimmter Daten (Ladesäulen, Fahrrad-Themen) und meldet sich bei [Name entfernt]
+
+Anregung: auch mit kommerziellen zusammenarbeiten, z.B. Atos, FIWARE... - [Name entfernt] kann evtl. vermitteln.
+Wichtig ist, dass die Daten offen sind
+
+Welche Kommunen hat Lust auf das Stadtnavi?
+
+Voraussetzungen für erfolgreiches kommunales Stadtnavi-Projekt?
+
+- motivertes Netzwerk mit Verwaltung, Stadtwerken
+- Faktor Zeit: Abstimmungen dauern!
+- die ersten Schritt sind in der Regel schnell gemacht (ÖPNV-Daten darstellen)
+- die Menschen sind wichtigerer Erfolgsfaktor als Budget!
+- Für Ausschreibungen hat Ulm was zusammengeschrieben
+    - Lizenz: Stadtwerke betreiben oft Ladesäulen, aber das Datenbankrecht haben oft andere. Daten-Freigabe entsprechend ungeklärt
+    - https://opendata.bonn.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10
+- In welchem Case werden welche Datenstandards empfohen?
+    - EU-Standard DATEX II oft unpassend für konkrete Datensätze
+    - Spezialisierte Standards mit mehr Aussagekraft
+        - BikeSharing: GBFS
+        - ÖPNV: GTFS
+        - Ladesäulen: OCPI, OCHP
+        - Lieber JSON / CSV als gar nix
+    - OKF ist Ansprechpartner für spezifische Cases
+
+Betreibermodell
+
+- bisher als SaaS, aber andere Modelle denkbar
+- SaaS hat Vorteile in der Betreuung.
+
+Mehr erfahren?
+
+- Open Transport Meetup
+    - https://github.com/transportkollektiv/meetup/wiki
+    - https://hackmd.okfn.de/opentransportmeetup

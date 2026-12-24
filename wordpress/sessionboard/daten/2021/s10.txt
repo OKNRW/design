@@ -1,0 +1,28 @@
+Leidet das Thema unter der Pandemie? Oder ist das Thema "Open Data" so abgehoben, dass sich die Zivilgesellschaft unabhängig von Präsenzveranstaltungen damit schwer tut?
+
+- Selbst die Democracy App hat zwar viele Downloads, aber ist keine Massenbewegung...
+- Was ist denn seit der Pandemie anders?
+- Wie durchbrechen wir unsere Blase? Wie können wir "Bürger*innenschaft" in einer breiteren Basis, z.B. stadtteilbezogen, adressieren?
+- HackSpaces können helfen, aber der große Durchbruch in andere Kreise und Vereine ist ausgeblieben
+- Betreiben wir zu viel Klientelpolitik?
+- Es hängt aber auch stark vom Anwendungsfall ab. Am Corona-Dashboard Aachen besteht sehr wohl Interesse.
+- Marketing ist auch ein großes Thema
+- Wir erleben, dass Schnittsellen nicht kontinuierlich, sondern nur nach akutem Bedarf gepflegt werden.
+- Mit Fokus kann es funktionieren: z.B. Open Data Plattform rundum das Thema Fahrrad. Die Aufgabe besteht dann darin, die Kooperation mit Vereinen, Initiativen, Bürger*innengruppen aufrecht zu erhalten.
+- hierzu müssen also bei den Gruppen und Fachbereichen Kompetenzen über relevante Anwendungsfälle hergestellt werden.
+- Der Prozess ist vielschichtig: Infrastruktur, Partizipation ...
+- Von Open Data zu Urban Data: wir müssen auf "externe Mission" gehen und in die anderen Gruppen freundlich ein
+- Wir machen uns auf den Weg - aber damit wir nicht mit leerem Tank auf halber Strecke liegen bleiben, brauchen wir gesetzlikche Verankerung, gerade auch in den Kommunen.
+- Wie können wir bestehende Projekte mehr in die Öffenltichkeit tragen? Medialer Nachholbedarf!
+- In NRW fehlt ein Transparenzgesetz, wie es Hamburg hat.
+- Es geht schon los bei der Übersicht über verfügbare Daten.
+- Die OpenData Community muss oft in Vorleistung treten und sich in andere Communities hineinversetzen.
+- 3 "Typen" in Ausschüssen (auch auf Communities etc. übertragbar)
+    - Open Data Verständige --> wunderbar
+    - Solche die sagen: wozu brauchen wir das --> die können wir kaum gebrauchen
+    - Solche, die man mit coolen Apps überzeugen kann --> die zu überzeugen ist vorbereitungs- und ressourcenintensiv
+- In Kommunen gibt es selten eigene Entwicklungsressourcen. Auch Schnittstellenentwicklungen sind ein Problem. Die Haltung ist, sich am Gesetz zu orientieren.
+- Auch de Kompetenz zu Lasten- und Pflichtenhefterstellung muss in Kommunen vorhanden sein.
+- Offene Daten sind kein KANN, sondern MUSS.
+- Aber auf welchen Standard will man verpflichten?
+- Von der Frage nach FOrmat-Details sollte man sich nicht aufhalten lassen.

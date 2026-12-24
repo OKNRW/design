@@ -1,0 +1,190 @@
+{
+  "id": "oksp21",
+  "jahr": 2021,
+  "ende": {
+    "13:30": "14:15",
+    "14:30": "15:15",
+    "15:30": "16:15",
+    "16:30": "17:15"
+  },
+  "spalten": [
+    {
+      "titel": "Track 1",
+      "zusatz": "Offene Infrastrukturen"
+    },
+    {
+      "titel": "Track 2"
+    },
+    {
+      "titel": "Track 3",
+      "zusatz": "Open Source"
+    },
+    {
+      "titel": "Track 4",
+      "zusatz": "Open Smart City"
+    },
+    {
+      "titel": "Science Track"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "13:30",
+      "spalte": 1,
+      "titel": "Mobilitätsdaten und Stadtnavi",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://unserpad.de/p/OKNRW21Track1Session1",
+      "notizen": "2021/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "13:30",
+      "spalte": 2,
+      "titel": "Beteiligungsportal.NRW",
+      "gebende": "Open.NRW (MWIDE) & KDN – Dachverband kommunaler IT-Dienstleister & kdvz Rhein-Erft-Rur",
+      "quelle": "https://unserpad.de/p/OKNRW21Track2Session1",
+      "notizen": "2021/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "13:30",
+      "spalte": 3,
+      "titel": "Open SmartCity Hub – die Plattform hinter der Open SmartCity App",
+      "gebende": "Andreas Helsper, Stadt Solingen",
+      "quelle": "https://unserpad.de/p/OKNRW21Track3Session1",
+      "notizen": "2021/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "13:30",
+      "spalte": 4,
+      "titel": "LoRaWAN die Funkinfrastruktur für IoT und mögliche Anwendungsfälle",
+      "gebende": "Sören Högel, Wuppertaler Stadtwerke (WSW)",
+      "quelle": "https://unserpad.de/p/OKNRW21Track4Session1",
+      "notizen": "2021/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "13:30",
+      "spalte": 5,
+      "titel": "Co-creating the future in urban innovation ecosystems",
+      "gebende": "Esther Rüßler, city2science GmbH",
+      "quelle": "https://unserpad.de/p/OKNRW21ScienceTrackSession1",
+      "notizen": "2021/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "Schaffung eines Cyberhilfswerks",
+      "untertitel": "im Themenbereich „Steigerung der Krisenreaktionskapazitäten für Reaktionen auf Großschadensfälle in kritischen Infrastrukturen“",
+      "gebende": "Johannes Rundfeldt, AG KRITIS",
+      "quelle": "https://unserpad.de/p/OKNRW21Track1Session2",
+      "notizen": "2021/s06.txt"
+    },
+    {
+      "nr": 7,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Neuer Aufruf der Open Government Partnership zu OGP Local",
+      "gebende": "Oliver Rack, Open Government Netzwerk",
+      "quelle": "https://unserpad.de/p/OKNRW21Track2Session2",
+      "notizen": "2021/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "14:30",
+      "spalte": 3,
+      "titel": "„Public Money? Public Code!“",
+      "untertitel": "Eine Kampagne zum Mitmachen",
+      "gebende": "Bonnie Mehring, Free Software Foundation Europe",
+      "quelle": "https://unserpad.de/p/OKNRW21Track3Session2",
+      "notizen": "2021/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "14:30",
+      "spalte": 5,
+      "titel": "Öffentliche Luftqualitätsdaten im Kontext von Geodatenportalen, offenen Datenportalen und offenen urbanen Plattformen",
+      "gebende": "Matthew Fullerton, HawaDawa",
+      "quelle": "https://unserpad.de/p/OKNRW21ScienceTrackSession2",
+      "notizen": "2021/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "15:30",
+      "spalte": 1,
+      "titel": "Open Data Sprechstunde",
+      "untertitel": "Auf einen Kaffee vorbeikommen und sich rund um Open Data / Open Government austauschen, Fragen stellen oder Ideen einbringen",
+      "gebende": "Sven Hense",
+      "quelle": "https://unserpad.de/p/OKNRW21Track1Session3",
+      "notizen": "2021/s10.txt"
+    },
+    {
+      "nr": 11,
+      "zeit": "15:30",
+      "spalte": 3,
+      "titel": "Ämter mit Apps verdrahten – in einer Pandemie",
+      "gebende": "Bianca Kastl, IRIS connect / InÖG / Stadt Frankfurt",
+      "quelle": "https://unserpad.de/p/OKNRW21Track3Session3",
+      "notizen": "2021/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "15:30",
+      "spalte": 4,
+      "titel": "Offene IoT/LoRaWAN-Infrastruktur „The Things Network“",
+      "untertitel": "Wie geht das und wo stehen wir heute?",
+      "gebende": "Caspar Armster, dasdigidings e.V. / OK Lab Bonn/Rhein-Sieg",
+      "quelle": "https://unserpad.de/p/OKNRW21Track4Session3",
+      "notizen": "2021/s12.txt"
+    },
+    {
+      "nr": 13,
+      "zeit": "15:30",
+      "spalte": 5,
+      "titel": "Transparenz durch offene Verwaltungsdaten gestalten",
+      "gebende": "Jana Pahlkötter",
+      "quelle": "https://unserpad.de/p/OKNRW21ScienceTrackSession3",
+      "notizen": "2021/s13.txt"
+    },
+    {
+      "nr": 14,
+      "zeit": "16:30",
+      "spalte": 1,
+      "titel": "Kommunale Baumkataster und Opendata",
+      "untertitel": "Chancen und Nutzen angesichts des Klimawandels?",
+      "gebende": "Michael Felstau, Baumschutzgruppe Wuppertal & talbuddeln",
+      "quelle": "https://unserpad.de/p/OKNRW21Track1Session4",
+      "notizen": "2021/s14.txt"
+    },
+    {
+      "nr": 15,
+      "zeit": "16:30",
+      "spalte": 2,
+      "titel": "Der Zauberer von OSS – Endlich digital souverän mit Open Source?",
+      "gebende": "Christian Nähle, Do-FOSS & Anika Krellmann, KGSt",
+      "quelle": "https://unserpad.de/p/OKNRW21Track2Session4",
+      "notizen": "2021/s15.txt"
+    },
+    {
+      "nr": 16,
+      "zeit": "16:30",
+      "spalte": 3,
+      "titel": "IRIS – Warum eine offene Lösung gut ist und was NRW daraus lernt",
+      "gebende": "Prof. Dr. Meyer-Falcke, CIO des Landes Nordrhein-Westfalen",
+      "quelle": "https://unserpad.de/p/OKNRW21Track3Session4",
+      "notizen": "2021/s16.txt"
+    },
+    {
+      "nr": 17,
+      "zeit": "16:30",
+      "spalte": 5,
+      "titel": "Integreat – Open Source und Creative Commons im Migrationsumfeld",
+      "gebende": "Tür an Tür – Digitalfabrik gGmbH",
+      "quelle": "https://unserpad.de/p/OKNRW21ScienceTrackSession4",
+      "notizen": "2021/s17.txt"
+    }
+  ]
+}
