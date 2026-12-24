@@ -1,5 +1,6 @@
 Protokoll von:
-- [Namen entfernt]
+- Christine Meschede
+- Tobias Siebenlist
 
 Neue Zielgruppen? Neue Formen der Kooperation? Neue Formen des Lernens?
 
@@ -30,7 +31,7 @@ Zitat: "Es kann keine Zukunft ohne Vergangenheit geben!"
 Hands-on Session mit Technik (z.B. Raspberry Pis, etc.), müsste vorgeplant sein, mit Integration der anwesenden Menschen
 Beispiel von einem anderen Barcamp: Ukulelen-Session (Spielen von Songs auf Ukulelen, ohne Vorkenntnisse, hat funktioniert)
 Erfahrung mit Integration von CREATIVE.NRW: wirkte eher wie ein Fremdkörper, verblasste neben anderen Sessions
-Vorschlag von [Name entfernt]: wissenschaftlicher Track für Personen, die sich wissenschaftlich mit Open Data / Open Government beschäftigen, was später ggf. publiziert wird und in Kombination mit OKNRW verwertet wird
+Vorschlag von Uli Greveler: wissenschaftlicher Track für Personen, die sich wissenschaftlich mit Open Data / Open Government beschäftigen, was später ggf. publiziert wird und in Kombination mit OKNRW verwertet wird
 
 Hackathons nebenbei laufen lassen und zum Abschluss präsentieren, was aus den Daten gemacht wurde.
 Evtl. in Absprache mit Open NRW, die zu dem Hackathon einladen + Organisation übernehmen.
@@ -45,7 +46,7 @@ Weitere Idee: Code for Summit auf den Sonntag legen: Code for trifft auf "echte"
 
 Kooperation mit Stadtarchiven?
 Luftaufnahmen zuordnen?
-mein-stadtarchiv.de ([Name entfernt] -> Nachfrage nach Aufwand, sowas umzusetzen (ggf. die Software verwenden oder in das Portal integrieren)
+mein-stadtarchiv.de (Kalli Pick, Ernesto Ruge) -> Nachfrage nach Aufwand, sowas umzusetzen (ggf. die Software verwenden oder in das Portal integrieren)
 200 Jahre Friedrich Engels nächstes Jahr - Kann man da ggf. anknüpfen? Ist Open Knowledge der Sozialismus der Zukunft?
 Engels-Bot, der die komplette Marx-Engels-Gesamtausgabe zitieren kann
 

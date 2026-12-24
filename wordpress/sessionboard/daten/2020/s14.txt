@@ -56,12 +56,12 @@ Eher Navigationslastig, ist die Beta-Version.
 Erklärung der Toolbar der App.
 
 hier kurz Copy des Chats in BBB
-[Name entfernt]
+Andreas Horremer
 3:25 PM
 bliggit als digital twin der Kommune?
 Antwort: Soll nicht nur für Wuppertal tauglich sein.
 
-[Name entfernt] (OKNRW)
+Clarisse Schröder (OKNRW)
 3:26 PM
 Hier sind die Verwaltungs-APIs https://ozg.kdn.de/verwaltungssuchmaschine
 
@@ -87,14 +87,14 @@ Grundfrage: Wie sieht denn die Stadt in drei Jahren aus?
 
 Haupttreiber für den Erfolg: glaubhaft versichert, dass wir alle (!) mitnehmen wollen - hat gut ein Jahr gedauert, bis alle an Bord waren.
 
-[Name entfernt]
+Dieter Hofmann
 15:37
 Alternative zu Lieferando und Lieferheld?
 
-[Name entfernt] (MrTopf)
+Christian Scholz (MrTopf)
 15:41
 ok, das mag natürlich helfen, wenn man schon ein bisschen Teil des Systems ist.
 
-[Name entfernt]
+Michael Felstau
 15:41
 Die Überfülle der Infos, sollte/muss/kann vom User gefiltert werden. Das grenzt an Überforderung ... Die Frage ist die Konfiguration meiner Interessen.

@@ -5,7 +5,7 @@ Doch was kann man sich eben Geo-Sachen noch vorstellen?
 - Es wäre schön direkt zu sehen über welche Anträge, die gefunden wurden, schon abgestimmt (und wie) wurde. Dafür müssen die Beschlussdokumente allerdings eingestellt und freigegeben werden.
 - Toll wäre, wenn man sich registrieren kann um dann informiert zu werden, wenn es zu dem Thema etwas neues gibt. Das ist auch schon in Arbeit und soll bis ende des Jahres realisiert werden.
 - Städteübergreifende Daten sollten angezeigt werden können – auch um anderen Städten die Möglichkeit zu geben, voneinander zu lernn durch schnelles Auffinden von Daten zu bestimmten Beschlüssen. Das wird im Rahmen des Projektes noch umgesetzt.
-- Wenn Städte noch nicht Teil des Projektes sind können sie das bis Ende des Jahres noch werden. Einfach edlen bei [Name entfernt]
+- Wenn Städte noch nicht Teil des Projektes sind können sie das bis Ende des Jahres noch werden. Einfach edlen bei @kallipick
 - Wenn das Projekt beendet ist, dann bleiben die Sachen auch weiterhin auf den Servern verfügbar. Momentan sucht man nach einer Möglichkeit, wie es im nächsten Jahr weiter geht.
 - Zukünftig muss auch OPARL weiterentwickelt werden um Daten noch besser nutzbar zu machen
 - Momentan werden PDFs, die nur aus Bildern bestehen, ignoriert. Dazu überlegt OKF noch einen OCR Server anzuschaffen. Das wird bis ende des Jahres allerdings knapp

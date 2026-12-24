@@ -1,19 +1,147 @@
 Rahmen der Session
 
-Autor Protokoll (Name / Twitter): [Name entfernt] / [Name entfernt]
+Autor Protokoll (Name / Twitter): @nowanda1
+@phneutral
 
 Ausgangslage (Um was geht es in der Session?)
-Womit kann man Flüchtlingen noch helfen?
-- Aufbau in drei Ebenen
-- 1. Ankommen
-- 2. Abwarten
-- 3. Einbürgern
-- Das ganze soll noch weiter ausgebaut werden:
-- Sharing
-- Mentoring
-- Newsfeed
-- Ab spätestens Februar soll es im ganzen Land NRW eingesetzt werden
+Fragen der Teilnehmer:
+    Was ist die Idee des Manifests?
+
+Open Government Manifest und Broschüre sind unterschiedliche  Stränge
+
+a)
+Inhalt des Manifests:
+- Was will man im Open Government?
+*    ist "anarchischer" und ist von unten getrieben "Grasroot"
+- Manifest der Briten als Vorbild?
+
+Inspirationen
+- urban gardening manifest http://urbangardeningmanifest.de/
+- open government data manifest schweiz https://opendata.ch/organisation/manifest/
+
+    Manifest für OpenGov nur auf zwei Seiten = sonst liest das keiner
+
+   Was verstehen wir als Open Data und warum ist das wichtig?
+- Was heißt Offenheit? Offen ist wichtiger als Data
+- Offene Daten mit der positiven Konnotierung  - und nicht im Fokus des Gefahrennarratives
+- welchen Begriff nutzen wir? Open Data ist schon gesetzt - wir wollen keine inhaltliche Definition liefern
+
+   b) Broschüre: highlight-Themen aus dem Wochenende der Community im Rahmen des barcamps
+   Broschüre ist mit Nummer versehen und wird damit zitierfähig.
+   Es sind die Ergebnisse aus dem WE Barcamp - aber auch mit kleineren Beiträgen der Treiber.
+   Problemlösungen sollen in den Vordergrund - keine Stadt
+   ISBN bringt die Redner dazu "Macher zu werden" - Anerkennung der Ideen aus den Arbeitsgruppen
+
+   Wir wollen damit eine Anlaufstelle schaffen, die für weitere Entwicklungen Ansprechpartner sein kann.
+   Es ist wichtig, die Erkenntnisse und Ergebnisse, die jetzt schon da sind, zu bündeln und nach außen in die
+   Entscheiderstellen sichtbar machen.
+
+    Sollen wir eine Institution gründen? Bringt das was?
+    - Ohne Ressourcen ist das nicht möglich
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Was kommt in das Manifest?
+- Offenheit ist zentrales Prinzip
+
+- Vorteil für die Bürger klar machen: Ihr könnt selbst eure Stadt verändern!
+- Co-Produktion - Zusammenarbeit
+- Was bedeutet Open Government? Was bedeutet Open Data? Wie definiere ich das?
+
+- Was gucken wir uns heute an?
+- ???
+
+- Partnerschaft / Partizipation zwischen Bürger und Government
+- Gewisse Probleme kann die Verwaltung nicht alleine Bewältigen - Gemeinsames handeln - Der Prozess muss formuliert werden?
+- Bürger können die Probleme auch nicht alleine bewältigen
+- Offene Schnittstellen könnnen viel einfacher organisiert und in Partnerschaften Bürger/Verwltung münden
+- Bündelungen der Ressourcen zwischen der Bürger und Verwaltung - Beispiel Radfahrweg in Köln
+- 1. Stufe: Transparenz
+- 2. Stufe: Wir dürfen ein wenig mitmachen
+- 3. Stufe: Wir machen es gemeinsam
+- Die digitalen Technologien ermöglichen neue Formen der Partizip
+- Dimensionen: Open Source, Open Data, Open alles?
+- Datenschutz am Ende: Was bedeute Privatsphäre etc.  / Lizenzen? Urheberrecht?
+- Es gibt Mennschen/Dinge die haben einen Schutzgrund - Privatdaten?
+- Grundrecht der Bürger: Ich habe das recht meine privaten daten privat zu halten und nach offenen Daten zu Fragen
+- Die Datenangstgsellschaft muss überwunden werden
+- Organicity: Open & Agile Smart City
+
+Es geht doch!
+
+- Ziel: Transparenzgesetz NRW
+- In Hamburg ist der Datenschutz schon gut beschrieben / definiert
+- Deswegen nicht zu tief in die Materie, ist ja schon
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+
+Kerngruppe:
+- Agnes Mainka
+- Damian Paderta
+- Dieter Hofmann (Owner)
+- @Nowanda1
+- Christine Andrae
+
+Erweitere Gruppe:
+- Felix Schaumburg
+- Christopher Reinbothe
+
+ Aufgaben:
+Googledoc aufsetzen + einladen:
+- Dieter
+
+    Defintionen: Welche Bausteine haben wir?
+- Als Absatz / Satz
+- Alle Varianten
+- Ideen einbringen bis 29.11.2015
+
+    Zwischenstand:
+        1. Dezember Januar 2016 (16.30 Uhr) -/+ 30 Minuten
+
+Deadline:
+    15. Januar 2016 (16.30 Uhr) -/+ 30 Minuten
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+Aufgaben:
+    Broschüre:
+    Es fehlt noch jemand für das Grußwort - Tim Berners-Lee? Kontakt zur Kollegin
 
 Links zur Session (Präsentationen, etc):
+- http://urbangardeningmanifest.de/
+- http://opendata.ch/files/2011/06/OGD-Manifest-Schweiz-1.0.pdf
+- http://www.opengovernment.org.uk/engage/open-government-manifesto/
+* OKNRW.-Wunschliste 2013: Was sollte NRW für Open Government in den Kommunen tun? http://oknrw.de/2014/09/wunschliste-was-sollte-nrw-fuer-open-government-in-den-kommunen-tun/
+
+- Big Data zum Nutzen von Gesellschaft und Menschheit http://www.spektrum.de/news/big-data-zum-nutzen-von-gesellschaft-und-menschheit/1375949
+- Guidelines on Open Government Data for Citzízen Engagement http://de.slideshare.net/ddie/ogdce-guidelines-daniel-dietrich-ok-con-2013 und http://www.unpan.org/DPADM/ProductsServices/OpenGovernmentDataandServices/tabid/1536/language/en-US/Default.aspx
+- Kritische Nachfragen zum 2. offenen IT-Gipfel der Grünen http://www.fruehstuecksfernsehen.nikolaus-huss.de/eine-wirkungsvolle-netzstrategie-fuer-die-gruenen-kritische-nachfragen-zum-2-offenen-it-gipfel-der-gruenen/
+- Stuttgarter Erklärung zur Förderung digitaler Innovation http://www.open2015.de/thema/stuttgarter-erklaerung/
+- „South2South Manifest“ http://www.dw.com/de/s%C3%BCdafrika-mediendialog-south2south/a-18125022 bzw. http://akademie.dw.de/S2Smanifesto/
+- "International OpenData Charter is the 1st globally inclusive and comprehensive manifesto of its type." http://ow.ly/V7Zg6
+- Belgian Federal Open Data Policy http://www.openknowledge.be/2015/11/26/belgian-federal-open-data-policy-a-summary/
+- Digital-Manifest: Wissenschaftler warnen vor Künstlicher Intelligenz - heise online http://www.heise.de/newsticker/meldung/Digital-Manifest-Wissenschaftler-warnen-vor-Kuenstlicher-Intelligenz-2922713.html
+- und http://www.spektrum.de/news/wie-algorithmen-und-big-data-unsere-zukunft-bestimmen/1375933
+- "Uberization" or OPEN? fragt @wilddueck bei #opendigi https://pbs.twimg.com/media/CVNiWYfWcAAZMI5.jpg
+- Open Data-Charter https://pbs.twimg.com/media/CQBKqJgWoAQxh5-.png
+- Open Government Services http://www.makingspeechestalk.com/ch/OpenGovernmentServices/?id_speech=43
+- Erklärung zur parlamentarischen Offenheit http://openingparliament.s3.amazonaws.com/docs/declaration/1.0/german.pdf
+- „Offenheit als Prinzip für Innovation in der digitalen Welt“.https://www.youtube.com/watch?v=b5akW_VS57Q&index=1&list=PLpHqfsEDn8h6GP5K5NVM1D1_cJRDA6S-z
+- Aufruf »Bürgerschaftliches Engagement für eine offene Gesellschaft«, beschlossen von der BBE-Mitgliederversammlung am 20.11.2015 http://www.b-b-e.de/fileadmin/inhalte/aktuelles/2015/12/newsletter-25-be-fuer-eine-offene-vielfaeltige-gesellschaft-bbe-mv.pdf
+- Bericht vom 2. Offenen IT-Gipfel inklusive der Videoaufzeichnungen vom Livestream. http://www.gruene-bundestag.de/themen/netzpolitik/offenheit-innovation-gesellschaft_ID_4397307.html …
+- "Transparenz ist kein Selbstzweck." http://www.government2020.de/blog/?p=1647
+- #government benefits from Open Innovation > http://bit.ly/OpenInnovGov  reducing costs, increasing citizen engagement
+- "Open by default" in der Praxis des Open Policy Making https://openpolicy.blog.gov.uk/2014/06/26/open-by-default/
+- Open Policy making - Tools and Techniques https://openpolicy.blog.gov.uk/tools-and-techniques/
+- https://userdatamanifesto.org/
+- MANIFEST FÜR EIN RECHT AUF STADT IM RUHRGEBIET http://www.rechtaufstadt-ruhr.de/von-detroit-lernen/
+- 10 Prinzipien offener Regierungsinformationen http://www.produktive-medienarbeit.de/ressourcen/bibliothek/positionspapiere/offene_regierungsinformationen.shtml
+- Open Data https://dezwijger.nl/open-data/
+- Open Your City http://openyourcity.com/
+- Why Public Space is important to Open Society? @OpenSociety https://www.opensocietyfoundations.org/voices/why-space-civic-engagement-shrinking …
+- We believe that citizen's imaginative ideas are the starting point. http://www.theopenworks.org/about/ Participatory City http://www.participatorycity.org/report-the-research/
+- Government as a platform https://gds.blog.gov.uk/2015/03/29/government-as-a-platform-the-next-phase-of-digital-transformation/
 
 Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):
+*    Bitte: wenn möglich, haltet mich bitte informiert/ im Verteiler
+Stefan Müller
+
+Für das Manifest

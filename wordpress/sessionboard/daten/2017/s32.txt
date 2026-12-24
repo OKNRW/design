@@ -4,11 +4,11 @@ Es entsteht die Vermutung das Smart City nur ABM (für Unternehmensberater) ist 
 Es gibt viele "Watches", wie etwa Food Watch, aber für Smart Citys gibt es das nicht. Zudem ist es schwer, Leute zu koordinieren und zu sammeln, die sich mit dem Thema beschäftigen. Schön wäre es (mittefristig) eine Lösung dafür zu finden, die ermöglicht eben das zu tun.
 Stiftung Mitarbeit als Beispiel. https://www.mitarbeit.de/
 
-Plenum ([Name entfernt]): Die Stadt Düsseldorf beginnt jetzt damit, Open Data zur sammeln und zur Verfügung zu stelllen. Ist es die Aufgabe der Stadt (oder eines unabhängigen Gremiums) zu wählen welche Daten auf der opendata-Plattform der Stadt liegen?
-Plenum ([Name entfernt]): Gründung des Bürgerbeteiligungsbeirat in Wuppertal morgen - da könnte das verortet sein
-Plenum ([Name entfernt]): Zum Bürgerbeteiligungsbeirat: Wie kann man das was in der Stadt vorhanden ist, bündeln und für das Thema Beteilungsverfahren nutzbar machen - paritätische Besetzung mit 5Personen Verwaltung (weniger 5. Politiker), 10 BürgerInnen aus Innitiativen und Verlosung von 5. Plätzen an Bürgerinnen und Bürger.
+Plenum (Dirk): Die Stadt Düsseldorf beginnt jetzt damit, Open Data zur sammeln und zur Verfügung zu stelllen. Ist es die Aufgabe der Stadt (oder eines unabhängigen Gremiums) zu wählen welche Daten auf der opendata-Plattform der Stadt liegen?
+Plenum (Klaus): Gründung des Bürgerbeteiligungsbeirat in Wuppertal morgen - da könnte das verortet sein
+Plenum (Cathy): Zum Bürgerbeteiligungsbeirat: Wie kann man das was in der Stadt vorhanden ist, bündeln und für das Thema Beteilungsverfahren nutzbar machen - paritätische Besetzung mit 5Personen Verwaltung (weniger 5. Politiker), 10 BürgerInnen aus Innitiativen und Verlosung von 5. Plätzen an Bürgerinnen und Bürger.
 Möglicher Weise Smart City Watch universitär verorten -
-Plenum ([Name entfernt]): beratende Funktion - kein Stimmrecht, aber Vorschlagsrecht
+Plenum (Dirk): beratende Funktion - kein Stimmrecht, aber Vorschlagsrecht
 
 Beirat: Macht die Verwaltung dann doch nur, was sie will? Hängt viel von den Personen ab, wie viel Einfluss der hat.
 Man will den Beirat doch schon sehr ernst nehmen (im Gegensatz zu anderen Beiräten). Er kann im Zweifel auch dann noch einen Bürgerentscheid herbeiführen.
@@ -22,15 +22,15 @@ Leitlinie in Wuppertal zu Beteiligung: Es muss immer Open Data rauskommen.
 
 Da Informationen aus dem Rathaus meist schwierig zu finden sind, gibt es Lösungen und Tools um den BürgerInnen das zu erleichtern. Das kann man sich unter: https://politik-bei-uns.de anschauen.
 
-Plenum ([Name entfernt]): Genossenschaftliches Engagement - in rechtliche Form gießen (angelehnt an das gestrige Panel: https://barcamptools.eu/oknrw2017/events/15c5ecfe-91fe-4c78-afae-1609962432d0/gemeinwohlokonomie_und_partizipation
+Plenum (Dirk): Genossenschaftliches Engagement - in rechtliche Form gießen (angelehnt an das gestrige Panel: https://barcamptools.eu/oknrw2017/events/15c5ecfe-91fe-4c78-afae-1609962432d0/gemeinwohlokonomie_und_partizipation
 Auch wenn eine Gensossenschaft ein interessante Struktur ist, ist es nur dann sinnvoll eine Genossenschaft für eine Smart City Watch zu gründen, wenn sie offen ist und dem Gedanken von Open Data nicht widerspricht. Sinnvoll erscheint es, erst einen Verein zu gründen.
 Prüfkosten: https://www.mittelstandswiki.de/wissen/Genossenschaft_gr%C3%BCnden
 
-Plenum ([Name entfernt]): Datennutzung: wirtschaftliche Nutzung - politische Nutzung - dem Gemeinwohl dienen?
+Plenum (Dirk): Datennutzung: wirtschaftliche Nutzung - politische Nutzung - dem Gemeinwohl dienen?
 
 Stephan Think big: ADAC für smart city
 
 Simple Frage am Ende: wer würde mitmachen eine solche Institution aufzubauen.
-[Name entfernt] hat Interesse und regt an, die Uni und das Wuppertal Institut auch mitzunehmen. Man kann in dem Zuge auch gut die OK Labs in Deutschland anfragen.
-Plenum ([Name entfernt]) schlägt vor, sich direkt an den Beirat für Bürgerbeteiligung zu wenden und den mit ins Boot zu holen. Format für Open Data vorgeben, damit man normiert.
+Cathy hat Interesse und regt an, die Uni und das Wuppertal Institut auch mitzunehmen. Man kann in dem Zuge auch gut die OK Labs in Deutschland anfragen.
+Plenum (Dirk) schlägt vor, sich direkt an den Beirat für Bürgerbeteiligung zu wenden und den mit ins Boot zu holen. Format für Open Data vorgeben, damit man normiert.
 Es ist auch wichtig immer zu erläutern, wie Daten erhoben wurden und wie man sie zu deuten hat.

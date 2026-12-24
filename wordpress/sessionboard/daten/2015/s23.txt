@@ -1,56 +1,32 @@
 Rahmen der Session
 
-Autor Protokoll (Name / Twitter): Karen Schwane (@hi_i_am_karen)
+Autor Protokoll (Name / Twitter):
+- Damian Paderta
+- Christopher Reinbothe
+- Cathy Klappert
+- Anna Bertsch
 
 Ausgangslage (Um was geht es in der Session?)
-
-https://twitter.com/WupperJojo/status/665870461746741248
-
-Jojo berichtet von seinem Einsatz als freiwilliger Flüchtlingshelfer in einem
-Durchgangslager an der serbisch-kroatischen Grenze. Die Volunteers organisieren
-sich in einer nicht-hierarchischen Netzwerkstruktur, Informationen und Bedarf an
-Helfenden/Sachspenden wird über Social Media (Twitter) kommuniziert. Außerdem gibt es eine
-Google Maps-Karte der Balkan-Route, in der die Lager und andere Point of
-Interests eingetragen sind. Die Informationen werden dabei händisch von wenigen
-Einzelpersonen gepflegt und sind nicht immer aktuell.
-Wir überlegen, wie man technische Hilfmittel nutzen kann, um die Koordination einfacher zu machen.
-Es gibt schon diverse Tools, die sich der Organisation von Volunteers und/oder Sachspenden widmen:
-
-* Sahana Eden (wird von der UN z.B. im Disaster Management eingesetzt).
-  Open Source: Python/PostgreSQL/PostGIS
-  http://eden.sahanafoundation.org/
-* volunteer-planner (wird schon von freiwilligen Flüchtlingshelfern eingesetzt)
-  Open Source: Django/Python
-  https://volunteer-planner.org/
-* Engelsystem (vom CCC entwickelt, für Schichtenplanung. Wird auch in Flüchtlingshilfe eingesetzt)
-  Open Source: PHP/MySQL
-  https://github.com/engelsystem/engelsystem
-* Bedarfsliste.de (Organisation von Sach- und Zeitspenden mit Karte)
-  (anscheinend?) nicht Open Source, basiert auf WordPress
-  http://www.bedarfsliste.de/
+- Single Topic
+- großes Öffentliches Interesse
+- Kommunen anfragen?
+- Steckdosenstandorte sammeln und eintragen?
+- Ist Streitthema
+- Brauchen Flüchtlinge öffentliche Steck dosen (in z.B. Wuppertal) überhaupt?
+- Fragestellung (muss konkret sein, bevor man anfängt): Braucht es mehr Infrastruktur oder muss man auf die bestehende hinweisen?
+- https://de.chargemap.com/stadt/wuppertal/ --> Es gibt eine Chargemap
+- An dieser Stelle sollte man anfragen, ob man die Daten bekommt.
+- Offener Datensatz?
+- http://www.openchargemap.org/site/
+- Offene USB Anschlüsse sollten auch mitdiskutiert werden.
 
 Ideen (Welche Lösungen wurden vorgeschlagen)?
-
-  Der Volunteer Planner wurde als für die Arbeit am Balkan geeignet angesehen.
-  Es soll überlegt werden, welche Erweiterungen nötig sind und wie man den
-  Planner am besten deployen kann.
-
-Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
-
-  Das OKLab Köln (Karen Schwane, @hi_i_am_karen und [Name entfernt]
-  will anregen, gemeinsam mit Jonathan-Benedict Hütter (@WupperJojo) weiter an dem Tool zu
-  arbeiten. Eventuell kann auch im OKLab Wuppertal Raum dafür angeboten werden.
-
-Weitere zentrale Diskussionsbeiträge / Erkenntnisse
-
-  Vorschlag der Verbesserung der Kommunikation zwischen hauptberuflichen und
-  freiwilligen Helfenden. Parallelstrukturen sind nicht sinnvoll, daher sollen
-  die Freiwilligen lernen, innerhalb der hierarchischen Strukturen der
-  Hilfsorganisationen zu navigieren. Es sollte bei der IHA (Intereuropean Human
-  Aid Association) angeregt werden, dass der Koordinator nicht von oben bestimmt
-  wird sondern aus den Reihen der Freiwilligen kommt. Wichtig ist es, auch bei
-  der hohen Fluktuation von Freiwilligen (meist nicht länger als eine Woche da)
-  eine korrekte Übergabe an die nächsten Freiwilligen zu organisieren.
+- Grade http://www.openchargemap.org/site/ ist als Quelle für Daten super.
+- Man muss schauen, wie aktuell und vollständig die Daten sind, nachfragen was die Kommunen beisteuern können
+- Man kann nachfragen, ob man mit den Machern in Kontakt tritt und darum bitten, den Ladepunkt Schuko mit aufnimmt.
+- https://plus.google.com/communities/112113799071360649945
+- Daten generieren (selber eintragen bzw. crowed source data)
+- Daten einfordern (öffentlicher Sektor, Wirtschaft)
 
 Links zur Session (Präsentationen, etc):
 

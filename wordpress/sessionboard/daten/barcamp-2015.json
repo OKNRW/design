@@ -252,16 +252,25 @@
     },
     {
       "nr": 22,
+      "tag": 1,
+      "zeit": "17:00",
+      "plenum": true,
+      "titel": "Abschlusssession",
+      "quelle": "https://unserpad.de/p/OKNRW2015-Abschlusssession",
+      "notizen": "2015/s22.txt"
+    },
+    {
+      "nr": 23,
       "tag": 2,
       "zeit": "11:00",
       "spalte": 2,
       "titel": "Öffentliche Steckdosen",
       "gebende": "Damian Paderta",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-11uhr",
-      "notizen": "2015/s22.txt"
+      "notizen": "2015/s23.txt"
     },
     {
-      "nr": 23,
+      "nr": 24,
       "tag": 2,
       "zeit": "11:00",
       "spalte": 4,
@@ -269,29 +278,29 @@
       "titel": "Helfer- und Spenden-Koordination",
       "gebende": "Jonathan-Benedict Hütter und Karen Schwane",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b127b-11uhr",
-      "notizen": "2015/s23.txt"
+      "notizen": "2015/s24.txt"
     },
     {
-      "nr": 24,
+      "nr": 25,
       "tag": 2,
       "zeit": "11:00",
       "spalte": 5,
       "titel": "Content für Nicht-Techniker",
       "gebende": "Stephan Tanneberger, Matthias Bock, Christian Knebel",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b132-11uhr",
-      "notizen": "2015/s24.txt"
+      "notizen": "2015/s25.txt"
     },
     {
-      "nr": 25,
+      "nr": 26,
       "tag": 2,
       "zeit": "12:00",
       "spalte": 5,
       "titel": "Stadtwiki und Flüchtlingshilfe",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b132-12uhr",
-      "notizen": "2015/s25.txt"
+      "notizen": "2015/s26.txt"
     },
     {
-      "nr": 26,
+      "nr": 27,
       "tag": 2,
       "zeit": "14:00",
       "spalte": 1,
@@ -299,20 +308,20 @@
       "titel": "Open Government Manifest & Broschüre OKNRW 2015",
       "gebende": "Dieter Hofmann",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b127a-14uhr",
-      "notizen": "2015/s26.txt"
+      "notizen": "2015/s27.txt"
     },
     {
-      "nr": 27,
+      "nr": 28,
       "tag": 2,
       "zeit": "14:00",
       "spalte": 2,
       "titel": "Germany Says Welcome",
       "gebende": "Anna Bertsch",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-14uhr",
-      "notizen": "2015/s27.txt"
+      "notizen": "2015/s28.txt"
     },
     {
-      "nr": 28,
+      "nr": 29,
       "tag": 2,
       "zeit": "14:00",
       "spalte": 5,
@@ -320,33 +329,24 @@
       "titel": "Überblick Projekte #RefugeeHackathon",
       "gebende": "Christian Knebel",
       "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b132-14uhr",
-      "notizen": "2015/s28.txt"
-    },
-    {
-      "nr": 29,
-      "tag": 2,
-      "zeit": "15:00",
-      "spalte": 2,
-      "titel": "Echte Beteiligung und Mobilisierung, Marketing und PR für Hilfsprojekte",
-      "gebende": "Bertram Simon, Stefan Evertz",
-      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-15uhr",
       "notizen": "2015/s29.txt"
     },
     {
       "nr": 30,
       "tag": 2,
       "zeit": "15:00",
-      "spalte": 3,
-      "titel": "Situation in Kroatien"
+      "spalte": 2,
+      "titel": "Echte Beteiligung und Mobilisierung, Marketing und PR für Hilfsprojekte",
+      "gebende": "Bertram Simon, Stefan Evertz",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-15uhr",
+      "notizen": "2015/s30.txt"
     },
     {
       "nr": 31,
       "tag": 2,
-      "zeit": "16:00",
-      "plenum": true,
-      "titel": "Abschlusssession",
-      "quelle": "https://unserpad.de/p/OKNRW2015-Abschlusssession",
-      "notizen": "2015/s31.txt"
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Situation in Kroatien"
     }
   ]
 }

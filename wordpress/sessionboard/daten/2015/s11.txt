@@ -27,7 +27,7 @@ Auf der anderen Seite gibt es nur wenige Anbieter, die dann darauf aus sind, mö
 Ergebnis: wir brauchen einheitliche Standards, das ist aber gegen die Interessen von Anbietern
 ein Geschäftsmodell sei es, dass Kommunen viele Systeme bewältigen müssen "Lockinhalte"
 explizit diskutiert wurden die Lizenzen von SAP und die Umstellung von Kameralistik zu Doppik
-über Twitter kam ein Link zur Schulstatitstik von [Name entfernt] aus der Stadt Moers, die hier Daten zur Verfügung stellen
+über Twitter kam ein Link zur Schulstatitstik von @derarndt aus der Stadt Moers, die hier Daten zur Verfügung stellen
 
 https://www.offenesdatenportal.de/dataset/schulstatistik-fur-das-schuljahr-2013-14
 

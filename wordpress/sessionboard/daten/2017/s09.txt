@@ -1,10 +1,10 @@
-Nach verschiedenen Tagungen zum Thema ländlicher Raum in GRÜNEM Zusammenhang (NRW und Bund) haben wir als Bundesarbeitsgemeinschaft Medien/Netz einen Reader rund um die Chancen für den ländlichen Raum durch die Digitalisierung zusammengestellt mit vielen weiterführenden Links. Wer den haben will, bitte Mail an [Kontaktangabe entfernt] // TWITTER: [Name entfernt]
+Nach verschiedenen Tagungen zum Thema ländlicher Raum in GRÜNEM Zusammenhang (NRW und Bund) haben wir als Bundesarbeitsgemeinschaft Medien/Netz einen Reader rund um die Chancen für den ländlichen Raum durch die Digitalisierung zusammengestellt mit vielen weiterführenden Links. Wer den haben will, bitte Mail an [Kontaktangabe entfernt] // TWITTER: @RichardRALFS
 
 Twitterkanal OpenData Portal der kdvz: @OpenDataKDVZ
 Auflistung aller vorhanden Datensätze: http://offenedaten.kdvz-frechen.de/dataset/katalog
 Zur Zeit sind 19 Kommunen und ein Kreis auf dem Portal online.
 
-Opendata Portal von [Name entfernt] (Vortragender)
+Opendata Portal von @kallipick (Vortragender)
 http://offenedaten.kdvz-frechen.de/dataset/f9944f13-3aba-49a8-85cc-c3b723ba0f61/resource/dataset/kategorien
 Haben wir die #Killerdaten? Warum nur 1 MB Download?
 Also:
@@ -21,7 +21,7 @@ Verwaltung braucht Zeit, sich darauf einzustellen.
 Datenstruktur ist einheitlich? Alles aus einer Software: Ausgabeformat ist überall gleich (Kalli Pick)
 
 Sensibilisieren: im ländlichen Raum ist die Akzeptanz für Open Data eher spärlich - wir haben ganz andere Sorgen. Was ist das Steak, damit die Verwaltungen anspringen? Reader zusammen gestellt von Fraunhofer etc. und das als Anleitung angeboten.
-LINK (s.o.): [Kontaktangabe entfernt] // TWITTER: [Name entfernt]
+LINK (s.o.): [Kontaktangabe entfernt] // TWITTER: @RichardRALFS
 
 Das ist eine Chance für den ländlichen Raum - nicht nur für die Städte -so kann man den ländlichen Raum wieder lebenswert machen.
 
@@ -38,11 +38,11 @@ Es fehlen Programmierer in den Rechenzentren. !!!
 Als Rechenzentrum kann wenig ausrichten. Projekte sollen finanzierbar sein -
 
 Schwierig ist das Thema IOT. Wir suchen immer Menschen, die helfen können.
-Thema Schuleinbindung ist ganz gefragt (so wie Moers und [Name entfernt] & [Name entfernt])
+Thema Schuleinbindung ist ganz gefragt (so wie Moers und Thomas Nolte & Claus Arndt)
 https://www.moers.de/de/rathaus/projekt-open-data-und-schule/
 
 Stadt Kerpen und das Archiv (Kommmentarfunktion, Anbindung an Facebook etc.)
-Interessantes Projekt für kommunale Archive, das "Gedäcjtnis der Verwaltung online stellen", Pilotporjekt OpenNRW mit der Idee es für die nächsten Verwaltungen in 2018 auszuweiten, [Name entfernt] Stadtarchiv Kerpen
+Interessantes Projekt für kommunale Archive, das "Gedäcjtnis der Verwaltung online stellen", Pilotporjekt OpenNRW mit der Idee es für die nächsten Verwaltungen in 2018 auszuweiten, Susanne Harke-Schmidt Stadtarchiv Kerpen
 
 OpenData KDVZ ein Tag der Offenen Tür am 20.November
 Workshop-Tag für alle, die Lust haben mitzumachen.
@@ -54,9 +54,9 @@ Offener Haushalt
 Oparl ausbauen, Version 2 mit neuen Features
 Mehr Stadtarchiv
 Geht was mit Wahldaten
-Ideen, Hilfe, Lust zum Mitmachen, mehr Infos bitte einfach melden bei [Name entfernt], [Kontaktangabe entfernt] oder @opendatakdvz
+Ideen, Hilfe, Lust zum Mitmachen, mehr Infos bitte einfach melden bei @kallipick, [Kontaktangabe entfernt] oder @opendatakdvz
 
-[Name entfernt] : Köln und IOT The Things Network (LORAWAN-)
+@WolframEberius : Köln und IOT The Things Network (LORAWAN-)
 Datenmengen in Größe eines Sensors.
 Jedes Rathaus bietet das an - Sensoren senden ca. 6 km; auf dem Land rd. 20 KM Radius = Geht nur ganz kleine Datenmengen wie
 Luftdaten oder Lautstärke (Powerbank ??) = Datenlieferung in Echtzeit.

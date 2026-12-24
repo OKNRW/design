@@ -1,6 +1,6 @@
 Offene Kommunen NRW 2013 - Barcamp Workshop Protokoll
 
-Workshop Bürgerhaushalt (Referent Mathias Bock) erstellt von [Name entfernt] (Dies sind nur Stichpunkte, die keinen Anspruch auf Vollständigkeit erheben)
+Workshop Bürgerhaushalt (Referent Mathias Bock) erstellt von @mcweijers (Dies sind nur Stichpunkte, die keinen Anspruch auf Vollständigkeit erheben)
 
 Bürgerhaushalt wird zwar in allen Vorlagen und Zielpapieren empfohlen, ist aber normativ nach unterschiedlichen Verordnungen am wenigsten umsetzbar.
 Die Transparenz der kommunalen Haushalte ist dadurch beschränkt, dass die Ausarbeitung und Präsentation der Haushaltsposten schlecht verständlich ist.

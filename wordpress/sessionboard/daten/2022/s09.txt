@@ -1,7 +1,7 @@
 UX IMPRO
 
 Session: Bianca Kastl
-Protokoll: [Name entfernt]
+Protokoll: @phneutral
 
   * OZG-konforrme Rechnungseingangsplattforrm
     * Zuständigkeit ist nicht offensichtlich

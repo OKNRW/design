@@ -1,7 +1,7 @@
 Mobilität
 
 Sessiongeber: Ernesto
-Protokoll: [Name entfernt]
+Protokoll: @phneutral
 
   * Betrieb wird irgendwie vergessen
     * Kommunen haben wenig Geld

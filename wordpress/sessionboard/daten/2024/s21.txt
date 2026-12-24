@@ -38,7 +38,7 @@ Session-Geber: Christian Nähle (DO-FOSS)
 		* Es gibt wirklich Interaktion
 			* Es ist dadurch anstrengender
 	* Fediverse ist mit Diaspora nicht vergleichbar
-	* [Name entfernt] hat bereits 2018 eine Session zum Thema »Social Media ist die Hölle« auf dem OKNRW Barcamp gemacht
+	* Christopher hat bereits 2018 eine Session zum Thema »Social Media ist die Hölle« auf dem OKNRW Barcamp gemacht
 		* Fakenews, Hetze und Trolle auf der einen Seite.
 		* Datenmissbrauch, Monetarisierung und Megacorporations auf der anderen.
 		* Wir dazwischen.
@@ -56,7 +56,7 @@ Session-Geber: Christian Nähle (DO-FOSS)
 		* Der Social Media Teufelskreis: keine Leute => keine Inhalte => keine Leute
 		* Es muss einen Grund geben. Aber welchen — lokalen Bezug, gemeinsame Interessen?
 	* Wer sich anmelden will, kann das kostenlos auf fedi.freu.de tun (Instanz wird von Datenpunks betrieben)
-	* Vorschlag von [Name entfernt]: Fedi-Wechselparty
+	* Vorschlag von Damian: Fedi-Wechselparty
 	* Für Städte:
 		* Die sind erst vor »ein paar Jahren« überhaupt zu Social Media zu kommen
 		* Sind träge

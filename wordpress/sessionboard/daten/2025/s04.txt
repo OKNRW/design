@@ -35,7 +35,7 @@
 - https://de.wikipedia.org/wiki/LeiKa
 - Nicht zu stark darauf versteifen, weil viele Smart-City-Apps bereits darüberhinausgehende Services
 - Es gibt angeblich eine verwaltungsinterne Alternative "VERENA" ..?
-- [Name entfernt] bei Hugging Face
+- Jan Feil bei Hugging Face
 - OpenSource-Projektliste (KGSt)
 - Projekt des Kommunalen Open Source Board "KOSB"
 - Fraunhofer Institut Liste von Smart City Lösungen (600Mio wurde ausgegeben)

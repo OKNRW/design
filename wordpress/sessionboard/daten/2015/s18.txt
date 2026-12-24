@@ -1,4 +1,4 @@
-Protokol: [Name entfernt]
+Protokol: @phneutral
 
 - Was ist agile Projektentwicklung?
 - In der Softwareentwicklung:

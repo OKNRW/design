@@ -1,31 +1,35 @@
 Rahmen der Session
 
-Autor Protokoll (Name / Twitter): [Name entfernt]
+Autor Protokoll (Name / Twitter):
 
-Ausgangslage (Um was geht es in der Session?)
+Verlauf / Inhalte der Session
 
-Inhalte bringen Likes und werden geteilt, aber es gibt kaum "echtes" Engangement.
+Ausgangslage (Um was geht es in der Session?) / Ziele
+- Übersicht, auch zu Möglichkeiten der Mitwirkung
+- Alternativen zur Facebook-Koordination
+- Wie sehen die Ergebnisse im Internet aus?
+- Karten
+- Austausch zwischen Entwicklern und Nutzern, besonders menschlich
 
-Es gibt viele Communitys (z.B. Wikis, OSM), die sind in ihrer Schiene, aber kooperieren nicht mit anderen Projekten/Plattformen.
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+- Integreat-App --> Lässt sich einfach für jede Stadt umsetzten, da ein Account für die eigene Stadt einfach beantragt werden kann.
+- volunteer-planner.org
+- Ticketsysteme lohnen sich ab einer gewissen Größe.  Das erleichtert grade die Bearbeitung von eingehenden Anfragen (z.B. Bedarfsanfragen)
 
-Es gibt zwei Philosophien: Arbeitskreis (Lange Planung und Diskussion zu Umsetzung, Definitionen etc.) vs. "Release early, release often." (Schnelle Umsetzung, Korrekturen danach)
-
-Für Projekte wichtige Frage: Welcher Kanal/welche Plattform ist sinnvoll?
-
-Direkte Ansprache: "Ich brauche XY, wann kannst Du das machen?"
-
-Likes und Shares bringen immerhin Reichweite
-
-Ähnliches Problem auch bei Hilfsorganisationen (Ursachen: demografischer Wandel, veränderte Arbeitszeiten)
-
-Jemand muss "den Hut aufhaben"
-
-Idee: Projekte gemeinsam mit Schülern bzw. Schulen gestalten
-
-Für Projekte: eigenen Vorteil herausstellen, Gleichgesinnte suchen, die aus eigener Motivation heraus handeln
-
-Wichtig: sich klarmachen, was ist die Motivation der Person?
+Genannte Links:
+http://germany-says-welcome.de/
+https://github.com/socialc0de
+https://twitter.com/GerSaysWelcome
+https://volunteer-planner.org
+http://www.abigee.com
+http://arriving-in-berlin.de
 
 Links zur Session (Präsentationen, etc):
+Nachtrag: Kommentierte Liste ausgewählter Online-Tools:
+    http://unserpad.de/p/Online-Tools_Refugees
+
+http://www.proasyl.de/de/service/beratung/angebote-fuer-fluechtlinge/
+
+http://wie-kann-ich-helfen.info/hilfen-fuer-ehrenamtliche
 
 Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):
