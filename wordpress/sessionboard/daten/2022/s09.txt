@@ -1,0 +1,24 @@
+UX IMPRO
+
+Session: Bianca Kastl
+Protokoll: [Name entfernt]
+
+  * OZG-konforrme Rechnungseingangsplattforrm
+    * Zuständigkeit ist nicht offensichtlich
+    * Infotexte sind nicht hilfreich
+    * Passworte sind fehleranfällig (Geht 🤪?)
+    * Abbrechen-Buttons absichern
+    * XRechnung
+    * Fly-by-Prozess wäre eine sehr gute Alternative
+  * Nutzungsgruppen sind sehr divers, verhalten sich sehr unterschiedlich und dadurch anders als man denkt
+  * Beamtendeutsch
+  * Barrierefreiheit
+  * Positiv Beispiele:
+    * https://www.gov.uk
+      * https://design-system.service.gov.uk/patterns/
+    * https://www.elster.de/eportal/start
+  * Mustererkennung und mentales Modell sind wichtig
+    * Es braucht vertraute Anker
+  * Geforderte Passwort-Änderung führt dazu, dass Nutzer*innen sich Brücken bauen, die entgegen der Sicherheit arbeiten
+  * Naiven Blick bei der Erstellung von Formularen einnehmen
+  * Ofmals ein reines Interface-Problem, weil die Standards entsprechend umfangreich eigentlich alles abbilden könnten

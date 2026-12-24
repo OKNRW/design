@@ -1,0 +1,68 @@
+Es gibt technische Probleme zwischen Apple und dem HDMI-Eingang des Fernsehers. Ein ThinkPad schafft Abhilfe.
+
+Grundlagen LoraWAN. Als Handreichung wird ein Feuchtigkeitssensor mit angeschlossenem LoraWAN-Adapter durch die Reihen gereicht.
+
+"Gartenlust"  – ein Grafana-Dashboard zeigt die aktuelle Bodenfeuchtigkeit der Chili-Pflanze, die ca. 2 Straßen weiter in einer Wohnung platziert ist.
+
+Ei lokaler Landwirt stellt 80qm Parzellen zur Verfügung. Dort wird Gemüse angebaut. Dieses Jahr wieder bei der Dürre muss gegossen werden, aber häufig wird zu oft gegossen. Der Boden dort hält normalerweise viel Wasser. Bevor die Leute mit dem auto aus Elberfeld nac hVohwinkel fahren und viel Sprit verbrennen, lässt sich die Bodenfeuchtigkeit vor Ort messen und festellen ob überhaupt ein Giessen notwendig ist.
+
+Mittels "NodeRed"  als "Low-Code"-Plattform sind aktuell sehr "hip" – dies für IoT-Geräte angedacht ist. Die Abrufe und Datenübernahmen in Datenbanken erfolgen also nicht "händisch" programmiert, sondern über ein grafisches Interface "zusammengeklickt".
+
+Es lassen sich Informationen per E-Mail übertragen oder auch über Telegram oder direkt Twitter.
+
+Die Stadt Wuppertal könnte sich freuen, wenn Sie heute hier vor Ort wären – aber dann muss die Stadt im Nachhinein informiert werden.
+
+Gemüsediebstahl ist ein Problem – aber ein Diebstahl der Sensoren kommt nict vor, denn die Sensoren lassen sich ja angeschlossen auch im Netz identifizieren.
+
+Im nächsten Schritt geht es darum die "Urbanen Gärten" hier mit anzubinden – neue sichere Plätze mit Schutz vor Vandalismus sind erstrebenswert.
+
+*Diskussion
+
+("Oh, die Pflanze muss jetzt dringend gegossen werden.")
+
+Fördermittel beantragen? Wie?
+- Über die Stabstelle Bürgerbeteiligung "2000 x 1000€" für Mikroprojekte der Stadt Wuppertal bzw. "Deutsche Ehrenamtsstiftung". Und es ist freizeitliches Engagement.
+
+- Engagiert in NRW – ab 1. Januar 2023 wird es in NRW entsprechend neue Fördertöpfe geben.
+
+Frage zu Hardware
+- Hardware leider chinesisch. TTN als Hersteller bekommt technisch die Identifizierung des Gerätes nach Anschluss übermittelt.
+- Seiteneinwurf – der Chipsatz lässt sich "befreien" (flashen) – / Arduino-Umgebung
+
+Kosten für Software?
+- regulär OpenSource bzw. "free"-Editions
+- Grafana – in der CommunityEdition – https://grafana.com/
+- NodeRed – https://nodered.org/
+- InFluxDB – https://www.influxdata.com/get-influxdb/
+
+Raspberrys waren beantragt, sind aber nicht preis-/leistungstechnisch tragbar aktuell – ärgerlicherweise war "Raspberry" wörtlich im Antrag.
+
+Bei LoraWAN ist Datensparsamkeit Pflicht – die Datenrate liegt bei max. 50kb/s – und nach Möglichkeit so wenig wie möglich Daten übertragen, jedes Byte muss eingespart werden. Alle unnötigen Metadaten werden vor Versand verworfen. Die zeitlichen Abfragen sollten möglichst selten sein. Um die 2 Minuten.
+
+Andere Bereiche wären bspw. Parkplätze, Hochwasser.
+
+Es gibt auch fertige Datenbanken über Böden und Pflanzen in Kombination mit pH-Wert, um bessere "Gärtnerei-Ergebnisse" zu erzielen.
+
+Gibt es eine Landkarte?
+- "The things network Map" wird gezeigt und explizit Wuppertal rausgesucht. Die Stadt Wuppertal betreibt selber LoraWAN-Gateway, gefördert über das Land NRW aus der letzten Legislatur. (Wuppertal ist eine der Modellkommunen).
+
+"LoraWan ist das "Freifunk" der IoT" – "Und man braucht keine Lizenz, um selber ein Gateway bauen zu dürfen."
+
+- "Bürgerbudget" – LoraWan als "Wanderbudget"? Um gezielt Pflanzen wechselnd überwachen, um Grenzwerte zu ermitteln. Und hierbei vllt. größer aufziehen auch für die "Urbanen Gärten".
+
+- "Bits und Bäume" als feststehender Begriff, um Bäume zu schützen (pH-werte, Feuchtigkeit…)
+
+- Smarte Landwirtschaft und Agrarbereiche sind grundsätzlich parteiübergreind (also nicht nur einfach CDU/Grüne)
+
+- AG Umweltschutz Schwelm – Leitfaden "Zukunft Stadtbau" – bevor ich pflanze, ob das erdrecih überhaupt für Pflanzen geeignet ist. https://agu-schwelm.de (aktuell HTTP ERROR 500)
+
+- Parkplatzüberwachung auch eine Möglichkeit.
+
+- Grünflächenamt mit einbezogen – unsicher. Die machen nur das Notwendigste. Es gibt Bürgerinitiativen, Patenschften, die hier mithelfen.
+
+- Vielzahl an Sensoren, Radarsensoren, Menschenerfassung (Zähler) – die Frage ist, was sinnvoll ist. Parksensoren "umdrehen", um zugeparkte Stellen zu ermitteln, dass das Ordnungsamt für die Feuerwehr abschleppen kann.
+
+- positiver Werbeblock: Workshop von [Name entfernt] zu dem Thema beim "Hackday in Moers" –18. & 19. März 2023
+- rpi-locator (als Einkaufsempfehlung) wenn man mal einen Raspi kaufen möchte.
+- Auf Rückfrage – Region für Oer-Erkenschwick? Recklinghausen – die evangelische Kirchengemeinde betreibt LoraWAN-Gateways
+- erste Überlegungen LoraWAN für die BUGA 2031

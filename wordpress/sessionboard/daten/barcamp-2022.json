@@ -1,0 +1,116 @@
+{
+  "id": "oksp22",
+  "jahr": 2022,
+  "ende": {
+    "11:00": "11:50",
+    "12:00": "12:50",
+    "14:00": "14:50",
+    "15:00": "15:50"
+  },
+  "spalten": [
+    {
+      "titel": "Raum A203"
+    },
+    {
+      "titel": "Raum A204"
+    },
+    {
+      "titel": "Raum A206"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Mobilität",
+      "untertitel": "Fahrrad-Abstellmöglichkeiten oder E-Auto-Ladesäulen",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw-barcamp-22-auf-augenhoehe_mobilitat",
+      "notizen": "2022/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Mit Bürgerräten auf Augenhöhe",
+      "gebende": "Thorsten Sterk",
+      "quelle": "https://barcamps.eu/_pads/p/9f32cd7db26e1f9c79128668d95ff2d8dd4c0fa4",
+      "notizen": "2022/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "11:00",
+      "spalte": 3,
+      "titel": "Enkeltauglich",
+      "untertitel": "z. B. nachhaltige & klimafreundliche(s) Leben, Energiewechsel, BUGA, …",
+      "gebende": "Beate Petersen",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw-barcamp-22-auf-augenhoehe_enkeltauglich",
+      "notizen": "2022/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Twitter-Untergang: Mastodon für Anfänger",
+      "gebende": "Christopher Reinbothe",
+      "quelle": "https://barcamps.eu/_pads/p/279b7ba457e7036a5ff9b20d19afdf6993312715",
+      "notizen": "2022/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Unternehmen in offener/öffentlicher Infrastruktur",
+      "untertitel": "Lösung und Problem zugleich?",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://barcamps.eu/_pads/p/2a5beabc7b45669eec88462fe167b12f619d9f79",
+      "notizen": "2022/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Smart Urban Gardening – Augenhöhe auf Bodenhöhe",
+      "gebende": "Sam Zeini",
+      "quelle": "https://barcamps.eu/_pads/p/874a744194acb21561cd3837a469baa423358bdb",
+      "notizen": "2022/s06.txt"
+    },
+    {
+      "nr": 7,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "LeihbarBonn – Eine Bibliothek der Dinge selber bauen",
+      "gebende": "Damian Paderta",
+      "quelle": "https://barcamps.eu/_pads/p/5801d67e83cfc02c4a45fcf5ebfaa707aab7a162",
+      "notizen": "2022/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "VHS-Programm auf Augenhöhe",
+      "gebende": "@talonaut",
+      "quelle": "https://barcamps.eu/_pads/p/82873729ce4469808754bfd5c31e89c8502ee7bc",
+      "notizen": "2022/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "UX Impro – Hands-on",
+      "gebende": "Bianca Kastl",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw-barcamp-22-auf-augenhoehe_ux_impro_hands_on",
+      "notizen": "2022/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "Bürgerbeteiligung statt Bürgerbeschäftigung",
+      "gebende": "Dieter Hofmann",
+      "quelle": "https://barcamps.eu/_pads/p/cc82e1c1a74098d8d570f23d880d2603dc19feec",
+      "notizen": "2022/s10.txt"
+    }
+  ]
+}

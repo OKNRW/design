@@ -1,0 +1,21 @@
+Barrierefreiheit bedeutet nicht nur die BITV umzusetzen
+Barrierefreiheit betrifft auch Verfahren: Druckmöglichkeit von Dokumenten, Mobilität, Ausweise, Öffnungszeiten (Zeit)
+Generelle Faktoren:
+
+- Sprache
+- Technik
+- Kultur
+- Alter
+- Zeit
+- Mobilität
+
+Fehlende Barrierrfreiheit führt zu fehlender Teilhabe, Vertrauensverlust, Spaltung
+
+Verwaltungskultur ist preußisch, langsam, alt, Gesetzen fehlt ein digitales Mindset, sie sind konservativ gedacht
+Digitalisierung von bestehen Prozessen oder Digitalisierung der Verwaltung?
+Ein Onlinezugansgesetz macht keinen guten Online-Zugang
+Müssen Menschen Steuererklärungen prüfen oder kann das auch eine KI mit einer Fehlertoleranz?
+Wie gerecht müssen Verfahren sein, kann die 80/20-Regel auch fütr Verwaltung gelten?
+IT kostet Geld!
+Digitalisierung braucht bessere gesetzeliche Rahmenbedingungen
+Autarkie der Verwaltung wird aufgebrochen durch outsourcen von IT-Einheiten auf Dienstleister und Längsschnitte und Datenkompabilität von EU -> BRD ->Land -> Kommune

@@ -1,0 +1,206 @@
+{
+  "id": "oksp23",
+  "jahr": 2023,
+  "ende": {
+    "11:00": "11:50",
+    "12:00": "12:50",
+    "14:00": "14:50",
+    "15:00": "15:50"
+  },
+  "spalten": [
+    {
+      "titel": "Forum",
+      "zusatz": "Plenum",
+      "forum": true
+    },
+    {
+      "titel": "Raum A203"
+    },
+    {
+      "titel": "Raum A204"
+    },
+    {
+      "titel": "Raum A206"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "11:00",
+      "spalte": 2,
+      "teile": [
+        {
+          "titel": "Klima-Daten-Dashboard",
+          "untertitel": "Node-RED + InfluxDB + Grafana + WordPress: Klimadaten visualisieren",
+          "hashtags": [
+            "#Klima",
+            "#OpenData",
+            "#Visualisierung"
+          ]
+        },
+        {
+          "titel": "Smart Gardening",
+          "untertitel": "Bürgerliches Engagement auf Augenhöhe auf Bodenhöhe",
+          "gebende": "Sam Zeini",
+          "hashtags": [
+            "#smartgardening"
+          ]
+        }
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "11:00",
+      "spalte": 3,
+      "titel": "Barrieren schaffen",
+      "untertitel": "Welche Barrieren gibt es in der Verwaltung? Zugang, Mitbestimmen ermöglichen",
+      "gebende": "rony",
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "11:00",
+      "bis": "12:50",
+      "runden": 2,
+      "spalte": 4,
+      "teile": [
+        {
+          "titel": "Brauchen wir einen IT-Container-Bahnhof für die NRW-Kommunen?",
+          "gebende": "peter.koenig@gruene.social",
+          "hashtags": [
+            "#ContainerBahnhofNRW"
+          ]
+        },
+        {
+          "titel": "Wie die „Open Source Big 3“ gemeinsam Digitale Souveränität in der Verwaltung voranbringen werden",
+          "untertitel": "und die Rolle der Zivilgesellschaft",
+          "gebende": "Do-FOSS"
+        },
+        {
+          "titel": "Gemeinsam für Gemeinwohl",
+          "untertitel": "#BEGs … oder „weiter so“? #Ecosia … oder Google?",
+          "gebende": "Beate Petersen",
+          "hashtags": [
+            "#BEGs",
+            "#Ecosia"
+          ]
+        }
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Saatgutinitiativen",
+      "gebende": "Michael Felstau",
+      "hashtags": [
+        "#seeds"
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Beteiligung NRW",
+      "untertitel": "Lessons learned + Ausblick. Open // NRW / Partizipation",
+      "gebende": "@OpenNRW, Sandra Schlesiger / Simon Kogel",
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Halbautomatische Datenfreigabe",
+      "gebende": "@greveler",
+      "hashtags": [
+        "#AI",
+        "#ScienceTrack"
+      ],
+      "quelle": "https://oknrw.de/oknrw-barcamp-2023-science-track-sammelband/",
+      "quellentext": "Sammelband zum Science Track öffnen"
+    },
+    {
+      "nr": 7,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "#Solarpunk",
+      "untertitel": "Positive Narrative helfen die Zukunft zu gestalten",
+      "gebende": "Christopher Reinbothe, @phneutral",
+      "hashtags": [
+        "#Solarpunk"
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "Demokratie-Wegweiser",
+      "untertitel": "„Verantwortung ein Gesicht geben“",
+      "gebende": "Klas Roggenkamp / Kevin Arutyunyan",
+      "hashtags": [
+        "#Wahldaten",
+        "#OpenData",
+        "#Bürger-Empowerment"
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "Forschungsdaten: Wie suche ich die? Wo bekomme ich Unterstützung?",
+      "gebende": "Torsten Rathmann",
+      "quelle": "https://oknrw.de/oknrw-barcamp-2023-science-track-sammelband/",
+      "quellentext": "Sammelband zum Science Track öffnen"
+    },
+    {
+      "nr": 10,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "KI-Assistenten mit GPTs",
+      "untertitel": "Low Code, OpenAI, FörderBot",
+      "gebende": "Andreas",
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s10.txt"
+    },
+    {
+      "nr": 11,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Smart Village App",
+      "untertitel": "Open-Source-App-Baukasten für Kommunen + Landkreise",
+      "gebende": "Philipp Wilimzig",
+      "hashtags": [
+        "#App",
+        "#OpenSource",
+        "#Lichterkette"
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "15:00",
+      "spalte": 4,
+      "titel": "MINT ist doof?!",
+      "untertitel": "Jedenfalls der Begriff.",
+      "gebende": "Caspar Armster",
+      "hashtags": [
+        "#MINT"
+      ],
+      "quelle": "https://unserpad.de/p/oknrw-barcamp-23",
+      "notizen": "2023/s12.txt"
+    }
+  ]
+}

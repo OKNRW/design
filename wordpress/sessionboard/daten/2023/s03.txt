@@ -1,0 +1,157 @@
+“Hilferuf” von Sven Hense (Stadt Bonn): Kommunalverwaltungen sind keine IT-Entwickler (https://blog.bonn.de/digitaleverwaltung/kommunalverwaltungen-sind-keine-it-entwickler/) ..
+
+Die Kommunen werden von den Entwicklungen in der IT überrollt: Neuentwicklungen, alte Software auf Legacy-Infrastrukturen, störend lange Updates zur Arbeitszeit und der Lock-In in proprietäre Software, der trotz hoher Kosten sicherheitstechnisch ein verloren zu sein, erzeugt Frust in den Verwaltungen und bei den Bürgern. Dass Verwaltungen ihr Administrations-Personal zur Software-Entwicklung abstellen, ist angesichts der Herausforderungen absurd.
+
+Moderne Software – egal, ob die KI zum Aufbau von digitalen Assistenten oder der der OpenDesk des BMI – setzt zwingend auf Container-Infrastruktur. Diese setzen auf freie Software und ermöglichen digitale Souveränität der Kommunen. Zu den bestehenden Problemen kommt daher auch die Anforderung, dass die Admins der kommunalen Verwaltungen nun zu DevOps werden mussten. Aufgrund der Überforderung wird das Thema Container-Infrastruktur bislang weitgehend ausgeblendet.
+
+.. und das ist gut so
+
+Wenn die Kommunen kein Personal für die Container-Entwicklung bereitstellen kann, wie können die Kommunen in NRW dann den Schritt zu Innovation und digitaler Souveränität schaffen? Wir haben bereits eine Komponente, die sich intensiv mit der Beschaffung von Software beschafft: Den KDN.
+
+Kann man den KDN mit den angeschlossenen Rechenzentren nicht zu einem Container-Bahnhof für die Kommunen in NRW umbauen? Diese Frage soll es in diesem Workshop diskutiert werden.
+
+Impuls: Open Source Big 3
+
+- Verwaltungsdigitalisierung: »Arbeit an der Frustkante«
+- Es gab einen Wandel:
+  - Früher: Was ist Open Source — und brauchen wir das?
+  - Heute: Viele Angebote im öffentlichen Dienst. Die Fragen lauten:
+    - Wie machen wir das?
+    - Wie kommen wir aus dem Hersteller-Einschluss (Vendor-Login) raus?
+    - Welche Instrumente braucht Verwaltung, um mit Open Source umzugehen? (KGST-Bericht)
+    - Wie aktiviere ich eine Programmier-Eigenleistung?
+- »Das Wissen der Verwaltung steckt in ihren Vordrucken«
+- Die Stadt Dortmund kann diesen Themenkomplex (durch eine entsprechende Stelle) pilotieren und auch der KGST wieder zur Verfügung zu stellen
+- Big 3 bzw. Big X
+  - Aktuell: Dortmund, Berlin, München zur Initialisierung
+  - Perspektivisch: offen für mehr
+- ZenDiS: Zentrum für Digitale Souveränität
+  - Sitz in Bochum
+  - OpenCoDE: öffentliches Verwaltungs-GIT
+  - Digitale Souveränität made in THE RUHRGEBIET
+- Wie können sich Kommunen konkret organisieren, um sich aus dem Hersteller-Einschluss zu befreien?
+  - Bei einer Umstellung darf kein Rechnungslauf verpasst werden
+  - Strategischer Pfad wichtig
+- Weiterführendes Video: https://unserpad.de/p/oknrw-barcamp-23
+
+Impuls: Gemeinsam für Gemeinwohl
+
+- 1. Spannungsbogen: Transparenz vs. Geschlossen
+- 2. Spannungsbogen: Purpose Unternehmen vs. Big Tech
+- Photovoltaik-Freiflächenanlage in Wuppertal
+  - Biotope als Planflächen
+  - Umweltausschuss nicht mit eingeplant
+  - Bürgerschaft ist aktiv geworden
+  - Beteiligung eingefordert
+  - www.ris-wuppertal.de
+- Karte von Morgen
+  - www.kartevonmorgen.org
+- Bürgerenergiegenossenschaft
+  - Energiewende selber machen
+  - Größere Projekte
+    - W-Tech, Schulen etc.
+    - über 130 Dach-Anlagen
+  - Über 800 Steckersolar-Anlagen
+  - Es gibt 1000 BEG in Deutschland
+  - www.bbeg.de
+  - www.beg_58.de
+- Carbontracker
+  - Daten müssen auf den Tisch
+  - Profitmaximierungsintressen nach hinten stellen
+  - https://www.carbontracker.org
+
+Impuls: IT-Container-Bahnhof für NRW
+
+- IT-Fachverfahren hängen an einzelnen Personen
+  - Sind nicht agil
+  - Plan, Build, Run
+- Es muss schneller gehen
+- Weniger Downtimes
+- Heutzutage: wird mit Containern gearbeitet
+- Aber:
+  - es gibt niemanden, der damit umgehen kann
+  - es gibt keine vorhandene Infrastruktur
+- Sind Container eine extra (Zwischen-)Schicht?
+  - Dienstleister stellen Software als Container zur Verfügung
+- KDN
+  - kennen Kommunen
+  - kennen Ausschreibungen
+  - Hosting
+  - Kontakt über open@kdn.de
+  - Hidden Champion!
+- ZenDiS macht auch OpenDesk
+  - NextCloud etc.
+  - Alles Container
+- Das wäre Wahnsinn es auf kommunaler Ebene zu machen
+  - Admins schulen etc.
+- Anforderungen:
+  - Vergaberechtlich (Container, Open Source)
+
+Diskussion
+
+- Am Anfang steht: Process-Mining
+  - Wie wird mit welcher Leistung an welcher Stelle in den Kommunen gearbeitet?
+- Fachverfahren müssen offen entwickelt werden
+  - Am Beispiel entwickeln
+- Anschließend Pooling
+  - Eine Art App-Store (z.B. bei der FitKo)
+  - Kostenbeteiligung ist ungeklärt
+- »Prozesse in den Kommunen sind zu 95% gleich«
+  - Eine Art Process-Store
+  - FIM (Föderales Informationsmanagement) und XÖV
+  - Hersteller machen Stimmung gegen Standards
+- Entwicklung von Fachverfahren basiert auf Herrschaftswissen
+  - Wenn ich nicht weiß wie die Hundesteuer funktioniert, dann kann ich kein Fachverfahren dafür entwickeln
+  - Graues Wissen
+- Durch bestimmte Infrastruktur-Komponenten würden Container auch zum Standard werden
+- Kommunen können Partnerschaft für Standards übernehmen
+  - Kann Staatsvorgabe werden
+- Prozessstandardisierung und Container sind zwei Paar Schuhe
+- Digitalisierung von Fachverfahren in Deutschland: 32/5XX über OZG und FIM definiert
+- Über Efa-Prinzip (Eine für Alle) ist die Nachnutzung möglich
+- »Es ist nicht Kernaufgabe der Verwaltung Software zu entwickeln«
+  - Interessante Diskussion:
+    - Wer betreibt den Sch*** und wer macht den Support?
+- Was ist den überhaupt Open Source?
+  - Nutzbarkeit (Build Tools und Build Chains) uns Nachvollziehbarkeit
+  - Dokumentation ist sehr wichtig
+  - »Public Money = Public Code« muss normativ eingefordert werden
+  - Nachhaltigkeit, Wartbarkeit, Standardisierung
+- Rant: Register-Modernisierung
+  - Sicherheitsprobleme
+- »Einzelne Kommunen, die einzelne Software ausschreiben, ist ein Unding«
+- Zivilgesellschaftliche Initiativen können Lernprozesse in der Verwaltung anstoßen
+  - Sehr wirksame Erfahrung
+  - Wunsch: mehr strategische Orientierung
+  - Manche Initiativen verpuffen
+  - »Beharlich im Bemühen aber bescheiden in den Erfolgserwartungen«
+- Wichtig sind Niederschwellige Angebote
+- Fachpolitiker*innen sind einander parteiübergreifend oft näher
+- »Kommunen brauchen eine Allianz der Willigen um den KDN als Steuerungselement in NRW zu etablieren«
+  - Druck auf den KDN als Schlüsselspieler bringen
+  - »Wir möchten im KDN informiert werden welchen Entwicklungsstand gibt es im Bereich Digitale Souveränität und Open Source bei der KGST?«
+- Föderalismus richtig verstehen:
+  - Als Kommune MUSS ich nicht alles selbst machen, nur weil ich es KANN
+  - Als Kommune KANN ich auch mit mehreren zusammenarbeiten, MUSS aber nicht
+- An die Verwaltung: »Stellt uns mal den Diskussionsstand bei der KGST zum Thema Open Source dar.«
+- Nicht in alten ideologischen Diskussionen und Grabenkämpfe verfallen
+- An die Schmerzpunkte in den Kommunen gehen
+- Was wären strategische Ziele? (Mehr als: Open Source ist doch duffte …)
+- Gemeinsame Musteranfrage an Kommunen formulieren
+  - Gemeinwohl-Bilanz
+  - Open Source
+- Veränderung ist das neue Normal
+- »Ist mir egal wer das macht, Hauptsache das Problem wird gelöst.« Stimme aus der Politik
+  - Es muss ein fertiges Produkt sein
+- Bits und Bäume:
+  - Umweltbewegung ist viel aktivistischer unterwegs als der IT-Bereich
+  - Digitalisierung hat eine ganz andere Dimension als die Greifbarkeit der Umweltbewegung
+- Gemeinwohl-Ökonomie
+  - Gibt es ein Software-Haus?
+    - WeChange bspw.
+- Open Source Tomate ist greif- und essbar und eine gute Metapher
+  - https://www.dortmund.de/themen/umwelt-nachhaltigkeit-und-klimaschutz/klimaschutz-und-klimafolgenanpassung/open-source-saatgut/
+- Open Source First!
+- https://opensource.muenchen.de/
+- Es gibt Lösungen wir müssen sie nur forcieren!
+- Ausschreibungstexte: https://opendata.stadt-muenster.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10

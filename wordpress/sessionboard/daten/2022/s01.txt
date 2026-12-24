@@ -1,0 +1,61 @@
+Mobilität
+
+Sessiongeber: Ernesto
+Protokoll: [Name entfernt]
+
+  * Betrieb wird irgendwie vergessen
+    * Kommunen haben wenig Geld
+  * Fahrradboxen sind prinzipiell dumm
+    * Ziemlich wartungsfrei
+  * Bedürfnisse beißen sich
+  * »Nicht-Gewinnbringende-Infrastruktur«
+  * Forum Freie Lastenräder
+    * kostenlos ausleihen
+    * Ehrenamt
+    * Commons-Booking Wordpress-Plugin
+      * Passwort
+      * Abwicklung mit Privatperson
+    * Fienchen in Wuppertal
+    * Ausleihe ist ein zunehmendes Problem
+    * Software erlaubt nur tageweise Ausleihe (blockiert)
+    * Macht das Thema-Einweisung überhaupt Sinn?
+      * grobe Verifizierung
+      * E-Lastenrad ist ein teures, großes Gerät
+  * Bücherei der Dinge
+    * nutzt auch Commons-Booking
+    * Es gibt keine anderen Tools
+    * Kommerzielle Anforderung fallen weg
+  * OpenData Ulm hatte ein cooles Konzept
+    * Free-Floating Ansatz
+    * OpenData Ulm leider nicht mehr aktiv
+  * Open-Bike-Box
+    * Python-System für Ressourcen-Management mit Anbindung an Woo-Commerce
+  * »Die Probleme der Kommunen haben auch die Ehrenamtlichen« (Ernesto)
+  * Live-Öffnen, Freischaltung
+    * SIM-Karten-Problematik
+    * Online
+  * Low-Profile
+    * Schwierig mit großem Tech-Stack
+  * Docker-Clients für NRW-Kommunen
+    * IT-Dienstleister (RegioIT etc.) können die Kommunen mitschleppen
+    * Wichtigste Punkte:
+      * »So kann ichs monitoren«
+      * »So kann ichs updaten«
+      * Aufwendig: heranführen und einrichten
+    * Schmerzvolles Handling von Roll-Out und On-Boarding muss kommuniziert sein
+    * Schulung ist wichtig
+  * Geschwindigkeit wird auch unterschiedlich verstanden
+    * Technik vs. Kunden
+    * Performance vs. Klickpfade
+  * Im Ehrenamt ist es wichtig ein direktes Ergebnis zu haben und nicht die optimale Lösung
+  * Wie schafft man eine replizierbare Verleih-Plattform ohne WP-Plugin?
+  * Skallierung und Use-Case sind entscheidend
+    * Risikoabschätzung
+    * Prototypische Implementierung wächst über die eigentlichen Einsatzzweck hinaus und verselbstständigt sich
+    * Ressourcenknappheit
+  * Geld macht nur Ärger!
+  * Wäre Ressource-Management as a Service eine Lösung?
+    * Irgendwer müsste dauerhaft dafür bezahlt werden
+    * Kann nicht bastelig gelöst werden
+  * Die Diskussion ist an so vielen Stellen die gleiche
+  * Fahrradbox-Daten in OpenData bei der Ausschreibung
