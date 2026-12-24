@@ -170,11 +170,12 @@ function oknrw_child_bebuilder_text($id) {
 		if (!empty($felder['hide'])) {
 			return;
 		}
-		// Titel von Bereichen und Spalten sind interne Bezeichnungen; Texte stehen nur in Elementen.
-		$im_element = $im_element || (!empty($knoten['type']) && $felder);
+		// Texte stehen nur in den Feldern der Elemente. Titel von Bereichen und Spalten sind interne
+		// Bezeichnungen, der Titel neben „type“ ist der Name des Elementtyps („Heading“, „Column“).
+		$ist_element = !empty($knoten['type']) && $felder;
 		foreach ($knoten as $schluessel => $wert) {
 			if (is_array($wert)) {
-				$sammeln($wert, $im_element);
+				$sammeln($wert, $im_element || ($ist_element && in_array($schluessel, array('attr', 'fields'), true)));
 			} elseif ($im_element && is_string($wert) && in_array($schluessel, array('title', 'subtitle', 'content', 'text'), true)) {
 				$texte[] = $wert;
 			}
