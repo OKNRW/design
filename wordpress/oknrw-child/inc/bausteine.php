@@ -13,6 +13,7 @@
  *   [ok_themenverlauf]
  *   [ok_feldverlauf thema="offene-daten"]
  *   [ok_chronik zahlen="nein"]
+ *   [ok_veranstaltungen von="" bis=""]
  *   [ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="VHS Wuppertal, Anmeldung folgt"]
  *
  * @package oknrw-child
@@ -307,6 +308,64 @@ function oknrw_sc_chronik( $atts = array() ) {
 	return $o . '</ol>';
 }
 add_shortcode( 'ok_chronik', 'oknrw_sc_chronik' );
+
+/* ---- [ok_veranstaltungen]: Jahresliste mit gleich benannten Verweisen (Entscheidung 88) ----
+   Attribute: von, bis (Jahre eingrenzen). Daten: daten/veranstaltungen.json, jüngste Veranstaltung zuerst.
+   Fehlende Ziele entfallen und werden nicht ersetzt. Die Beiträge stehen in einem Aufklapper ohne JavaScript. */
+function oknrw_veranstaltungen() {
+	static $liste = null;
+	if ( null === $liste ) {
+		$datei = get_stylesheet_directory() . '/daten/veranstaltungen.json';
+		$daten = is_readable( $datei ) ? json_decode( file_get_contents( $datei ), true ) : null;
+		$liste = isset( $daten['veranstaltungen'] ) && is_array( $daten['veranstaltungen'] ) ? $daten['veranstaltungen'] : array();
+	}
+	return $liste;
+}
+
+function oknrw_sc_veranstaltungen( $atts = array() ) {
+	$a     = shortcode_atts( array( 'von' => '', 'bis' => '' ), $atts, 'ok_veranstaltungen' );
+	$liste = oknrw_veranstaltungen();
+	if ( ! $liste ) {
+		return '<!-- ok_veranstaltungen: daten/veranstaltungen.json fehlt oder ist ungültig -->';
+	}
+	$arten  = array(
+		'sessions'    => 'Sessions',
+		'rueckblende' => 'Rückblende',
+		'sammelband'  => 'Sammelband',
+	);
+	$zeilen = '';
+	foreach ( $liste as $v ) {
+		$jahr = (int) $v['jahr'];
+		if ( ( '' !== $a['von'] && $jahr < (int) $a['von'] ) || ( '' !== $a['bis'] && $jahr > (int) $a['bis'] ) ) {
+			continue;
+		}
+		// Unsichtbarer Zusatz, damit gleichlautende Links für Screenreader unterscheidbar sind.
+		$zusatz = '<span class="ok-sr">, ' . esc_html( $v['art'] . ' ' . $jahr ) . '</span>';
+		$motto  = esc_html( $v['motto'] );
+		if ( ! empty( $v['seite'] ) ) {
+			$motto = '<a class="ok-link" href="' . esc_url( $v['seite'] ) . '">' . $motto . '</a>';
+		}
+		$verweise = '';
+		foreach ( $arten as $feld => $name ) {
+			if ( ! empty( $v[ $feld ] ) ) {
+				$verweise .= '<li><a class="ok-link" href="' . esc_url( $v[ $feld ] ) . '">' . $name . $zusatz . '</a></li>';
+			}
+		}
+		if ( ! empty( $v['beitraege'] ) ) {
+			$eintraege = '';
+			foreach ( $v['beitraege'] as $b ) {
+				$eintraege .= '<li><a class="ok-link" href="' . esc_url( $b['url'] ) . '">' . esc_html( $b['titel'] ) . '</a></li>';
+			}
+			$verweise .= '<li class="ok-jahresliste__beitraege"><details><summary>Beiträge (' . count( $v['beitraege'] ) . ')' . $zusatz . oknrw_icon( 'chevron-down' ) . '</summary><ul>' . $eintraege . '</ul></details></li>';
+		}
+		$zeilen .= '<li class="ok-jahresliste__zeile"><span class="ok-jahresliste__jahr">' . $jahr . '</span>'
+			. '<div><h3 class="ok-jahresliste__motto">' . $motto . '</h3>'
+			. '<p class="ok-small ok-jahresliste__meta">' . esc_html( $v['art'] . ' · ' . $v['datum'] . ' · ' . $v['ort'] ) . '</p></div>'
+			. ( $verweise ? '<ul class="ok-jahresliste__verweise">' . $verweise . '</ul>' : '' ) . '</li>';
+	}
+	return $zeilen ? '<ol class="ok-jahresliste" aria-label="Veranstaltungen nach Jahr, neueste zuerst">' . $zeilen . '</ol>' : '';
+}
+add_shortcode( 'ok_veranstaltungen', 'oknrw_sc_veranstaltungen' );
 
 /* ---- [ok_kalenderblatt]: Termin als Grafik (aria-hidden); das Datum gehört zusätzlich in den Text ---- */
 function oknrw_sc_kalenderblatt( $atts ) {

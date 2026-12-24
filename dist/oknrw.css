@@ -774,3 +774,30 @@ body:has(.ok-section--abschluss) .ok-footer--karte{background:var(--ok-bg-mint)}
 .ok-buehne__aktionen{display:flex;flex-wrap:wrap;gap:var(--ok-space-4)}
 @media (max-width:1239px){.ok-buehne__zeile{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:960px){.ok-buehne{--ok-buehne-h:330px;--ok-buehne-oben:70px}.ok-buehne__bild{object-position:18% 60%}.ok-buehne__tafel{margin:calc(-1 * var(--ok-space-6)) 0 0;padding:var(--ok-space-6) var(--ok-space-4) var(--ok-space-12);border-radius:var(--ok-radius-lg) var(--ok-radius-lg) 0 0}.ok-buehne__titel{font-size:min(var(--ok-font-size-display),8.3cqi)}.ok-buehne__titel span{display:block}}
+
+/* ---- Jahresliste (Version 0.21, Entscheidung 88) ----
+   Eine Zeile je Veranstaltung: Jahr, Motto mit Eckdaten, rechts die Verweise Sessions, Rückblende, Sammelband und
+   Beiträge. Die Beiträge stehen in einem nativen Aufklapper; geöffnet nimmt er die ganze Breite der Verweisspalte ein.
+   Unter 960 px stehen die Verweise unter dem Motto, unter 720 px steht auch das Jahr darüber. */
+.ok-jahresliste{margin:0;padding:0;list-style:none;border-bottom:1px solid var(--ok-border-subtle)}
+.ok-jahresliste__zeile{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,1fr);gap:var(--ok-space-2) var(--ok-space-8);padding:var(--ok-space-6) 0;border-top:1px solid var(--ok-border-subtle)}
+.ok-jahresliste__jahr{font:600 28px/1.2 var(--ok-font-headline)}
+.ok-jahresliste__motto{margin:0;font:600 22px/1.35 var(--ok-font-headline);text-wrap:pretty;overflow-wrap:break-word}
+.ok-jahresliste__meta{margin:var(--ok-space-2) 0 0}
+.ok-jahresliste__verweise,.ok-jahresliste__verweise ul{margin:0;padding:0;list-style:none}
+.ok-jahresliste__verweise{display:flex;flex-wrap:wrap;gap:0 var(--ok-space-6);align-content:flex-start;margin-top:-10px}
+.ok-jahresliste__verweise>li{display:flex;align-items:center;min-height:var(--ok-ziel-min)}
+.ok-jahresliste__verweise>li>a{position:relative}
+.ok-jahresliste__verweise>li>a::after{content:"";position:absolute;inset:-10px -4px}
+.ok-jahresliste__beitraege:has(details[open]){flex-basis:100%}
+.ok-jahresliste__beitraege summary{display:inline-flex;align-items:center;gap:var(--ok-space-1);min-height:var(--ok-ziel-min);color:var(--ok-text-link);cursor:pointer;list-style:none}
+.ok-jahresliste__beitraege summary::-webkit-details-marker{display:none}
+.ok-jahresliste__beitraege summary:hover,.ok-jahresliste__beitraege summary.is-hover{text-decoration:underline;text-underline-offset:4px}
+.ok-jahresliste__beitraege summary:focus-visible,.ok-jahresliste__beitraege summary.is-focus{outline:2px solid var(--ok-border-focus);outline-offset:2px;border-radius:2px}
+.ok-jahresliste__beitraege summary .ok-icon{transition:transform var(--ok-dur-base) var(--ok-ease)}
+.ok-jahresliste__beitraege details[open]>summary .ok-icon{transform:rotate(180deg)}
+.ok-jahresliste__beitraege ul{padding:var(--ok-space-1) 0 var(--ok-space-2)}
+.ok-jahresliste__beitraege ul li{padding:var(--ok-space-2) 0}
+@media (max-width:960px){.ok-jahresliste__zeile{grid-template-columns:96px minmax(0,1fr)}.ok-jahresliste__verweise{grid-column:2;margin-top:0}}
+@media (max-width:720px){.ok-jahresliste__zeile{grid-template-columns:minmax(0,1fr)}.ok-jahresliste__verweise{grid-column:1}}
+@media (prefers-reduced-motion:reduce){.ok-jahresliste__beitraege summary .ok-icon{transition:none}}

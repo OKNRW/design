@@ -17,6 +17,7 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Inhaltsbausteine | [Beitragsliste](Beitragsliste.md) · [Vorschau](Beitragsliste.html) | Hauptbeitrag als Karte und drei weitere als Liste |
 | Inhaltsbausteine | [Checkliste](Checkliste.md) · [Vorschau](Checkliste.html) | Grundsätze mit Häkchen in zwei Spalten |
 | Inhaltsbausteine | [Chronik](Chronik.md) · [Vorschau](Chronik.html) | Stationen über die Jahre auf einer wachsenden Linie |
+| Inhaltsbausteine | [Jahresliste](Jahresliste.md) · [Vorschau](Jahresliste.html) | Veranstaltungen je Jahr mit Verweisen auf Sessions, Rückblende, Sammelband und Beiträge |
 | Inhaltsbausteine | [Foto](Foto.md) · [Vorschau](Foto.html) | Punktfassung, entsättigtes Foto und Bildband |
 | Inhaltsbausteine | [Gedanke](Gedanke.md) · [Vorschau](Gedanke.html) | Grundgedanken mit wachsender Linie |
 | Inhaltsbausteine | [Grafik](Grafik.md) · [Vorschau](Grafik.html) | Flache, reduzierte Grafik mit Beschriftungen |

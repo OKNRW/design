@@ -33,7 +33,8 @@ inc/seitenkopf.php      Einheitlicher Seitenkopf (ab 0.14): Kicker mit dem Menü
                         Filter oknrw_kopf_bereiche, oknrw_kopf_bereich
 inc/beitrag.php         Abschluss unter Blogbeiträgen (ab 0.11)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
-                        ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6)
+                        ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6;
+                        ok_veranstaltungen ab 0.21)
 daten/                  barcamp-auswertung.json: Zahlen für die Shortcodes
 assets/                 beim Build erzeugt aus dist/, js/, fonts/, muster/, assets/grafiken/, assets/icons/ und dem
                         Leitlogo aus assets/logos/ – nicht im Repository
