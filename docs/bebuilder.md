@@ -79,6 +79,7 @@ In ein Element „Plain Text“ mit eingeschaltetem Shortcode-Parser setzen. Die
 | `[ok_themenverlauf]` | Tabelle 2013 bis 2026 | keine |
 | `[ok_feldverlauf thema="offene-daten"]` | Säulen je Jahr für ein Feld, mit Zahl der Sessions | `thema` = Anker des Felds (siehe unten) |
 | `[ok_chronik]` | Mottos der Barcamps | `von`, `bis` (Jahre), `links="1"` (Motto verlinkt auf die Seite des Jahres); `zahlen="nein"` zeigt nur den Ort ohne Zahl der Sessions (Startseite, Entscheidung 85); endet die Reihe vor dem jüngsten Jahr, entfällt der rote Punkt |
+| `[ok_veranstaltungen]` | Jahresliste mit Verweisen je Veranstaltung | `von`, `bis` (Jahre); Daten in `daten/veranstaltungen.json` (Entscheidung 88) |
 | `[ok_kalenderblatt datum="2027-11-20" notiz="VHS Wuppertal, Anmeldung folgt"]` | Kalenderblatt mit Notiz | `datum` (JJJJ-MM-TT), `kicker`, `notiz`; das Datum gehört zusätzlich in den Text |
 
 Neue Jahre oder Themen kommen in `daten/barcamp-auswertung.json`; die Seiten bleiben unverändert.
@@ -131,7 +132,7 @@ Vorlage: `examples/kontakt.html`. Sechs Kanäle als Icon Box `ok-bb-kanal` ohne 
 
 ## Veranstaltungsseite (ab 0.9)
 
-Vorlage: `examples/veranstaltungen.html`. Seitenkopf mit `[ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="VHS Wuppertal, Anmeldung folgt"]` neben dem Text. Die letzten drei Barcamps als Wraps 1/3 mit `ok-bb-karte` (Tablet 1/3, mobil 1/1). Frühere Barcamps mit `[ok_chronik bis="2023" links="1"]` auf einer Sektionsfläche. Open Data Days und die Konferenz 2018 als Column `ok-bb-linkliste`.
+Vorlage: `examples/veranstaltungen.html`. Seitenkopf mit `[ok_kalenderblatt datum="2027-11-20" kicker="Save the Date" notiz="VHS Wuppertal, Anmeldung folgt"]` neben dem Text. Die letzten drei Barcamps als Wraps 1/3 mit `ok-bb-karte` (Tablet 1/3, mobil 1/1). Alle Veranstaltungen mit `[ok_veranstaltungen]` auf einer Sektionsfläche mit der ID `chronik` (ab 0.21, Entscheidung 88); der Bereich „Weitere Veranstaltungen“ entfällt.
 
 ## Barcamp-Seite (ab 0.10)
 

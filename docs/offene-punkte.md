@@ -158,3 +158,10 @@
 
 - Beitragsbilder der Blogbeiträge sind fertige Bilddateien mit dem hellen Grün (gruen-500). Sie ändern sich erst, wenn sie neu erzeugt werden.
 - Die Sessionboard-Snippets in `wordpress/sessionboard/` setzen eigene Farben (`--ok-green` #3AAA35, dunkle Buttonschrift). Für ein einheitliches Grün müssen sie angepasst und auf der Website neu eingesetzt werden.
+
+## Jahresliste (Version 0.21, Entscheidung 88)
+
+- [ ] Nach dem Theme-Update `[ok_veranstaltungen]` an der echten Vorschau prüfen: Shortcode-Ausgabe, Listenpunkte und Abstände in BeBuilder, geöffnete Beiträge, Handy.
+- [ ] `sessions` in `daten/veranstaltungen.json` ergänzen, sobald die Sessionpläne auf oknrw.de stehen (bisher ohne Ziel: 2014 bis 2016, 2018, 2019, 2022 bis 2024 und die Konferenz 2018).
+- [ ] `rueckblende` für 2026 ergänzen, sobald der Rückblick veröffentlicht ist.
+- [ ] Rückverweis von Rückblenden und Beiträgen auf ihre Veranstaltung aus derselben Datei ausgeben.

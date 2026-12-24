@@ -1,6 +1,6 @@
 {
   "name": "oknrw-designsystem",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "private": true,
   "type": "module",
   "description": "Designsystem von Offene Kommunen.NRW Institut e.V.: Tokens, CSS-Komponenten, Richtlinien",
@@ -9,7 +9,8 @@
     "build:tokens": "style-dictionary build --config style-dictionary.config.mjs",
     "build:css": "node scripts/build-css.mjs",
     "build": "npm run build:tokens && npm run build:css",
-    "check": "node scripts/check-contrast.mjs",
+    "check": "node scripts/check-contrast.mjs && node scripts/check-verweise.mjs",
+    "check:online": "node scripts/check-verweise.mjs --online",
     "prepare": "npm run build",
     "theme": "node scripts/build-theme.mjs"
   },

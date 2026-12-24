@@ -1,0 +1,343 @@
+{
+  "_hinweis": "Veranstaltungen mit ihren Verweisen, jüngste zuerst (Entscheidung 88). Quelle für [ok_veranstaltungen]. Fehlt ein Ziel, bleibt das Feld null; es wird nie durch ein anderes Ziel ersetzt. Zahlen der ausgewerteten Protokolle stehen in barcamp-auswertung.json.",
+  "veranstaltungen": [
+    {
+      "id": "barcamp-2026",
+      "jahr": 2026,
+      "art": "Barcamp",
+      "motto": "Gemeinsam (un)abhängig? Demokratie und Technik zum Selbermachen",
+      "datum": "21. November 2026",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/veranstaltungen/offene-kommunen-nrw-2026/",
+      "sessions": "https://oknrw.de/veranstaltungen/offene-kommunen-nrw-2026/sessionplan/",
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2025",
+      "jahr": 2025,
+      "art": "Barcamp",
+      "motto": "Dis/connected, was uns trennt, was uns verbindet",
+      "datum": "22. November 2025",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2025/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2025/sessionplan-2025/",
+      "rueckblende": "https://oknrw.de/rueckblende-oknrw-barcamp-2025/",
+      "sammelband": "https://oknrw.de/oknrw-barcamp-2025-science-track-sammelband/",
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2024",
+      "jahr": 2024,
+      "art": "Barcamp",
+      "motto": "Von der Ohnmacht zum Handeln",
+      "datum": "23. November 2024",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2024/",
+      "sessions": null,
+      "rueckblende": "https://oknrw.de/das-war-das-oknrw-barcamp-2024/",
+      "sammelband": "https://oknrw.de/oknrw-barcamp-2024-science-track-sammelband/",
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2023",
+      "jahr": 2023,
+      "art": "Barcamp",
+      "motto": "Offene Ökosysteme, von der Open-Source-Tomate zur digitalen Souveränität",
+      "datum": "25. November 2023",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2023/",
+      "sessions": null,
+      "rueckblende": "https://oknrw.de/das-war-das-oknrw-barcamp-2023/",
+      "sammelband": "https://oknrw.de/oknrw-barcamp-2023-science-track-sammelband/",
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2022",
+      "jahr": 2022,
+      "art": "Barcamp",
+      "motto": "Auf Augenhöhe",
+      "datum": "19. November 2022",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2022/",
+      "sessions": null,
+      "rueckblende": "https://oknrw.de/rueckblende-oknrw-barcamp-2022/",
+      "sammelband": null,
+      "beitraege": []
+    },
+    {
+      "id": "open-data-day-2022",
+      "jahr": 2022,
+      "art": "Open Data Day",
+      "motto": "Debatte über Datensouveränität",
+      "datum": "5. März 2022",
+      "ort": "online",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2022-opendataday/",
+      "sessions": null,
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2021",
+      "jahr": 2021,
+      "art": "Barcamp",
+      "motto": "Offene Infrastrukturen für resiliente Kommunen",
+      "datum": "20. November 2021",
+      "ort": "online",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021/programmablauf/",
+      "rueckblende": null,
+      "sammelband": "https://oknrw.de/oknrw-barcamp-2021-science-track-sammelband-veroeffentlicht/",
+      "beitraege": []
+    },
+    {
+      "id": "open-data-day-2021",
+      "jahr": 2021,
+      "art": "Open Data Day",
+      "motto": "Civic Tech und digitales Ehrenamt",
+      "datum": "6. März 2021",
+      "ort": "online",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021-opendataday/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021-opendataday/programmablauf/",
+      "rueckblende": "https://oknrw.de/rueckblende-digitaler-oknrw-open-data-day-2021/",
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "Leuchtturmprojekte versus Nachhaltigkeit",
+          "url": "https://oknrw.de/leuchtturmprojekte-versus-nachhaltigkeit/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2020",
+      "jahr": 2020,
+      "art": "Barcamp",
+      "motto": "10 Jahre OKNRW, auf zur nächsten Version!",
+      "datum": "28. November 2020",
+      "ort": "online",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2020/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2020/programm-ablauf/",
+      "rueckblende": "https://oknrw.de/rueckblende-digitales-oknrw-barcamp-2020/",
+      "sammelband": "https://oknrw.de/oknrw-barcamp-2020-science-track-sammelband-veroeffentlicht/",
+      "beitraege": [
+        {
+          "titel": "Das OKNRW-Barcamp feiert Jubiläum!",
+          "url": "https://oknrw.de/das-oknrw-barcamp-feiert-jubilaeum/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2019",
+      "jahr": 2019,
+      "art": "Barcamp",
+      "motto": "Klima-Unkonferenz, mehr Klimaschutz durch mehr Demokratie",
+      "datum": "16. und 17. November 2019",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2019/",
+      "sessions": null,
+      "rueckblende": "https://oknrw.de/rueckblick-klima-unkonferenz/",
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "Mehr Klimaschutz durch mehr Demokratie? Younect fragt nach!",
+          "url": "https://oknrw.de/mehr-klimaschutz-durch-mehr-demokratie-younect-fragt-nach/"
+        },
+        {
+          "titel": "Kommunalverwaltung in Zeiten der Digitalisierung",
+          "url": "https://oknrw.de/kommunalverwaltung-in-zeiten-der-digitalisierung/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2018",
+      "jahr": 2018,
+      "art": "Barcamp",
+      "motto": "Lernende Stadt",
+      "datum": "17. und 18. November 2018",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2018/",
+      "sessions": null,
+      "rueckblende": "https://oknrw.de/rueckblick-barcamp-oknrw-2018/",
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "Lernende Stadt: Videoclip",
+          "url": "https://oknrw.de/barcamp-offene-kommunen-nrw-lernende-stadt-videoclip/"
+        },
+        {
+          "titel": "Was macht eine lernende Stadt aus?",
+          "url": "https://oknrw.de/younect-interaktiv-fragt-nach-was-macht-eine-lernende-stadt-aus/"
+        }
+      ]
+    },
+    {
+      "id": "konferenz-2018",
+      "jahr": 2018,
+      "art": "Konferenz",
+      "motto": "Kommunale Open Government Konferenz NRW",
+      "datum": "4. September 2018",
+      "ort": "Köln",
+      "seite": null,
+      "sessions": null,
+      "rueckblende": "https://oknrw.de/1-kommunale-open-government-konferenz-nrw/",
+      "sammelband": null,
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2017",
+      "jahr": 2017,
+      "art": "Barcamp",
+      "motto": "Wie wird die City smart?",
+      "datum": "11. und 12. November 2017",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2017/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2017/sessions/",
+      "rueckblende": "https://oknrw.de/rueckblick-barcamp-oknrw-2017/",
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "Positive Veränderung durch Offenheit",
+          "url": "https://oknrw.de/positive-veraenderung-durch-offenheit/"
+        },
+        {
+          "titel": "Kreative bauen die smarte Stadt",
+          "url": "https://oknrw.de/kreative-bauen-die-smarte-stadt/"
+        },
+        {
+          "titel": "Wie wird man Smart City, wenn alle mitmachen?",
+          "url": "https://oknrw.de/wie-wird-man-smart-city-wenn-alle-mitmachen/"
+        },
+        {
+          "titel": "Smart City heißt Menschen befragen",
+          "url": "https://oknrw.de/smart-city-heisst-menschen-befragen/"
+        },
+        {
+          "titel": "Kleine Gemeinde und digital unterwegs",
+          "url": "https://oknrw.de/kleine-gemeinde-und-digital-unterwegs/"
+        },
+        {
+          "titel": "Technik und smarte Bürger",
+          "url": "https://oknrw.de/technik-und-smarte-buerger/"
+        },
+        {
+          "titel": "Kommunen und Open Government",
+          "url": "https://oknrw.de/kommunen-und-open-government/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2016",
+      "jahr": 2016,
+      "art": "Barcamp",
+      "motto": "Mehr Verkehr!",
+      "datum": "12. und 13. November 2016",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2016/",
+      "sessions": null,
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "Geht nicht, gibt’s nicht!",
+          "url": "https://oknrw.de/geht-nicht-gibts-nicht/"
+        },
+        {
+          "titel": "Data, driven: Wie mehr und offenere Daten zu zukunftsfähiger Mobilität führen",
+          "url": "https://oknrw.de/wie-mehr-und-offenere-daten-zu-zukunftsfaehiger-mobilitaet-fuehren/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2015",
+      "jahr": 2015,
+      "art": "Barcamp",
+      "motto": "Geht doch!",
+      "datum": "14. und 15. November 2015",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2015/",
+      "sessions": null,
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "OKNRW Refugee Hackathon: Open Government at its best",
+          "url": "https://oknrw.de/oknrw-refugee-hackathon-open-government-at-its-best/"
+        },
+        {
+          "titel": "OKNRW im Kombipack mit Wiki-Camp 2015",
+          "url": "https://oknrw.de/wiki-camp-2015/"
+        },
+        {
+          "titel": "Wie kann ein offenes Netzwerk mit Leben gefüllt werden?",
+          "url": "https://oknrw.de/wie-kann-ein-offenes-netzwerk-mit-leben-gefuellt-werden/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2014",
+      "jahr": 2014,
+      "art": "Barcamp",
+      "motto": "Mehr Energie!",
+      "datum": "8. November 2014",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2014/",
+      "sessions": null,
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": []
+    },
+    {
+      "id": "barcamp-2013",
+      "jahr": 2013,
+      "art": "Barcamp",
+      "motto": "Schritte in die Praxis",
+      "datum": "9. November 2013",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2013/",
+      "sessions": "https://oknrw.de/liste-der-sessions-2013/",
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": [
+        {
+          "titel": "Blogbeiträge zu Offene Kommunen.NRW 2013",
+          "url": "https://oknrw.de/blogbeitraege-zu-offene-kommunen-nrw-2013/"
+        },
+        {
+          "titel": "Wunschliste: Was sollte NRW für Open Government in den Kommunen tun?",
+          "url": "https://oknrw.de/wunschliste-was-sollte-nrw-fuer-open-government-in-den-kommunen-tun/"
+        },
+        {
+          "titel": "Open Education / Offene Bildung",
+          "url": "https://oknrw.de/open-education-offene-bildung/"
+        },
+        {
+          "titel": "Bürgerhaushalt",
+          "url": "https://oknrw.de/buergerhaushalt/"
+        },
+        {
+          "titel": "Offener Beirat des Bürgerhaushalts: Vorbild Münster",
+          "url": "https://oknrw.de/buergerhaushalt-vorbild-muenster/"
+        },
+        {
+          "titel": "StadtWiki Wuppertal als Dialogplattform",
+          "url": "https://oknrw.de/stadtwiki-wuppertal-als-dialogplattform/"
+        }
+      ]
+    },
+    {
+      "id": "barcamp-2011",
+      "jahr": 2011,
+      "art": "Barcamp",
+      "motto": "Offene Verwaltung, gemeinsam den Wandel gestalten",
+      "datum": "12. November 2011",
+      "ort": "Wuppertal",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-vor-2013/",
+      "sessions": null,
+      "rueckblende": null,
+      "sammelband": null,
+      "beitraege": []
+    }
+  ]
+}

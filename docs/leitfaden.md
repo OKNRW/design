@@ -95,7 +95,7 @@ Kontrastreiche, flächige Illustration ist der Standard für Beitragsbilder. Fot
 Die Komponenten sind HTML mit Klassen aus `css/oknrw-components.css` (Präfix `ok-`). Die CSS-Variablen tragen ebenfalls das Präfix `--ok-` (z. B. `--ok-text-primary`); sie kommen aus `dist/oknrw-tokens.css`. Ein kleines Skript (`js/oknrw.js`) ergänzt Spotlight, Magnet, Laufband, mobiles Menü und Themenverlauf. Gruppen:
 
 - **Grundelemente:** Button, Eingabefeld, Auswahl, Meldung, Badge, Kicker, Akzent
-- **Inhaltsbausteine:** Beitragskarte, Beitragsliste, Veranstaltungskarte, Kalenderblatt, Projektraster, Anteilsbalken, Kennzahlen, Themenverlauf, Chronik, Gedanke, Checkliste, Foto, Grafik, Stimme, Kanal, Teaser, Zitat, Infokasten
+- **Inhaltsbausteine:** Beitragskarte, Beitragsliste, Veranstaltungskarte, Kalenderblatt, Projektraster, Anteilsbalken, Kennzahlen, Themenverlauf, Chronik, Jahresliste, Gedanke, Checkliste, Foto, Grafik, Stimme, Kanal, Teaser, Zitat, Infokasten
 - **Navigation:** Kopfbereich (mit Sprunglink und Primäraktion), Mobiles Menü, Brotkrumen, Fußbereich
 - **Sektionen:** Hero, Sektionsfläche, Punktfeld, Laufband, Newsletter, Matrixblock, Partnerleiste
 
