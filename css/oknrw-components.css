@@ -297,12 +297,14 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 .ok-section--flaeche{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 14%,rgba(255,255,255,0) 86%,var(--ok-bg-base) 100%),var(--ok-verlauf-hero)}
 .ok-section--flaeche>.ok-section__inner{position:relative;z-index:1}
 /* Abschluss: endet ab v0.17 unten in reinem Mint, damit der Fußbereich ohne Kante anschließt (Entscheidung 80).
-   rgba(223,241,217,0) = bg-mint, vollständig durchsichtig. Das Punktfeld läuft nach unten aus (Maske: nur die Deckkraft zählt). */
+   rgba(223,241,217,0) = bg-mint, vollständig durchsichtig. Das Punktfeld läuft nach unten früher aus (--abschluss unten beim Punktfeld). */
 .ok-section--abschluss{background:linear-gradient(180deg,var(--ok-bg-base) 0,rgba(255,255,255,0) 35%),linear-gradient(180deg,rgba(223,241,217,0) 55%,var(--ok-bg-mint) 100%),linear-gradient(200deg,var(--ok-bg-base) 10%,var(--ok-bg-mint) 100%)}
-.ok-section--abschluss>.ok-punktfeld{-webkit-mask-image:linear-gradient(180deg,var(--ok-bg-base) 45%,transparent 90%);mask-image:linear-gradient(180deg,var(--ok-bg-base) 45%,transparent 90%)}
 
-/* Punktfeld: organisch gestreute Punkte als Hintergrund (muster/). Nur in Hero, Fläche und Abschluss. */
-.ok-punktfeld{position:absolute;inset:0;background:url(../muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;pointer-events:none}
+/* Punktfeld: organisch gestreute Punkte als Hintergrund (muster/). Nur in Hero, Fläche und Abschluss.
+   Ab v0.26 (Entscheidung 101) blendet eine Maske das Feld an allen vier Kanten aus, damit kein Punkt angeschnitten
+   erscheint: Die äußeren 16 px (seitlich 12 px) sind leer, das ist mehr als ein halber Punkt. Nur die Deckkraft zählt. */
+.ok-punktfeld{position:absolute;inset:0;background:url(../muster/punktfeld-mint.svg) 70% 50% / cover no-repeat;pointer-events:none;-webkit-mask:linear-gradient(180deg,transparent 16px,var(--ok-bg-base) 128px,var(--ok-bg-base) calc(100% - 128px),transparent calc(100% - 16px)),linear-gradient(90deg,transparent 12px,var(--ok-bg-base) 64px,var(--ok-bg-base) calc(100% - 64px),transparent calc(100% - 12px));-webkit-mask-composite:source-in;mask:linear-gradient(180deg,transparent 16px,var(--ok-bg-base) 128px,var(--ok-bg-base) calc(100% - 128px),transparent calc(100% - 16px)),linear-gradient(90deg,transparent 12px,var(--ok-bg-base) 64px,var(--ok-bg-base) calc(100% - 64px),transparent calc(100% - 12px));mask-composite:intersect}
+.ok-section--abschluss>.ok-punktfeld{-webkit-mask:linear-gradient(180deg,transparent 16px,var(--ok-bg-base) 128px,var(--ok-bg-base) 45%,transparent 90%),linear-gradient(90deg,transparent 12px,var(--ok-bg-base) 64px,var(--ok-bg-base) calc(100% - 64px),transparent calc(100% - 12px));-webkit-mask-composite:source-in;mask:linear-gradient(180deg,transparent 16px,var(--ok-bg-base) 128px,var(--ok-bg-base) 45%,transparent 90%),linear-gradient(90deg,transparent 12px,var(--ok-bg-base) 64px,var(--ok-bg-base) calc(100% - 64px),transparent calc(100% - 12px));mask-composite:intersect}
 .ok-punktfeld--weiss{background:url(../muster/punktfeld-weiss.svg) right -80px top 18% / 1100px auto no-repeat}
 .ok-punktfeld--links{transform:scaleX(-1)}
 @media (max-width:960px){.ok-punktfeld{background-size:1000px auto;background-position:right bottom}.ok-punktfeld--weiss{background-size:760px auto;background-position:right -60px top 40px}}
@@ -442,7 +444,7 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 @media (max-width:960px){.ok-kanaele{grid-template-columns:1fr}}
 
 /* Kalenderblatt mit Notiz: Termin als Grafik, das Datum steht immer zusätzlich im Text */
-.ok-kalender{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--ok-space-8);align-items:center;padding:var(--ok-space-8);border-radius:var(--ok-radius-lg);border:1px solid var(--ok-border-subtle);background:var(--ok-bg-base)}
+.ok-kalender{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--ok-space-8);align-items:center;padding:var(--ok-space-8);border-radius:var(--ok-radius-lg);border:2px solid var(--ok-border-subtle);background:var(--ok-bg-base)}
 .ok-kalender__tag{display:flex;flex-direction:column;gap:var(--ok-space-1);font-weight:700}
 .ok-kalender__zahl{font:600 96px/.9 var(--ok-font-headline);letter-spacing:-.03em}
 .ok-kalender__monat{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;justify-items:center;align-items:center;font-size:14px;color:var(--ok-text-secondary)}
@@ -452,7 +454,7 @@ main[id],.ok-section[id]{scroll-margin-top:var(--ok-space-24)}
 /* Notiz ab 0.18.3 von oben gesetzt: Sie überlappt nur den Innenabstand des Kalenderblatts, auch bei zweizeiligem Titel. */
 .ok-collage{--ok-collage-unten:80px;--ok-collage-ueberlappung:24px;position:relative;padding:0 0 var(--ok-collage-unten) 48px}
 .ok-collage>.ok-notiz{position:absolute;left:0;top:calc(100% - var(--ok-collage-unten) - var(--ok-collage-ueberlappung))}
-.ok-notiz{position:relative;z-index:2;width:264px;padding:14px var(--ok-space-4);box-sizing:border-box;border-radius:var(--ok-radius-base);border:1px solid var(--ok-border-subtle);background:var(--ok-mint-100);font-size:14px;line-height:1.4;transition:transform var(--ok-dur-slow) var(--ok-ease),box-shadow var(--ok-dur-slow) var(--ok-ease)}
+.ok-notiz{position:relative;z-index:2;width:264px;padding:14px var(--ok-space-4);box-sizing:border-box;border-radius:var(--ok-radius-base);border:2px solid var(--ok-border-subtle);background:var(--ok-mint-100);font-size:14px;line-height:1.4;transition:transform var(--ok-dur-slow) var(--ok-ease),box-shadow var(--ok-dur-slow) var(--ok-ease)}
 .ok-notiz:hover,.ok-notiz.is-hover{transform:translateY(var(--ok-lift-card));box-shadow:var(--ok-shadow-hover)}
 .ok-notiz__kicker{display:flex;align-items:center;gap:var(--ok-space-2)}
 .ok-notiz__kicker::before{content:"";flex:none;width:8px;height:8px;border-radius:var(--ok-radius-full);background:var(--ok-brand-gruen)}
