@@ -145,7 +145,7 @@ Vorlage: `examples/barcamp.html`. Seitenkopf mit Foto `ok-bb-foto ok-bb-format-4
 Vorlagen: `examples/blog.html` und `examples/beitrag.html` (Entscheidungen 67 und 68).
 
 - **Übersicht /blog/** als BeBuilder-Entwurf: Seitenkopf mit Kicker, H1 „Blog“ und Einleitung; Element Blog im Stil „Grid“ mit drei Spalten, `ok-bb-beitraege ok-bb-beitraege--hervor`, ohne Filter, mit „Mehr laden“; Abschluss mit Newsletter und Matrix.
-- **Einzelbeitrag** ohne BeBuilder: Betheme gibt Beiträge mit seiner Vorlage aus. Teil 4 der Brücke stellt sie auf die Lesespalte der Komponente Artikel um (keine Seitenleiste, 720 px). `inc/beitrag.php` hängt Autorenzeile, drei weitere Beiträge und den Abschluss an den Inhalt an. Die Änderung gilt für alle Beiträge, sobald das Child-Theme 0.11 aktiv ist.
+- **Einzelbeitrag** ohne BeBuilder: Betheme gibt Beiträge mit seiner Vorlage aus. Teil 4 der Brücke stellt sie auf die Lesespalte der Komponente Artikel um (keine Seitenleiste, 720 px, linke Kante wie das Menü). `inc/beitrag.php` setzt ab 0.24 den Kopf mit Titel, Name, Datum und Beitragsbild davor (Entscheidung 96) und hängt Autorenzeile, drei weitere Beiträge und den Abschluss an den Inhalt an. Die Änderung gilt für alle Beiträge, sobald das Child-Theme 0.11 aktiv ist.
 - Beitragsbilder in Übersichten kommen ungeschnitten (Größe „large“ statt 960 × 750 mit Beschnitt); das Seitenverhältnis 16:9 setzt Teil 3.13.
 
 ## Kopfbereich und Seitentitel (ab 0.12)

@@ -8,13 +8,27 @@
 <style>body{background:var(--ok-bg-base)}</style>
 </head>
 <body>
-<div class="ok-stage" style="display:block"><span class="ok-cap">Lesespalte mit Kopf, Bild, Text und Autorenzeile</span>
+<div class="ok-stage" style="display:block"><span class="ok-cap">Kopf mit Beitragsbild</span>
+<header class="ok-beitragskopf">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-beitragskopf__inner">
+  <div><p class="ok-kicker">Blog</p><h1 class="ok-beitragskopf__titel">[Titel des Beitrags in zwei bis fünf Zeilen]</h1>
+  <div class="ok-beitragskopf__meta"><span class="ok-beitragskopf__portraet" aria-hidden="true"></span><div><span class="ok-beitragskopf__name">[Name]</span><time datetime="2026-12-17">17. Dezember 2026</time></div></div></div>
+  <figure class="ok-beitragskopf__bild"><div class="ok-foto__platzhalter">[Beitragsbild 16:9]</div></figure>
+ </div>
+</header>
+</div>
+<div class="ok-stage" style="display:block"><span class="ok-cap">Kopf ohne Beitragsbild</span>
+<header class="ok-beitragskopf ok-beitragskopf--ohne-bild">
+ <div class="ok-punktfeld" aria-hidden="true"></div>
+ <div class="ok-beitragskopf__inner">
+  <div><p class="ok-kicker">Blog</p><h1 class="ok-beitragskopf__titel">[Titel des Beitrags]</h1>
+  <div class="ok-beitragskopf__meta"><span class="ok-beitragskopf__portraet" aria-hidden="true"></span><div><span class="ok-beitragskopf__name">[Name]</span><time datetime="2026-12-17">17. Dezember 2026</time></div></div></div>
+ </div>
+</header>
+</div>
+<div class="ok-stage" style="display:block"><span class="ok-cap">Lesespalte mit Text und Autorenzeile</span>
 <article class="ok-artikel">
- <header class="ok-artikel__kopf">
-  <h1 class="ok-artikel__titel">[Titel des Beitrags in einer bis drei Zeilen]</h1>
-  <p class="ok-artikel__meta"><span class="ok-badge">Sammelband</span><time datetime="2026-12-17">17. Dezember 2026</time></p>
- </header>
- <figure class="ok-artikel__bild"><div class="ok-foto__platzhalter">[Beitragsbild 16:9]</div></figure>
  <div class="ok-artikel__text">
 <p>Der erste Absatz führt in das Thema ein. Die Zeilenlänge bleibt mit höchstens 720 px gut lesbar, der Zeilenabstand beträgt das 1,7-Fache der Schriftgröße.</p>
 <p>Ein <a href="#">Link im Text</a> ist unterstrichen und trägt die Linkfarbe; beim Überfahren wird die Linie kräftiger.</p>

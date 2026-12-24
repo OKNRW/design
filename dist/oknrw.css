@@ -29,7 +29,6 @@
   --ok-radius-full: 999px; /** Badges (Pillen), Icon-Buttons, Menüpunkte beim Hover. */
   --ok-breite-inhalt: 1200px; /** Maximale Inhaltsbreite. */
   --ok-breite-text: 720px; /** Maximale Zeilenlänge für Fließtext. */
-  --ok-breite-weit: 960px; /** Kopf und Bild eines Beitrags (Komponente Artikel): breiter als der Fließtext, schmaler als der Inhalt. */
   --ok-ziel-min: 48px; /** Mindestgröße für Klickflächen. */
   --ok-shadow-hover: 0 14px 32px -14px rgba(40, 122, 37, 0.38), 0 2px 8px rgba(26, 26, 26, 0.06); /** Buttons und Karten beim Hover; grün getönt, weich. (CSS-Schreibweise) */
   --ok-shadow-menu: 0 18px 40px -18px rgba(26, 26, 26, 0.28); /** Geöffnete Untermenüs und Ausklappflächen. (CSS-Schreibweise) */
@@ -685,13 +684,19 @@ ol.ok-checkliste>li::before{content:counter(ok-nummer);flex:none;display:inline-
 .ok-card--quer + .ok-grid{margin-top:var(--ok-space-6)}
 @media (max-width:767px){.ok-card--quer{display:flex}.ok-card--quer .ok-card__body{padding:var(--ok-space-6)}.ok-card--quer .ok-card__title{font-size:var(--ok-font-size-h4)}}
 /* Lesespalte eines Beitrags: höchstens 720 px, ruhiger Rhythmus, Zwischenüberschriften in Poppins. */
-.ok-artikel{max-width:var(--ok-breite-weit);margin:0 auto}
-.ok-artikel__kopf{margin:0 0 var(--ok-space-8)}
-.ok-artikel__titel{margin:var(--ok-space-3) 0 var(--ok-space-4);font:600 var(--ok-font-size-h1)/1.12 var(--ok-font-headline);letter-spacing:-.02em;text-wrap:pretty;overflow-wrap:break-word}
-.ok-artikel__meta{display:flex;flex-wrap:wrap;gap:var(--ok-space-2) var(--ok-space-3);align-items:center;font-size:var(--ok-font-size-klein);color:var(--ok-text-secondary)}
-.ok-artikel__bild{margin:0 0 var(--ok-space-12)}
-.ok-artikel__bild img,.ok-artikel__bild .ok-foto__platzhalter{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--ok-radius-lg);border:1px solid var(--ok-border-subtle)}
-.ok-artikel__bild img{display:block;object-fit:cover}
+.ok-beitragskopf{position:relative;padding:var(--ok-space-16) var(--ok-space-6);background:var(--ok-verlauf-hero)}
+.ok-beitragskopf::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,var(--ok-bg-base));pointer-events:none}
+.ok-beitragskopf__inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--ok-space-12);align-items:center;width:100%;max-width:var(--ok-breite-inhalt);margin:0 auto}
+.ok-beitragskopf--ohne-bild .ok-beitragskopf__inner{grid-template-columns:minmax(0,1fr)}
+.ok-beitragskopf__titel{margin:0;font:600 var(--ok-font-size-h2)/1.18 var(--ok-font-headline);letter-spacing:-.02em;color:var(--ok-text-primary);text-wrap:pretty;overflow-wrap:break-word}
+.ok-beitragskopf__meta{display:flex;align-items:center;gap:var(--ok-space-3);margin:var(--ok-space-6) 0 0;font-size:16px;line-height:1.4;color:var(--ok-text-secondary)}
+.ok-beitragskopf__meta img,.ok-beitragskopf__portraet{flex:none;display:block;width:40px;height:40px;border-radius:var(--ok-radius-full);object-fit:cover;background:var(--ok-bg-subtle)}
+.ok-beitragskopf__name{display:block;font-weight:700;color:var(--ok-text-primary)}
+.ok-beitragskopf__bild{margin:0}
+.ok-beitragskopf__bild img,.ok-beitragskopf__bild .ok-foto__platzhalter{display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg)}
+.ok-beitragskopf__bild .ok-foto__platzhalter{display:grid;aspect-ratio:16/9}
+@media (max-width:959px){.ok-beitragskopf__inner{grid-template-columns:minmax(0,1fr);gap:var(--ok-space-8)}}
+@media (max-width:767px){.ok-beitragskopf{padding-block:var(--ok-space-6) var(--ok-space-8)}.ok-beitragskopf>.ok-punktfeld{display:none}.ok-beitragskopf__titel{font-size:var(--ok-font-size-h3);hyphens:auto}}
 .ok-artikel__text,.ok-artikel>.ok-autor{max-width:var(--ok-breite-text)}
 .ok-artikel__text>*{margin:0 0 var(--ok-space-6)}
 .ok-artikel__text>:last-child{margin-bottom:0}
