@@ -1,0 +1,24 @@
+*(Bonn, Köln, Düsseldorf, kdvz Rhein-Erft-Rur)
+
+by Jayan Arrekadan, Sven Hense,Alice Wiegand,Kalli Pick
+
+Diskussion / Inhalte / Notizen
+- Was machen eigentlich kleine Kommunen, wenn sie Open Data machen wollen
+- Daher informeller Zusammenschluss von Kommunen in NRW, im Moment Köln, Bonn, Düsseldorf und kdvz Rhein-Erft-Rur
+- Man will eigene Learnings den anderen Kommunen zur Verfügung stellen
+- An Open Data hängt viel dran, ist nicht nur die eigentliche Veröffentlichung von Daten. Viel Kommunikation, Überzeugungsarbeit usw.
+- Man steht in den Startlöchern und man will langsam loslegen
+- Offen für Fragen und Ideen
+- Sollen sich weitere Städte beteiligen?
+  - Man will sich auf jeden Fall mit anderen Mitspielern austauschen, das will man auch noch verstärken
+  - im Moment ist Fokus die informelle Zusammenarbeit zwischen Menschen, die das auch jetzt schon tun
+  - Soll aber erstmal nicht zu groß gedacht werden, damit der Orga-Aufwand klein bleibt.
+  - Man will nicht Konkurrenz sein zu Arbeitskreis Open Government des Landes
+- Es geht um die Zusammenarbeit von Verwaltungen
+
+- Was machen eigentlich die Modellkommunen?
+  - Derzeit unklar
+- Warum nicht national aufhängen
+  - dauert sehr lange. IT-Planungsrat denkt in Jahren
+  - Hier ist aber das Ziel, direkt was zu machen. Man will nicht dauernd warten
+- Ziel ist auch, dass man als größere Masse auftreten kann, dann denkt z.B. ein Hersteller mal eher über Standards nach

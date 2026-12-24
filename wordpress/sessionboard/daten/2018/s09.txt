@@ -1,0 +1,153 @@
+Thema
+Sessiongeber
+
+Name: Anke Knopp
+
+Diskussion / Inhalte / Notizen
+
+Impulsreferat von Frau Knopp:
+- Umsetzung von open-government immer nur in Experimentierräumen möglich ist die Erfahrung.
+- Um stärkere Wirkung zu erzielen, wären juristische Hürden zu überwinden.
+- Skizze, wie mit diesen Hürden umgegangen werden kann.
+- Themen: mobilität, wassernutzung, wohnquartiere ...
+- Fraunhofer Institue sind Ansprechpartner mögliche
+- open-government in NRW und BW als Treiber von workshops.
+- Dokumentation von juristischen Hürden, bekannten
+- Gewünscht auch Infos über Hürden im Bereich Wasserwirtschaft.
+- Vernetzung gewünscht, auch außerhalb von Fraunhofer
+
+I
+Diskussion:
+Egovernment: Verwaltungsjuristen
+Normenscreening des Bundes
+20 Prozent der Normierungen könnten verschwinden.
+600 Vorschriften konkte (Schriftfromerfordernis oder persönliches Erscheinen) von 3.000 Vorschriften, die es gibt
+
+Verwaltungsjuristn verharren auf dem, was da ist (Festhalten)
+
+IT darf die Leistungen, dies zu ändern nicht umsetzen
+
+Geburtsurkunde etc. = immer wieder einhalten des Schriftformerfodernisses
+
+DSGVO ist ein riesen Thema, hinte dem sich viele verstecken
+
+juristesiche Hürden erfüllen auch einen ZWeck, siehe etwa Offenlegung der Pläne von Schulen
+
+Wir brauchen kreaitve Juristen !!
+
+Verschärfung des Rechts = Vermieterbescheinigung // GEburtsurkunde
+
+geht alles gegen E-Government
+
+Vereinswesen in Wuppertal ist ein nächstes Beispiel
+Kochen bei Festen ohne Gastronomieberechtigung geht nicht mehr.
+keine Informationen über die Gründung
+
+Keine Info darüber an Bürger, wie man sich da verhalten soll
+Oransiation einer Informationsveranstaltung
+
+Bericht aus Session mit OB:
+Stadtverwaltung / Bürgermeister
+Transparenz wird abgelehnt durch Risiko
+Wo geht es um Machterahltung und wo es es abwiegeln von Forderungen
+Kritik auch an Offenlegung des Haushaltes wurde laut, unberechtigt
+
+Hochshcule und Teil der Community = daher ist die INitiative / die Idee sehr lobenswert
+junge Jurist, der keine Fehler machen will.
+Oder Angst vor Fehlern ingeseamt
+Längere LEine für Juristen
+Politisch Gewollt, was an Öffnung gefordert wird
+
+Juristisch eHürden sind nur Mittel zum Zweck, Machterhalt
+Datenschutzrechtliche Prüfng wird oft angezettelt, d.h. Datenschutz-Bedenken werden nur vorgeschoben!
+
+Bedenken offfen ansprechen = sagt mal, woreum es wirklich geht.
+
+die Floskel "Da könnte jeder kommen" = das ist das Gegenetil von Transparenz
+Zeilkonflikt zwischen Transparenz und Beibehalten des Status Quo
+
+Wichtiger Baustein, bei Rückschau der Industiralisierung, Lernen aus der Geschichte:
+Prof. Savingy (?)
+Rechtsrahmen für den Interessenausgeleich
+Erfordernis für dsa Indsutriezeitalter händel bar zu werden
+
+Rechtsrahmen werden missbbraucht, oder sie sind nicht tauglich
+Prof. Schließky Daseinsvorsorge
+Projekt in einen größernn Zusammenhang stellen
+
+Pessimusmus wird geteilt
+Rauchverbot an Schulen als Beispiel
+Lehrerezimmer deklariert das als Rechtsfreien Raum = schöne Geschichte
+(ging nur durch die Macht der Rektorin)
+
+Pessimismus wird geteilt. juristische Kreativität ist nicht real und nicht möglich.
+
+Ebene des "wir kennen uns doch"
+
+Bürger kennen ihre Rechte gar nicht, um an Verawltungen und Politik heranzugehen
+
+wo ist der Hebel für die Initiative?
+
+Papiere reichen nicht
+
+Innovative Themen = damit haben die Ämter keine Erfahrung
+es gibt auch keine Rechtslage dazu / Entscheidungen
+
+Entscheidungen liegen beim Sachbearbeiter = SChieflage
+
+Auf welcher Ebene muss ich kreativ werden: es darf nicht sein, dass ein Sachbearbeiter das entscheidet!
+
+Wir kommen ohne Freigabe nicht weiter.
+
+Das ist eine Haltungsfrage
+
+Der Fachbereich sagtt, die juristen verbieten das
+
+Datenregion Rhein = wir hängen 50 Themen raus, die unbedingt aus sich heraus Open Data sind = Unbedenklichkeit als Standard
+
+Standard aus dem laufenen Geschäft
+
+Vorschlag zum möglichen Weiterkommen:
+alle positive Beispiele aus Deutschland erden gelistet und gezeigt, dass und wie es open geht.
+Transparenz schaffen bundesweit = als Pendant zu den Verboten
+
+keine Gesamtsammlung in dem Sinne bekannt
+
+Das ist ein Stück weit, wo wir hinwollen mit der Region Rhein:
+gelebte Praxis ist, dass die Städte Köln und Bonn = Knöllchendaten = die werden veröffentlicht
+
+Entscheidungen werden durch Einzelpersonen getroffen und nicht durch spezifizierbaren Rahmen (clearing stelle?)
+
+denkbarer Output : definition, was geht und waas geht nicht.
+
+Hackathon in Moers: Knöllchendatenbank lässt Mittagspause der Ordnungsamtmitarbeiterinnen erkennen. zu Einen also Missbrauch möglich..
+Zum anderen sind diese Daten sehr wertvoll für Stadtplaner.
+
+Positive Beispiele
+Etwa Gelsenkrichen = Open Data Portal = ist die Kommune selbst, weil die Kollegen verwaltungsintern Daten abgreifen kann (Portal ist hilfreich)
+
+Open Default-Beschluss von der Verwaltungsspitze = Damit hat man was, woran sich Kollegen aus der Verwaltung halten können
+
+(Das gibt es so noch nicht)
+
+Ermessenspielraum wird eröffnet
+
+Rechtsgrundglage als Spielraum mit dem Hinweis auf einen solchen Beshluss)
+
+auch der Bürger hätte dann einen Rechtsanspruch draufm
+
+Wer in der Verwaltung opendata blockiert, wird nicht mitgeteilt.
+Es gibt die Mindestfrorderung zumindest den "Blockierer" erfahren zu dürfen.
+
+Warum überhaupt opendata? Gründe sollten besser zusammengetragen und gegenüber Verwaltung vertreten werden.
+politische Frage, Handlungsänderung notwendig.
+
+Es ist offenbar immer noch ein sehr starktes Thema für "Haltung" und den "Kulturwandel"
+
+Offenbar gibt es sehr viele niedrigschwellige Hürden, die damit adressiert werden können
+
+(Ermessenspielraum der Entscheider etwa und vor allem die Lokalisierung, WER in der Verwaltung die Entscheidung getroffen hat.
+Hat diese Person überhaupt die Entscheidungshoheit darüber?)
+
+Empfehlung: Selbststudium von relevanten Gesetzen.
+Gute Idee, das aufzugreifen und zu vertiefen

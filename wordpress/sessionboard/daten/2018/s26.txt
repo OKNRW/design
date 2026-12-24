@@ -1,0 +1,15 @@
+Gesucht/gebaut wird ein Aggregator für Smart City-Portale und Systeme (?)
+Nur Informationen zu bestehenden Projekten (, kein neues Portal für offene Daten) für einen groben Überblick
+
+Smart City ist leider ein bisschen zu viel Buzzword und und ruft auch Ängste hervor:
+https://bigbrotherawards.de/2018/pr-marketing-smart-city
+
+Das Recht der kleinen Kreise - Beteiligungsportale müssen aus der Bürgerschaft heraus in den Städten und Stadtteilen vor Ort entstehen.
+
+Frage: eigene Software bauen oder Templates in Wordpress verwenden?
+Geovisualisierung/referenzierung kann man ggf über das Geoportal (gitlab.tansformationsstadt.de) direkt einbinden.
+Per Default erst einmal die Projekte der unmittelbaren Umgebung zeigen.
+
+isi.hhu.de/mainka -> Publikationen fon Agnes
+
+Projektmanagementtipp: mehr Scrum wagen, EntwicklerInnen und UX/UI-DesignerInnen frühzeitig einbinden

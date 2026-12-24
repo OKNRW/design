@@ -1,0 +1,9 @@
+Thema
+Diskussion / Inhalte / Notizen
+- Ja, siehe -> wikidata:
+- * https://www.wikidata.org/wiki/Special:Nearby
+- * https://www.wikidata.org/wiki/Q365
+- https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%3FEinwohnerzahl%20%3FFlaeche%20WHERE%20%7B%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22%5BAUTO_LANGUAGE%5D%2Cde%22.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20wd%3AQ22865.%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP1082%20%3FEinwohnerzahl.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP2046%20%3FFlaeche.%20%7D%0A%7D%0ALIMIT%20100
+
+- Bei Umfrage abstimmen: https://twitter.com/mikadata/status/1063903892029751303
+- Kommunale Daten auf lizenzrfrei (CC-0) bereitstellen, nicht CC-by

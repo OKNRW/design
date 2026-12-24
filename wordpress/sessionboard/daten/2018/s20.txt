@@ -1,0 +1,33 @@
+Thema
+Sessiongeber
+
+Name(n) Michael Felstau
+
+Diskussion / Inhalte / Notizen
+
+Pitch wurde gewonnen: Umsestzung der "Smarten Litfaßsäule"
+Schwerpunkt liegt auf: Wirtschaft
+Es soll aber auch Kreatives umgesetzt werden.
+Das Projekt läuft jetzt an: Die Beteiligten liefern einzelne Bausteine.
+Es geht nicht in erster Linie um Werbung - vielmehr um Bürgerbeteiligung im weitestens Sinne
+Die digitale Litfaßsäule (dL) soll verschiedene Funktionen erfüllen: bürgernah - transparent - vernetzt
+Menschen sollen erreicht werden, die auch nicht-digital unterwegs sind
+Schnittstelle: digital - nicht-digital
+Menschen sollen informiert werden, wie sie sich im Quartier engagieren können.
+dL soll ein Schaufenster für den Ort sein
+"SmartCity" wird oft nur technisch gedacht. Hier soll der Bürger an die digitale Stadt herangeführt werden.
+Leitende Idee: Hier können Projekt "andocken" an die Bürger.
+Funktionen der dL: Stadt-Bürger-Dialog, Umfragen, Heißer Draht in die Stadtverwaltung, z.B. Feedback, Mängelmelder, Point-of-Information,
+Events und Aktionen, Infrastruktur: z.B. Ladestation für Handy
+Selbstorganisation der Bürger: z.B. Pinwand, Suche für Mitstreiter,
+Zielgruppen: Stadt - Bürger - Firmen im Quartier
+Geschäftsmodell: Spendenplattform für lokale Initiativen / Miietplattform / Werbeplattform
+
+Umsetzung als Prototyping: Gogomobil als Parkraumwunder (nutzt eine rechtliche Möglichkeit)
+Mit diesem Modell werden jene Zielgruppen erreicht, die sonst nicht erreicht werden.
+
+Es gibt verschiedene Module der dL.
+Denkbar wäre auch ein Fotostudio
+"Grünes Dach" - Anbau von Pflanzen, evtl. auch Erdbeeren. -> Wo wohne ich ? Da will ich mich mit Begrünung engagieren.
+Media-Ruheraum (incl. Mikrofon/Lautsprecher: Nachrichten empfangen + senden, Selfies machen, Podcast hören)
+Hören und Sehen: Hör-Räume, in die man eintauchen kann

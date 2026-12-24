@@ -1,0 +1,397 @@
+{
+  "id": "oksp18",
+  "jahr": 2018,
+  "tage": [
+    {
+      "titel": "Samstag",
+      "zusatz": "17. November",
+      "ende": {
+        "12:45": "13:30",
+        "14:30": "15:15",
+        "15:30": "16:15",
+        "16:30": "17:15"
+      },
+      "spalten": [
+        {
+          "titel": "Raum A201"
+        },
+        {
+          "titel": "Raum A202"
+        },
+        {
+          "titel": "Raum A203"
+        },
+        {
+          "titel": "Raum A204"
+        },
+        {
+          "titel": "Raum A206"
+        },
+        {
+          "titel": "Raum A207"
+        }
+      ]
+    },
+    {
+      "titel": "Sonntag",
+      "zusatz": "18. November",
+      "spalten": [
+        {
+          "titel": "Raum A201"
+        },
+        {
+          "titel": "Raum A202"
+        },
+        {
+          "titel": "Raum A203"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "tag": 1,
+      "zeit": "11:50",
+      "spalte": 1,
+      "titel": "Digitale Teilhabe für alle Bürger",
+      "untertitel": "Bürgerbeteiligung",
+      "gebende": "Anna Lenker",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_digitale_teilhabe_fur_alle_burger",
+      "notizen": "2018/s01.txt"
+    },
+    {
+      "nr": 2,
+      "tag": 1,
+      "zeit": "11:50",
+      "spalte": 2,
+      "titel": "Blockchain: Diskussion, Mini Prototype",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_blockchain_diskussion_mini_prototype",
+      "notizen": "2018/s02.txt"
+    },
+    {
+      "nr": 3,
+      "tag": 1,
+      "zeit": "11:50",
+      "spalte": 3,
+      "titel": "Digitalisierung und Arbeit",
+      "gebende": "Andreas Mucke",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_digitalisierung_und_arbeit",
+      "notizen": "2018/s03.txt"
+    },
+    {
+      "nr": 4,
+      "tag": 1,
+      "zeit": "11:50",
+      "spalte": 5,
+      "titel": "Open Government Award Werkstatt",
+      "untertitel": "von der Community für die Community; Open Government Pakt, gemeinsam Kriterien entwickeln für den Award",
+      "gebende": "Open.NRW",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_open_government_award_werksttt",
+      "notizen": "2018/s04.txt"
+    },
+    {
+      "nr": 5,
+      "tag": 1,
+      "zeit": "11:50",
+      "spalte": 6,
+      "titel": "nachhaltiges Finanzmanagement",
+      "untertitel": "Bürgerenergie, Langfrist, Bildung",
+      "gebende": "Beate Petersen, Manfred Kreische",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_nachhaltiges_finanzmanagement"
+    },
+    {
+      "nr": 6,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 1,
+      "titel": "Regen-Nutzung",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_regen_nutzung"
+    },
+    {
+      "nr": 7,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 2,
+      "titel": "Das heute Mögliche umsetzen",
+      "untertitel": "Gute (kommunale) Vorbilder suchen, herausstellen, nachmachen",
+      "gebende": "Barcamper20",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_das_heute_mogliche_umsetzen",
+      "notizen": "2018/s07.txt"
+    },
+    {
+      "nr": 8,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 3,
+      "titel": "Open Data nachhaltig machen",
+      "untertitel": "Wie kann man ein Unternehmen drumherum gründen?",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_open_data_nachhaltig_machen",
+      "notizen": "2018/s08.txt"
+    },
+    {
+      "nr": 9,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 4,
+      "titel": "Kreativer Umgang mit juristischen Räumen",
+      "untertitel": "Experimentierräume",
+      "gebende": "Anke Knopp",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_kreatives_umgang_mit_juristischen_raumen",
+      "notizen": "2018/s09.txt"
+    },
+    {
+      "nr": 10,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 5,
+      "titel": "Digitalstrategie NRW",
+      "untertitel": "Was braucht es noch für ein erfolgreiches Open Government?",
+      "gebende": "Open NRW",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_digitalstrategie_nrw",
+      "notizen": "2018/s10.txt"
+    },
+    {
+      "nr": 11,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 6,
+      "titel": "Wissen teilen – Wie?",
+      "untertitel": "Podcasts, Blog, Interviews?",
+      "gebende": "Christine Linnartz",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_wissen_teilen_wie",
+      "notizen": "2018/s11.txt"
+    },
+    {
+      "nr": 12,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "OKR – Kennzahlen für Selbstorganisation und Strategien",
+      "gebende": "IT Digital AC",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_okr_kennzahlen_fur_selbstorganisation_und",
+      "notizen": "2018/s12.txt"
+    },
+    {
+      "nr": 13,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Kommunale Plattformen – Macht in der Kommune behalten",
+      "untertitel": "Mobilitätsplattform, Smart City LoRaWAN",
+      "gebende": "Sven Pietsch",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_kommunale_plattformen_macht_in_der_kommune",
+      "notizen": "2018/s13.txt"
+    },
+    {
+      "nr": 14,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 3,
+      "titel": "Code for Germany, Civictech-Initiativen",
+      "untertitel": "OKlab-Treffen",
+      "gebende": "TalkToNa, Wolfram Eberius",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_code_for_germany_civictech_initiativen",
+      "notizen": "2018/s14.txt"
+    },
+    {
+      "nr": 15,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 5,
+      "titel": "Vision: Open Data-Gesetz NRW",
+      "untertitel": "Was soll sich ändern, wenn es mal da ist?",
+      "gebende": "Open.NRW",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_vision_open_data_gesetz_nrw",
+      "notizen": "2018/s15.txt"
+    },
+    {
+      "nr": 16,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 6,
+      "titel": "Kann Open Data wie Wikipedia sein?",
+      "untertitel": "Abstrakte Konzepte, konkreter Nutzen",
+      "gebende": "Alice Wiegand",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_kann_open_data_wie_wikipedia_sein",
+      "notizen": "2018/s16.txt"
+    },
+    {
+      "nr": 17,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 3,
+      "titel": "Open Data in Verwaltungen",
+      "gebende": "Giulia Kirstein",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_open_data_in_verwaltungen",
+      "notizen": "2018/s17.txt"
+    },
+    {
+      "nr": 18,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 5,
+      "titel": "Das Geoportal des guten Lebens – Citizen Science Portal",
+      "gebende": "Ralf Glörfeld, Benedikt Matthes",
+      "quelle": "https://barcamps.eu/_pads/p/cd4130c1afc8613b1aaa42ea3cb0bed7a27788bd",
+      "notizen": "2018/s18.txt"
+    },
+    {
+      "nr": 19,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 6,
+      "titel": "Smart City → lernende Stadt, Quartier",
+      "gebende": "Manfred Kreische",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_smart_city_lernende_stadt_quartier",
+      "notizen": "2018/s19.txt"
+    },
+    {
+      "nr": 20,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 1,
+      "titel": "Smarte Litfaßsäule",
+      "untertitel": "Schnittstellen im Quartier",
+      "gebende": "Michael Felstau",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_smarte_litfasssaule",
+      "notizen": "2018/s20.txt"
+    },
+    {
+      "nr": 21,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 2,
+      "titel": "Wie lassen sich Kommunen und Hochschulen besser vernetzen?",
+      "gebende": "Torsten Rathmann",
+      "quelle": "https://barcamps.eu/_pads/p/51cc58da89702d30b1bbd0eb36f6f166b41c5b7e",
+      "notizen": "2018/s21.txt"
+    },
+    {
+      "nr": 22,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 3,
+      "titel": "Open Data-Region Rheinland",
+      "untertitel": "Zusammenarbeit im Bereich Open Data",
+      "gebende": "Sven Hense, Alice Wiegand, Kalli Pick",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_open_data_region_rheinland",
+      "notizen": "2018/s22.txt"
+    },
+    {
+      "nr": 23,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 4,
+      "titel": "Vereinssitzung OKNRW",
+      "gebende": "Agnes Mainka",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_vereinssitzung_oknrw",
+      "notizen": "2018/s23.txt"
+    },
+    {
+      "nr": 24,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 6,
+      "titel": "E-Mobil",
+      "untertitel": "Erfahrungen",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_e_mobil"
+    },
+    {
+      "nr": 25,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Wie motiviere ich Menschen, sich bei einem OK Lab, EduLab zu engagieren?",
+      "gebende": "Dirk Nagels",
+      "quelle": "https://barcamps.eu/_pads/p/de8500b8e10b4399fae30c69d0cef69a91862510",
+      "notizen": "2018/s25.txt"
+    },
+    {
+      "nr": 26,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Smart City-Portal",
+      "untertitel": "Initiative eine Plattform bieten",
+      "gebende": "Christine, Agnes",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_smart_city_portal",
+      "notizen": "2018/s26.txt"
+    },
+    {
+      "nr": 27,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 3,
+      "titel": "Social Media ist die Hölle",
+      "untertitel": "zumindest in der Art in der es derzeit existiert",
+      "gebende": "Christopher Reinbothe",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_social_media_ist_die_holle",
+      "notizen": "2018/s27.txt"
+    },
+    {
+      "nr": 28,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Welche Tools nutzen mündige BürgerInnen?",
+      "untertitel": "Was nutzt ihr, um News zu verifizieren?",
+      "gebende": "Dirk Lotze",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_welche_tools_nutzen_mundige_burgerinnen",
+      "notizen": "2018/s28.txt"
+    },
+    {
+      "nr": 29,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Standards für Open Data WANTED?",
+      "untertitel": "Wahldaten, offener Haushalt etc.",
+      "gebende": "Kalli Pick",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_standards_fur_open_data_wanted",
+      "notizen": "2018/s29.txt"
+    },
+    {
+      "nr": 30,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Ausblick OKNRW 2019",
+      "untertitel": "Was sind eure Ideen?",
+      "gebende": "Damian Paderta",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_ausblick_oknrw_2019",
+      "notizen": "2018/s30.txt"
+    },
+    {
+      "nr": 31,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Keine Angst vor Datenschutz",
+      "gebende": "Frank Herrmann",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_keine_angst_vor_datenschutz",
+      "notizen": "2018/s31.txt"
+    },
+    {
+      "nr": 32,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "Offene Projektentwicklung, Digitale Modellkommunen, Smart City",
+      "quelle": "https://barcamps.eu/_pads/p/6f1aa4d76171fab96879dfbe55b2131e82ecc4cc",
+      "notizen": "2018/s32.txt"
+    },
+    {
+      "nr": 33,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Open Data Business Model",
+      "untertitel": "Open Data, Business, Urlaub",
+      "gebende": "Agnes, Wolfram",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw18_open_data_business_model",
+      "notizen": "2018/s33.txt"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+*Hallo Thema
+
+Sessiongeber
+
+Doku: [Name entfernt]
+
+Diskussion / Inhalte / Notizen
+- Plattformen regieren die Welt
+- führende Plattform in Mobilität ist Uber
+- Warum immer amerikanische Betreiber, warum nicht auch mal lokal in Kommune und Stadtwerke in Deutschland
+- Was braucht man?
+- Fahrzeug, Cloud, App, Geschäftsmodell
+- Wichtig, Datenhoheit liegt bei Kommune,
+- Bei Fahrzeugen entweder Fahrzeuge kaufen —> zu teuer, private Fahrzeuge —> schwierig, was ist mit Poolfahrzeugen z.B. von Firmen oder Kommune
+- Cloud, hier gibt es Plattformbetreiber bei denen ich die Leistung einkaufen kann
+- Aufbau Webseite/App notwendig
+- Geschäftsmodell, Fahrzeuge vorhanden, Plattform geht —> nur Kosten für App
+- DAS ist die Philosophie der amerikanischen Unternehmen. —> auf Plattformen vorhandene Ressourcen verbinden und hieraus Mehrwertes/Gewin generieren
+- Hierdurch fliessen in dem Construct die Gewinne ab,
+
+Diskussion zu der Idee:
+- Problem, kommt man an die eigenen Daten ran
+- Ist die Webseite/App tatsächlich so einfach? —> Offene Schnittstellen, Services sind wichtig
+- Ist nicht nur bei Uber ein Problem, auch bei kommunalen Stadtwerken ist es schwierig an Daten zu kommen (z.B. Livestatus)
+- In Verwaltung und Wirtschaft ist das Wissen um die Möglichkeit und Chancen offener Datenbereitstellung noch nicht erkannt
+- Ist es richtig, so was je Kommune zu denken? Eine Plattform räumlich übergreifend, Verkehrsmittel unabhängig ist der falsche Ansatz,
+- Bereitstellung offener Standards muss vorangetrieben werden, gerade bei der Vergabe von Fördermitteln mitdenken
+- Einwand, Mobilität ist gerade auf dem Land notwendig, hier fehlt aber die Infrastruktur des ÖPNV, auch aber die Kapazitäten an vorhandenen Fahrzeugen
+- Kann es eine Vorstellung sein, eine landesweite Lösungt voran zu treiben, die sich über offene Standards die Daten aller Kommunen und aller Mobilitätsarten holt, dadurch ganz andere Vorhaltung von notwendigem Personal, Technik und anderen Ressourcen. Gemeint ist eine öffentlich finanzierte Software, die in Hoheit des Landes für alle vorgehalten wird.
+- Aktuell bietet der ÖPNV deutschlandweit schon eine Standard-API
+- Reicht eine solche Plattform oder müssen hier nicht noch ganz viele andere Mehrwerte gewonnen werden? Auch andere Angbote mitdenken, Veriene, Stakeholder, etc. Mit integrieren? Sehr problematische Ansicht?
+
+2. Teil Smart City, IOT und LoraWan
+- Frage zur Diskussion, Warum baut nicht jede Verwaltung ein LoraWan Netz auf um dieses der örtlichen Wirtschaft zur Verfügung zu stellen?
+- Kommunen sehen die Vorteile nicht, hier ist eine große Unwissenheit vorhanden, es werden keine Mehrwerte gesehen
+- Beispiele aufzeigen ist wichtig, wie Behindertenparkplätze oder Ladesäulen und deren Verfügbarkeit aufzuzeigen
+- IoT wird oft von Wirtschaft zur Gewinnerzielung „mißbraucht“
+- LoraWan in Verbindung mit OpenData ist sinnvoll!?
+- Daten müssen/ sollten in Hoheit der Kommune bleiben
+- Wichtig sind offene und überall umsetzbare Projekte, die anderweitig gut und einfach umsetzbar sind. Idee für digitale Pilotkommunen NRW?
+- Bezug für nicht technisch affine Menschen ist schwierig herzustellen, die Technik ist oft noch ziemlich „nerdig“
+- Gute Beispile sammeln mit Kennzahlen notwendig um Mehrwerte auch in Zahlen einfach zu erläutern
+
+G
+M
+T
+
+Detect languageAfrikaansAlbanianAmharicArabicArmenianAzerbaijaniBasqueBelarusianBengaliBosnianBulgarianCatalanCebuanoChichewaChinese (Simplified)Chinese (Traditional)CorsicanCroatianCzechDanishDutchEnglishEsperantoEstonianFilipinoFinnishFrenchFrisianGalicianGeorgianGermanGreekGujaratiHaitian CreoleHausaHawaiianHebrewHindiHmongHungarianIcelandicIgboIndonesianIrishItalianJapaneseJavaneseKannadaKazakhKhmerKoreanKurdishKyrgyzLaoLatinLatvianLithuanianLuxembourgishMacedonianMalagasyMalayMalayalamMalteseMaoriMarathiMongolianMyanmar (Burmese)NepaliNorwegianPashtoPersianPolishPortuguesePunjabiRomanianRussianSamoanScots GaelicSerbianSesothoShonaSindhiSinhalaSlovakSlovenianSomaliSpanishSundaneseSwahiliSwedishTajikTamilTeluguThaiTurkishUkrainianUrduUzbekVietnameseWelshXhosaYiddishYorubaZulu
+
+AfrikaansAlbanianAmharicArabicArmenianAzerbaijaniBasqueBelarusianBengaliBosnianBulgarianCatalanCebuanoChichewaChinese (Simplified)Chinese (Traditional)CorsicanCroatianCzechDanishDutchEnglishEsperantoEstonianFilipinoFinnishFrenchFrisianGalicianGeorgianGermanGreekGujaratiHaitian CreoleHausaHawaiianHebrewHindiHmongHungarianIcelandicIgboIndonesianIrishItalianJapaneseJavaneseKannadaKazakhKhmerKoreanKurdishKyrgyzLaoLatinLatvianLithuanianLuxembourgishMacedonianMalagasyMalayMalayalamMalteseMaoriMarathiMongolianMyanmar (Burmese)NepaliNorwegianPashtoPersianPolishPortuguesePunjabiRomanianRussianSamoanScots GaelicSerbianSesothoShonaSindhiSinhalaSlovakSlovenianSomaliSpanishSundaneseSwahiliSwedishTajikTamilTeluguThaiTurkishUkrainianUrduUzbekVietnameseWelshXhosaYiddishYorubaZulu
+
+Text-to-speech function is limited to 200 characters
+
+Options : History : Feedback : DonateClose
+
+G
+M
+T
+
+Detect languageAfrikaansAlbanianAmharicArabicArmenianAzerbaijaniBasqueBelarusianBengaliBosnianBulgarianCatalanCebuanoChichewaChinese (Simplified)Chinese (Traditional)CorsicanCroatianCzechDanishDutchEnglishEsperantoEstonianFilipinoFinnishFrenchFrisianGalicianGeorgianGermanGreekGujaratiHaitian CreoleHausaHawaiianHebrewHindiHmongHungarianIcelandicIgboIndonesianIrishItalianJapaneseJavaneseKannadaKazakhKhmerKoreanKurdishKyrgyzLaoLatinLatvianLithuanianLuxembourgishMacedonianMalagasyMalayMalayalamMalteseMaoriMarathiMongolianMyanmar (Burmese)NepaliNorwegianPashtoPersianPolishPortuguesePunjabiRomanianRussianSamoanScots GaelicSerbianSesothoShonaSindhiSinhalaSlovakSlovenianSomaliSpanishSundaneseSwahiliSwedishTajikTamilTeluguThaiTurkishUkrainianUrduUzbekVietnameseWelshXhosaYiddishYorubaZulu
+
+AfrikaansAlbanianAmharicArabicArmenianAzerbaijaniBasqueBelarusianBengaliBosnianBulgarianCatalanCebuanoChichewaChinese (Simplified)Chinese (Traditional)CorsicanCroatianCzechDanishDutchEnglishEsperantoEstonianFilipinoFinnishFrenchFrisianGalicianGeorgianGermanGreekGujaratiHaitian CreoleHausaHawaiianHebrewHindiHmongHungarianIcelandicIgboIndonesianIrishItalianJapaneseJavaneseKannadaKazakhKhmerKoreanKurdishKyrgyzLaoLatinLatvianLithuanianLuxembourgishMacedonianMalagasyMalayMalayalamMalteseMaoriMarathiMongolianMyanmar (Burmese)NepaliNorwegianPashtoPersianPolishPortuguesePunjabiRomanianRussianSamoanScots GaelicSerbianSesothoShonaSindhiSinhalaSlovakSlovenianSomaliSpanishSundaneseSwahiliSwedishTajikTamilTeluguThaiTurkishUkrainianUrduUzbekVietnameseWelshXhosaYiddishYorubaZulu
+
+Text-to-speech function is limited to 200 characters
+
+Options : History : Feedback : DonateClose
+
+G
+M
+T
+
+Detect languageAfrikaansAlbanianAmharicArabicArmenianAzerbaijaniBasqueBelarusianBengaliBosnianBulgarianCatalanCebuanoChichewaChinese (Simplified)Chinese (Traditional)CorsicanCroatianCzechDanishDutchEnglishEsperantoEstonianFilipinoFinnishFrenchFrisianGalicianGeorgianGermanGreekGujaratiHaitian CreoleHausaHawaiianHebrewHindiHmongHungarianIcelandicIgboIndonesianIrishItalianJapaneseJavaneseKannadaKazakhKhmerKoreanKurdishKyrgyzLaoLatinLatvianLithuanianLuxembourgishMacedonianMalagasyMalayMalayalamMalteseMaoriMarathiMongolianMyanmar (Burmese)NepaliNorwegianPashtoPersianPolishPortuguesePunjabiRomanianRussianSamoanScots GaelicSerbianSesothoShonaSindhiSinhalaSlovakSlovenianSomaliSpanishSundaneseSwahiliSwedishTajikTamilTeluguThaiTurkishUkrainianUrduUzbekVietnameseWelshXhosaYiddishYorubaZulu
+
+AfrikaansAlbanianAmharicArabicArmenianAzerbaijaniBasqueBelarusianBengaliBosnianBulgarianCatalanCebuanoChichewaChinese (Simplified)Chinese (Traditional)CorsicanCroatianCzechDanishDutchEnglishEsperantoEstonianFilipinoFinnishFrenchFrisianGalicianGeorgianGermanGreekGujaratiHaitian CreoleHausaHawaiianHebrewHindiHmongHungarianIcelandicIgboIndonesianIrishItalianJapaneseJavaneseKannadaKazakhKhmerKoreanKurdishKyrgyzLaoLatinLatvianLithuanianLuxembourgishMacedonianMalagasyMalayMalayalamMalteseMaoriMarathiMongolianMyanmar (Burmese)NepaliNorwegianPashtoPersianPolishPortuguesePunjabiRomanianRussianSamoanScots GaelicSerbianSesothoShonaSindhiSinhalaSlovakSlovenianSomaliSpanishSundaneseSwahiliSwedishTajikTamilTeluguThaiTurkishUkrainianUrduUzbekVietnameseWelshXhosaYiddishYorubaZulu
+
+Text-to-speech function is limited to 200 characters
+
+Options : History : Feedback : DonateClose

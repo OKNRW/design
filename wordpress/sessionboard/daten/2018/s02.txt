@@ -1,0 +1,43 @@
+Sessiongeber
+
+Bitte um ein paar Infos zu dem Prototypen. Herzliche Grüße aus Wien [Kontaktangabe entfernt]
+
+Warum Blockchain?
+Es gibt viele Scenarien für Blackchain.
+Welche Optimierungen lassen sich durch Technologie erreichen?
+
+Bsp.: Führerscheinvalidierung per Blockchain für Carsharing => Stadt Köln ist ein aktiver Part innerhalb dieses Projektes!
+
+Hier geht es um einen Prototypen, der technologisch auch anders hätte abgebildet werden können. Schwerpunkt in diesem Projekt war es, KnowHow in der Stabsstelle Digitalisierung bzgl. Blockchaintechnologie aufzubauen.
+
+Konkret geht es um den Bewohnerparkausweis. Dieser wurde digitalisiert und in diese Werte in einer Blockchain hinterlegt. Mit einem Bewohnerparkausweis ist es in bestimmten Bereichen der Stadt Köln möglich, in denen Anwohner gegen die Jahresgebühr von 30 Euro frei parken kann. der Bewohnerparkausweis wird in die Windschutzscheibe gelegt. Hierdurch ist es der Überwachungskraft möglich, zu überprüfen, ob ein Auto richtig abgestellt wurde.
+
+Drei Informationen werden gespeichert: Um welches Parkgebiet handelt es sich, der Zeitbereich in dem der Parkausweis gültig ist und das Kennzeichen. Diese Werte werden in einer Hyperledger Blockchain abgespeichert. Mit Hilfe einer Weboberfläche kann nicht nur die Verkehrsüberwachungskraft, sondern auch der Bürger die hinterlegten Informationen abfragen.
+
+Das neue hier ist, dass der Bürger die gleiche Datenbasis verwendet, wie die Verwaltungskraft. Normalweise würden die Informationen bei der Stadt Köln gespeichert und der Bürger müsste der Stadt vertrauen, das die gespeicherten Daten valide und richtig sind.
+
+Dieser Anwendungsfall erprobt ein neues Datenhaltungsszenario, bei dem Bürger und Verwaltung theoretisch auf die gleiche Datenbasis zugreifen
+
+Der Prototyp wirft aber Fragen hinsichtlich des Datenschutzes auf. Da Kennzeichen datenschutzrelevant sind, es besteht ein Personenbezug von einem Kennzeichen zu einer Personen, wurden zunächst 20 Kennzeichen von der Stadt reserviert, um die Technik ausprobieren zu können. Es waren im Rahmen dieses Prototypen keine realen Autos, bzw. Bürger betroffen.
+
+Die Anwendung erweitert das Blockchain KnowHow der Stadt Köln. Sie arbeitet arbeitet unter anderem innerhalb der Vitako in einem Blockchain Lab: https://www.kommune21.de/meldung_27289_on.html
+
+Frage: hätte es nicht z.B. eine protected Blockchain sein können?
+Antwort: der Prototyp sollte so simple wie möglich sein. Es geht hierbei um einen ersten Anwendungsfall für die Blockchain. Diese Technologie sollte möglichst zusammen mit der Zivilgesellschaft auf einer freien Basis ausprobiert werden. Es sollte ein Mehrwert für Zivilgesellschaft und Verwaltung gefunden werden. Es handelt sich um ein rein prototypisches Szenario
+
+Frage: Wie steht es um das Recht auf vergessen?
+Antworten: Daten die in der Blockchain sind, sind für immer in der Blockchain. Daher wird darauf geachtet, dass die Kennzeichen, die für diesen Prototypen verwendet wurden, nicht anderweitig vergeben werden. Sollten die Kennzeichen zukünftig vergeben werden, wird die Blockchain gelöscht.
+
+Frage: Wie sicher ist der Parkausweis?
+Antwort: Durch die Blockchain wird die Sicherheit bzgl. der Rechtmäßigkeit des Parkausweises erhöht.
+
+Frage: Wie kann das abgerufen werden? Per QR-Code?
+Antworten: Ja, im QR-Code steht letztlich nichts anderes, als im Parkausweis auch: Gültigkeit, Kennzeichen, Parkviertel. Die Verkehrsüberwachungskraft muss nun die Informationen abgeleichen, ob sie zum Kennzeichen des abgestellten Fahrzeugs passt.
+
+Der Prototyp wurde im Rahmen es Co-Innovation Projekts mit der Firma Materna erstellt. Die technische Realisierung erfolgte durch die Firmat Materna, der fachliche Input erfolgt über die Stadt. Es wurden verschiedene Bereiche definiert: Prüferbereich, Bürgerbereich, Sacharbeiterbereich
+
+Es folgt die Vorstellung der WebApp. Sie zeigt die gültigen Parkgebiete an. Es können mit Eingabe der jeweilen Kennzeichen weitere Informationen eingeblendet werden.
+
+Es handelt sich um eine dezentrales Modell der Datenhaltung, bei dem dem Intermediär nicht mehr benötigt wird.
+
+Blockchain schafft Transparenz. Der Verlauf der Daten wird nachvollziehbar.

@@ -1,0 +1,51 @@
+*Problemstellung
+
+Die Stadt Wuppertal digitalisiert ihre Prozesse und damit auch die Arbeit. Die Digitalisierung ist unabdingbar, wenn die Verwaltung ihre Aufgaben weiter ausführen will. Es gibt mehr als genug Arbeit für alle Verwaltungsmitarbeiter.
+
+*Wahrnehmung von Andreas Mucke in der Veränderung
+
+- Viele Mitarbeiter der Verwaltung sind der Veränderung abgeneigt. Obwohl keiner mit Sanktionen etc. rechnen muss, sind deutliche Widerstände zu vermerken.
+- Viele Mitarbeiter sind von Selbstorganisation und Eigeninitiative in der Veränderung noch weit entfernt.
+- Mitarbeiter haben Ängste ihr Wissen zu teilen: Wenn ich mein Wissen preisgebe habe ich das nachsehen.
+
+*Sicht der Teilnehmer in der Diskussion
+
+- Die Menschen in der Stadt sind nicht vernetzt. Es wird in Silos gearbeitet und Informationen liegen an verschiedenen Stellen in unterschiedlicher Qualität vor.
+
+*Vorschläge zur Veränderung der Arbeit in der Diskussion
+
+- Der Nutzen der Veränderung muss für Mitarbeiter erkennbar sein.
+- Starke Multiplikatoren in der Verwaltung suchen. Ein gutes Konzept sind "Digitale Lotsen", die beim Umgang mit neuer Technik unterstützen.
+- Bei Veränderung in klassischen Prozessen kann man nicht jeden "mitnehmen". Das muss die Verwaltung aushalten.
+- FÜr neue Prozesse sollte eine Plattform geschaffen werden, bei dem die Mitarbeiter mitwirken können.
+- Selbstorganisation der Mitarbeiter stärken. Aufoktroyierte Veränderungen erzeugen emotionale Widerstände.
+- Digitalisierung ist mehr als Einführung von Technik. Sie benötigt einen Kulturwandel der Führung von der Vorgabe zur Unterstützung
+- Bei der Digitalisierung die IT-Mitarbeiter mit ins Boot holen.
+- Kommune 2.0: Wir brauchen Drehbücher für die Digitale Kommune. Derartige Drehbücher liegen vor und können übersetzt werden.
+- Appelle auf der Vernunftebene erreichen Mitarbeiter nicht: MA haben Angst. Informationen und Fakten reichen nicht.
+- Tipp: Sei selbst der Wandel, den du willst.
+
+*Konkrete Tools/Maßnahmen für Veränderungen
+
+*Barcamp und Open Space
+
+- Kommune 2.0. Die Stadt Freiburg hat mit großem Erfolg ein Barcamp (Open Space) für Veränderungen gemacht.
+- Das Barcamp hat für die Dezernenten zu neuen Einsichten geführt.
+
+Forum Agile Verwaltung
+
+- Eine gute Anlaufstelle für zeitgemäße Veränderung ist das Forum Agile Verwaltung
+- Dort werden neue Konzepte für Arbeit und Veränderung diskutiert und beschrieben.
+- Webseite: https://agile-verwaltung.org/
+
+Parallelität von Digitalen und analogen Prozessen
+Nicht alle Bürger werden/wollen digitale Bürgerservices nutzen. Insbesondere ältere Menschen bevorzugen den persönlichen Kontakt.
+
+- Digitale und Analoge Prozesse auf keinen Fall parallel führen.
+- Der analoge Zugang wie Bürgerservice, Telefon, etc. dient nur dazu, möglichst schnell in den digitalen Kanal zu kommen. Dann wird digital weitergearbeitet.
+
+Zusammenarbeit mit der Stadt Wuppertal
+
+- Hohe und berechtigte Datenschutzanforderungen erschweren Zusammenarbeit Dritter mit Stadt.
+- Unklar ist: Wer übernimmt welche Verantwortungen
+- Wichtige Informationen sind für Projektbeteiligte von außen nicht zugänglich.

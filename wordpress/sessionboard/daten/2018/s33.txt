@@ -1,0 +1,42 @@
+Diskussion / Inhalte / Notizen
+- [Name entfernt] möchte in Urlaub fahren
+- [Name entfernt] möchte gern ein Ingenieursbüro
+- [Name entfernt] möchte gerne Idealisten
+- Open Data Service Center (ODSC)
+  - Open Data Service Team (ODST)
+- Open as a Service
+- Wenn der Entwickler / Freelancer nicht da ist, dann können die Service-Mitarbeiter bei den Kommunen einspringen
+  - Dienstleitungen
+  - kleinere technische Anpassungen
+  - Administration / Verwaltung
+  - Redaktion
+  - Antragschreiben
+  - Management
+  - Fördermittelaquise
+  - Open Data Castings
+- Einnahmequelle
+  - Kommunen
+  - Andere Auftraggeber
+- Wissenstransfermechanismus
+  - vom Entwickler zum ODST
+  - vom ODST zur Kommune
+- Rundumsorglos Paket für Kommunen
+- Schulungsleistungen für Open Data
+- Agentur für Freelance Entwickler
+  - Entwickler ist vergleichbar mit einem Schriftsteller
+- Dem Entwickler ermöglichen den kreativen Raum aufrecht zu erhalten
+- »Die machen ihre Arbeit und die machen sie gut!«
+- Zuklickbare Leistungen — Standardisierte Produkte?
+  - Modularisierung
+- Persönliches Verhältnis
+- Nachhaltigkeit
+- Economy of Scale
+- Entwickler => ODST => Kommune/Kunde
+- Open Data Genossenschaft
+- Als Start Up hochziehen
+- [Name entfernt] als Prototypen
+- So viel zu coden, so wenig Zeit
+- In kleinen Modulen denken
+- IHK für Unternehmensgründung
+- Start Up Hilfe in Anspruch nehmen
+- https://www.viderum.com

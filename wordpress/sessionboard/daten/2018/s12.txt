@@ -1,0 +1,61 @@
+Diskussion / Inhalte / Notizen
+- Zielbildung und Strategieentwicklung sind sehr wichtig.
+- Klassische Strategiepyramide
+  - Vision
+  - Mission
+  - Strategie
+  - Maßnahmen
+- Oft wird bei Strategien nur das Was kommunziert, selten das Wie, sogut wie nie das Warum.
+- Die Annhäherung an das Warum über Was und Wie funktioniert nicht gut:
+- Mehr dazu der fantastische Ted-Talk von Simon Sinek:
+  - https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action?language=de
+
+- Beispiel OpenNRW Strategie für eine schlechte Rationalisierung (Fiktives Beispiel)
+  - Was machen wir: Wir arbeiten in verschiedenen Themenfeldern wie Open Government und Open Data nützliche Handlungsfelder aus.
+  - Wie machen wir das: Wir entwickeln für das Land. Kommunen können sich anschließen
+  - Warum machen wir das: Weil wir eine Digitalstrategie fürs Land braucen
+
+- Beispiel OpenNRW Strategie für eine gute Rationalisiierung (Fiktives Beispiel)
+  - Warum machen wir eine Strategie:
+    - Wir haben die Vision einer kooperativen Verwaltung, bei der Bürger, Unternehmen und Verwaltung gemeinsam an dem Gemeinwohl der Region arbeiten.
+    - Wir machen nicht mehr alles selbst, sondern wir sorgen dafür, dass die Dinge geschehen.
+
+  - Wie machen wir das?
+    - Wir binden aktiv Bürger und Unternehmen in unsere Entscheidungsprozesse ein.
+    - Wir sind demütig und wollen lernen, was Unternehmen und Bürger bewegt.
+
+  - Was machen wir?
+    - Handlungsfeld 1, 2, und 3
+
+*OKR - Objective & Key Results
+
+Wie kann man Visionen und Strategien testbar machen? In klassischen Organisationen werden Planzahlen von "oben" nach "unten" entwickelt und vorgegeben. Daraus entstehen oft Zielvorgaben, die an der Basis auf Widerstand stoßen, unrealistisch sind oder wo nur wenig Einfluß auf die Umsetzbarkeit besteht.
+
+OKR sind auch Planzahlen, aber sie werden von unten nach oben entwickelt.
+
+Das bedeutet, dass die jeweilige Ebene, beispielsweise das Team, nur Kennzahlen entwickelt, die auch durch eigene Leistung umsetzbar sind. Das heißt, es werden keine Kennzahlen erarbeitet, die Auswirkungen messen, sondern Kennzahlen, die eigene leistbare Aktivitäten messen.
+
+Link: http://murakamy.com/okr/
+
+*Beispiel Beschwerdemanagement
+
+In der Session wurde gemeinsam ein Beispiel erarbeitet.
+
+In der Verwaltung möchte das Team für das Beschwerdemanagement erfolgreicher arbeiten. Das Team setzt sich das Ziel, die Anzahl der Beschwerden deutlich zu reduzieren. Dieses Ziel zahlt auf die Strategie der Kooperativen Verwaltung ein.
+
+Zunächst werden die Ursachen für die Beschwerden gesammelt:
+- Baustellen, Staus, Müll, Verunreinigung, Verspätete Reaktion der Verwaltung usw.
+
+Das Team identifziert, dass ein Teil der Beschwerden auf verspätetete Reaktionen auf Beschwerden zurückgehen.
+
+Das Team setzt sich folgende Planzahl für das nächste Quartal:
+50% der Beschwerden erhalten ein direktes und qualifiziertes Feedback.
+
+These: Direkte Rückmeldung und Verscachlichung an den Bürger sorgt für eine Reduktion von Beschweren.
+
+Diskussion
+- Planzahlen, Kennzahlen und auch OKR können manipuliert werden
+- Warum sollte sich ein Team ehrgeizige Ziele setzen?
+- Spannendes Thema und guter Impuls für modernes Verwaltungshandeln.
+
+- Bericht auf der Webseite von André Claaßen zu dem Thema.

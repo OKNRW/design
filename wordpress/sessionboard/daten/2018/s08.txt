@@ -1,0 +1,58 @@
+*Kann man Open Data Projekte nachhaltig über ein Unternehmen instituieren ohne den Open-Gedanken zu verlieren.
+
+Diskussion / Inhalte / Notizen
+- Es gibt viele coole Projekte in der Community
+- Es fehlen aber Mittel/Menschen um diese Projekte dauerhaft zu betreiben
+- Fördermittel laufen aus, Engagement geht verloren
+- Welche Parameter müsste ein OpenData-Unternehmen habe, um nachhaltig zu sein?
+- Es geht nicht darum große Vermögen zu generieren
+- Wie kann man den Betrieb sichern
+- Beispiel: Owncloud
+  - Wenn man »Geld« verdient, kann man auch schnell die OpenSource-Community verprellen
+  - Bei Owncloud wurde dann Nextcloud ausgegründet, um auf den »alten« Pfad zurückzukehren
+- Beispiel: Wikipedia
+  - Tools entstehen, aber ehrenamtliche Einzelpersonen sind nicht nachhaltig
+  - Tools werden von Hauptamtlichen weitergeführt
+- Ernestos Idee: »Opendata Ingeneurs Büro«
+- Beispiel: www.politik-bei-uns.de
+- Wie viel Wertschöpfung will ich erzeugen?
+- Wie sieht die Nutzungsgruppe aus, würden die Kommunen eine Wertschöpfung sehen, Kommunen müssen einen finanziellen (oder ideellen) Wert sehen um sich finanziell zu beteiligen.
+- Durststrecken überbrücken?
+- gGmbH
+  - Geht eine gemeinnützige GmbH, welche Ziele müsste diese verfolgen? Einnahmen für laufende Kosten, aber nicht rein wirtschaftlich orientierte GmbH. Eher die Chance, die Community nicht zu verlieren
+  - Je nach Software/Auftrag schwierig zu rechtfertigen
+- Service-Kräfte einstellen?
+  - Schulungen
+  - Idealisten fehlen?!
+  - Anreize setzen
+    - Es ist wahnsinnig schwierig ein Software-Projekt zu finden, das auf einen selbst passt
+    - Wie kann man es schaffen, dass es nicht mehr darum geht Geld zu bewegen
+  - Open As A Service (OAAS)
+  - Open Data Service Center (ODSC)
+  - Idee einer OpenDAta Job Börse sinnvoll?
+- Behörden-IT vs. IT-Idealisten
+- Beispiel „We Build City in Hamburg“ kommt auch aus der Community.
+  - Kontakt? —> [Kontaktangabe entfernt] , https://we-build.city/
+- »Civic Tech«
+- In Deutschland gibt es zwar eGoverment-Companies, aber (noch) keine Civic-Tech-Companies
+- Bsp. Dortmund, DO-FOSS als Initiative zur Förderung freier und offener Software
+- große Hürde könnten Lizenzen sein
+  - »Non Commercial« verhindert Civic Tech
+- Open Knowledge Foundation, fraglich ist was hier geht. OKF finanziert sich aktuell rein aus Projektgeldern, ist etwas schwierig bei der Frage einer dauerhaften Begleitung von Themen die bisher rein projektgefördert wurden
+- Kleine Firma mit wenig Verwaltungsoverhead
+- Entwickler sind in einer privilegierten Situation
+- Alles billiger zu machen ist nicht die Idee
+- Freelancing skalliert nicht nachhaltig:
+  - Individuelles Wissen wächst
+  - Gute Jobs werden bekannt
+  - Dadurch entstehen neue Jobmöglichkeiten
+  - Dadurch steigt das Risiko
+- Was möchten Idealistische Freelance Entwickler?
+  - Sinn hinter den Projekten
+  - Eigene Projekte durchbringen
+  - Auf Augenhöhe arbeiten
+  - Kein Marketing, keine Verwaltung
+- Genossenschaft
+- Skalierung beachten, geht die Idee auch wenn viele mitmachen …
+- Was alles darf open sein?
+- Wie open kann die Firma unter den rechtlichen Bedingungen sein?

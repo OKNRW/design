@@ -1,0 +1,125 @@
+Thema
+Sessiongeber
+
+Name(n) Manfred Kreische
+
+Diskussion / Inhalte / Notizen
+
+Smart City
+
+Smart City Charta hängt im Raum (Mai 2017)
+
+kurzer Impuls dazu:
+
+https://www.bbsr.bund.de/BBSR/DE/Veroeffentlichungen/Sonderveroeffentlichungen/2017/smart-city-charta-dl.pdf?__blob=publicationFile&v=2
+
+Hier werden die jeweiligen Kapitel kurz vorgestellt
+
+Vorgestellt werden konkrete Projekte aus Köln wie etwa EU Horizon 2030
+
+grow smarter
+2014 Stegerwald Siedlung (Sanierung / Smart HOme / Pilotgebiet) Siedlungsmanagement und MObilitätskonzepte werden da gedacht
+(Car-Sharing, E-Bikes)
+
+Problem: Erhaltungs?GEbiet soll vor Sanierung / Gentrifizierung schützen
+
+Auch die Politik fragt hier nicht nach
+
+Keine Versammlung der Einwohner / Keine Information, die den Namen verdienen würde
+
+Politisch hatte man eine Mietpreisobergrenze festgelegt....
+
+Verweis auf Barcelona: auch hier war der Prozess ähnlich (Miete steigt)
+
+Kritische Diskussion: Keine Versprachlichung der Probleme
+
+Problem der Altersgruppe über 70plus - wie bedienen die die Technik der Smart City ?
+
+Fehlerkultur muss erlaubt sein - aber man muss das auch kommunzieren, dass es Probleme gibt
+
+Smart City ist kein ganz frischer Begriff, kann man auch breit fassen
+
+Worunter leiden so große Städte wie Köln: die großen Technikbetriebe möchten gerne die Städte smart machen und verkabeln
+
+Es ist aber so, dass die Städte "uns" gehören.
+
+Wir möchten das von den OKLabs mehr zum Thema machen unter dem Aspekt der "Open City"
+
+LoRaWan soll vermehrt zum Einsatz kommen.
+
+Braucht wenig Energie, Zugang in öffentlicher Hand, durch offene Protokolle können alle da einsteigen.
+
+Frage; Was können wir denn eigentlich als Zivilgesellschaft dazu beitragen
+
+Die Technikbetriebe planen das an den Bürgern vorbei.
+
+Es ist wichtig, dass die Bürger dabei sind und nicht die Tech-Betriebe Geld verdienen
+
+Wo ist der Ansatz: MEin Leben soll doch einfacher werden - wo findet das statt? Smart City sind doch eher überwachsungsprojekte. Barcelona war auch anfangs ein Closed Shop. Die Nutzung der Stadt müssten einfache werden , nicht die Nutzung der Bürger als Datenlieferanten. Das kann nicht Sinn und Zweck des SM sein.
+
+ÖPNV, Mobilität etc. wäre der Ansatz.
+
+Natürlich ist das Überwachung: aber das ist doch nicht negativ, die werden erst dann negativ, wenn sie missbraucht werden.
+
+Die Miete steigt durch einen anderen Punkt: Sanierung ist der Grund.
+
+Kontroverse Diskussion dazu:
+
+Industrienormen als geschlossene Systeme vs. Open-Gedanken - ist das noch zeitgemäß
+
+Business-Cases - da hapert es dran.
+
+(als Beispiel wird immer das Lichtanmachen durch Klatschen angeführt)
+
+Diskussion der "Pflege" als Notwendigkeit, dies smart zu machen, um Kosten zu sparen
+
+Satellitendaten = wie kann man die als Satellitendaten nutzen, um Energie zu sparen?
+Rotterdam = Daten von Industreie, Staat und Wirtschaft speist man in einen Topf und kann alles zusammen nutzen
+
+Mensch vs. Technik ist nicht das Ziel , sondern zeigen, wie und wo man Nutzen schafft
+
+auch in Fragen der Beteiligung
+
+Regensensoren als Beispiel für die Entscheidung jedes Einzelnen: Entscheiden, ob man das haben will oder nicht.
+Smart City heißt, das es KEINE Entscheidung von oben sein darf, sondern von unten kommen muss
+
+wir brauchen eine gesonderte VorteilsKommunikation
+
+wenn ich über neue Produkte nachdenke: muss ich sagen, welchen Nutzung die Technik hat
+
+Die Leute haben Angst vor derm Thema Digitaliseierung, weil sie nicht verstehen, was dahinter steht. (Arbeitsstlellen fallen weg)
+
+Neue Prozesse sollen entstehen: LEbensqualität sowohl privat als auch gesellschaftlich
+
+Das Ganze muss finanziert werden.
+
+Die Interessenslage ist unterschiedlich zwischen BEteiligung und dem Wunsch geführt werden zu wollen
+
+Kommunen verfolgen unterschiedliche Intentionen.
+Etwa LoRaWan Netze, die wenigseten Entscheide wissen darum
+
+Problem der Kommunalpolitik: Nichtwissen / Unkenntnis - dann haben TechnologieUnternehmen den Vorteil, dass sie sagen, mache ich euch - kostet nur Geld.
+
+wir sind in einer sich schnell ändernden Welt: etwa Luftdatenmessung
+
+Wir fangen jetzt an zu spielen, da darf die Latte nicht zu hoch sein, um zu diskutieren.
+
+Luftqualität in Köln = soll gemessen werden - aber wir kriegen das LaNuF da nicht rein - Bürgerhandmessung
+
+Wir müssen anfangen, die Möglichkeiten auszuprobeierne (Spielerisch)
+
+Wir müssen auch mit Fehlern klarkommen
+
+Daten: Daten gehören den Bürgern. Wir leben in einer Welt, in denen wir die Daten zur Verfügung stellen.
+
+Wem gehören die Daten - die Diskussion beginnen!!!
+
+Die Wenigen bewirken viel
+
+Wir dürfen unsere Anstrengungen nicht wengier werden lassen
+
+Selbstwirksamkeit fördern und die Kompetenz der Menschen in den Vordergrund rücken
+
+(ein technisches Thema nach dem anderen wird dem Geld und den Wenigen überlassen: Das beginnt bei Glasfaser,das geht über Smart City und wird sich bei 5G fortsetzen
+
+SmartCity darf nicht den „großen Firmen“ überlassen werden. Vor allem darf es nicht nur Leuten überlassen werden, die damit Geld verdienen

@@ -1,0 +1,138 @@
+Diskussion / Inhalte / Notizen
+Intro:
+- Landesregierung arbeitet an Open Data Gesetz, dies ist vielen der Teilnehmenden bekannt.
+- Warum ist es noch nicht da? Gesetzesentwurf ist mit den Ressorts auf Arbeitsebene abgestimmt, aber noch nicht von Kabinett gesehen. Deswegen gibt es noch keinen öffentlichen Entwurf.
+- Es handelt sich um einen Artikel im EGovGNRW. Daran wird zurzeit gearbeitet.
+- Es wird noch auf Klärungen in anderen Bereichen des EGovG gewartet, bis das weiter gehen kann
+- Es wird dann neben der Verbändeanhörung auch noch eine Online-Konsultationgeben
+- Beim letzten BarCamp haben wir Session gegeben, um Input zu gesetz zu erhalten --> viel davon wurde im Gesetzesentwurf eingebracht
+- Flughöhe eines Gesetzestextes verstehen: kein Raum für konkrete Maßnahmen der Umsetzung wie "gemeinsame Standards schaffen"
+  - gab viele Rückmeldungen auf dieser Ebene
+- Daher die Frage: Wo wollen wir eigentlich hin und was müssen wir bei der Umsetzung bedenken?
+  - Also was wäre anders in Zukunft, wenn es umgesetzt ist? Dies möglichst konkret
+- Wir wollen heute ein Bild entwickeln, das durch Teilnehmenden in drei Gruppen erarbeitet wird.
+
+Diskussionsfragen - Ein Open Data Gesetz für NRW:
+- Was istdann anders?
+- ...und für wen?
+- Was sollanders sein?
+- Was ist leichter?
+- Was zeigt der Blick in die Praxis?
+- Welche Vision steckt dahinter?
+
+Tisch X: (nicht repräsentativ)
+Als Beispiel diskutieren wir Stadtentwicklung / Quartiersentwicklung
+auch Pläne der Architektur (oft Preisgewinner) zur Dokumentation online stellen
+
+Was wird besser mit dem Open Data GEsetz?
+Dokumentation solcher Planungsprozesse archivieren und langfristig als Balupause nehmen
+Bürger, Politik, Verwaltung arbeiten zusammen
+
+Welche Vision steckt dahinter?
+Daten der Verwaltung bereit zu stellen, damit die genutzt werden können
+Gesetz bezieht sich auf Verwaltung
+Auf EU-Ebene wird die Debatte weiter gespannt: auch an die Wirtschaft
+ist es spannend, die Wirtschaft mit einzubeziehen, etwa in Fragen der KI - wer darf es dann nutzen?
+
+  Kritisches Beispiel: DigitalHub Aachen
+  Open Data und deren Nutzung in der Wirtschaft
+
+Vision: Arbeitsgruppen im wirklichen Sinne eines Hubs, das aber auch die Bevölkerung einbezieht
+Kritisch: es ist nicht "die Bevölkerung,", sondern in der Regel die Experten, die Spezialisten, die zusammen kommen
+es geht aber darum, dass es eine breite Bevölkerung erreicht und der Eindruck uvermittelt werden kann, real teilzuhaben
+
+Community-Building ist das Hauptproblem
+
+Lernen ist wichtig, Wie komme ich an die Daten? (Oder besser: Information) Einbettung in einen Kontext ist am wirksamsten
+Infos, die mich gerade in einem großen Kontext interessieren (meist dann kommunal)
+
+Befähigung schaffen? Oder Daten anders aufbereiten ? (Rohdaten?) sind nicht alles
+Die Bürgerschaft will keine Rohdaten, sondern will es konkreter: Wie sind die Zulassungsdaten zu Dieselfahrzeugen? (Beispiel)
+Die Profis wissen genau, wie man an die Daten kommt.
+Es fehlt an Transformatoren, die aber nicht die gleichen Befähigungen haben wie Redaktionen
+
+Bürger wollen keine Bittsteller sein
+es ärgert, wenn man erst das IFG beanpruchen muss, das aber damit auch eine Verknappung an Zugang bedeutet
+Warum kann man denn nicht direkt das Miniterium anfragen?
+Bürger sollen wieder das Gefühl der Transparenz und der Selbstwirksamkeit haben
+Übergangsfristen von 15 Jahren sind albern = meistens nach Wahlterminen
+so wird nichts evalutiert
+Gewissheit wieder schaffen; Man könnte ja informiert sein, wenn man es denn wollte
+Open by Default.
+
+Wer eine Vision erstellt, muss auch nochmal einen Blick auf den Status Quo richten, wo die Fehlerquellen liegen dafür, dass wir
+eben keine Transparenz haben und das Gefühl der Ohnmacht immer mehr Raum greift.
+
+Pegelstände im Rhein etwa sind heute ganz wichtige Infos = relevante Daten kommen durch Vreänderung der Welt auf, von denen
+man heute noch nicht wusste, dass sie Relevanz haben werden.
+
+Was sind wichtige Daten = womit fange ich an (Bedarfe aus der Community oder der Bevölkerung)
+
+Schaffen es die drei Tisch, ein gemeinsames Bild an die Wand bringt?
+
+Post it´s nach vorne. :-)))
+
+Siehe Schaubild --> https://ifokgmbh-my.sharepoint.com/:i:/g/personal/yasmin_hameed_ifok_de/EZ-tLoZVigBOrjh3DAJbOPIBEHmwd70JaWqvlSCUOM3w6g?e=Gfepdk
+
+Vision:
+technische Aspekte
+Selbstwirksamkeit der Bürgerschaft herstellen
+
+Leichter
+
+Was ist dann anders?
+
+Community-Building
+man weiß, woher man Daten bekommt
+
+soll anders sein?
+soziale Praxis: es ist in der GEsellschaft verankert (Open)
+Anschluss für Kulturwandel
+Bedarfs - und Mängelliste (müsste mal jemand machen)
+
+neue Frage aufgemacht: Wo hakt es denn eigentlich, dass es das Gesetz noch nicht gibt?
+
+Interessanter Beitrag: Open Data hat auch Auswirkungen auf andere Gesetze: Etwa Luftdaten: ist ablesbar, dass die Luft in den Quartieren verpestet ist, zieht da keiner mehr hin (Immobilienmakler sind also gegen Öffnung) - vielleicht erhöht dann auch noch die Krankenkasse dort die Beiträge ?
+
+Zusammenführung (gemeinsames Bild):
+
+Was istdann anders?
+- Daten sind einfach und leicht auffindbar
+- Open Data Angebote sind breiter Öffentlichkeit bekannt
+- Wissen, wie man an Informationen kommt, ist verbreitet
+- Community Building leichter
+
+...und für wen?
+
+Was sollanders sein?
+- verpflichtender Standardkatalog für Kommunen
+- keine redundante Datenerhebung
+- einfacher und kostengünstiger Datenaustausch über Ressorts hinweg
+- Transaktionshürdern verringert
+- Gesetz soll neue soziale Praxis anstoßen
+
+Was ist leichter?
+- CC by O
+- Minimum: Rohdaten
+- Bürokratieabbau + Planungssicherheit
+- Kontrolle Steuergelder
+
+Was zeigt der Blick in die Praxis?
+- Bearbeitungsfrist wichtig für Umsetzung
+
+Welche Visionsteckt dahinter?
+- Transparenzgesetz
+- Dialog auf Augenhöhe (Verwaltung mit Bürger)
+- Open by Default --> Nutzungsrechte mitdenken
+- Daten und Dokumente sind vollständig
+- Bürger nicht als Bittsteller, sondern im Bewusstsein --> Selbstwirksamkeit
+- Partizipation <--> Bürgerzufriedenheit
+
+Sonstiges/Offen:
+- Wer kann es denn erlassen?
+- Grenzen kommunaler Selbstverwaltung
+- Mehrwert: Geltungsbereich muss definiert werden
+
+Learnings/Was nimmt GS mit?
+- Nutzen für Verwaltung (z.B. Datenaustausch, redundante Datenhaltung)
+- Bekanntheit und Wissen: da ist vie zu tun; wir sind aber auch in der Pflicht, die Daten so bereitzustellen, dass sie gut genutzt werden können
