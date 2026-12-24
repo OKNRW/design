@@ -31,6 +31,7 @@ inc/fuss.php            Fußbereich als Abschlusskarte (ab 0.13): eigener Fuß n
                         nur in der Standardsprache; Filter oknrw_fuss_spalten, oknrw_fuss_recht, oknrw_fuss_lizenz
 inc/seitenkopf.php      Einheitlicher Seitenkopf (ab 0.14): Kicker mit dem Menübereich über dem Seitentitel von Betheme;
                         Filter oknrw_kopf_bereiche, oknrw_kopf_bereich
+inc/anmeldung.php       Anmeldefeld als Shortcode ok_login (ab 0.22); Rückkehr zur Seite bei falschen Zugangsdaten
 inc/beitrag.php         Abschluss unter Blogbeiträgen (ab 0.11)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
                         ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6;

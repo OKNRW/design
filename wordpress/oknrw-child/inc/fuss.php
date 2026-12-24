@@ -117,6 +117,7 @@ add_action('wp_footer', function () {
 		'Impressum'         => '/institut/impressum/',
 		'Datenschutz'       => '/institut/datenschutz/',
 		'Cookie-Richtlinie' => '/cookie-richtlinie-eu/',
+		'Login'             => '/login/', // ab 0.22, erscheint erst mit der veröffentlichten Seite
 	));
 	$lizenz = (string) apply_filters('oknrw_fuss_lizenz', '');
 	$transparenz = oknrw_child_fuss_ziel('/transparenzinformationen/');

@@ -698,3 +698,17 @@ body:has(.ok-section--abschluss) .ok-footer--karte{background:var(--ok-bg-mint)}
 @media (max-width:960px){.ok-jahresliste__zeile{grid-template-columns:96px minmax(0,1fr)}.ok-jahresliste__verweise{grid-column:2;margin-top:0}}
 @media (max-width:720px){.ok-jahresliste__zeile{grid-template-columns:minmax(0,1fr)}.ok-jahresliste__verweise{grid-column:1}}
 @media (prefers-reduced-motion:reduce){.ok-jahresliste__beitraege summary .ok-icon{transition:none}}
+
+/* ---- Login (Version 0.22, Entscheidung 89) ----
+   Anmeldefeld für WordPress: weiße Karte mit zwei Feldern, einer Checkbox und einem Button. Steht auf Weiß oder auf
+   einer Sektionsfläche, deshalb mit feinem Rahmen statt Schatten. */
+.ok-login{display:flex;flex-direction:column;gap:var(--ok-space-6);width:100%;max-width:480px;margin:0;padding:var(--ok-space-8);box-sizing:border-box;border:1px solid var(--ok-border-subtle);border-radius:var(--ok-radius-lg);background:var(--ok-bg-base);text-align:left}
+.ok-login .ok-field{max-width:none}
+.ok-login .ok-choice{align-items:center;min-height:var(--ok-ziel-min)}
+.ok-login .ok-choice input{margin:0}
+.ok-login__aktionen{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ok-space-4) var(--ok-space-6)}
+.ok-login__aktionen .ok-link{position:relative}
+.ok-login__aktionen .ok-link::after{content:"";position:absolute;inset:-10px -4px}
+.ok-login__status{display:flex;gap:var(--ok-space-3);margin:0}
+.ok-login__status .ok-icon{width:24px;height:24px;margin-top:2px;color:var(--ok-text-success)}
+@media (max-width:480px){.ok-login{padding:var(--ok-space-6) var(--ok-space-4)}.ok-login__aktionen .ok-btn{width:100%}}

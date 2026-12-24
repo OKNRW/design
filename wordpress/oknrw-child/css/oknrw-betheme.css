@@ -2725,3 +2725,19 @@ body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose :is(h4, h5) {
   border-radius: var(--ok-radius-base);
   box-shadow: var(--ok-shadow-menu);
 }
+
+/* 5.5 Anmeldefeld [ok_login] (ab 0.22). Betheme setzt für Felder feste Breite, Außenabstand, eckige Kanten und 15 px
+   Schrift, für Labels einen Abstand nach unten und unterstreicht Links; hier gelten die Maße der Komponente. */
+.ok-login .ok-input {
+  width: 100%;
+  margin: 0;
+  border-radius: var(--ok-radius-base);
+  font-size: var(--ok-font-size-fliesstext);
+}
+.ok-login .ok-label,
+.ok-login .ok-choice {
+  margin: 0;
+}
+body #Content .ok-login a {
+  text-decoration: none;
+}
