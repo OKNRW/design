@@ -36,6 +36,8 @@ inc/suche.php           Suche (ab 0.23): Lupe und Suchleiste im Kopf, Shortcode 
                         ausgenommen; Filter oknrw_suche_intern
 search.php              Suchergebnisse (ab 0.23), ersetzt die Vorlage von Betheme
 inc/zwischenspeicher.php  HTML-Seiten nicht im Browser zwischenspeichern (ab 0.23.1); Filter oknrw_html_nicht_zwischenspeichern
+inc/umleitung.php        Alte Adressen der Veranstaltungsseiten (ab 0.25.3): leitet /veranstaltungen/offene-kommunen-nrw-… samt Unterseiten
+                        nach /vergangene-veranstaltungen/ um, nur wenn die alte Adresse „Nicht gefunden“ ergäbe
 inc/beitrag.php         Kopf über (ab 0.24) und Abschluss unter Blogbeiträgen (ab 0.11)
 inc/gastautor.php       Feld „Gastautor*in“ im Beitragseditor (ab 0.25)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
