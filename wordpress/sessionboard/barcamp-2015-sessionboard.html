@@ -2473,13 +2473,13 @@ language
 lang_lbl
 * id: uid -&gt; id
 * lang_id: language -&gt; id
-* lbl_ref: [table] -&gt; id
+* lbl_ref: &#91;table] -&gt; id
 * lbl_screen: string (angezeigter text)
 
 lang_lbl_system
 * id: uid -&gt; id
 * lang_id: language -&gt; id
-** [id &quot;deutsch&quot;]
+** &#91;id &quot;deutsch&quot;]
 * ref
 ** lbl_url
 * screen
@@ -2492,9 +2492,9 @@ info_main
 * updated_date: datetime
 * updated_by: user_id
 * typ: selects -&gt; select_id
-* comment_date: text [hinweise zu den daten und öffnungszeiten]
-* comment: text [hinweise zum datensatz allgemein]
-* tags: string [comma seperated]
+* comment_date: text &#91;hinweise zu den daten und öffnungszeiten]
+* comment: text &#91;hinweise zum datensatz allgemein]
+* tags: string &#91;comma seperated]
 
 lists
 * id: uid -&gt; id
@@ -2520,7 +2520,7 @@ tags
 * updated_by: user_id
 * value: string
 
-[datumsangabe]
+&#91;datumsangabe]
 
 dates
 * id: uid
@@ -2530,9 +2530,9 @@ dates
 * updated_by: user_id
 * item_id: info_main -&gt; id
 * typ: (0 -&gt; onetime, 1 -&gt; daily, 2 -&gt; weekly, 3 -&gt; monthly, 4 -&gt; annual)
-* frequency: int [gibt an, in welchem rhythmus bei typ = 1 -4)
-* start: date [opt.]
-* close: date [opt.]
+* frequency: int &#91;gibt an, in welchem rhythmus bei typ = 1 -4)
+* start: date &#91;opt.]
+* close: date &#91;opt.]
 * weekday: (0 -&gt; mon,...6 -&gt; sun)
 * time_start: time
 * time_close: time
@@ -2544,10 +2544,10 @@ contact
 * updated_date: datetime
 * updated_by: user_id
 * item_id: info_main -&gt; id
-* salutation: salutation_id [aus selects]
+* salutation: salutation_id &#91;aus selects]
 * first_name: string
 * last_name: string
-* title: title_id [aus selects]
+* title: title_id &#91;aus selects]
 
 contact_address
 * id: uid
@@ -2562,7 +2562,7 @@ contact_address
 * address_3: string
 * postal_code: string
 * city: string
-* geo_code: [gps]
+* geo_code: &#91;gps]
 
 contact_data
 * id: uid
@@ -2573,7 +2573,7 @@ contact_data
 * item_id: info_main -&gt; id
 * contact_id: contact -&gt; id
 * typ: (url -&gt; lbl_url, email -&gt; lbl_email, phone -&gt; lbl_phone)
-* entry: string [eingabeformat wird durch formular sichergestellt, verwendung regex o.ä.]
+* entry: string &#91;eingabeformat wird durch formular sichergestellt, verwendung regex o.ä.]
 
 - funktionsfragen
 
@@ -2738,13 +2738,13 @@ language
 lang_lbl
 * id: uid -&gt; id
 * lang_id: language -&gt; id
-* lbl_ref: [table] -&gt; id
+* lbl_ref: &#91;table] -&gt; id
 * lbl_screen: string (angezeigter Text)
 
 lang_lbl_system
 * id: uid -&gt; id
 * lang_id: language -&gt; id
-** [id &quot;deutsch&quot;]
+** &#91;id &quot;deutsch&quot;]
 * ref
 ** lbl_url
 * screen
@@ -2757,9 +2757,9 @@ info_main
 * updated_date: datetime
 * updated_by: user_id
 * typ: selects -&gt; select_id
-* comment_date: text [Hinweise zu den Daten und Öffnungszeiten]
-* comment: text [Hinweise zum Datensatz allgemein]
-* tags: string [comma seperated]
+* comment_date: text &#91;Hinweise zu den Daten und Öffnungszeiten]
+* comment: text &#91;Hinweise zum Datensatz allgemein]
+* tags: string &#91;comma seperated]
 
 lists
 * id: uid -&gt; id
@@ -2785,7 +2785,7 @@ tags
 * updated_by: user_id
 * value: string
 
-[Datumsangabe]
+&#91;Datumsangabe]
 
 dates
 * id: uid
@@ -2795,9 +2795,9 @@ dates
 * updated_by: user_id
 * item_id: info_main -&gt; id
 * typ: (0 -&gt; onetime, 1 -&gt; daily, 2 -&gt; weekly, 3 -&gt; monthly, 4 -&gt; annual)
-* frequency: int [gibt an, in welchem Rhythmus bei typ = 1 -4)
-* start: date [opt.]
-* close: date [opt.]
+* frequency: int &#91;gibt an, in welchem Rhythmus bei typ = 1 -4)
+* start: date &#91;opt.]
+* close: date &#91;opt.]
 * weekday: (0 -&gt; Mon,...6 -&gt; Sun)
 * time_start: time
 * time_close: time
@@ -2809,10 +2809,10 @@ contact
 * updated_date: datetime
 * updated_by: user_id
 * item_id: info_main -&gt; id
-* salutation: salutation_id [aus selects]
+* salutation: salutation_id &#91;aus selects]
 * first_name: string
 * last_name: string
-* title: title_id [aus selects]
+* title: title_id &#91;aus selects]
 
 contact_address
 * id: uid
@@ -2827,7 +2827,7 @@ contact_address
 * address_3: string
 * postal_code: string
 * city: string
-* geo_code: [GPS]
+* geo_code: &#91;GPS]
 
 contact_data
 * id: uid
@@ -2838,7 +2838,7 @@ contact_data
 * item_id: info_main -&gt; id
 * contact_id: contact -&gt; id
 * typ: (url -&gt; lbl_url, email -&gt; lbl_email, phone -&gt; lbl_phone)
-* entry: string [Eingabeformat wird durch Formular sichergestellt, Verwendung Regex o.ä.]
+* entry: string &#91;Eingabeformat wird durch Formular sichergestellt, Verwendung Regex o.ä.]
 
 - Funktionsfragen
 
@@ -3362,8 +3362,10 @@ Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Prog
     function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
       try{localStorage.setItem('oksp15-view',v);}catch(e){}}
     var saved=null;try{saved=localStorage.getItem('oksp15-view');}catch(e){}
-    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
-    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+    var breit=window.matchMedia('(min-width:1000px)');
+    function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
+    anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}
+    views.forEach(function(b){b.addEventListener('click',function(){saved=b.getAttribute('data-view');setView(saved);});});
 
     /* Filter */
     function matches(c){

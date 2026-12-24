@@ -23,10 +23,14 @@ HTML-Snippets für einen WordPress-Block „Individuelles HTML“. Jede Datei en
 | `barcamp-2013-sessionboard.html` | Sessionboard 2013, erzeugt aus `daten/` |
 | `sessionboard-bauen.mjs` | Baut ein Board aus `daten/barcamp-SCHLUESSEL.json` nach dem Muster von 2026 |
 
-Einfügen: Datei über „Raw“ öffnen, alles markieren (Strg+A), kopieren und im Block einfügen.
+Auf oknrw.de steht jedes Board auf einer eigenen Unterseite `sessionplan` der jeweiligen Veranstaltung. Aufbau und Adressen: `inhalte/seiten/bauplan-sessionplaene-0.25.md` im Repository oknrw-website.
+
+Einfügen von Hand: Datei über „Raw“ öffnen, alles markieren (Strg+A), kopieren und im Block einfügen.
 
 Hinweise
 - Die Skripte enthalten keine Backslashes, weil WordPress sie beim Speichern entfernen kann.
+- Eckige Klammern in den Texten stehen als `&#91;`, damit WordPress Stellen wie `[table]` nicht als Shortcode liest.
+- Ab 1000 px Breite zeigen die Boards das Raster, darunter die Liste. Das gilt auch beim Drehen eines Tablets.
 - Jedes Board hat eine eigene ID (`oksp` für 2026, sonst `oksp` mit Jahr, zum Beispiel `oksp24`; dazu `oksp21odd` und `oksp18kogk`). Verschiedene Boards können auf einer Seite stehen. Ausnahme: `barcamp-2025-notizen.html` und `barcamp-2025-sessionboard.html` tragen beide `oksp25` und dürfen nicht zusammen eingesetzt werden.
 - Daten 2025: Zeiten, Räume, Karten und Hashtags vom Foto des Sessionboards; Mitschriften aus der Seite „Rückblende OKNRW-Barcamp 2025“ (Stand 2026-11-25). Auf dem Foto sind 11:00 und 12:00 Uhr zu 11:15 und 12:15 Uhr überschrieben. Zwei Hashtags (Sessions 1 und 2) sind nicht lesbar und fehlen.
 - Daten 2024: Karten und Räume vom Foto des Sessionboards, abgeglichen mit dem Zeitplan auf barcamps.eu; Mitschriften aus den Pads auf barcamps.eu (Stand 2026-12-23). Die Nummern der Sessions 2024 sind nachträglich vergeben, auf dem Board standen keine. ID `oksp24`.

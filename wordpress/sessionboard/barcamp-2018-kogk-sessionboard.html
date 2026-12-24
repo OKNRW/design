@@ -364,8 +364,10 @@ nach der Klärung der Begriffe und der Feststellung, das die DSGVO den Umgang mi
     function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
       try{localStorage.setItem('oksp18kogk-view',v);}catch(e){}}
     var saved=null;try{saved=localStorage.getItem('oksp18kogk-view');}catch(e){}
-    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
-    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+    var breit=window.matchMedia('(min-width:1000px)');
+    function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
+    anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}
+    views.forEach(function(b){b.addEventListener('click',function(){saved=b.getAttribute('data-view');setView(saved);});});
 
     /* Filter */
     function matches(c){

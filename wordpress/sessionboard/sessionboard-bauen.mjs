@@ -26,7 +26,8 @@ const ohnePlan = !mehrtaegig && !daten.spalten;
 const tage = daten.tage ?? [{ spalten: daten.spalten ?? [], ende: daten.ende }];
 const tagVon = (s) => tage[(s.tag ?? 1) - 1];
 
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Eckige Klammern als Zeichenverweis, damit WordPress Stellen wie [table] nicht als Shortcode liest.
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/\[/g, '&#91;');
 
 // Webadressen verlinken; Satzzeichen und überzählige Klammern am Ende gehören nicht zur Adresse.
 function mitLinks(text) {
@@ -199,6 +200,13 @@ unten = ersetze(unten, "getItem('oksp-view'", `getItem('${id}-view'`);
 unten = ersetze(unten, '/^#oksp-/', `/^#${id}-/`);
 unten = ersetze(unten, '#oksp-s5', `#${id}-s5`);
 unten = ersetze(unten, '>Pad öffnen<svg', `>'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg`);
+// Ansicht auch beim Drehen des Tablets oder Verkleinern des Fensters anpassen.
+unten = ersetze(unten,
+  `if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}`,
+  `var breit=window.matchMedia('(min-width:1000px)');
+    function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
+    anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}`);
+unten = ersetze(unten, `setView(b.getAttribute('data-view'));`, `saved=b.getAttribute('data-view');setView(saved);`);
 if (!mehr) unten = ersetze(unten, 'mt.addEventListener', 'if(mt)mt.addEventListener');
 if (unten.includes('\\')) throw new Error('Das Skript enthält einen Backslash; WordPress kann ihn entfernen.');
 

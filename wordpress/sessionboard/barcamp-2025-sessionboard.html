@@ -204,7 +204,7 @@ f) hat man freiheiten bzgl datenaustausch zwischen den systemen, in welchen spra
 
 g) in wuppertal gründet sich ggf eine eg für weltladen - ab wann würde es sich lohnen, da mitzumachen? antwort pro peace: traum wäre, dass vorbereitete lösung für datei, mail, nutzerverwaltung per knopfdruck von genossenschaft bereitgestellt wird für preis x, da muss man hin - ohne dass kunden die systeme verstehen müssen.
 
-h) idee, dass sich mehrere kleine vereine mit mittelgroßen anforderungen treffen, um anforderung für ein solches paket zu besprechen: jan ulrich hasecke, [kontaktangabe entfernt]; www.hostsharing.net
+h) idee, dass sich mehrere kleine vereine mit mittelgroßen anforderungen treffen, um anforderung für ein solches paket zu besprechen: jan ulrich hasecke, &#91;kontaktangabe entfernt]; www.hostsharing.net
 
 debatte: sind oss lösungen für vereinsmitglieder attraktiv? oder wollen alle microsoft, weil sie es von der arbeit kennen, wirkt wie software zweiter klasse
 
@@ -234,7 +234,7 @@ f) Hat man Freiheiten bzgl Datenaustausch zwischen den Systemen, in welchen Spra
 
 g) In Wuppertal gründet sich ggf eine eG für Weltladen - ab wann würde es sich lohnen, da mitzumachen? Antwort Pro Peace: Traum wäre, dass vorbereitete Lösung für Datei, Mail, Nutzerverwaltung per Knopfdruck von Genossenschaft bereitgestellt wird für Preis X, da muss man hin - ohne dass Kunden die Systeme verstehen müssen.
 
-h) Idee, dass sich mehrere kleine Vereine mit mittelgroßen Anforderungen treffen, um Anforderung für ein solches Paket zu besprechen: Jan Ulrich Hasecke, [Kontaktangabe entfernt]; www.hostsharing.net
+h) Idee, dass sich mehrere kleine Vereine mit mittelgroßen Anforderungen treffen, um Anforderung für ein solches Paket zu besprechen: Jan Ulrich Hasecke, &#91;Kontaktangabe entfernt]; www.hostsharing.net
 
 Debatte: Sind OSS Lösungen für Vereinsmitglieder attraktiv? Oder wollen alle Microsoft, weil sie es von der Arbeit kennen, wirkt wie Software zweiter Klasse
 
@@ -1783,8 +1783,10 @@ Ergänzung im OFF: Gibt es ja schon mehr oder weniger mit PeerTube - Kanäle kan
     function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
       try{localStorage.setItem('oksp25-view',v);}catch(e){}}
     var saved=null;try{saved=localStorage.getItem('oksp25-view');}catch(e){}
-    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
-    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+    var breit=window.matchMedia('(min-width:1000px)');
+    function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
+    anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}
+    views.forEach(function(b){b.addEventListener('click',function(){saved=b.getAttribute('data-view');setView(saved);});});
 
     /* Filter */
     function matches(c){

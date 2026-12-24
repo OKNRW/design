@@ -1784,8 +1784,10 @@ Die Debattenkultur im Beirat hat sich deutlich gebessert. Aber es fehlt die Mög
     function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
       try{localStorage.setItem('oksp22-view',v);}catch(e){}}
     var saved=null;try{saved=localStorage.getItem('oksp22-view');}catch(e){}
-    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
-    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+    var breit=window.matchMedia('(min-width:1000px)');
+    function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
+    anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}
+    views.forEach(function(b){b.addEventListener('click',function(){saved=b.getAttribute('data-view');setView(saved);});});
 
     /* Filter */
     function matches(c){

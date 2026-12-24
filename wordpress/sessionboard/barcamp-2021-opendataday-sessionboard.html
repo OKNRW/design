@@ -183,7 +183,7 @@ wie können wir eine gegenerzählung zu neoliberalen konzepten finden?
 
 dokumentation der session
 
-- [für den diskurs wären quellen gut, was diese &quot;neoliberalen konzepte&quot; sein sollen]+2 https://de.wikipedia.org/wiki/neoliberalismus [die frage bezog sich auf diese konzepte in bezug auf die open szene, schon klar was neoliberalismus ist :)]
+- &#91;für den diskurs wären quellen gut, was diese &quot;neoliberalen konzepte&quot; sein sollen]+2 https://de.wikipedia.org/wiki/neoliberalismus &#91;die frage bezog sich auf diese konzepte in bezug auf die open szene, schon klar was neoliberalismus ist :)]
 
 gentrifizierung definition
 
@@ -334,7 +334,7 @@ Wie können wir eine Gegenerzählung zu neoliberalen Konzepten finden?
 
 Dokumentation der Session
 
-- [Für den Diskurs wären Quellen gut, was diese &quot;neoliberalen Konzepte&quot; sein sollen]+2 <a href="https://de.wikipedia.org/wiki/Neoliberalismus" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Neoliberalismus</a> [die frage bezog sich auf diese konzepte in bezug auf die open szene, schon klar was Neoliberalismus ist :)]
+- &#91;Für den Diskurs wären Quellen gut, was diese &quot;neoliberalen Konzepte&quot; sein sollen]+2 <a href="https://de.wikipedia.org/wiki/Neoliberalismus" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Neoliberalismus</a> &#91;die frage bezog sich auf diese konzepte in bezug auf die open szene, schon klar was Neoliberalismus ist :)]
 
 Gentrifizierung Definition
 
@@ -488,7 +488,7 @@ sebastian haselbeck ( bundeskanzleramt)
 wie sind die bisherigen erfahrungen nrws mit seinen drei commitments im 2. nap der ogp und was ist für den 3. nap geplant?
 sandra schlesiger (mwide nrw)
 
-- frau schlesiger, open.nrw / ministerium für wirtschaft, innovation, digitalisierung und energie des landes nordrhein-westfalen [kontakt: https://open.nrw/kontakt ]
+- frau schlesiger, open.nrw / ministerium für wirtschaft, innovation, digitalisierung und energie des landes nordrhein-westfalen &#91;kontakt: https://open.nrw/kontakt ]
 
 präsentationen:
     https://cloud.oknrw.de/index.php/s/yxwne28sda36ptf
@@ -642,7 +642,7 @@ Sebastian Haselbeck ( Bundeskanzleramt)
 Wie sind die bisherigen Erfahrungen NRWs mit seinen drei Commitments im 2. NAP der OGP und was ist für den 3. NAP geplant?
 Sandra Schlesiger (MWIDE NRW)
 
-- Frau Schlesiger, Open.NRW / Ministerium für Wirtschaft, Innovation, Digitalisierung und Energie des Landes Nordrhein-Westfalen [Kontakt: <a href="https://open.nrw/kontakt" target="_blank" rel="noopener">https://open.nrw/kontakt</a> ]
+- Frau Schlesiger, Open.NRW / Ministerium für Wirtschaft, Innovation, Digitalisierung und Energie des Landes Nordrhein-Westfalen &#91;Kontakt: <a href="https://open.nrw/kontakt" target="_blank" rel="noopener">https://open.nrw/kontakt</a> ]
 
 Präsentationen:
     <a href="https://cloud.oknrw.de/index.php/s/YxWnE28Sda36PTF" target="_blank" rel="noopener">https://cloud.oknrw.de/index.php/s/YxWnE28Sda36PTF</a>
@@ -2728,8 +2728,10 @@ Kollaborative Mitschrift:
     function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
       try{localStorage.setItem('oksp21odd-view',v);}catch(e){}}
     var saved=null;try{saved=localStorage.getItem('oksp21odd-view');}catch(e){}
-    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
-    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+    var breit=window.matchMedia('(min-width:1000px)');
+    function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
+    anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}
+    views.forEach(function(b){b.addEventListener('click',function(){saved=b.getAttribute('data-view');setView(saved);});});
 
     /* Filter */
     function matches(c){
