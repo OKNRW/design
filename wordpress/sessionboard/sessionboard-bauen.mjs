@@ -83,8 +83,14 @@ ${mehrtaegig ? `#${id} .oksp-day{font-family:var(--oksp-head);font-weight:700;fo
 ` : ''}${ohnePlan ? `#${id} .oksp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
 ` : ''}`;
 
+// Weiche Trennzeichen für lange Wörter; nicht jeder Browser kennt deutsche Trennregeln (Liste: daten/trennungen.txt).
+const trennungen = new Map(readFileSync(join(ordner, 'daten', 'trennungen.txt'), 'utf8').split('\n').filter(Boolean).map((z) => [z.replaceAll('|', ''), z.replaceAll('|', '&shy;')]));
+const trenne = (html) => html.replace(/[A-Za-zÄÖÜäöüß]{9,}/g, (wort) => {
+  if (!trennungen.has(wort)) console.warn(`Ohne Trennstelle: ${wort} (daten/trennungen.txt ergänzen)`);
+  return trennungen.get(wort) ?? wort;
+});
 // Umbruchstellen in langen Titeln: nach einem Schrägstrich ohne Leerzeichen und vor der Endung einer Adresse.
-const umbruch = (html) => html.replace(/([^\s<]\/)(?=[^\s/])/g, '$1<wbr>').replace(/([A-Za-z]{6,})(\.(?:de|org|com|nrw)\b)/g, '$1<wbr>$2');
+const umbruch = (html) => trenne(html.replace(/([^\s<]\/)(?=[^\s/])/g, '$1<wbr>').replace(/([A-Za-z]{6,})(\.(?:de|org|com|nrw)\b)/g, '$1<wbr>$2'));
 
 // Eine Karte hat einen Teil oder, bei zusammengelegten Sessions, mehrere Teile.
 function kartenteil(teil) {
@@ -92,7 +98,7 @@ function kartenteil(teil) {
   return `<div class="oksp-part"><h4 class="oksp-title">${umbruch(esc(teil.titel))}</h4>`
     + (teil.untertitel ? `<p class="oksp-sub">${umbruch(esc(teil.untertitel))}</p>` : '')
     + (teil.gebende ? `<p class="oksp-host">${icPerson}<span>${esc(teil.gebende)}</span></p>` : '')
-    + (tags.length ? `<div class="oksp-tags">${tags.map((t) => `<button type="button" class="oksp-tag" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '')
+    + (tags.length ? `<div class="oksp-tags">${tags.map((t) => `<button type="button" class="oksp-tag" data-tag="${esc(t)}">${trenne(esc(t))}</button>`).join('')}</div>` : '')
     + '</div>';
 }
 
@@ -201,9 +207,13 @@ unten = ersetze(unten, '/^#oksp-/', `/^#${id}-/`);
 unten = ersetze(unten, '#oksp-s5', `#${id}-s5`);
 unten = ersetze(unten, '>Pad öffnen<svg', `>'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg`);
 // Ansicht auch beim Drehen des Tablets oder Verkleinern des Fensters anpassen.
+// Ab fünf Spalten braucht das Raster die volle Inhaltsbreite, sonst brechen Wörter mitten im Wort um.
+// Betheme gibt sie erst ab 1240 px frei, darunter ist der Inhalt nur 916 px breit.
+const rasterAb = Math.max(...tage.map((t) => t.spalten.length)) >= 5 ? 1240 : 1000;
+oben = ersetze(oben, '@media (max-width:999px){', `@media (max-width:${rasterAb - 1}px){`);
 unten = ersetze(unten,
   `if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}`,
-  `var breit=window.matchMedia('(min-width:1000px)');
+  `var breit=window.matchMedia('(min-width:${rasterAb}px)');
     function anpassen(){if(breit.matches){setView(saved==='list'?'list':'grid');}else{root.setAttribute('data-view','auto');}}
     anpassen();if(breit.addEventListener){breit.addEventListener('change',anpassen);}`);
 unten = ersetze(unten, `setView(b.getAttribute('data-view'));`, `saved=b.getAttribute('data-view');setView(saved);`);
