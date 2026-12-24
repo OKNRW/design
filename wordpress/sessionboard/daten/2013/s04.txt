@@ -1,0 +1,4 @@
+In diesem Workshop habe ich begonnen mit einer Diskussion zum Thema Wiki in Organisationen
+
+Im weiteren Verlauf habe ich Software kurz vorgestellt, zu der ich im Rahmen eines Vortragstracks "OpenSource für Vereine" für den LinuxTag 2014 Referenten suche:
+http://wiki.linuxtag.org/w/vp:Open-Source_f%C3%BCr_Vereine_2014
