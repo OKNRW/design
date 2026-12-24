@@ -1,0 +1,152 @@
+Beschreibung
+
+Wie können wir eine Gegenerzählung zu neoliberalen Konzepten finden?
+
+Dokumentation der Session
+
+- [Für den Diskurs wären Quellen gut, was diese "neoliberalen Konzepte" sein sollen]+2 https://de.wikipedia.org/wiki/Neoliberalismus [die frage bezog sich auf diese konzepte in bezug auf die open szene, schon klar was Neoliberalismus ist :)]
+
+Gentrifizierung Definition
+
+    - Stadtquartier gealtert, dann kommen Raumnutzer (Kunst, Untergrund), Bevölkerung wandert ein, Aufwertung des Viertels, danach Verteuerung, Verdrängung der ersten Nutzer
+        - Beispiel: Berlin Ende 90er, Mitte, PrenzlBerg,...
+
+zeigen, wie öffentliches Handeln abläuft
+
+3. proof of concept, annimmt und bei sich integrieren (Kommune) civic.patterns.org
+Abläufe, !tu etwas, was die öffentliche Hand noch nicht kann
+Ziel ist: aufgreifen und nachmachen
+
+Public patterns - https://civicpatterns.org
+
+Entwickeltes transformieren, aber auch Ideen und Argumente transformieren
+gemeinsam dezentral weiterentwickeln
+
+Busabfahrtsmonitore
+Müllabfuhtkalender als open data bereitstellen (Ulm)
+Hundekotbeutel = wo findet man die ([Name entfernt] schreibt: Open Data der 1. stunde)
+Partizipation: Kärtchen kleben kapern = und dann neue IDeen einspeisen (inkl. jeweils Begründung dazu)
+
+Gesellschafts-Vertrag unter-ambitioniert ausgeführt!
+
+Wo bleibt der Unterbau - die notwendige Infrastruktur (Stadtplanung) vorab eine Idee, wie ein Quartier aussehen soll: Digitale Dienstleistungslandschaft mangelhaft
+
+DixiKlos statt Infrastruktur, Wassertürme statt Kanalisation...
+
+Beispiel: kleineAnfragen.de
+
+O-Parl als Standard
+Aus der Community heraus betrieben und gebastelt
+
+HILFE! Jetzt kommen die Berater, McKinsey etc.
+
+Jetzt macht man Hochpreisiges
+
+Gentrifizierung findet unschwellig statt (Sichtbar durch Cafees etc.) wir hätten da eher Labs etabliert
+
+Gentrification Scorecard für Public Innovation (z.B Innovationslabore)
+
+wir zeigen mal, was ginge, wenn die notwendige Datenstruktur da wäre
+
+Hackathons = das Mittel für Verwaltungsmodernisierung. = ist Blödsinn!!
+
+Open Data (Begründung) um die Wirtschaft zu stärken = das wäre günstiger (komische Begründungen)
+diese kommen jetzt zu uns zurück, aber es kommt kein gemeisnames Ziel dabei heraus.
+
+Das Ziel verschwindet hinter den Begründungen, z.B.: "wir machen Open Source, weil das ist günstiger"
+
+Die Akteure der Nachspielung kommen jetzt auf den Plan und wollen eigentlich nur Profit machen.
+Wir haben kein Innovationsdefizit, sondern ein Vollzugsdefizit.
+
+https://www.freitag.de/autoren/tstrohschneider/spielzeug-statt-infrastruktur (spannend: Artikel ist von 2012; wenn man die Buzzwords von damals mit denen von heute (KI, Blockchain etc) ersetzt, dann stimmt das immer noch
+
+wir haben nicht dazu gelernt. In der Szene sind Dinge vergessen worden..
+
+Wir möchten, dass der Staat seine Aufgaben übernimmt!
+Dazu im Gegensatz: Das Konzept des Neoliberalismus zieht den Staat zurück ("das wird der Markt regeln"). Das führt dann zu Gentrifizierung.
+
+Neoliberalismus stuft Bürgerschaft als "Markt" ein (das ist shit)
+
+Finanzierung / Verstetigung von Projekten, die weiterbetrieben werden (das ist neoliberale Logik)
+
+http://mural.maynoothuniversity.ie/12767/1/RK-smart-citizenship-2018.pdf
+
+Magische Worte / leere Signifikaten (Worte, die irgendwie stimmig sind, aber sie sind schwammig im Inhalt)
+
+https://sci-hub.scihubtw.tw/10.1080/14719037.2010.532963
+
+diese Begriffe "Verstetigung" etc. führt zu Unkonkretem
+
+(Smart City ist so ein Beispiel ) = alles unetr dem Aspekt des Vermarktbarkeit
+
+Governance ist auch so ein magisches Wort = schwer beschreibbar , was dahinter steht
+
+Berater sind da! (Leider) Digitalisierung forciert, Bundesregierung.
+
+Vorschlag: wir brauchen Gegenerzählungen!!!  Die neolibearlen Geschichten führen in die falsche Richtung.
+Teilen wir überhaupt dieselben Ziele? (Eine leistungsfähige Verawltung, die Architekturen überhaupt versteht.)
+
+Wie handeln wir das mit der Paritzipation? (Hackathons, die über uns hereinbrechen) Zettelkleben ging bisher. Was uns fehlt ist: Wir besuchen euch und hören euch zu. Wir bräuchten die "Barden", die unsere ([Name entfernt]) neuen Geschichten aufschreiben und weitertragen.
+
+reingehen und zuhören. Wir brauchen eine Instanz, die das professionell macht. Es geht nicht nur ehrenamtlich.
+
+Wer sind die Leute, die diese Geschichte aufschreibt.
+
+Bei den Kommunen besteht eine gute Vernetzung. Auf landesebene teilweise auch.
+
+Darüber hinaus, wie sehen die Vernetzungsstrukturen aus? Finden wir Anschluss an alle staatlichen Ebenen?
+
+Dialog:
+  - Linked Open Data als Gegenentwurf zum Neoliberalismus
+
+Diskussion:
+
+    Die Grundproblematik, über die wir schon einig waren, steht zur Disposition
+    Jetzt gibt es sogar Zugangscodes für InnovationsLabs (als Beispiel)
+
+    bei jeder Forderung( jedem Begriff = in dem Sinne sind die vielen Begriffe inhaltsleer
+
+    Erzählungen sind wichtig, die verfangen und anschlussfähig sind. Es war ein Fehler, in der kapitalisitischen Erählung zu verwenden (ebenso Open Source)
+
+    Die Akteure sind möglicherweise wohlwollend, aber der tiefere Sinn wird nicht erfasst
+
+    Wie schaffen wir es als Community, weiter richtungsweisend zu arbeiten und gleichzeitig diese falschen Erzählungen aus der neoliberalen Perspektive als falsch zu benennen (Haben wir dazu genug Energie?)
+
+    danke für den Gedanken der "Gentrifizierung" für diese Veränderung
+
+    Öffentlichkeit: Kompromisse schließen / Utopie wird angepasst (etwa besetzte Häuser)
+
+    sobald man sich auf Wirtschaft oder Stadt/ Staat einlässt, dann verändert es sich im Charakter
+
+    Anderes Framing wird aufgestellt, mit einer Geschichte dagegen zu gehen, ist schwer. Politik ist eher kurzfristig gesteuert (Kommunale Ebene : Nachhaltigkeit, Kontinuität )
+viele Initiativen werden gerade mit Geld zugeschüttet, die gar nicht ins bild passen, auf so eine Finanzierung hat die OKF etwa lange gewartet
+
+Ausverkauf unserer Ziele. (schöner Begriff)
+
+Wie verbessert dises Ding die Welt = diese Frage als Leitlinie und die Grundlage für unsere Ziele = Gegenmaßnahme gegen Gentrifizierung Kämpfen nicht nur für die Technik allein, sondern für die übergeordneten Ziele.
+
+BuzzWords dekonstruieren?
+
+Die Verwaltung "zum Jagen tragen" - esrt der Unterbau geschaffen werden
+flache Kommunikation durch Berater (Leuchttürme etc.)
+
+---
+Aus dem Chat:
+    > Gelegentlich wird im englischen Sprachraum der Ausdruck „Cargo-Kult“ für oberflächliche Nachahmung äußerlicher Handlungsweisen erfolgreicher Menschen in Erwartung von Reichtum und Ansehen verwendet.
+
+> Als Cargo-Kult-Wissenschaft bezeichnete der Physiker Richard Feynman eine formell richtige, aber ansonsten sinnlose Arbeitsweise im Wissenschaftsbetrieb oder bei der Softwareentwicklung.
+
+https://de.wikipedia.org/wiki/Cargo-Kult#Metaphorischer_Begriffsgebrauch
+
+Wenn wollt ihr die brasilianisch Erfahrung kennenlernen, gibt es ein paar Texts auf Englisch. http://blog.okfn.org/2012/05/10/new-brazilian-portal-dados-gov-br-made-by-citizens/ und https://herrmann.tech/en/blog/2020/12/07/open-data-a-committee-in-retrospect.html
+
+Und das halt als Bild als Einstieg zu jedem einzlenen Vortrag: Sorry Leute, nur dass ihr es gleich wisst: Wir brauchen ganz dringend Abwasser-Rohre. Und jetzt erkläre ich euch, warum und wie etc...
+
+Wie wäre es statt Markt und Staat mal was anders auszuprobieren? Stichwort Selbstermächtigung: https://www.boell.de/de/2020/06/23/commons-statt-markt-staat-mit-der-pandemie-alte-denkmuster-ueberwinden
+
+---
+
+Weiterführende Literatur:
+    https://stefan.bloggt.es/2021/03/logomachie-theologisch-korrekte-powerworte-und-neoliberale-digitalisierungstrategien/
+
+    https://twitter.com/swardley/status/1318840565803470849

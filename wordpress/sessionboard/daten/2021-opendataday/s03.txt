@@ -1,0 +1,47 @@
+Beschreibung
+
+Was lief gut und was lief schlecht? Wir wollen herausfinden, welche Faktoren dazu führen, dass eine Idee "funktioniert" und außerdem schauen was nicht funktioniert hat und warum.
+
+Folien zum Mitklickern
+
+https://codeformuenster.org/opendataday/vortraege-2021/rueckblick-muenster-2020.html
+
+Links in Folienreihenfolge
+
+- https://twitter.com/OpenData_MS  Code: https://github.com/codeformuenster/dkan-newest-dataset-notifier
+- https://demo.muenster-was-geht.de/
+- https://codeformuenster.org/stadtradeln-vis
+- https://www.klimawatch.de
+- https://crashes.codeformuenster.org
+- https://github.com/a-b-street/abstreet ; https://github.com/a-b-street/abstreet/issues/411 ; https://twitter.com/codeformuenster/status/1336421089153609728
+- www.leezenflow.de
+- https://muenster-jetzt.de/info
+- https://meine-stadt-transparent.codeformuenster.org
+
+Dokumentation der Session
+
+- Kurzübersicht über drei Teilprojekte. Twitter-Bot, Münster was get und Stadtradeln Visualisierung
+- Zudem Klimawatch, Unfall-Visualisierung und "AB-Street" – ein 'spielerisches' Projekt für Verkehrsplanung.
+- Einzelprojektvorstellungen
+
+    - Leezenflow: Grüne Welle Assistent für RadfahrerInnen
+    - Münster.jetzt: Veranstaltungskalender u.a. auf Displays im Bahnhof
+    - OParl-basiertes Ratsinformationssystem für Münster angepasst (Scraper) – aber noch Nacharbeit.
+
+- Was sind Showstopper?
+
+    - Fehlende Daten
+    - zu komplexe Technik
+    - noch nicht optimale Nachhaltigkeit von einzelnen Projekten
+
+- Maßnahme/Ideen für Verstetigung resultiert in nachhaltigeren Projekten – bspw. über konkrete Patenschaften.
+
+- Feedbackrunde/Diskussion
+- Überlegungen auch Gremien für Projekte aufzubauen
+- städteübergreifend ähnliche/vergleichbare Projekte/Gruppen suchen
+- Offene CodeRepositories für CivicTech-Projekte ähnlich den Überlegungen wie bei Gov-Projekten (ein Ansatz der OSBA – OpenSource Business Alliance)
+- Mit Checklisten prüfen, wer (z.B. Partnerschaften mit Unternehmen) welche Interessen hat und in welchen Zeiträumen denkt/agiert. Hat ja auch mit "Wollen" zu tun.
+- nur den Code zur Verfügung stellen ist in der Praxis nicht ausreichend – es braucht ja auch Betreuung/Support
+- Beispiel: Betreuung "Offener Haushalt"
+- Kommunikation um Motivation zu wecken – und sei es "nur" monetär. Eventuell auch hierbei für andere Städte, die überlegen könnten, so ein Projekt zu übernehmen.
+- Vermeidung von Problemen, als härtestes Beispiel wenn jemand verstirbt.

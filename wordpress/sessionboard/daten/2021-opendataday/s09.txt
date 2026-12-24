@@ -1,0 +1,67 @@
+Beschreibung
+
+Kommunale Haushaltsplänen -  Zentrales Thema aber ziemlich unklar ... Status
+
+Dokumentation der Session
+
+Erfahrungen bei Nutzung kommunaler Haushaltspläne
+Koopeprationen: IT Amt KA, ZKM (Zentrum Kunst und Medien KA) - Workshop, Citizens Sciense Labs, etc
+Ziel - Neustart
+
+Ehrenamt+Haushalt: IT Expertisen transferieren
+
+Folien werden demnächst hier abgelegt: https://ok-lab-karlsruhe.de/projekte/haushalt/
+
+Im Folgenden ein paar Auszüge ...
+
+Wir transferieren unsere in Unternehmen / Institutionen gewonnene Erfahrung zu IT in den
+zivilgesellschaftlichen Bereich:
+gemeinsam mit Bürger/innen erproben wir, für welche zivilgesellschaftlichen Themen
+Informationstechnologie nutzbringend eingesetzt werden kann.
+Damit wollen wir,
+• den Zustand der Datenbestände in den Open Data Portalen der Städte darstellen
+• ein Problembewusstsein bei Nutzern und den Bereitstellern der Daten schaffen
+• Wege aufzeigen, wie man zusammen mit allen Beteiligten Verbesserungen einleiten und
+umsetzen kann.
+
+Es ist unser Eindruck, dass es sinnvoll wäre, wenn sich hier eine Community bildet, die sich der Themen
+annimmt und die Aufgaben zusammen mit und in den einzelnen Städten umsetzt.
+Es gibt mehrere Ziele, die wir mit einem solchen Ansatz erreichen könnten:
+• Vereinheitlichung der Datenbereitstellung
+• automatisierte Auswertbarkeit der Angaben (keine PDFs)
+• Vervollständigung der Angaben, die in Auswertungen benötigt werden.
+• Dokumentation der Objekte und Felder / Attribute
+• Dokumentation der Zusammenhänge zwischen den Objekten
+• Bereitstellung der Haushalte über mehrere Jahre in einem einheitlichen Format
+• Vergleichbarkeit der Haushalte einzelner Städte
+• Definition von interessanten Auswertungen auf der Basis von Daten zum Haushalt oder anderer Quellen;
+Dabei Identifikation von Gruppierungen mit Interesse an der Verwendung von offenen Daten.
+Reflektieren, welche Rolle dabei ein digitales Ehrenamt übernehmen kann.
+
+Daten des Haushaltsplans 2019/2020 im
+Transparenzportal der Stadt Karlsruhe
+• Es gibt mehrere csv-Dateien, deren Inhalte ein Nutzer verknüpfen muss um zu
+übergreifenden Aussagen / Erkenntnissen zu gelangen
+• Wenig Doku zu den csv-Dateien hierzu; z. T. aus pdf-Datei zu entnehmen
+• Daten sind aufzubereiten
+• Nutzer müsste Datenmodellierungskenntnisse besitzen
+• Vorschlag
+
+Eine Doku / ein (Selbst-)Lernkurs „Haushaltsplanung in einfacher Sprache“
+Nicht einzelne Dateien sondern ein (Basis) Modell für Haushaltspläne bereitstellen
+Einen Self-Service Ansatz verfolgen (Software und Lernkurs)
+Ein „Resonanzsystem“ einrichten für die Sammlung der Nutzererfahrungen und die
+Weiterentwicklung des Ansatzes
+
+Aufgaben einer Kommune: Produkte, Dezernate, Organigramm
+
+Zahlen der Stadt verknüpfen mit weiteren Infos aus dem Transpaernzportal und mit gesellschaftlichen Fragestellungen - z.B. Klimaschutz - verbinden.
+
+Wie wollen wir unsere Expertise und Erkenntnisse
+dokumentieren, kommunizieren und teilen? Mit wem?
+
+User Journey Maps
+Personas
+Datenaufbereitung
+Datenmodelle
+Datenanalyse und –visualisierung

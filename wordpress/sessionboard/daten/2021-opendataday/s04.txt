@@ -1,0 +1,203 @@
+Beschreibung
+
+Ausgangsfrage: Wie gehen unsere Erfahrungen und Ideen nicht verloren – und wie erfährt die Welt davon?
+(wir = Code for Germany + Umfeld)
+
+Grundgedanke: Wir müssen besser werden in zwei Bereichen
+
+1. Wissensmanagement und Kommunikationsarbeit (intern)
+Leitfragen:
+
+- Welche Kommunikationskanäle brauchen wir?
+- Wer bekommt gerade was nicht mit und warum?
+- Welche anderen Werkzeuge (Wiki, Kalender,...) fehlen?
+- Wer leistet Kommunikations- und Wissensarbeit und wie wertschätzen wir das?
+
+2. Kommunikation (extern)
+Leitfragen:
+
+- Woher kommen die Informationen?
+- Wer darf, kann, soll was kommunizieren?
+- Wie können wir für das Netzwerk festhalten, was nach außen erzählt wurde?
+
+Julia
+
+Sessionablauf :
+
+    1. Einleitung, gemeinsam im Plenum (10 min)
+
+- Sonja und Clarisse springen für Julia ein; Ziel der Session: eigene Bedürfnisse zusammenfassen und dann konkrete Lösungsvorschläge erarbeiten (z.B. "wir probieren x aus und am Tag y wird evaluiert")
+
+    2. Problemanalyse: im Pad sammeln (10 min)
+    3. Lösungen finden: in Breaktout Räumen; jedes Team bearbeitet eine Lösung (10 min)
+    4. Ergebnisse vorstellen zurück in der großen Runde (10 min)
+
+Dokumentation der Session
+
+Hinweis: Dieses Pad hatte während der Session Probleme, weswegen teilweise auf https://zumpad.zum.de/p/opendataday_track_2 ausgewsichen wurde. Inhalte wurden teilweise wieder hier her zurück geführt, TODO: wieder strukturieren/aufarbeiten
+
+Interne Kommunikation
+- Man kriegt oft nicht alles mit auf Slack
+- Slack ist nicht wirklich ein offenes Tool
+- Slack müssen die meisten extra
+- man kann ja auch nicht alles zentralisieren - jede*r hat eigene Interessensschwerpunkte und Netzwerke...
+- Ich find wir sollten mehr auf sowas wie Nextcloud setzen.
+- Slack oder jede Form eines "Chats v2" ist nicht das richtige Mittel um eine "heiße" Diskussion zu führen, da hier _grundsätzlich_ immer was falsch verstanden wird.
+- ich habe eher das Problem, das zu finden, was für mch wirklich wichtig oder interessant ist
+- und ich Slack muss man sehr viele Kanäle beobachten.
+Ist das eine Tool-Frage oder braucht es wieder mehr vor Ort-Arbeit, Events etc. um sich kennenzulernen?
+Wieder eine Terminkalender/ Veranstaltungskalender mit Events zu Open/Civic Tech der kuratiert wird und easy einbindbar zu haben wäre g
+Ich finde Slack gut und denke dass Mißverständnisse mit keinem Tool zu beseitigen ist  - f2f kann eher helfen
+Wie kriegen wir Diskussion/Beiträge aus diesem Intranet namens Slack auch außerhalb des Netzwerks nachvollziehbar gemacht?
+
+Ich finde Slack sehr gut für die interne Kommunikation: Man kann in die Channels gehen, die einen interessieren, und so bekommt man immer mit, wenn in diesen Themen etwas geschrieben wird.. Ebenso kann man sich sehr einfach an Diskussionen beteiligen oder Fragen stellen.
+
+Für mich keine wirkliche tool-Frage, eher eine der Kommunikationskanäle und geeignete Aggretation. Wenn man auf etwas aufmerksam gemacht wird, kann man dann ja in die Details gehen.
+
+Hängt auch von der Art der Kommunikation ab:  Broadcast, Multicast, kurzfristige Kommunikation, langfristige Kommunikation / Wissensaufbau und danach sucht man sich sein Medium / Tool.
+
+Auftrennen auch nach: Leute, die nur passiv mitlesen wollen / interessiert sind (aber vielleicht keine Zeit haben) und Leute, die sich aktiv beteiligen wollen.
+
+Es gibt keine thematische Einführung für neue Mitglieder
+Man weiß nicht genau wer an welchen Projekten arbeitet und wen man bei Interesse ansprechen kann
+Keine Übersicht wer gerade aktiv an etwas arbeitet oder welche Sachen eingeschlafen sind
+das mit der Übersicht kann ich nur unterstützn. ich habe heute schon mehrere Anknüpfungspunkte gefunden, die ich auf andere Art nicht vorher hatte.
+Übersicht +1
+Es wäre spannend zu sehen, wo noch welche Hilfe benötigt wird und ggf auch eine Übersicht der "überschüssigen Ressourcen"/"Initativen"
+
+Forum
+- Ist asynchron
+- Wenn richtig konfiguriert auch als mailingliste benutzbar
+- Durchsuchbar
+- Offen
+- Threads sind zugägnlicher als in Slack, Diskussion ist dadurch ggf. gezielter
+
+Wiki als Wissensspeicher
+
+Ist Discourse als Mischung aus Wiki und Forum ggf. eine Lösung?
+
+* Wöchentlicher Newsletter
+- wer soll den schreiben?
+
+Ist das eine Tool-Frage oder braucht es wieder mehr vor Ort
+
+Menschen halten Präsentationen, aber wenn ich angefragt werde, muss ich jede neu erarbeiten, können wir die irgendwo teilen?
+-> es gibt welche im Google Drive -> worauf aber nicht jeder Zugriff hat (oder haben möchte)
+
+Slack müssen die meisten extra öffnen, gibt es bessere Möglichkeiten (z.B. Mail) um gebündelt (!) über die wirklich wichtigen Dinge zu informieren?
+
+- Man kriegt oft nicht alles mit auf Slack
+- Slack ist nicht wirklich ein offenes Tool
+
+Neueinsteiger*innen wissen gar nicht genau, was Code for Germany macht, sind anfangs auf den Aufbau ihres LAbs fokussiert und kennen Möglichkeiten zum Engagement/Kommunikation dort nicht unbedingt (zumindest meine subjektive Erfahrung)
+
+Theorie: Menschen "schämen" sich dafür, dass sie keine Energie mehr haben, um ihre Projekte von vor drei Jahren weiterzuführen und ziehen sich zurück, statt dass wir genau diesen Missstand öffentlich machen
+stimmt, das ist auch innerhgalb einzelner Labs zu beobachten -> vielleicht hilft hier auch mehr Interakjtion bzgl. Projekten, sodass einzelne To Dos von anderen übernommen werden können, die evtl gerade Zeit, aber kein Projekt haben?
+
+ich mag Slack
+  – ich finde Slack nicht optimal, aber ich glaube nicht, dass ein einziges "statischeres" medium helfen würde, und dass >1 medien zu aufwändig werden
+
+- Slack oder jede Form eines "Chats v2" ist nicht das richtige Mittel um eine "heiße" Diskussion zu führen, da hier _grundsätzlich_ immer was falsch verstanden wird.
+
+Wir haben keine richtige Datenbank - Sammlung von Talks, Best Practice, Failures, ... Slack oder mailingsliste als Resource sind Mist.
+  – ja, aber meiner erfahrung nach werden solche sammlungen seeehr schnell veraltet oder unvollständig und damit obsolet
+
+  Na ja, wenn wir nicht unsere eigenen Sachen nicht verstetigen können, brauchen wir uns nicht zu wundern, wenn die Verwaltungen das auch nicht können...
+
+Zur Zeit gibts keine klares Communicationsmodell nach aussen.
+
+Es gibt recht vieles Interessantes, wenn man mal schaut, aber den eigenen Fokus/Beitrag finden, kann schwierig sein.
+Metadaten wären vielleicht interessant, also Wordclouds, Suche, Visualisierung der Schlagworte und Themen. Nicht: jemand soll das mal zusammenfassen, das funktioniert nicht :)
+
+Tools sind nur dann sinnvoll, wenn sie auch genutzt/gelebt werden, im Berufsumfeld geht ohne Mail und doc-Anhang gar nichts, eine URL kann nicht geöffnet und genutzt werden. Moodle fiel komplett aus, obwohl es da die Möglichkeit gibt, an alle zu komunizieren (Forum) und noch viel mehr geht (Toolsammlung).
+
+Themenpaten (hauptamtlich?!): Infos bündeln, sortieren, aufbereiten, damit man nicht überall alles immer komplett lesen muss
+-- es gäbe verschiedene Modelle, wo diese Themenpaten angesiedelt sein könnten. Aber in meinem beruflichen Umfeld haben wir mit einem solchen Modell (OZG-Themenfelder) ganz gute Erfahrung gemacht.
+
+Außenkommunikation:
+    Herausforderung, auf aktuelle politische Themen schnell reagieren zu können (wie schaffen wir da ein spruchfähiges, schnell reaktionsfähiges Gremium?)
+- Wie können wir unsere brennenden Fragen so darstellen, dass eine breitere Öffentlichkeit sich dafür interessiert?
+könnte man nicht für Außenkommunijkation ein kleines Team bilden, das Inhalte mit den Labs teilt, die diese dann auf sich anpassen und teilen können? Oder zumindest eine Ideensammlung, die man teilt?
+
+Ja genau so eine gemeinschaftliche "Content-Schmiede" für die Außenkommunikation
+yes
+
+Vielleicht als offener Regeltermin
+so eine Art Bundespressekonferenz von uns ;-)
+
+Im Grunde sind unsere Calls ja schon offen für Gäste aller art aber natürlich nicht mit dem Fokus Außenkommunikation, das könnte man vielleicht zusätzlich einrichten
+
+„Was bisher geschah“ – Zugänglchkeit bereits geführter Debatten des letzten Jahrzehnt, Don't reinvent the Wheel, wo ist das Köfferchen mit den bereits gesammelten Argumenten und Argumentationslinien?
+
+Gibt es eine übergeordnete, gemeinsame Linie? Was sind überhaupt die großen Ziele jenseits der einzelnen Maßnahmen, in denen wir uns einig sind? Sonst zerreiben wir uns an Diskussionen und Scheingefechten rund um die Umsetzung (vor allem wenn wie beim Punkt vorher beschrieben die bereits gefundenen Erkenntnisse innerhalb der Struktur immer wieder in Vergessenheit geraten)
+
+Hier auch: Konfliktlinie zwischen „wir arbeiten auf ein gesellschaftliches Ziel hin“ und „wir geraten in Gefangenschaft von Förderlogiken und Selbsterhaltungsmechanismen von NGOs“
+
+Wer sind die Themeneinsammler:innen, die immer wieder die Strukturen vor Ort besuchen, die Diskurse und Erkenntnisse einsammeln und zusammenführen, um sie nach außen zu spiegeln?
+
+Zusammenfassung der Breakout-Räume
+
+== Breakout-Room: Öffentlichkeitsarbeit ==
+
+Zusammenfassung Öffentlichkeitsarbeit nach außen: Erstmal tiefer sprechen. Community Calls als Grundlage/gemeinsames Treffen, um Interessierte an der Öff zusammen zu bringen.Leute können auch in den Slack #codeforde-kommunikation eintreten, bzw. sich nach diesem talk vernetzen.
+
+- Orga+Komm untereinander
+    - es gibt wieder Community-Calls
+    - regelmäßige Termine (Calls) zur Organisation
+
+== Breakout-Room: Themen einsammeln ==
+
+Breakout-Ergebnis: _wenn_ wir eine hauptamtliche Communitybetreuung haben, ist das eine Aufgabe, auch in die lokalen (Abend-)Veranstaltungen reinzuschauen, um sich das Wissen und den Stand der Diskussion aufzusaugen und den für die Gesamststruktur nachzuhalten. Gerade ist die Gelegenheit enorm günstig, weil viel oder gar alles online stattfindet
+
+== Breakout-Room: Kalender/Termine ==
+
+* Kalender und Termine
+
+    - müsste besser verlinkt sein
+    - ical Feed für den eigenen Kalnder
+    - Automatisierung (Twitter)
+    - gettogether als Alternative, https://osmcal.org
+
+Problemen mit aktuellem Termine-Pad:
+  - Link zum Pad auf der Webseite? Wo?
+  - Pad kann keine wiederkehrenden Termine
+  - Pad kann keine Benutzerrechte (jeder kann alles ändern)
+  - Pad in einen Kalender integrieren (iCal) wäre möglich => muss aber entwickelt werden, wird teilweise in Hackerspaces gemacht
+  - Termine twittern?
+  - Anmeldungen von Teilnehmern?
+  - Termine filtern kann man im Pad (aktuell) nicht
+
+Vorteil vom Pad:
+  - Offen, unkompliziert
+  - Niedrige Einstiegshürde
+
+Wie machen es andere?
+- https://osmcal.org (Kalender Software der OSM-Community)
+- https://gettogether.community (Alternative zu Meetup.com, einige Labs nutzen es)
+
+== Breakout-Room: Wiki ==
+
+([Name entfernt] (Münster) / [Name entfernt] (Leipzig))
+
+-- Wiki
+--- muss geplegt werden, regelmäßig, wer macht das
+--- müssen Struktur finden / festlegen
+--- alte Informationen nach unten schieben
+--- statische Informationen (keine tagesaktuellen Infos, wie )
+--- man müsste mal
+--- Landing Page (erstmal nur eine Seite), Basis-Informationen wie Slack
+---- erstmal Linkliste nach Themen
+------ Mobilität
+------ Umwelt
+------
+-- Wissen geht verloren oder ist nur in Gesprächen vorhanden
+-- Wiki-Seite mit FAQ
+--
+
+-- will keine Zugriff auf Google Drive / --> NextCloud
+--- nicht jeder braucht Schreibzugriff
+--
+
+== Breakout 4 ==
+
+Wanderpokal mit Aufgabe durch die Labs reichen, je drei Monate z.B. eine Aufgabe umsetzen

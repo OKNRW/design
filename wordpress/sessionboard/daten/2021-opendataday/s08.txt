@@ -1,0 +1,98 @@
+Beschreibung
+
+Frag nicht was die Community für dein Open Government Labor tun kann,
+frag was dein Open Government Labor für die Community tun kann!
+
+Nach mehreren Iterationen von Modellvorhaben werden nun Experimentierräume
+geschaffen: Das aktuelle Förderprogramm des BMI im Bereich Open Government
+unterstützt die Einrichtung regionaler Open Government Labore an 13 Standorten
+in Deutschland.
+Eins der wichtigsten ausgeschriebenen Ziele bei der Arbeit dieser Labore ist die
+Kollaboration mit der Zivillgesellschaft. Wie sieht diese Kollaboration aktuell
+aus? Welche andere Akteure sind in den Laboren eingebunden und was haben die
+Labore überhaupt vor? Wie kann sich die OpenGov/OpenData-Community einbringen?
+Wie kann die Community von den einzelnen Laboren oder von ihrem Netzwerk
+profitieren?
+Menschen, die sich an den Laboren beteiligen oder beteiligen möchten, können
+mit ihren Einblicken, Wünschen, Ideen zur Session beitragen.
+
+Dokumentation der Session
+
+Idee der Session: Überblick über die 13 Projekte, die im Rahmen des Programms "Regionale Open Government Labore" vom BMI gefördert werden - dann Fragen und Diskussion
+
+Infos gibt's auf: https://open-government-kommunen.de/
+
+Das Förderprogramm soll Open Government fördern - insb. im ländlichen Raum. Eine der Verpflichtungen aus dem NAP.
+
+- Labor Kehl / Titisee-Neustadt / Tengen & Strasbourg
+    - Mobilitätsvereinfachung bei Grenzüberschreitung
+- Labor Verwaltungsrebellen / Kreis Wesel / Essen / Lünen (Nordrhein-Westfalen)
+    - innovative, "offen tickende" Menschen in Verwaltungen vernetzen und ermächtigen
+    - https://verwaltungsrebellen.de/
+- Labor Bergstraße-Odenwald (Hessen)
+    - Heimat - Leben 4.0
+    - Unternehmen in der Krise unterstützen
+    - physischen Ort der Begegnung schaffen
+    - interessant für Community "Lokal wirkt"
+- Labor Bremen, Bremerhaven & weitere Kommunen (Freie Hansestadt Bremen)
+    - Offline-Teilhabe älterer Menschen
+    - Projekt "Uni der 3. Generation"
+    - "Digital-Ambulanz" / "Café WLAN" als Anlaufstelle für Senor:innen mit technischen Problemen
+- Labor Merseburg / Schkopau / Saalekreis (Sachsen-Anhalt)
+    - partizipative Prozesse strategisch vorbereiten
+    - Bürger:innenumfragen (zu Lebenqualität, Wohnen & Arbeiten --> Ergebnisse für Stadtentwicklung nutzen)
+    - Workshops (z.B. Digital-Café für Senior:innen)
+    - Open Government als Werkzeug der Stadtentwicklung
+    - regionale App, vielleicht Wiki
+    - Maker Lab im Kulturhaus
+- Labor Bad Belzig / Wiesenburg (Brandenburg)
+    - mit neuland21
+    - OK Lab in Fläming
+    - Workshops in Verwaltungen
+    - App-Entwicklung
+    - Coder Dojos für Kinder und Jugendliche
+    - Workshop "Alles auf offen"
+- Labor Merzenich / Kerpen (Nordrhein-Westfalen)
+    - Motto "Real-digitaler Ort"
+    - physischer Raum soll entstehen für Bürgerlab, Werkstatt, "Dorfmanager:in"
+    - studentische Projekte, Wald & Natur, ...
+- Labor Moers / Kleve / Geldern (Nordrhein-Westfalen)
+    - "Reallabor Niederrhein"
+    - Kollaboration mit Hochschule, Forschungskolleg, ...
+    - derzeit Umfrage in den drei beteiligten Verwaltungen (Überblick über Einstellungen - Hebel identifizieren, um Akzeptanz für OpenGov zu fördern, z.B. Qualifizierungen, die dann auch angenommen werden)
+    - bewährte Workshop-Konzepte aufgreifen, um auf Bürger:innen zuzugehen
+    - Aufklärung über Open Data / Open Government
+    - https://reallabor-niederrhein.de/
+- Labor Bad Berleburg & weitere Kommunen (Nordrhein-Westfalen)
+    - mit Hilfe von Design Thinking an digitaler Anbindung der Kurorte arbeiten
+    - Tourismus, Gesundheit, Luftqualität (z.B. Workshops zu Feinstaubsensorik)
+- Labor Würzburg / Gerbrunn (Bayern)
+    - Beteiligungsplattform geht an den Start
+    - Workshops, um auf verschiedenen Entscheidungsebenen mit Menschen in Kontakt zu kommen
+- Labor Rhein-Neckar (Baden-Württemberg / Hessen / Rheinland-Pfalz)
+    - Nachhaltigkeit als zentrales Thema
+    - derzeit Online-Events
+- Labor Landkreis Marburg-Biedenkopf (Hessen)
+    - Demokratielabore in den einzelnen Kommunen waren zunächst geplant
+    - jetzt (pandemiebedenkt) andere Richtung: mobiles Beteiligungsformat ("Wägelchen")
+
+Forschungsfeld OpenGov etwa in Merzenich mit einem großen Problemzuschnitt mit dem Hambacher Forst.
+Wissenschaftliche Begleitung ist gut.
+Das Zusammenarbeiten mit der Ö-Arbeit sollte ausgerichtet werden und auch aufgebaut werden
+
+Wichtig: Was passiert eigentlich in den OpenGov Laboren? Wichtig zu kommunizieren.
+
+Uns plagt das gleiche Problem ([Name entfernt]): Reginallabor Niederrhein = in wieweit sind wir in der Lage, Open Data zielgerichtet anzubieten (Wirkung und Nachhaltigkeit) = das muss in die ganze Bandbreite gestreut werden . Input aus der Community notwendig für die Vewaltung
+
+Ö-Arbeit ist ausbaufähig. Regionallabore = sind ein spannendes Thema, das darf gerne eine Botschaft von heute sein. Bitte nehmt diesen Weg mit auf. und sprecht die Ansprechpartner der labore an, gern auch mit neuen Impulsen. Froh, wenn Zivilgesellschaft sich einbringen würde  (Achtung Spoiler!! :-)). )
+
+Strukiture der alten Partizipation wissen oft nichts von den neuen Möglichkeiten des Open Government. Das muss man ändern. (Moderenisieren? = in Zusammenarbeit kommen und die Arbeit gemeinsam verstetigen. Anknüpfen an klassische Beteiligung = die jetzt aber Open Data kennenlernen. Großes Interesse müsste sich einstellen, grundsätzlcihe Transparenz als basis. (Unterschiedliche Quellen könnten Stress machen) Gut, wenn Kommune eine amtliche Quelle zur Verfügung stellt. Nachhaltigkeit, Servicestelle eine Welt sind noch nicht im Kontakt mit diseen Möglichkeiten , auch einProblem: unterschiedliche Geneartionsen, mit der Vernetzung hätten wir eine größere Wirksamkeit und eröffnen ein größeres Spielfeld.
+
+Wie schaffen wir diese Verlinkung in die alte Partizipationslandschaft?
+Wir haben in Corona-Zeiten eine hauruck-Digitalisierung der Beteiligung geschafft. Diese müssen wir unbedingt verstetigen und das Kennenlernen neuer Tools ermöglichen.
+
+Mit den Bürgerräten ist das alte partizipationsmuster erfüllt. Bürgerräte müssen neue Instrumente an dier Hand haben, Positionen und Wissen selbst zu organisieren. Damit kann die Demokratie nicht am Ende ist. So wie auch der klassische Stadtrat. Es reicht nicht, ein Destilat aus dem Schwarm zu generieren. Staatsrätin in Ba_Wü hat sich nicht interessiert, was digital für Beteiligung bedeutet. erst mit Coraon ist begriffen worden, dass es diese Welt gibt, mit dem sich OpenGov schon lange beschäftigt. Establishment aus einer Beteilgiungskultur dazu gewinnen, dass soziale Innovaation nicht nur
+Hoheit über Wissen und Macht.
+Produktionsmittel der Demokratie hat sich verschoben.
+
+Neue digitale Kommunikation auch mit in den Methodenkasten der Bürgerräte mit aufnehmen.

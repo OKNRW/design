@@ -1,0 +1,38 @@
+Beschreibung
+
+Status und was können wir tun - Einladung zum Mitmachen
+
+Dokumentation der Session
+
+Initial Feedback Aktuelle Situation: zu viele Dateien, unverständlich ... Frust!
+
+Vorschlag:
+    Eine überregionale Arbeitsgruppe zu kommunalen Haushalten:
+Der Arbeitsplan 2021
+• Qualitätschecks und Testate
+• Festlegung eines QM- Verfahrens
+• Einwerbung von 5 Städten als Sparringspartner
+• Testate für 10 Städte vergeben
+• 3. Nationaler Aktionsplan OGP Deutschland
+• Selbstverpflichtung der OK Labs zu Haushaltsplänen
+• Eine einfache Sprache zu kommunalen Haushalten
+• Einwerbung von Fachpartnern zu kommunalen Haushalten
+• Einwerbung von Partnern zum Check der einfachen Sprache
+• ...
+• Von Dateien zu Datenmodellen
+• Kernobjekte: bundesländerspezifische Rahmenvorgaben zum Kommunalen Finanzmanagement für 3 Bundesländer abgleichen
+• Kern-Datenmodell und plattformspezifische Datenmodelle (SAP, ...)
+• Partnern
+•
+Zivilgesellschaft Initiativen
+GR und Parteien
+Stiftungen
+Verwaltung
+
+Expertenwissen für "Normalbürger:Innen" verständlich machen ...
+
+Pool interessierten Menschen und Kommunen bilden - Allianz von OK Labs?
+
+Nachhaltigkeit? Standards wären wichtig! Sonst: Immer wieder von vorne anfangen.
+
+Maschienenlesbare Daten! Verfahren umstellen? Finanzierung sicherstellen - geht nur über Integration in gebräuchliche Fachverfahren?
