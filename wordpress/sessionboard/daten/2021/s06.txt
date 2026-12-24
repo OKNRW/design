@@ -1,0 +1,61 @@
+Quellen:
+    Website der AG KRITIS https://ag.kritis.info/
+    Konzept für die Schaffung eines Cyberhilfswerks: https://ag.kritis.info/wp-content/uploads/2020/02/chw-konzept_v1.0.pdf
+    Twitter des Vortragenden: [Kontaktangabe entfernt]
+    Twitter der AG KRITIS: @AG_KRITIS
+
+42 aktive Mitglieder
+alle im professionellen Kontext von kritischen IT-Infrastrukturen tätig
+AG KRITIS ist jedoch eine zivilgesellschaftliche Organisation, die jetzt nötig ist, weil die Gefahr von Großschadensereignissen steigt und die Behörden nicht ausreichend auf die Absicherung der IT-Infrastruktur achtet und nicht ausreichend auf die Wiederherstellung nach einem Schadenereignis vorbereitet ist.
+Wie ist der Staat aufgestellt, um IT-
+
+Infrastrukturen wiederherzustellen, wenn es zu einem Großschaden gekommen ist? >>> sehr schlecht; nur wenige Personen (10-30 Personen bundesweit)
+
+Hackback ist eine schlechte Idee, wird aber von Bundesministerien verfolgt. Es sollte besser af Sicherung unserer Systeme gesetzt werden.
+
+Definition KRITIS:
+  - mehr als 500.000 Menschen vesorgen
+  - BSI-Gesetz 8a/8b definieren KRITIS
+  - KRITIS-V definiert Anlagenkategorien und Schwellenwerte
+
+Anforderung an KRITIS Betreiber (BSIG 8a): "[...] angemessene organisatorische und technische Vorkehrungen zur Vermeidung von Störungen der Verfügbarkeit, Integrität, Authentizität und Vertraulichkeit ihrer informationstechnischen Systeme, Komponenten oder Prozesse zu treffen, die für die Funktionsfähigkeit der von ihnen betriebenen Kritischen Infrastrukturen maßgeblich sind. Dabei soll der Stand der Technik eingehalten werden."
+
+Im Aartal wurden demnach wohl keine kritischen Infrastrukturen betroffen. Selbst der Behördenfunk ist nach dieser Definition nicht KRITIS, in Ermangelung einer Verodnung der Landesregierung.
+
+Keines der 16 Bundesländer hat eine solche Verordnung bisher erlassen! Auch NRW hat seine Hausaufgaben nicht gemacht!
+Auch das BMI wollte das Gesetz (z.B. Schwellwert 500.000) wissenschftl. evaluieren, auch dies ist bisher nicht erfolgt. Die Schwellwerte hängen ab von Kapazitäten von THW etc.
+
+Nur Ursachen im Zusammenhang von IT-Störungen sind hier erfasst, Ausfälle anderer Art nicht. Diese sind allerdings anderswo abgedeckt.
+
+Kreise und kommuen sind eher selten KRITIS-Betreiber, Stadtwerke-Verbunde kämen hier allenfalls infrage. KRITIS-Betreiber haben natürlich auch interne Ressourcen, aber diese können im Großausfall nicht reichen.
+
+Lösungsvorschlag: Wir brauchen ein Cyberhilfswerk (Arbeitstitel) , analog zu THW und Freiwilliger Feuerwehr.
+Würde dann alarmiert, wenn die professionellen Strukturen nicht ausreichen, um ein Großschadenereignis zu bearbeiten.
+Aufgaben:
+  - Unterstützung hauptamtlicher Kräfte
+  - digitaler Katastrophenschutz
+  - Bündelung und Ausbildung ziviler Helfer
+
+Anwendungsszenarien:
+  - Malware
+  - Krankenhaus
+  - Wasserversorgung
+  - Software-Monokultur
+  - IoT Waschmaschine
+
+Auslöser: Katastrophenszenarien laut BMI - analog THW
+
+Geeignete Rechtsform: es gibt verschiedene Varianten.
+Meinung AG KRITIS: Der Staat muss das gründen, die Zivilgesellschaft (AG KRITIS) begleiten und unterstützen.
+
+- Frage: kann das überhaupt top-down fruchten? Kann der Staat Ehrenamtliche vernünftig motivieren? Welche Mittelwege eignen sich?
+    - Was muss die Community leisten
+    - Was muss der Staat leisten
+        - Ausbau des MIRT
+
+Vorschlag:
+
+- Diese Krisen-Teams müssen divers aufgestellt sein (z.B. auch Kommunikationsfachleute). Hierzu gibt es im oben angegebn Konzept Details.
+
+https://ag.kritis.info/2021/11/18/stellungnahme-zum-ausfall-des-landesverwaltungsnetzes-nrw/
+https://wiki.c3d2.de/w/images/thumb/6/6f/Logo.svg/300px-Logo.svg.png

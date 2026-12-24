@@ -1,0 +1,5 @@
+- kurze technische Erklärung was das besondere an LoRaWAN ist und wo es sich von anderen Funktechnologien unterscheidet
+- Offener Betrieb des Netzwerks im The Things Network
+- Geschlossene Netzwerke und warum man diese öffnen sollte und wie das im Falle von LoRaWAN funktioniert (Packet Broker, doppelte Ausleitung, doppelte Gateways)
+- Beispiel Communities und wie das dort umgesetzt wird
+- Beispiel Projekte (Smart Country im Rhein-Sieg-Kreis + Bonn, Bottrop und 30+ Feinstaubsensoren per LoRaWAN)

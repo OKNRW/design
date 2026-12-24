@@ -1,0 +1,1702 @@
+<div class="oksp" id="oksp21" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp21{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp21 .oksp-grid{grid-template-columns:64px repeat(5,minmax(0,1fr))}
+#oksp21 .oksp-btn,#oksp21 .oksp-filter[aria-pressed="true"],#oksp21 .oksp-onlynotes[aria-pressed="true"],#oksp21 .oksp-tag.is-on,#oksp21 .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp21 .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp21 .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp21 .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp21 .oksp-btn,#oksp21 .oksp-search,#oksp21 .oksp-view,#oksp21 .oksp-d-nav{min-height:48px}
+#oksp21 .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp21 .oksp-filters .oksp-tag,#oksp21 .oksp-moretoggle,#oksp21 .oksp-reset{min-height:48px;font-size:14px}
+#oksp21 .oksp-count,#oksp21 .oksp-head-r,#oksp21 .oksp-slot-h small,#oksp21 .oksp-meta,#oksp21 .oksp-num,#oksp21 .oksp-sub,#oksp21 .oksp-host,#oksp21 .oksp-tags .oksp-tag,#oksp21 .oksp-flag,#oksp21 .oksp-d-pos{font-size:14px}
+#oksp21 .oksp-d-body .oksp-sub,#oksp21 .oksp-d-body .oksp-host{font-size:16px}
+#oksp21 .oksp-notes-body,#oksp21 .oksp-d-notes{tab-size:2}
+@media (prefers-reduced-motion:reduce){#oksp21 .oksp-btn:hover,#oksp21 .oksp-card:hover{transform:none}}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp21-q">Sessions durchsuchen</label>
+    <input id="oksp21-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <div class="oksp-views" role="group" aria-label="Ansicht">
+    <button type="button" class="oksp-view" data-view="grid" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Raster</button>
+    <button type="button" class="oksp-view" data-view="list" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>Liste</button>
+  </div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<div class="oksp-grid">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Track 1</span><span class="oksp-head-r">Offene Infrastrukturen</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">Track 2</span></div><div class="oksp-head" style="grid-row:1;grid-column:4" aria-hidden="true"><span class="oksp-head-t">Track 3</span><span class="oksp-head-r">Open Source</span></div><div class="oksp-head" style="grid-row:1;grid-column:5" aria-hidden="true"><span class="oksp-head-t">Track 4</span><span class="oksp-head-r">Open Smart City</span></div><div class="oksp-head" style="grid-row:1;grid-column:6" aria-hidden="true"><span class="oksp-head-t">Science Track</span></div>
+<section class="oksp-slot" aria-labelledby="oksp21-slot-1330"><h3 class="oksp-slot-h" id="oksp21-slot-1330" style="grid-row:2;grid-column:1"><span>13:30</span><small>Uhr</small></h3><article class="oksp-card" id="oksp21-s1" data-id="s1" data-lane="1" data-tags="" data-notes="1" data-search="session 1 mobilitätsdaten und stadtnavi ernesto ruge basiert auf open trip planner, kommt ursprünglich aus skandinavien
+
+zum testen - bitte gerne vor allem radler*innen:
+
+- https://hamburg.bike-and-ride.de/
+- https://stadtnavi.de/
+
+im ländlichen raum sind solche angebote umso wichtiger! --&gt; &quot;speckgürtelnavi&quot; statt stadtnavi ;-)
+
+verfügbarkeit von daten:
+    mobilitätsdaten sollten laut eu-psi-richtlinie verfügbar sein.
+    negativbeispiele:
+
+- bahn, bvg, bmvi - oft keine daten (nichtmal statische) trotz öffentlicher förderung! :-(
+- bund fördert 20 städte für mobilität, wuppertal ist dabei
+- bei gaiax und mobilitätsdaten wird das teilw. schon von der autoindustrie gekapert über &quot;diital rights management&quot;. stadtnavi kann hier ein gegenmodell sein.
+
+    positivbeispiele?
+
+- raderkehr ist in nrw von 2% auf 8% gestiegen!
+- wuppertal ist sehr interessiert!
+
+    - ladesäulendaten aus wuppertal sind schon vorhanden
+    - wuppertal möchte diesim sinne intermodaler mobilität nachhaltig machen.
+
+- rollenverteilung:
+
+    - [name entfernt]: freelancer und kopf hinter stadtnavi
+    - [name entfernt] ist freelancer und experte für stadtnavi backend
+    - ernesto hat eine gmbh, kümmert sich um zulieferung bestimmter daten (ladesäulen, fahrrad-themen) und meldet sich bei [name entfernt]
+
+anregung: auch mit kommerziellen zusammenarbeiten, z.b. atos, fiware... - [name entfernt] kann evtl. vermitteln.
+wichtig ist, dass die daten offen sind
+
+welche kommunen hat lust auf das stadtnavi?
+
+voraussetzungen für erfolgreiches kommunales stadtnavi-projekt?
+
+- motivertes netzwerk mit verwaltung, stadtwerken
+- faktor zeit: abstimmungen dauern!
+- die ersten schritt sind in der regel schnell gemacht (öpnv-daten darstellen)
+- die menschen sind wichtigerer erfolgsfaktor als budget!
+- für ausschreibungen hat ulm was zusammengeschrieben
+    - lizenz: stadtwerke betreiben oft ladesäulen, aber das datenbankrecht haben oft andere. daten-freigabe entsprechend ungeklärt
+    - https://opendata.bonn.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10
+- in welchem case werden welche datenstandards empfohen?
+    - eu-standard datex ii oft unpassend für konkrete datensätze
+    - spezialisierte standards mit mehr aussagekraft
+        - bikesharing: gbfs
+        - öpnv: gtfs
+        - ladesäulen: ocpi, ochp
+        - lieber json / csv als gar nix
+    - okf ist ansprechpartner für spezifische cases
+
+betreibermodell
+
+- bisher als saas, aber andere modelle denkbar
+- saas hat vorteile in der betreuung.
+
+mehr erfahren?
+
+- open transport meetup
+    - https://github.com/transportkollektiv/meetup/wiki
+    - https://hackmd.okfn.de/opentransportmeetup" data-pad="https://unserpad.de/p/OKNRW21Track1Session1" style="grid-row:2;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 1</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30–14:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Mobilitätsdaten und Stadtnavi öffnen</button><div class="oksp-part"><h4 class="oksp-title">Mobilitätsdaten und Stadtnavi</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ernesto Ruge</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Basiert auf Open Trip Planner, kommt ursprünglich aus Skandinavien
+
+zum Testen - bitte gerne vor allem Radler*innen:
+
+- <a href="https://hamburg.bike-and-ride.de/" target="_blank" rel="noopener">https://hamburg.bike-and-ride.de/</a>
+- <a href="https://stadtnavi.de/" target="_blank" rel="noopener">https://stadtnavi.de/</a>
+
+Im ländlichen Raum sind solche Angebote umso wichtiger! --&gt; &quot;Speckgürtelnavi&quot; statt Stadtnavi ;-)
+
+Verfügbarkeit von Daten:
+    Mobilitätsdaten sollten laut EU-PSI-Richtlinie verfügbar sein.
+    Negativbeispiele:
+
+- Bahn, BVG, BMVI - oft keine Daten (nichtmal statische) trotz öffentlicher Förderung! :-(
+- Bund fördert 20 Städte für Mobilität, Wuppertal ist dabei
+- bei GaiaX und Mobilitätsdaten wird das teilw. schon von der Autoindustrie gekapert über &quot;Diital Rights Management&quot;. Stadtnavi kann hier ein Gegenmodell sein.
+
+    Positivbeispiele?
+
+- Raderkehr ist in NRW von 2% auf 8% gestiegen!
+- Wuppertal ist sehr interessiert!
+
+    - Ladesäulendaten aus Wuppertal sind schon vorhanden
+    - Wuppertal möchte diesim Sinne intermodaler Mobilität nachhaltig machen.
+
+- Rollenverteilung:
+
+    - [Name entfernt]: Freelancer und Kopf hinter Stadtnavi
+    - [Name entfernt] ist Freelancer und Experte für Stadtnavi Backend
+    - Ernesto hat eine GmbH, kümmert sich um Zulieferung bestimmter Daten (Ladesäulen, Fahrrad-Themen) und meldet sich bei [Name entfernt]
+
+Anregung: auch mit kommerziellen zusammenarbeiten, z.B. Atos, FIWARE... - [Name entfernt] kann evtl. vermitteln.
+Wichtig ist, dass die Daten offen sind
+
+Welche Kommunen hat Lust auf das Stadtnavi?
+
+Voraussetzungen für erfolgreiches kommunales Stadtnavi-Projekt?
+
+- motivertes Netzwerk mit Verwaltung, Stadtwerken
+- Faktor Zeit: Abstimmungen dauern!
+- die ersten Schritt sind in der Regel schnell gemacht (ÖPNV-Daten darstellen)
+- die Menschen sind wichtigerer Erfolgsfaktor als Budget!
+- Für Ausschreibungen hat Ulm was zusammengeschrieben
+    - Lizenz: Stadtwerke betreiben oft Ladesäulen, aber das Datenbankrecht haben oft andere. Daten-Freigabe entsprechend ungeklärt
+    - <a href="https://opendata.bonn.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10" target="_blank" rel="noopener">https://opendata.bonn.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10</a>
+- In welchem Case werden welche Datenstandards empfohen?
+    - EU-Standard DATEX II oft unpassend für konkrete Datensätze
+    - Spezialisierte Standards mit mehr Aussagekraft
+        - BikeSharing: GBFS
+        - ÖPNV: GTFS
+        - Ladesäulen: OCPI, OCHP
+        - Lieber JSON / CSV als gar nix
+    - OKF ist Ansprechpartner für spezifische Cases
+
+Betreibermodell
+
+- bisher als SaaS, aber andere Modelle denkbar
+- SaaS hat Vorteile in der Betreuung.
+
+Mehr erfahren?
+
+- Open Transport Meetup
+    - <a href="https://github.com/transportkollektiv/meetup/wiki" target="_blank" rel="noopener">https://github.com/transportkollektiv/meetup/wiki</a>
+    - <a href="https://hackmd.okfn.de/opentransportmeetup" target="_blank" rel="noopener">https://hackmd.okfn.de/opentransportmeetup</a></div></details></article><article class="oksp-card" id="oksp21-s2" data-id="s2" data-lane="2" data-tags="" data-notes="1" data-search="session 2 beteiligungsportal.nrw open.nrw (mwide) &amp; kdn – dachverband kommunaler it-dienstleister &amp; kdvz rhein-erft-rur das neue portal „beteiligung nrw“ – bürgerinnen digital in die gestaltung von politik und verwaltung einbringen
+
+    - sandra schlesiger - geschäftsstelle open.nrw / digitalministerium nrw, abazar paikar &amp; karl-matthias pick- kdn
+    - https://beteiligung.nrw.de/portal/hauptportal/startseite
+    - mit der neuen plattform „beteiligung nrw“ startet das digitalministerium nordrhein-westfalen ein zentrales beteiligungsportal, das bürgerinnen und bürgern die möglichkeit bietet, sich aktiv und digital in die gestaltung von politik und verwaltung einzubringen – ob vor ort in ihrer kommune oder bei vorhaben der landesregierung.
+    - zu den angeboten zählen u.a. dialogverfahren zu relevanten fragestellungen, formelle stellungnahmen zu aktuellen gesetzesentwürfen oder verordnungen. die plattform unterstützt somit eine lebendige demokratie und ermöglicht effizienter und im sinne der bevölkerung zu arbeiten. das beteiligungsportal wird in der session kurz vorgestellt. zudem werden erfahrungen ausgetauscht, die bereits rund um beteiligungsprojekte gemacht wurden und anregungen gesammelt, die bei der ausarbeitung des portals berücksichtigt werden können.
+    - frage;
+        - wie wurde verwaltungsrechtlich die gemeinse beauftragnug der entwicklung gelöst und die frage nach der verantwortung für den main branch gelöst?" data-pad="https://unserpad.de/p/OKNRW21Track2Session1" style="grid-row:2;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 2</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 2</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30–14:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Beteiligungsportal.NRW öffnen</button><div class="oksp-part"><h4 class="oksp-title">Beteiligungsportal.NRW</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Open.NRW (MWIDE) &amp; KDN – Dachverband kommunaler IT-Dienstleister &amp; kdvz Rhein-Erft-Rur</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Das neue Portal „Beteiligung NRW“ – BürgerInnen digital in die Gestaltung von Politik und Verwaltung einbringen
+
+    - Sandra Schlesiger - Geschäftsstelle Open.NRW / Digitalministerium NRW, Abazar Paikar &amp; Karl-Matthias Pick- KDN
+    - <a href="https://beteiligung.nrw.de/portal/hauptportal/startseite" target="_blank" rel="noopener">https://beteiligung.nrw.de/portal/hauptportal/startseite</a>
+    - Mit der neuen Plattform „Beteiligung NRW“ startet das Digitalministerium Nordrhein-Westfalen ein zentrales Beteiligungsportal, das Bürgerinnen und Bürgern die Möglichkeit bietet, sich aktiv und digital in die Gestaltung von Politik und Verwaltung einzubringen – ob vor Ort in ihrer Kommune oder bei Vorhaben der Landesregierung.
+    - Zu den Angeboten zählen u.a. Dialogverfahren zu relevanten Fragestellungen, formelle Stellungnahmen zu aktuellen Gesetzesentwürfen oder Verordnungen. Die Plattform unterstützt somit eine lebendige Demokratie und ermöglicht effizienter und im Sinne der Bevölkerung zu arbeiten. Das Beteiligungsportal wird in der Session kurz vorgestellt. Zudem werden Erfahrungen ausgetauscht, die bereits rund um Beteiligungsprojekte gemacht wurden und Anregungen gesammelt, die bei der Ausarbeitung des Portals berücksichtigt werden können.
+    - Frage;
+        - Wie wurde verwaltungsrechtlich die gemeinse Beauftragnug der Entwicklung gelöst und die Frage nach der Verantwortung für den main branch gelöst?</div></details></article><article class="oksp-card" id="oksp21-s3" data-id="s3" data-lane="3" data-tags="" data-notes="1" data-search="session 3 open smartcity hub – die plattform hinter der open smartcity app andreas helsper, stadt solingen - sessiongeber: andreas helsper, stadt solingen
+- protokoll: [name entfernt] (oknrw, host)
+- stadt solingen ist seit 2019 modellstadt für digitalisierung
+- es gibt viele interne, städtische daten, die aber auch für die bürger*innen interessant sein können
+- open smart city hub
+    - alles open source!
+    - standardisierte schnittstellen
+    - wichtig ist, dass die daten teilbar sind!
+- krisenarbeit ist in diesem jahr noch einmal deutlich in den vordergrund gerückt
+- warnungen sind gut und richtig, aber details sind wichtiger!
+    - sensorik
+    - modellierung
+    - handlungsfähig werden!
+- entwicklungspartnerschaft
+    - nicht jede kommune muss apps/module selbst programmieren
+    - nachhaltigkeit!
+- alle datenquellen sind nicht nur für die app eingebunden, sondern auch für fachanwendungen nutzbar
+- konkrete anwendungsfälle als quickwins realisieren können (z.b. mit lorawan)
+- auch transparenz spielt auf der app eine rolle
+- info-stelen sind seit juli im einsatz
+    - touristisch sinnvoll
+- vorschlag:
+    - stadtnavi als mobilitätsdienst einbinden
+- mut kommt von oben
+    - ob tim kurzbach
+    - stellenwert von digitalisierung
+- mindset muss stimmen
+    - open source
+    - mehrere städte
+    - plattformarchitektur muss stimmen
+    - linzenzen
+- dksr
+    - https://www.dksr.city
+    - es gibt intresse in solingen zur zusammenarbeit
+    - fiware-ansatz wird auch betrachtet
+- innenstadt nrw ist bekannt und man ist im austausch
+- ist es einfacher bei kleineren kommunen?
+    - nein, bspw. hamburg, dortmund
+    - kleinere städte können ggfs. über landkreise an apps
+    - jede stadt hat ihre eigenen herausforderungen
+- wie ist die bürgerschaft eingebunden?
+    - themen:
+        - dokumentation
+        - offenheit/transparenz
+        - schulung
+    - gitlab wurde angeschaut, ein dokumentationstool ist aber noch nicht festgelegt
+    - hackathons und design-thinking-workshops sind in planung
+    - darstellung auf diversen veranstaltungen (mobilitätstag etc.)
+    - mehr partizipatorische entwicklungen in zukunft
+- frost-server sind im einsatz
+- in zukunft wahrscheinlich dksr-konnektoren in treuhänderischer funktion" data-pad="https://unserpad.de/p/OKNRW21Track3Session1" style="grid-row:2;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 3</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 3</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30–14:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: Open SmartCity Hub – die Plattform hinter der Open SmartCity App öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open SmartCity Hub – die Plattform hinter der Open SmartCity App</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Andreas Helsper, Stadt Solingen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- Sessiongeber: Andreas Helsper, Stadt Solingen
+- Protokoll: [Name entfernt] (OKNRW, Host)
+- Stadt Solingen ist seit 2019 Modellstadt für Digitalisierung
+- Es gibt viele interne, städtische Daten, die aber auch für die Bürger*innen interessant sein können
+- Open Smart City Hub
+    - Alles Open Source!
+    - Standardisierte Schnittstellen
+    - Wichtig ist, dass die Daten teilbar sind!
+- Krisenarbeit ist in diesem Jahr noch einmal deutlich in den Vordergrund gerückt
+- Warnungen sind gut und richtig, aber Details sind wichtiger!
+    - Sensorik
+    - Modellierung
+    - Handlungsfähig werden!
+- Entwicklungspartnerschaft
+    - Nicht jede Kommune muss Apps/Module selbst programmieren
+    - Nachhaltigkeit!
+- Alle Datenquellen sind nicht nur für die App eingebunden, sondern auch für Fachanwendungen nutzbar
+- Konkrete Anwendungsfälle als Quickwins realisieren können (z.B. mit LoRaWAN)
+- Auch Transparenz spielt auf der App eine Rolle
+- Info-Stelen sind seit Juli im Einsatz
+    - Touristisch sinnvoll
+- Vorschlag:
+    - Stadtnavi als Mobilitätsdienst einbinden
+- Mut kommt von oben
+    - OB Tim Kurzbach
+    - Stellenwert von Digitalisierung
+- Mindset muss stimmen
+    - Open Source
+    - Mehrere Städte
+    - Plattformarchitektur muss stimmen
+    - Linzenzen
+- DKSR
+    - <a href="https://www.dksr.city" target="_blank" rel="noopener">https://www.dksr.city</a>
+    - Es gibt Intresse in Solingen zur Zusammenarbeit
+    - FiWare-Ansatz wird auch betrachtet
+- Innenstadt NRW ist bekannt und man ist im Austausch
+- Ist es einfacher bei kleineren Kommunen?
+    - Nein, bspw. Hamburg, Dortmund
+    - Kleinere Städte können ggfs. über Landkreise an Apps
+    - Jede Stadt hat ihre eigenen Herausforderungen
+- Wie ist die Bürgerschaft eingebunden?
+    - Themen:
+        - Dokumentation
+        - Offenheit/Transparenz
+        - Schulung
+    - GitLab wurde angeschaut, ein Dokumentationstool ist aber noch nicht festgelegt
+    - Hackathons und Design-Thinking-Workshops sind in Planung
+    - Darstellung auf diversen Veranstaltungen (Mobilitätstag etc.)
+    - Mehr partizipatorische Entwicklungen in Zukunft
+- FROST-Server sind im Einsatz
+- In Zukunft wahrscheinlich DKSR-Konnektoren in treuhänderischer Funktion</div></details></article><article class="oksp-card" id="oksp21-s4" data-id="s4" data-lane="4" data-tags="" data-notes="1" data-search="session 4 lorawan die funkinfrastruktur für iot und mögliche anwendungsfälle sören högel, wuppertaler stadtwerke (wsw) wsw hat in wuppertal ein flächendeckendes lorawan - netz aufgebaut und erste kommerzielle anwendungsfälle etabliert. nun wollen wir gemeinsam überlegen, welche weiteren anwendungsfälle es geben könnte und wie eine weiterentwicklung in richtung open data gestaltet werden kann.
+
+https://www.wsw-online.de/wsw-digital/
+präsentation: https://oknrw.de/wordpress/wp-content/uploads/2021/12/20211120_lorawan_oknrw.pptx
+
+notizen zur session
+
+- derzeit geschlossenes netz, kann aber für weitere überlegungen im bereich open data genutzt werden
+- lorawan: unlizensiertes frequenzband, hohe reichweite, geringer energieverbrauch
+- lorawan kann nicht durch berge senden (topographie von wuppertal musste gesondert berücksichtigt werden), deshalb relativ viele gateways
+- usvs für gateways, um auch in krisensituationen daten senden zu können (entsprechende aufrüstung geplant)
+
+https://www.wsw-online.de/wsw-digital/
+
+wie kommt man vom status quo hin zu einem (teil)offenen system?
+was wird gebraucht/gewünscht?
+welche sensoren und aktoren könnten zum einsatz kommen?
+wo könnte man die daten ausspielen?
+wird ttn gebraucht?
+
+kooperationsprojekt hochwassersensoren an der wupper
+erste ansätze einer möglichen kooperation mit der open data-stelle der stadt wuppertal.
+
+wsw verstehen sich als enabler und wollen wissen, was gebraucht wird.
+
+kann man eine community schaffen, die gemeinsam wissen aufbaut und weitergibt?
+&gt; [name entfernt]: die community gibt es schon. die wurde von wsw bisher nicht angesprochen.
+
+s. högel: ich bin hier, um ansprechbar zu sein und ein kooperationsangebot zu machen. es hat einige jahre gedauert, bis wir eigene kompetenz und das netz aufgebaut hatten. wir haben es im griff und es läuft. jetzt geht es um die weiterentwicklung.
+es gibt seit einem dreivierteljahr einen lorawan blog https://www.wsw-online.de/wsw-digital/digi-tal-blog/ und ein kontaktformular, um anregungen, ideen und fragen an die wsw zu richten.
+
+ansprechbar via [kontaktangabe entfernt]
+
+[name entfernt]: lorawan ist bisher nur ein thema für einen kleinen spezialistenkreis. ziel sollte sein, dass man angebote an die breite stadtgesellschaft macht, um einfache nutzungszugänge zu eröffnen.
+
+[name entfernt]: in moers haben wir workshops mit der stadtbevölkerung gemacht. was wollen die bürger? schneller check up, was technisch geht. beispiel: anwendungen beim moers festival, wassertemperatur-überwachung im freibad. kommunales rechenzentrum stellte infrastruktur für den datenfluss bereit.
+ttn könnte ein weg in die stadtgesellschaft sein, da damit geräte einfach an das netz angemeldet werden können. (https://blog-smartcountry.de/das-internet-der-dinge-in-moers/)
+workshops sind ein effektives instrument, um das thema lorawan in die stadtgesellschaft zu tragen. künftig noch einen jedermann-track zum oknrw-barcamp hinzufügen? opendata-day nutzen, um ideen und projekte zu entwickeln und mitmacher zu finden." data-pad="https://unserpad.de/p/OKNRW21Track4Session1" style="grid-row:2;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 4</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 4</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30–14:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: LoRaWAN die Funkinfrastruktur für IoT und mögliche Anwendungsfälle öffnen</button><div class="oksp-part"><h4 class="oksp-title">LoRaWAN die Funkinfrastruktur für IoT und mögliche Anwendungsfälle</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sören Högel, Wuppertaler Stadtwerke (WSW)</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">WSW hat in Wuppertal ein flächendeckendes LoRaWAN - Netz aufgebaut und erste kommerzielle Anwendungsfälle etabliert. Nun wollen wir gemeinsam überlegen, welche weiteren Anwendungsfälle es geben könnte und wie eine Weiterentwicklung in Richtung Open Data gestaltet werden kann.
+
+<a href="https://www.wsw-online.de/wsw-digital/" target="_blank" rel="noopener">https://www.wsw-online.de/wsw-digital/</a>
+Präsentation: <a href="https://oknrw.de/wordpress/wp-content/uploads/2021/12/20211120_LoRaWAN_OKNRW.pptx" target="_blank" rel="noopener">https://oknrw.de/wordpress/wp-content/uploads/2021/12/20211120_LoRaWAN_OKNRW.pptx</a>
+
+Notizen zur Session
+
+- derzeit geschlossenes Netz, kann aber für weitere Überlegungen im Bereich Open Data genutzt werden
+- LoRaWAN: unlizensiertes Frequenzband, hohe Reichweite, geringer Energieverbrauch
+- LoRaWAN kann nicht durch Berge senden (Topographie von Wuppertal musste gesondert berücksichtigt werden), deshalb relativ viele Gateways
+- USVs für Gateways, um auch in Krisensituationen Daten senden zu können (entsprechende Aufrüstung geplant)
+
+<a href="https://www.wsw-online.de/wsw-digital/" target="_blank" rel="noopener">https://www.wsw-online.de/wsw-digital/</a>
+
+Wie kommt man vom Status quo hin zu einem (teil)offenen System?
+Was wird gebraucht/gewünscht?
+Welche Sensoren und Aktoren könnten zum Einsatz kommen?
+Wo könnte man die Daten ausspielen?
+Wird TTN gebraucht?
+
+Kooperationsprojekt Hochwassersensoren an der Wupper
+Erste Ansätze einer möglichen Kooperation mit der Open Data-Stelle der Stadt Wuppertal.
+
+WSW verstehen sich als Enabler und wollen wissen, was gebraucht wird.
+
+Kann man eine Community schaffen, die gemeinsam Wissen aufbaut und weitergibt?
+&gt; [Name entfernt]: Die Community gibt es schon. Die wurde von WSW bisher nicht angesprochen.
+
+S. Högel: Ich bin hier, um ansprechbar zu sein und ein Kooperationsangebot zu machen. Es hat einige Jahre gedauert, bis wir eigene Kompetenz und das Netz aufgebaut hatten. Wir haben es im Griff und es läuft. Jetzt geht es um die Weiterentwicklung.
+Es gibt seit einem Dreivierteljahr einen LoRaWAN Blog <a href="https://www.wsw-online.de/wsw-digital/digi-tal-blog/" target="_blank" rel="noopener">https://www.wsw-online.de/wsw-digital/digi-tal-blog/</a> und ein Kontaktformular, um Anregungen, Ideen und Fragen an die WSW zu richten.
+
+Ansprechbar via [Kontaktangabe entfernt]
+
+[Name entfernt]: LoRaWAN ist bisher nur ein Thema für einen kleinen Spezialistenkreis. Ziel sollte sein, dass man Angebote an die breite Stadtgesellschaft macht, um einfache Nutzungszugänge zu eröffnen.
+
+[Name entfernt]: In Moers haben wir Workshops mit der Stadtbevölkerung gemacht. Was wollen die Bürger? Schneller Check up, was technisch geht. Beispiel: Anwendungen beim Moers Festival, Wassertemperatur-Überwachung im Freibad. Kommunales Rechenzentrum stellte Infrastruktur für den Datenfluss bereit.
+TTN könnte ein Weg in die Stadtgesellschaft sein, da damit Geräte einfach an das Netz angemeldet werden können. (<a href="https://blog-smartcountry.de/das-internet-der-dinge-in-moers/" target="_blank" rel="noopener">https://blog-smartcountry.de/das-internet-der-dinge-in-moers/</a>)
+Workshops sind ein effektives Instrument, um das Thema LoRaWAN in die Stadtgesellschaft zu tragen. Künftig noch einen Jedermann-Track zum OKNRW-Barcamp hinzufügen? OpenData-Day nutzen, um Ideen und Projekte zu entwickeln und Mitmacher zu finden.</div></details></article><article class="oksp-card" id="oksp21-s5" data-id="s5" data-lane="5" data-tags="" data-notes="1" data-search="session 5 co-creating the future in urban innovation ecosystems esther rüßler, city2science gmbh esther rüßler, city2science gmbh
+
+innovationsökosystem, offene wissenschaft und offene innovation
+
+europäische innovationspolitik ist thema in den eu-programmen wie &quot;horizon 2020&quot;
+
+idee: exzellenz beinhaltet offenheit und transparenz
+
+neuer ansatz: dialog mit adressaten und nutzerinnen: &quot;mission orientated research&quot;
+
+open science: freie zirkulation von ideen, anreizstrukturen schaffen (daten und ergebnisse teilen)
+
+neue rolle der wissenschaft: hochschulen sind nicht mehr nur informationsgeber sondern werden zu innovationspartnern
+
+best-practice-beispiele: third places für dialoge (z. b. fablab berlin, rosenwerk dresden, utopiastadt); haus des wissens bochum (wird 2025 eröffnet); makerthon owl
+
+neue methoden, um öffentlichkeiten in einen dialog zu bringen, werden entwickelt (z. b. kreativmaterialien in workshops).
+
+zukunftskonferenz detmold zukon2021
+
+virtual hackathons --&gt; in die hochschulen bringen
+
+scicultured (shaping futures together with arts, sciences, and entrepreneurship)" data-pad="https://unserpad.de/p/OKNRW21ScienceTrackSession1" style="grid-row:2;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 5</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Science Track</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>13:30–14:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: Co-creating the future in urban innovation ecosystems öffnen</button><div class="oksp-part"><h4 class="oksp-title">Co-creating the future in urban innovation ecosystems</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Esther Rüßler, city2science GmbH</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Esther Rüßler, city2science GmbH
+
+Innovationsökosystem, Offene Wissenschaft und offene Innovation
+
+Europäische Innovationspolitik ist Thema in den EU-Programmen wie &quot;Horizon 2020&quot;
+
+Idee: Exzellenz beinhaltet Offenheit und Transparenz
+
+neuer Ansatz: Dialog mit Adressaten und Nutzerinnen: &quot;mission orientated research&quot;
+
+Open Science: freie Zirkulation von Ideen, Anreizstrukturen schaffen (Daten und Ergebnisse teilen)
+
+Neue Rolle der Wissenschaft: Hochschulen sind nicht mehr nur Informationsgeber sondern werden zu Innovationspartnern
+
+Best-Practice-Beispiele: Third Places für Dialoge (z. B. FabLab Berlin, Rosenwerk Dresden, Utopiastadt); Haus des Wissens Bochum (wird 2025 eröffnet); Makerthon OWL
+
+Neue Methoden, um Öffentlichkeiten in einen Dialog zu bringen, werden entwickelt (z. B. Kreativmaterialien in Workshops).
+
+Zukunftskonferenz Detmold ZUKON2021
+
+Virtual Hackathons --&gt; in die Hochschulen bringen
+
+SciCultureD (Shaping futures together with arts, sciences, and entrepreneurship)</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp21-slot-1430"><h3 class="oksp-slot-h" id="oksp21-slot-1430" style="grid-row:3;grid-column:1"><span>14:30</span><small>Uhr</small></h3><article class="oksp-card" id="oksp21-s6" data-id="s6" data-lane="1" data-tags="" data-notes="1" data-search="session 6 schaffung eines cyberhilfswerks im themenbereich „steigerung der krisenreaktionskapazitäten für reaktionen auf großschadensfälle in kritischen infrastrukturen“ johannes rundfeldt, ag kritis quellen:
+    website der ag kritis https://ag.kritis.info/
+    konzept für die schaffung eines cyberhilfswerks: https://ag.kritis.info/wp-content/uploads/2020/02/chw-konzept_v1.0.pdf
+    twitter des vortragenden: [kontaktangabe entfernt]
+    twitter der ag kritis: @ag_kritis
+
+42 aktive mitglieder
+alle im professionellen kontext von kritischen it-infrastrukturen tätig
+ag kritis ist jedoch eine zivilgesellschaftliche organisation, die jetzt nötig ist, weil die gefahr von großschadensereignissen steigt und die behörden nicht ausreichend auf die absicherung der it-infrastruktur achtet und nicht ausreichend auf die wiederherstellung nach einem schadenereignis vorbereitet ist.
+wie ist der staat aufgestellt, um it-
+
+infrastrukturen wiederherzustellen, wenn es zu einem großschaden gekommen ist? &gt;&gt;&gt; sehr schlecht; nur wenige personen (10-30 personen bundesweit)
+
+hackback ist eine schlechte idee, wird aber von bundesministerien verfolgt. es sollte besser af sicherung unserer systeme gesetzt werden.
+
+definition kritis:
+  - mehr als 500.000 menschen vesorgen
+  - bsi-gesetz 8a/8b definieren kritis
+  - kritis-v definiert anlagenkategorien und schwellenwerte
+
+anforderung an kritis betreiber (bsig 8a): &quot;[...] angemessene organisatorische und technische vorkehrungen zur vermeidung von störungen der verfügbarkeit, integrität, authentizität und vertraulichkeit ihrer informationstechnischen systeme, komponenten oder prozesse zu treffen, die für die funktionsfähigkeit der von ihnen betriebenen kritischen infrastrukturen maßgeblich sind. dabei soll der stand der technik eingehalten werden.&quot;
+
+im aartal wurden demnach wohl keine kritischen infrastrukturen betroffen. selbst der behördenfunk ist nach dieser definition nicht kritis, in ermangelung einer verodnung der landesregierung.
+
+keines der 16 bundesländer hat eine solche verordnung bisher erlassen! auch nrw hat seine hausaufgaben nicht gemacht!
+auch das bmi wollte das gesetz (z.b. schwellwert 500.000) wissenschftl. evaluieren, auch dies ist bisher nicht erfolgt. die schwellwerte hängen ab von kapazitäten von thw etc.
+
+nur ursachen im zusammenhang von it-störungen sind hier erfasst, ausfälle anderer art nicht. diese sind allerdings anderswo abgedeckt.
+
+kreise und kommuen sind eher selten kritis-betreiber, stadtwerke-verbunde kämen hier allenfalls infrage. kritis-betreiber haben natürlich auch interne ressourcen, aber diese können im großausfall nicht reichen.
+
+lösungsvorschlag: wir brauchen ein cyberhilfswerk (arbeitstitel) , analog zu thw und freiwilliger feuerwehr.
+würde dann alarmiert, wenn die professionellen strukturen nicht ausreichen, um ein großschadenereignis zu bearbeiten.
+aufgaben:
+  - unterstützung hauptamtlicher kräfte
+  - digitaler katastrophenschutz
+  - bündelung und ausbildung ziviler helfer
+
+anwendungsszenarien:
+  - malware
+  - krankenhaus
+  - wasserversorgung
+  - software-monokultur
+  - iot waschmaschine
+
+auslöser: katastrophenszenarien laut bmi - analog thw
+
+geeignete rechtsform: es gibt verschiedene varianten.
+meinung ag kritis: der staat muss das gründen, die zivilgesellschaft (ag kritis) begleiten und unterstützen.
+
+- frage: kann das überhaupt top-down fruchten? kann der staat ehrenamtliche vernünftig motivieren? welche mittelwege eignen sich?
+    - was muss die community leisten
+    - was muss der staat leisten
+        - ausbau des mirt
+
+vorschlag:
+
+- diese krisen-teams müssen divers aufgestellt sein (z.b. auch kommunikationsfachleute). hierzu gibt es im oben angegebn konzept details.
+
+https://ag.kritis.info/2021/11/18/stellungnahme-zum-ausfall-des-landesverwaltungsnetzes-nrw/
+https://wiki.c3d2.de/w/images/thumb/6/6f/logo.svg/300px-logo.svg.png" data-pad="https://unserpad.de/p/OKNRW21Track1Session2" style="grid-row:3;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 6</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:30–15:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Schaffung eines Cyberhilfswerks öffnen</button><div class="oksp-part"><h4 class="oksp-title">Schaffung eines Cyberhilfswerks</h4><p class="oksp-sub">im Themenbereich „Steigerung der Krisenreaktionskapazitäten für Reaktionen auf Großschadensfälle in kritischen Infrastrukturen“</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Johannes Rundfeldt, AG KRITIS</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Quellen:
+    Website der AG KRITIS <a href="https://ag.kritis.info/" target="_blank" rel="noopener">https://ag.kritis.info/</a>
+    Konzept für die Schaffung eines Cyberhilfswerks: <a href="https://ag.kritis.info/wp-content/uploads/2020/02/chw-konzept_v1.0.pdf" target="_blank" rel="noopener">https://ag.kritis.info/wp-content/uploads/2020/02/chw-konzept_v1.0.pdf</a>
+    Twitter des Vortragenden: [Kontaktangabe entfernt]
+    Twitter der AG KRITIS: @AG_KRITIS
+
+42 aktive Mitglieder
+alle im professionellen Kontext von kritischen IT-Infrastrukturen tätig
+AG KRITIS ist jedoch eine zivilgesellschaftliche Organisation, die jetzt nötig ist, weil die Gefahr von Großschadensereignissen steigt und die Behörden nicht ausreichend auf die Absicherung der IT-Infrastruktur achtet und nicht ausreichend auf die Wiederherstellung nach einem Schadenereignis vorbereitet ist.
+Wie ist der Staat aufgestellt, um IT-
+
+Infrastrukturen wiederherzustellen, wenn es zu einem Großschaden gekommen ist? &gt;&gt;&gt; sehr schlecht; nur wenige Personen (10-30 Personen bundesweit)
+
+Hackback ist eine schlechte Idee, wird aber von Bundesministerien verfolgt. Es sollte besser af Sicherung unserer Systeme gesetzt werden.
+
+Definition KRITIS:
+  - mehr als 500.000 Menschen vesorgen
+  - BSI-Gesetz 8a/8b definieren KRITIS
+  - KRITIS-V definiert Anlagenkategorien und Schwellenwerte
+
+Anforderung an KRITIS Betreiber (BSIG 8a): &quot;[...] angemessene organisatorische und technische Vorkehrungen zur Vermeidung von Störungen der Verfügbarkeit, Integrität, Authentizität und Vertraulichkeit ihrer informationstechnischen Systeme, Komponenten oder Prozesse zu treffen, die für die Funktionsfähigkeit der von ihnen betriebenen Kritischen Infrastrukturen maßgeblich sind. Dabei soll der Stand der Technik eingehalten werden.&quot;
+
+Im Aartal wurden demnach wohl keine kritischen Infrastrukturen betroffen. Selbst der Behördenfunk ist nach dieser Definition nicht KRITIS, in Ermangelung einer Verodnung der Landesregierung.
+
+Keines der 16 Bundesländer hat eine solche Verordnung bisher erlassen! Auch NRW hat seine Hausaufgaben nicht gemacht!
+Auch das BMI wollte das Gesetz (z.B. Schwellwert 500.000) wissenschftl. evaluieren, auch dies ist bisher nicht erfolgt. Die Schwellwerte hängen ab von Kapazitäten von THW etc.
+
+Nur Ursachen im Zusammenhang von IT-Störungen sind hier erfasst, Ausfälle anderer Art nicht. Diese sind allerdings anderswo abgedeckt.
+
+Kreise und kommuen sind eher selten KRITIS-Betreiber, Stadtwerke-Verbunde kämen hier allenfalls infrage. KRITIS-Betreiber haben natürlich auch interne Ressourcen, aber diese können im Großausfall nicht reichen.
+
+Lösungsvorschlag: Wir brauchen ein Cyberhilfswerk (Arbeitstitel) , analog zu THW und Freiwilliger Feuerwehr.
+Würde dann alarmiert, wenn die professionellen Strukturen nicht ausreichen, um ein Großschadenereignis zu bearbeiten.
+Aufgaben:
+  - Unterstützung hauptamtlicher Kräfte
+  - digitaler Katastrophenschutz
+  - Bündelung und Ausbildung ziviler Helfer
+
+Anwendungsszenarien:
+  - Malware
+  - Krankenhaus
+  - Wasserversorgung
+  - Software-Monokultur
+  - IoT Waschmaschine
+
+Auslöser: Katastrophenszenarien laut BMI - analog THW
+
+Geeignete Rechtsform: es gibt verschiedene Varianten.
+Meinung AG KRITIS: Der Staat muss das gründen, die Zivilgesellschaft (AG KRITIS) begleiten und unterstützen.
+
+- Frage: kann das überhaupt top-down fruchten? Kann der Staat Ehrenamtliche vernünftig motivieren? Welche Mittelwege eignen sich?
+    - Was muss die Community leisten
+    - Was muss der Staat leisten
+        - Ausbau des MIRT
+
+Vorschlag:
+
+- Diese Krisen-Teams müssen divers aufgestellt sein (z.B. auch Kommunikationsfachleute). Hierzu gibt es im oben angegebn Konzept Details.
+
+<a href="https://ag.kritis.info/2021/11/18/stellungnahme-zum-ausfall-des-landesverwaltungsnetzes-nrw/" target="_blank" rel="noopener">https://ag.kritis.info/2021/11/18/stellungnahme-zum-ausfall-des-landesverwaltungsnetzes-nrw/</a>
+<a href="https://wiki.c3d2.de/w/images/thumb/6/6f/Logo.svg/300px-Logo.svg.png" target="_blank" rel="noopener">https://wiki.c3d2.de/w/images/thumb/6/6f/Logo.svg/300px-Logo.svg.png</a></div></details></article><article class="oksp-card" id="oksp21-s7" data-id="s7" data-lane="2" data-tags="" data-notes="1" data-search="session 7 neuer aufruf der open government partnership zu ogp local oliver rack, open government netzwerk zum global summit im dezember ruft die open government partnership erneut subnationale regierungen zur teilnahme am ogp local programm auf.
+die open government partnership wurde 2011 gegründet und ist ein globales netzwerk zu open government mit einem umsetzungs-mechanismus, an dem mittlerweile fast 80 nationen teilnehmen. deutschland (bundesregierung) nimmt seit 2016 teil. 2020 hat sich die ogp erstmals subnationalen regierungen (regionen, provinzen, bundesländer, kommunen) zur teilnahme an der ogp geöffnet. die resonanz war so gut, dass mit 56 teilnahmen mehr als die geplanten 50 zustande kamen. aus deutschland gab es leider keine bewerbungen, obwohl dies ausdrücklich von der bundesregierung befürwortet wird.
+das mag auch an der recht kurzen bewerbungsfrist von 3 monaten gelegen haben und im unterschied zu den nationalen teilnahmen ist bei ogp local die duale bewerbung durch regierung und akteur:innen der zivilgesellschaft teilnahmevoraussetzung.
+deswegen ist eine frühzeitige planung einer bewerbung auf das ogp local programm angeraten. die strategiegruppe des open government netzwerk deutschland aus zivilgesellschaftlichen organisationen möchte deswegen für die ogp local teilnahme werben und über die details des bewerbungsverfahren sowie über erfahrungen aus bereits teilnehmenden lokalen regierungen informieren sowie über potenzielle interessenten (insb. auf kommunaler ebene) mit einer vitalen beziehung zwischen regierung und zivilgesellschaft brainstormen und beratschlagen.
+der ogp support in deutschland sowie der point of contact beim bundeskanzleramt sind zudem zur teilnahme an der session angefragt.
+
+fragen:
+  - sind daten bezüglich anträge und gesetze als open data über schnittstelle aus nrw abrufbar?
+
+  - beteiligung der kommunen an ogp lokal? gibt es ressonanz?
+
+-&gt; open.nrw beteiligt sich bereits zum zweiten mal an dem nationalen aktionsplan der ogp und findet es gut, wenn kommunen sich für das ogp local-programm bewerben. open.nrw wird das programm bewerben.
+-&gt; empfehlung: ogp knowledge mit blick auf förderinstrumente anwenden und fruchtbar machen, um kommunen onzuboarden
+-&gt; open.nrw kann sich vorstellen auf open.nrw.de einen überblick zu möglichen förderprogrammen zusammenzustellen, die liste von oliver rack ist dafür hilreich. ggf. könnte man auch ein webinar zu dem thema machen
+-&gt; arbeitsprogramme sind bewilligt, die ebene scheint aussichtsreich" data-pad="https://unserpad.de/p/OKNRW21Track2Session2" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 7</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 2</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:30–15:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: Neuer Aufruf der Open Government Partnership zu OGP Local öffnen</button><div class="oksp-part"><h4 class="oksp-title">Neuer Aufruf der Open Government Partnership zu OGP Local</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Oliver Rack, Open Government Netzwerk</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Zum Global Summit im Dezember ruft die Open Government Partnership erneut subnationale Regierungen zur Teilnahme am OGP Local Programm auf.
+Die Open Government Partnership wurde 2011 gegründet und ist ein globales Netzwerk zu Open Government mit einem Umsetzungs-Mechanismus, an dem mittlerweile fast 80 Nationen teilnehmen. Deutschland (Bundesregierung) nimmt seit 2016 teil. 2020 hat sich die OGP erstmals subnationalen Regierungen (Regionen, Provinzen, Bundesländer, Kommunen) zur Teilnahme an der OGP geöffnet. Die Resonanz war so gut, dass mit 56 Teilnahmen mehr als die geplanten 50 zustande kamen. Aus Deutschland gab es leider keine Bewerbungen, obwohl dies ausdrücklich von der Bundesregierung befürwortet wird.
+Das mag auch an der recht kurzen Bewerbungsfrist von 3 Monaten gelegen haben und im Unterschied zu den nationalen Teilnahmen ist bei OGP Local die duale Bewerbung durch Regierung und Akteur:innen der Zivilgesellschaft Teilnahmevoraussetzung.
+Deswegen ist eine frühzeitige Planung einer Bewerbung auf das OGP Local Programm angeraten. Die Strategiegruppe des Open Government Netzwerk Deutschland aus zivilgesellschaftlichen Organisationen möchte deswegen für die OGP Local Teilnahme werben und über die Details des Bewerbungsverfahren sowie über Erfahrungen aus bereits Teilnehmenden lokalen Regierungen informieren sowie über potenzielle Interessenten (insb. auf kommunaler Ebene) mit einer vitalen Beziehung zwischen Regierung und Zivilgesellschaft brainstormen und beratschlagen.
+Der OGP Support in Deutschland sowie der Point of Contact beim Bundeskanzleramt sind zudem zur Teilnahme an der Session angefragt.
+
+Fragen:
+  - Sind Daten bezüglich Anträge und Gesetze als Open Data über Schnittstelle aus NRW abrufbar?
+
+  - Beteiligung der Kommunen an OGP Lokal? Gibt es Ressonanz?
+
+-&gt; Open.NRW beteiligt sich bereits zum zweiten Mal an dem Nationalen Aktionsplan der OGP und findet es gut, wenn Kommunen sich für das OGP Local-Programm bewerben. Open.NRW wird das Programm bewerben.
+-&gt; Empfehlung: OGP Knowledge mit Blick auf Förderinstrumente anwenden und fruchtbar machen, um Kommunen onzuboarden
+-&gt; Open.NRW kann sich vorstellen auf open.nrw.de einen Überblick zu möglichen Förderprogrammen zusammenzustellen, die Liste von Oliver Rack ist dafür hilreich. Ggf. könnte man auch ein Webinar zu dem Thema machen
+-&gt; Arbeitsprogramme sind bewilligt, die Ebene scheint aussichtsreich</div></details></article><article class="oksp-card" id="oksp21-s8" data-id="s8" data-lane="3" data-tags="" data-notes="1" data-search="session 8 „public money? public code!“ eine kampagne zum mitmachen bonnie mehring, free software foundation europe öffentlich finanzierte software soll unter einer freien software-lizenz öffentlich zugänglich gemacht werden. im rahmen der initiative “public money? public code!“ wird diese forderung bereits von mehr als 200 organisationen und rund 31.000 einzelpersonen unterstützt.
+gemeinsam können wir software freiheit in der öffentlichen verwaltung weiter voranbringen. die &quot;public money? public code!&quot;-initiative bietet dafür die passenden werkzeuge und materialien. egal, ob ihr als einzelperson oder als gruppe aktiv sein wollt; ob ihr ein kleines oder großes zeitbudget habt bei “public money? public code!“ ist für jede*n etwas dabei. in dem workshop möchte ich mit euch gemeinsam besprechen, wie die &quot;public money? public code!&quot;-kampagne genutzt werden kann, um freie-software-freundliche politik voranzutreiben; sei es die lokale öffentliche verwaltung, die eigene universität, die eigene stadt oder region.
+
+- sessiongeber: bonnie mehring (fsfe)
+- protokoll: [name entfernt] (oknrw, host)
+- fsfe: free software foundation europe
+    - https://publiccode.eu/de/
+- warum public money? public code!
+    - steuereinsparung
+    - zusammenarbeit
+    - allgemeinwohl
+    - innovation
+- es gibt einen offenen brief
+    - bereits von über 31000 privatpersonen unterzeichnet
+    - von über 200 unternehmen
+    - und 5 verwaltungen
+- auch die cdu und die stadt dortmund unterstützen open source software
+- barcelona
+    - 70% des it-budgets in lokale open source entwicklung
+- hacklab picapica hat in asturien erfolgreich lobbiert
+- die kampagnenseite gerne in mehr sprachen übersetzen
+- codeownership
+    - stichwort: nachhaltige it-wirtschaft
+    - herstellerunabhängigkeit
+- betriebsmodi in den kommunen ändern!
+    - linuxsysteme als container ausrollen
+- thema langsam einsickern lassen
+- fsfe im bildungsbereich:
+    - https://wiki.fsfe.org/activities/education" data-pad="https://unserpad.de/p/OKNRW21Track3Session2" style="grid-row:3;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 8</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 3</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:30–15:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: „Public Money? Public Code!“ öffnen</button><div class="oksp-part"><h4 class="oksp-title">„Public Money? Public Code!“</h4><p class="oksp-sub">Eine Kampagne zum Mitmachen</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Bonnie Mehring, Free Software Foundation Europe</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Öffentlich finanzierte Software soll unter einer Freien Software-Lizenz öffentlich zugänglich gemacht werden. Im Rahmen der Initiative “Public Money? Public Code!“ wird diese Forderung bereits von mehr als 200 Organisationen und rund 31.000 Einzelpersonen unterstützt.
+Gemeinsam können wir Software Freiheit in der öffentlichen Verwaltung weiter voranbringen. Die &quot;Public Money? Public Code!&quot;-Initiative bietet dafür die passenden Werkzeuge und Materialien. Egal, ob ihr als Einzelperson oder als Gruppe aktiv sein wollt; ob ihr ein kleines oder großes Zeitbudget habt bei “Public Money? Public Code!“ ist für jede*n etwas dabei. In dem Workshop möchte ich mit euch gemeinsam besprechen, wie die &quot;Public Money? Public Code!&quot;-Kampagne genutzt werden kann, um Freie-Software-freundliche Politik voranzutreiben; sei es die lokale öffentliche Verwaltung, die eigene Universität, die eigene Stadt oder Region.
+
+- Sessiongeber: Bonnie Mehring (FSFE)
+- Protokoll: [Name entfernt] (OKNRW, Host)
+- FSFE: Free Software Foundation Europe
+    - <a href="https://publiccode.eu/de/" target="_blank" rel="noopener">https://publiccode.eu/de/</a>
+- Warum Public Money? Public Code!
+    - Steuereinsparung
+    - Zusammenarbeit
+    - Allgemeinwohl
+    - Innovation
+- Es gibt einen offenen Brief
+    - bereits von über 31000 Privatpersonen unterzeichnet
+    - von über 200 Unternehmen
+    - und 5 Verwaltungen
+- Auch die CDU und die Stadt Dortmund unterstützen Open Source Software
+- Barcelona
+    - 70% des IT-Budgets in lokale Open Source Entwicklung
+- Hacklab PicaPica hat in Asturien erfolgreich lobbiert
+- Die Kampagnenseite gerne in mehr Sprachen übersetzen
+- Codeownership
+    - Stichwort: Nachhaltige IT-Wirtschaft
+    - Herstellerunabhängigkeit
+- Betriebsmodi in den Kommunen ändern!
+    - Linuxsysteme als Container ausrollen
+- Thema langsam einsickern lassen
+- FSFE im Bildungsbereich:
+    - <a href="https://wiki.fsfe.org/Activities/Education" target="_blank" rel="noopener">https://wiki.fsfe.org/Activities/Education</a></div></details></article><div class="oksp-gap" style="grid-row:3;grid-column:5" aria-hidden="true"></div><article class="oksp-card" id="oksp21-s9" data-id="s9" data-lane="5" data-tags="" data-notes="1" data-search="session 9 öffentliche luftqualitätsdaten im kontext von geodatenportalen, offenen datenportalen und offenen urbanen plattformen matthew fullerton, hawadawa matthew fullerton, hawadawa
+
+presentation: https://simplestorage.svc.hawadawa.com/public/211120_hawadawa_oknrw_barcamp.pdf
+
+überblick zu öffentlichen luftqualitätsdaten:
+    offenlegung nach umweltinformationsgesetz
+    16 unterschiedliche webangebote (landesbehörden sind hauptquellen)
+    bund/eu mit eigenen messstationen
+    es werden schadstoffe, nox gemessen.
+
+beispiel münchen: daten werden bereitgestellt mit verzug, nicht an andere stellen verbreitet; kein format wie csv/excel angeboten
+
+beispiel: sachsen-anhalt: tabellendarstellung im uralten tabellenformat
+
+beispiele hessen/berlin/bremen: moderne werportale
+
+portal des umweltbundesamtes mit größtem angebot
+
+api: vorhanden beim uba und land sh in moderner form
+schwache apis in 10 ländern
+html-grabbing möglich bei 5 weiteren ländern
+
+luftqualitätsdaten: länder unterstützen open data, kann es aber technisch meistens nicht
+
+idee: api extern schaffen über skript, das vorhandenes system ausliest (grabbt) oder über push-datei; weitere apis können integriert werden
+
+geschäfts-/anwendungsfall:
+    immobilienvermittlung und kaufinteressierte beim verschneiden mit pollendaten um so allergiker:innen informierte kauf- und mietentscheidungen zu ermöglichen. bedarf an der lokalisierung von pollen scheint zu bestehen, siehe:
+        *husteblume
+        https://www.tk.de/techniker/magazin/digitale-gesundheit/apps/husteblume-allergie-app-2025388
+        * zaum
+        https://www.zaum-online.de/news-press/news/news/article/28994.html
+        * baumkataster + windrichtung = pollenbelastung
+        https://www.data.gv.at/anwendungen/pollenradar-wien/
+        * bodequalität + windrichtung = poenteille belastung durch landwirtschaft
+
+luftqualitätsdaten von bürgern
+zb https://luftdaten.info   vom ok lab aus stuttgart
+https://fzj.de/iek/iek-8/de/ueberuns/projekte/smaragd/smaragd_node.html citizen science projekt aus dem rheinland" data-pad="https://unserpad.de/p/OKNRW21ScienceTrackSession2" style="grid-row:3;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 9</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Science Track</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:30–15:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: Öffentliche Luftqualitätsdaten im Kontext von Geodatenportalen, offenen Datenportalen und offenen urbanen Plattformen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Öffentliche Luftqualitätsdaten im Kontext von Geodatenportalen, offenen Datenportalen und offenen urbanen Plattformen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Matthew Fullerton, HawaDawa</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Matthew Fullerton, HawaDawa
+
+Presentation: <a href="https://simplestorage.svc.hawadawa.com/public/211120_HawaDawa_OKNRW_Barcamp.pdf" target="_blank" rel="noopener">https://simplestorage.svc.hawadawa.com/public/211120_HawaDawa_OKNRW_Barcamp.pdf</a>
+
+Überblick zu öffentlichen Luftqualitätsdaten:
+    Offenlegung nach Umweltinformationsgesetz
+    16 unterschiedliche Webangebote (Landesbehörden sind Hauptquellen)
+    Bund/EU mit eigenen Messstationen
+    Es werden Schadstoffe, NOx gemessen.
+
+Beispiel München: Daten werden bereitgestellt mit Verzug, nicht an andere Stellen verbreitet; kein Format wie csv/Excel angeboten
+
+Beispiel: Sachsen-Anhalt: Tabellendarstellung im uralten Tabellenformat
+
+Beispiele Hessen/Berlin/Bremen: moderne Werportale
+
+Portal des Umweltbundesamtes mit größtem Angebot
+
+API: vorhanden beim UBA und Land SH in moderner Form
+schwache APIs in 10 Ländern
+HTML-Grabbing möglich bei 5 weiteren Ländern
+
+Luftqualitätsdaten: Länder unterstützen Open Data, kann es aber technisch meistens nicht
+
+Idee: API extern schaffen über Skript, das vorhandenes System ausliest (grabbt) oder über Push-Datei; weitere APIs können integriert werden
+
+Geschäfts-/Anwendungsfall:
+    Immobilienvermittlung und Kaufinteressierte beim Verschneiden mit Pollendaten um so Allergiker:innen informierte Kauf- und Mietentscheidungen zu ermöglichen. Bedarf an der Lokalisierung von Pollen scheint zu bestehen, siehe:
+        *Husteblume
+        <a href="https://www.tk.de/techniker/magazin/digitale-gesundheit/apps/husteblume-allergie-app-2025388" target="_blank" rel="noopener">https://www.tk.de/techniker/magazin/digitale-gesundheit/apps/husteblume-allergie-app-2025388</a>
+        * Zaum
+        <a href="https://www.zaum-online.de/news-press/news/news/article/28994.html" target="_blank" rel="noopener">https://www.zaum-online.de/news-press/news/news/article/28994.html</a>
+        * Baumkataster + Windrichtung = Pollenbelastung
+        <a href="https://www.data.gv.at/anwendungen/pollenradar-wien/" target="_blank" rel="noopener">https://www.data.gv.at/anwendungen/pollenradar-wien/</a>
+        * Bodequalität + Windrichtung = poenteille Belastung durch Landwirtschaft
+
+Luftqualitätsdaten von Bürgern
+zB <a href="https://luftdaten.info" target="_blank" rel="noopener">https://luftdaten.info</a>   vom OK Lab aus Stuttgart
+<a href="https://fzj.de/iek/iek-8/DE/UeberUns/Projekte/SMARAGD/SMARAGD_node.html" target="_blank" rel="noopener">https://fzj.de/iek/iek-8/DE/UeberUns/Projekte/SMARAGD/SMARAGD_node.html</a> Citizen Science Projekt aus dem Rheinland</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp21-slot-1530"><h3 class="oksp-slot-h" id="oksp21-slot-1530" style="grid-row:4;grid-column:1"><span>15:30</span><small>Uhr</small></h3><article class="oksp-card" id="oksp21-s10" data-id="s10" data-lane="1" data-tags="" data-notes="1" data-search="session 10 open data sprechstunde auf einen kaffee vorbeikommen und sich rund um open data / open government austauschen, fragen stellen oder ideen einbringen sven hense leidet das thema unter der pandemie? oder ist das thema &quot;open data&quot; so abgehoben, dass sich die zivilgesellschaft unabhängig von präsenzveranstaltungen damit schwer tut?
+
+- selbst die democracy app hat zwar viele downloads, aber ist keine massenbewegung...
+- was ist denn seit der pandemie anders?
+- wie durchbrechen wir unsere blase? wie können wir &quot;bürger*innenschaft&quot; in einer breiteren basis, z.b. stadtteilbezogen, adressieren?
+- hackspaces können helfen, aber der große durchbruch in andere kreise und vereine ist ausgeblieben
+- betreiben wir zu viel klientelpolitik?
+- es hängt aber auch stark vom anwendungsfall ab. am corona-dashboard aachen besteht sehr wohl interesse.
+- marketing ist auch ein großes thema
+- wir erleben, dass schnittsellen nicht kontinuierlich, sondern nur nach akutem bedarf gepflegt werden.
+- mit fokus kann es funktionieren: z.b. open data plattform rundum das thema fahrrad. die aufgabe besteht dann darin, die kooperation mit vereinen, initiativen, bürger*innengruppen aufrecht zu erhalten.
+- hierzu müssen also bei den gruppen und fachbereichen kompetenzen über relevante anwendungsfälle hergestellt werden.
+- der prozess ist vielschichtig: infrastruktur, partizipation ...
+- von open data zu urban data: wir müssen auf &quot;externe mission&quot; gehen und in die anderen gruppen freundlich ein
+- wir machen uns auf den weg - aber damit wir nicht mit leerem tank auf halber strecke liegen bleiben, brauchen wir gesetzlikche verankerung, gerade auch in den kommunen.
+- wie können wir bestehende projekte mehr in die öffenltichkeit tragen? medialer nachholbedarf!
+- in nrw fehlt ein transparenzgesetz, wie es hamburg hat.
+- es geht schon los bei der übersicht über verfügbare daten.
+- die opendata community muss oft in vorleistung treten und sich in andere communities hineinversetzen.
+- 3 &quot;typen&quot; in ausschüssen (auch auf communities etc. übertragbar)
+    - open data verständige --&gt; wunderbar
+    - solche die sagen: wozu brauchen wir das --&gt; die können wir kaum gebrauchen
+    - solche, die man mit coolen apps überzeugen kann --&gt; die zu überzeugen ist vorbereitungs- und ressourcenintensiv
+- in kommunen gibt es selten eigene entwicklungsressourcen. auch schnittstellenentwicklungen sind ein problem. die haltung ist, sich am gesetz zu orientieren.
+- auch de kompetenz zu lasten- und pflichtenhefterstellung muss in kommunen vorhanden sein.
+- offene daten sind kein kann, sondern muss.
+- aber auf welchen standard will man verpflichten?
+- von der frage nach format-details sollte man sich nicht aufhalten lassen." data-pad="https://unserpad.de/p/OKNRW21Track1Session3" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 10</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30–16:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: Open Data Sprechstunde öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Data Sprechstunde</h4><p class="oksp-sub">Auf einen Kaffee vorbeikommen und sich rund um Open Data / Open Government austauschen, Fragen stellen oder Ideen einbringen</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sven Hense</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Leidet das Thema unter der Pandemie? Oder ist das Thema &quot;Open Data&quot; so abgehoben, dass sich die Zivilgesellschaft unabhängig von Präsenzveranstaltungen damit schwer tut?
+
+- Selbst die Democracy App hat zwar viele Downloads, aber ist keine Massenbewegung...
+- Was ist denn seit der Pandemie anders?
+- Wie durchbrechen wir unsere Blase? Wie können wir &quot;Bürger*innenschaft&quot; in einer breiteren Basis, z.B. stadtteilbezogen, adressieren?
+- HackSpaces können helfen, aber der große Durchbruch in andere Kreise und Vereine ist ausgeblieben
+- Betreiben wir zu viel Klientelpolitik?
+- Es hängt aber auch stark vom Anwendungsfall ab. Am Corona-Dashboard Aachen besteht sehr wohl Interesse.
+- Marketing ist auch ein großes Thema
+- Wir erleben, dass Schnittsellen nicht kontinuierlich, sondern nur nach akutem Bedarf gepflegt werden.
+- Mit Fokus kann es funktionieren: z.B. Open Data Plattform rundum das Thema Fahrrad. Die Aufgabe besteht dann darin, die Kooperation mit Vereinen, Initiativen, Bürger*innengruppen aufrecht zu erhalten.
+- hierzu müssen also bei den Gruppen und Fachbereichen Kompetenzen über relevante Anwendungsfälle hergestellt werden.
+- Der Prozess ist vielschichtig: Infrastruktur, Partizipation ...
+- Von Open Data zu Urban Data: wir müssen auf &quot;externe Mission&quot; gehen und in die anderen Gruppen freundlich ein
+- Wir machen uns auf den Weg - aber damit wir nicht mit leerem Tank auf halber Strecke liegen bleiben, brauchen wir gesetzlikche Verankerung, gerade auch in den Kommunen.
+- Wie können wir bestehende Projekte mehr in die Öffenltichkeit tragen? Medialer Nachholbedarf!
+- In NRW fehlt ein Transparenzgesetz, wie es Hamburg hat.
+- Es geht schon los bei der Übersicht über verfügbare Daten.
+- Die OpenData Community muss oft in Vorleistung treten und sich in andere Communities hineinversetzen.
+- 3 &quot;Typen&quot; in Ausschüssen (auch auf Communities etc. übertragbar)
+    - Open Data Verständige --&gt; wunderbar
+    - Solche die sagen: wozu brauchen wir das --&gt; die können wir kaum gebrauchen
+    - Solche, die man mit coolen Apps überzeugen kann --&gt; die zu überzeugen ist vorbereitungs- und ressourcenintensiv
+- In Kommunen gibt es selten eigene Entwicklungsressourcen. Auch Schnittstellenentwicklungen sind ein Problem. Die Haltung ist, sich am Gesetz zu orientieren.
+- Auch de Kompetenz zu Lasten- und Pflichtenhefterstellung muss in Kommunen vorhanden sein.
+- Offene Daten sind kein KANN, sondern MUSS.
+- Aber auf welchen Standard will man verpflichten?
+- Von der Frage nach FOrmat-Details sollte man sich nicht aufhalten lassen.</div></details></article><div class="oksp-gap" style="grid-row:4;grid-column:3" aria-hidden="true"></div><article class="oksp-card" id="oksp21-s11" data-id="s11" data-lane="3" data-tags="" data-notes="1" data-search="session 11 ämter mit apps verdrahten – in einer pandemie bianca kastl, iris connect / inög / stadt frankfurt learnings aus der entwicklung der open source plattform iris connect in vier bundesländern.
+
+wie kamen wir auf die technischen lösungen?
+wie bringt man open source und verwaltungen zusammen?
+wie lässt sich so etwas sinnvolles verdienen?
+wie funktionieren dezentrale architekturen?
+und wie ist das eigentlich mitten in einer pandemie software in gesundheitsämtern auszurollen?
+
+(eher die technische umsetzungssicht ergänzend zu &quot;iris - warum eine offene lösung gut ist und was nrw daraus lernt - prof. meyer-falcke)
+
+- sessiongeber: bianca kastl (digitalisierungsbeauftragte in frankfurt)
+- entstanden aus dem wir-vs-virus hackathon
+- initiative &quot;wir für digitalisierung&quot;
+- iris connect
+    - ist eine digitale schnittstelle
+    - ist open source https://github.com/iris-connect
+    - fungiert als gateway zu diversen kontaktverfolgungsapplikationen
+- hauptsponsor ist die björn steiger stiftung
+- fertige kommunikation als software
+    - anbieter bekommen eine komponente
+    - anbieter implementiert
+    - iris zertifiziert
+- zertifikatsprozess ist komplett ausgelagert
+- hosting und telefonsupport ist ebenfalls ausgelagert
+- erstes rollout war tatsächlich in nrw
+- ca. 110 gesundheitsämter in 4 bundesländern
+- behörden-zu-behörden-kommunikation ist (gerade in einer pandemie) ein problem
+    - länderübergreifend
+    - ende-zu-ende-verschlüsselt
+- zukünftig vielleicht als opendata-aggregator: teilveröffentlichung von sensiblen daten?" data-pad="https://unserpad.de/p/OKNRW21Track3Session3" style="grid-row:4;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 11</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 3</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30–16:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 11: Ämter mit Apps verdrahten – in einer Pandemie öffnen</button><div class="oksp-part"><h4 class="oksp-title">Ämter mit Apps verdrahten – in einer Pandemie</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Bianca Kastl, IRIS connect / InÖG / Stadt Frankfurt</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Learnings aus der Entwicklung der Open Source Plattform IRIS connect in vier Bundesländern.
+
+Wie kamen wir auf die technischen Lösungen?
+Wie bringt man Open Source und Verwaltungen zusammen?
+Wie lässt sich so etwas Sinnvolles verdienen?
+Wie funktionieren dezentrale Architekturen?
+Und wie ist das eigentlich mitten in einer Pandemie Software in Gesundheitsämtern auszurollen?
+
+(Eher die technische Umsetzungssicht ergänzend zu &quot;Iris - Warum eine offene Lösung gut ist und was NRW daraus lernt - Prof. Meyer-Falcke)
+
+- Sessiongeber: Bianca Kastl (Digitalisierungsbeauftragte in Frankfurt)
+- Entstanden aus dem Wir-vs-Virus Hackathon
+- Initiative &quot;Wir für Digitalisierung&quot;
+- IRIS Connect
+    - ist eine digitale Schnittstelle
+    - ist Open Source <a href="https://github.com/iris-connect" target="_blank" rel="noopener">https://github.com/iris-connect</a>
+    - fungiert als Gateway zu diversen Kontaktverfolgungsapplikationen
+- Hauptsponsor ist die Björn Steiger Stiftung
+- Fertige Kommunikation als Software
+    - Anbieter bekommen eine Komponente
+    - Anbieter implementiert
+    - IRIS zertifiziert
+- Zertifikatsprozess ist komplett ausgelagert
+- Hosting und Telefonsupport ist ebenfalls ausgelagert
+- Erstes Rollout war tatsächlich in NRW
+- ca. 110 Gesundheitsämter in 4 Bundesländern
+- Behörden-zu-Behörden-Kommunikation ist (gerade in einer Pandemie) ein Problem
+    - Länderübergreifend
+    - Ende-zu-Ende-Verschlüsselt
+- Zukünftig vielleicht als Opendata-Aggregator: Teilveröffentlichung von sensiblen Daten?</div></details></article><article class="oksp-card" id="oksp21-s12" data-id="s12" data-lane="4" data-tags="" data-notes="1" data-search="session 12 offene iot/lorawan-infrastruktur „the things network“ wie geht das und wo stehen wir heute? caspar armster, dasdigidings e.v. / ok lab bonn/rhein-sieg - kurze technische erklärung was das besondere an lorawan ist und wo es sich von anderen funktechnologien unterscheidet
+- offener betrieb des netzwerks im the things network
+- geschlossene netzwerke und warum man diese öffnen sollte und wie das im falle von lorawan funktioniert (packet broker, doppelte ausleitung, doppelte gateways)
+- beispiel communities und wie das dort umgesetzt wird
+- beispiel projekte (smart country im rhein-sieg-kreis + bonn, bottrop und 30+ feinstaubsensoren per lorawan)" data-pad="https://unserpad.de/p/OKNRW21Track4Session3" style="grid-row:4;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 12</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 4</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30–16:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 12: Offene IoT/LoRaWAN-Infrastruktur „The Things Network“ öffnen</button><div class="oksp-part"><h4 class="oksp-title">Offene IoT/LoRaWAN-Infrastruktur „The Things Network“</h4><p class="oksp-sub">Wie geht das und wo stehen wir heute?</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Caspar Armster, dasdigidings e.V. / OK Lab Bonn/Rhein-Sieg</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- kurze technische Erklärung was das besondere an LoRaWAN ist und wo es sich von anderen Funktechnologien unterscheidet
+- Offener Betrieb des Netzwerks im The Things Network
+- Geschlossene Netzwerke und warum man diese öffnen sollte und wie das im Falle von LoRaWAN funktioniert (Packet Broker, doppelte Ausleitung, doppelte Gateways)
+- Beispiel Communities und wie das dort umgesetzt wird
+- Beispiel Projekte (Smart Country im Rhein-Sieg-Kreis + Bonn, Bottrop und 30+ Feinstaubsensoren per LoRaWAN)</div></details></article><article class="oksp-card" id="oksp21-s13" data-id="s13" data-lane="5" data-tags="" data-notes="1" data-search="session 13 transparenz durch offene verwaltungsdaten gestalten jana pahlkötter jana pahlkötter
+kontakt: [kontaktangabe entfernt]
+
+transparenzbegriff im gesellschaftlichen kontext
+
+offene verwaltungsdaten fördern transparenz; aber realität?
+
+vorgänge und abläufe werden sichtbar, ein einblick in die verwaltung und entscheidungsgrundlagen wird möglich
+
+transparenz wird versprochen, aber oft fehlt ein weg zur praktischen umsetzung.
+
+was ist transparenz?
+--&gt; durchsichtigkeit
+--&gt; nachvollziehbarkeit
+--&gt; durchschaubarkeit
+
+beispiel: ris wuppertal: viele informationen gegeben
+probleme: übersichtlichkeit, hohe einstiegshürde für &quot;normale&quot; bürger:innen
+
+transparenz braucht mehr als oberflächliche lösungen
+
+beispiel: kleine anfragen (viele anfragen führten zur nun proaktiven offenen bereitstellung), mdbs nutzten das tool selbst. projekt wurde 2021 still gelegt, weil ansprüche nicht erfüllt werden können.
+
+vorstellung: bereitstellungsprozess nach w. ksoll
+
+um veränderungen bewirken zu können, muss die &quot;dunkle materie&quot; (metapher) innerhalb der verwaltungen beleuchtet werden und nach außen transparent gestalltet werden.
+
+dunkle materie erforschen --&gt; system verstehen --&gt; hebelwirkung nutzen --&gt; system verändern
+
+sichtbarkeit gestalten daten --&gt; einblick --&gt; kommunikation
+
+systeme gestalten:
+     hebel nutzen --&gt; prozesse verbessern --&gt; neue systeme schaffen
+
+     beispiel aus köln im rahmen der verwaltungsreform:
+&quot;innovative/ stadt köln : transparenz neu denken: unsere innovationsplattform&quot;
+www.innovative-stadt.koeln
+quelle: transparenzbericht 2020" data-pad="https://unserpad.de/p/OKNRW21ScienceTrackSession3" style="grid-row:4;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 13</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Science Track</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:30–16:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 13: Transparenz durch offene Verwaltungsdaten gestalten öffnen</button><div class="oksp-part"><h4 class="oksp-title">Transparenz durch offene Verwaltungsdaten gestalten</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Jana Pahlkötter</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Jana Pahlkötter
+Kontakt: [Kontaktangabe entfernt]
+
+Transparenzbegriff im gesellschaftlichen Kontext
+
+Offene Verwaltungsdaten fördern Transparenz; aber Realität?
+
+Vorgänge und Abläufe werden sichtbar, ein Einblick in die Verwaltung und Entscheidungsgrundlagen wird möglich
+
+Transparenz wird versprochen, aber oft fehlt ein Weg zur praktischen Umsetzung.
+
+Was ist Transparenz?
+--&gt; Durchsichtigkeit
+--&gt; Nachvollziehbarkeit
+--&gt; Durchschaubarkeit
+
+Beispiel: RIS Wuppertal: viele Informationen gegeben
+Probleme: Übersichtlichkeit, hohe Einstiegshürde für &quot;normale&quot; Bürger:innen
+
+Transparenz braucht mehr als oberflächliche Lösungen
+
+Beispiel: kleine Anfragen (viele Anfragen führten zur nun proaktiven offenen Bereitstellung), MdBs nutzten das Tool selbst. Projekt wurde 2021 still gelegt, weil Ansprüche nicht erfüllt werden können.
+
+Vorstellung: Bereitstellungsprozess nach W. Ksoll
+
+Um Veränderungen bewirken zu können, muss die &quot;dunkle Materie&quot; (Metapher) innerhalb der Verwaltungen beleuchtet werden und nach außen transparent gestalltet werden.
+
+Dunkle Materie erforschen --&gt; System verstehen --&gt; Hebelwirkung nutzen --&gt; System verändern
+
+Sichtbarkeit gestalten Daten --&gt; Einblick --&gt; Kommunikation
+
+Systeme gestalten:
+     Hebel nutzen --&gt; Prozesse verbessern --&gt; neue Systeme schaffen
+
+     Beispiel aus Köln im Rahmen der Verwaltungsreform:
+&quot;Innovative/ Stadt Köln : Transparenz neu denken: Unsere Innovationsplattform&quot;
+www.innovative-Stadt.koeln
+Quelle: Transparenzbericht 2020</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp21-slot-1630"><h3 class="oksp-slot-h" id="oksp21-slot-1630" style="grid-row:5;grid-column:1"><span>16:30</span><small>Uhr</small></h3><article class="oksp-card" id="oksp21-s14" data-id="s14" data-lane="1" data-tags="" data-notes="1" data-search="session 14 kommunale baumkataster und opendata chancen und nutzen angesichts des klimawandels? michael felstau, baumschutzgruppe wuppertal &amp; talbuddeln freie baumkataster unter open-data-lizenz haben unter anderem die städte münster, gelsenkirchen, krefeld, wesel, wien, zürich, hamburg, frankfurt, bonn, leipzig, berlin und chemnitz. was bieten baumkataster für die verwaltung? wie sehen sie aus, welche informationen bieten sie, was bieten sie für chancen für bürgerschaftliches engagement: patenschaften (baumscheiben), baumpflanzungen, bewässerung, citizen science projekte?
+
+urban-gardening-manifest.de
+
+in wuppertal gibt es streuobstwiesen-patenbäume.
+allerdings wird das obst nicht geerntet und verkommt :-(
+
+für eine &quot;aktion gelbes band - pflücken ausdrücklich erlaubt&quot; braucht es ressourcen (zb baumflück-gartengeräte, anlaufstellen)
+https://www.zugutfuerdietonne.de/der-bundespreis/2020/gelbes-band-das-ernteprojekt/
+https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/obst-fuer-alle-pirmasenser-100.html
+vorlage für einen bürgerantrag:
+    https://www.swp.de/suedwesten/staedte/bietigheim-bissingen/weisse-baender-fuer-obstbaeume-32450209.html
+
+https://www.mundraub.org/kommunen   : angebot für kommunen, (obst-) bäume als commons in form von baumkataster : https://essbare-stadt.net/
+https://baumcloud.org/
+
+vorschlag: zusammenarbeit mundraub, nebenan.de, integreat: alle diese initiativen und angebote richten sich an kommunen
+
+main stadtbaum: bürgerwissenschaftliches projekt durch verleihung von sensorik-koffern
+
+bäume werden identifizierbar durch nummern oder gis-standorte. städte sind aufgrund von verkehrssicherung hierzu verpflichtet. das schließt aber nicht zwingend parks und wälder ein. daher bietet sich hier eine zusammenarbeit mit bürgerschaftlichem engagement an.
+
+auch besteht die frage: wie werden bäume im nichtöffentlichen bereich erfasst?
+beteiligung nrw - das zentrale beteiligungsportal für land und kommunen
+&quot;es findet eine baumzählaktion im wald in ihrer kommune statt und sie möchten diese unterstützen? im meldeverfahren ist dies mit gezielter standortfunktion möglich.&quot;
+https://storymaps.arcgis.com/stories/ca3141ce774e4df7a1ac260adda5477b
+
+opentrees.org ist ein baumkataster-standard.
+
+- open council data standards http://standards.opencouncildata.org/
+
+erweiteru n gen zu baumkatastern: zb auf naturdenkmäler. die vielen querverbindungen sind aber gleichzeitig eine herausforderung, da sich eine offizielle stelle für das thema niemand zuständig fühlt.
+
+das interessanteste feld ist das zusammenspiel zwischen online und offline rund um die baumpflege.
+
+download der präsentation als pdf zur privaten nutzung, quellen in der linksammlung:
+http://www.wuppertals-urbane-gaerten.de/wp-content/uploads/2021/11/baumkataster.pdf
+
+linksammlung zur geneigten ergänzung:
+
+hier was grundsätzliches zum thema:
+
+- http://baumkataster.galk.de/ (von 2007)
+- https://de.wikipedia.org/wiki/baumkataster
+- open council data standards http://standards.opencouncildata.org/
+- https://netzpolitik.org/2017/offene-baumkataster-welcher-baum-steht-in-meiner-strasse/
+- https://www.baumkunde.de/baumregister/
+
+- kirschblütenkarte
+- https://www.arcgis.com/apps/webappviewer/index.html?id=bbaf32a97f4d4a209056d1b23efe273d
+- https://datahub.maps.arcgis.com/apps/media/index.html?appid=7f825b2673724fbe809d7510822ed46a&amp;center=13.4192,52.5159&amp;level=10
+
+mundraub
+
+- https://www.mundraub.org/kommunen
+- https://mundraub.org/map#z=7&amp;lat=50.91&amp;lng=11.56
+- https://essbare-stadt.net/
+- https://baumcloud.org/
+    - https://baumcloudviewer.meingruen.org/
+    - https://baumcloud.org/#/faq
+
+opendata verzeichnisse
+
+- https://ckan.open.nrw.de/dataset?q=baumkataster
+
+freier baumkataster unter open-data-lizenz
+
+frankfurt
+
+- https://geoportal.frankfurt.de/karte/?layerids=55037,55033,55035,118,28&amp;visibility=true,true,true,true,true&amp;transparency=0,0,0,0,0&amp;center=477500,5551000&amp;zoomlevel=4
+
+karlsruhe
+
+- https://bnn.de/karlsruhe/warum-nur-die-wenigsten-baeume-in-karlsruhe-eine-zukunft-haben
+- https://bnn.de/karlsruhe/kirschbluete-in-karlsruhe-die-schoensten-orte-entdecken-und-erleben
+- https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster/resource/9cd1989f-9720-4621-b171-3c4e56352598
+- https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster
+
+heilbronn
+
+- https://play.google.com/store/apps/details?id=de.grundid.kastanienapp
+
+leipzig
+
+chemnitz
+
+magdeburg
+
+- https://opendata.unser-magdeburg.de/dataset/baumkataster-magdeburg-2021
+- https://baumfreunde-md.de
+
+aachen
+
+- https://www.aachener-zeitung.de/lokales/aachen/120000-strassenbaeume-in-aachen-werden-derzeit-katalogisiert_aid-49317209
+
+münster
+
+- https://opendata.stadt-muenster.de/dataset/digitales-baumkataster-m%c3%bcnster
+
+gelsenkirchen
+
+- https://opendata.ruhr/dataset/baumkataster-gelsenkirchen
+- https://www.gelsenkirchen.de/de/_meta/aktuelles/artikel/51436
+- https://www.gelsenkirchen.de/de/stadtprofil/stadtthemen/die_vernetzte_stadt/leitthemen_und_projekte/energie_und_umwelt/baum-app_gelsenkirchen.aspx
+- https://ckan.open.nrw.de/dataset/baumkataster-gelsenkirchen-ge
+
+essen
+
+- die stadt essen &amp; die uni trier arbeiten an einem intelligenten bewässerungssystem für die ermittlung des bewässerungsbedarfs anhand von bodenfeuchtesensoren &amp; satellitenbildern. mit opendata-app werden auch bürger mit ihrer bewässerung miteinbezogen. https://www.kommune21.de/meldung_38696_stadtb%c3%a4ume+smart+bew%c3%a4ssern.html
+
+krefeld
+
+- https://offenesdatenportal.de/dataset/baumstandorte-der-stadt-krefeld
+
+wesel
+
+- https://open.nrw/dataset/05170048_0099-odp
+
+wien
+*quelle https://www.ots.at/presseaussendung/ots_20211022_ots0057/stadt-wien-erhaelt-europaeischen-stadtbaumpreis-ecot-2021
+
+- https://data.gv.at/anwendungen/import-baumkataster-wien-in-open-street-map/
+- https://www.wien.gv.at/umweltgut/public/grafik.aspx?themepage=11
+- https://www.data.gv.at/anwendungen/cherry-blossom-map-wo-finde-ich-japanische-kirschbluetenbaeume/
+- https://www.data.gv.at/katalog/dataset/c91a4635-8b7d-43fe-9b27-d95dec8392a7
+
+in nsbruck _
+
+- https://city-map.innsbruck.gv.at/stadtplan/synserver?project=innsbruck&amp;client=flex&amp;view=baum
+
+zürich
+
+- https://data.stadt-zuerich.ch/dataset/geo_baumkataster
+- http://geo.ebp.ch/2015/04/21/informationsvisualisierung-small-multiples/
+- urban-trees-app
+- https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2020/urbantreesapp.html
+
+- https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2017/igarten.html
+
+basel
+
+- https://data.bs.ch/explore/dataset/100052/table/
+
+halle:
+
+- welches team gießt die meisten bäume zu immer kontrollierten dürrezeiten? plantgo ist ein spiel, das uns für unsere umwelt in der nachbarschaft sensibilisiert. mit den offenen daten (baumkataster) der stadt halle schafft plantgo ein nützliches multiplayergame.
+- https://geoobserver.wordpress.com/2020/07/15/update-baumkataster-halle-saale/
+- http://www.geoobserver.de/hal_opendataexample_baum/#12/51.4772/11.9720
+
+hamburg:
+
+- https://www.hamburg.de/strassenbaeume-online-karte/
+- https://www.hamburg.de/mein-baum-meine-stadt/
+- https://www.smartdicate.eu/wp-content/uploads/20161003_hamburg_urban-story_strassenbaumkataster_german.pdf
+
+berlin
+
+- https://www.berlin.de/senuvk/umwelt/stadtgruen/stadtbaeume/de/karte/index.shtml
+- https://www.tursics.de/story/grossstadt-baum/
+- https://www.giessdenkiez.de/
+- https://www.citylab-berlin.org/projects/giessdenkiez/
+- die „gieß den kiez“-plattform ist ein open-source-software-projekt und läuft unter einer mit-lizenz. dementsprechend kann die idee, aber auch der quellcode für die umsetzung in anderen städten kostenlos genutzt und erweitert werden. if du dich dafür interessierst, schau gerne in unserem github repository vorbei oder kontaktiere uns via mail.
+
+göttingen
+
+- https://www.goettingen.de/aktuelles/88-laubbaeume-muessen-gefaellt-werden-2021-10-11.html
+- https://stadt-goettingen.maps.arcgis.com/apps/webappviewer/index.html
+
+köln
+
+- köln bietet das interaktive baumkataster
+- https://offenedaten-koeln.de/dataset/baumkataster-koeln
+- https://giesst.koeln/editor/
+- baumretter*innen – erweiterung der stadt köln app um eine bauminfo und -pflegefunktion (inklusive schnittstelle zum baumkataster) für alle kölner*innen
+
+https://ratsinformation.stadt-koeln.de/getfile.asp?id=822381&amp;type=do
+
+- baumkataster köln herausgeber
+- https://codefor.de/projekte/cologne-baumkataster/
+
+bonn
+
+- https://opendata.bonn.de/dataset/baumstandorte
+
+münster
+
+- https://ckan.open.nrw.de/dataset/digitales-baumkataster-muenster-ms
+
+wesel
+
+- https://ckan.open.nrw.de/dataset/05170048_0099-odp
+
+bergheim
+
+- https://ckan.open.nrw.de/dataset/d30-baumkataster-der-kreisstadt-bergheim-rer
+
+düsseldorf _ _
+
+- https://ckan.open.nrw.de/dataset/sommer-baumfaellungen-im-stadtgebiet-von-duesseldorf-2020-d
+
+monheim
+
+- https://www.nabu-kv-mettmann.de/nabu-gruppen-im-kreis-mettmann/monheim-am-rhein/baumkataster/
+- https://geoportal.monheim.de/mapbender/application/geoportal
+
+viersen
+
+- https://geoportal-niederrhein.de/verband/?layerids=29105,29106,29107,29108,200370,20071,20070,20163&amp;visibility=true,true,true,true,true,true,true,true&amp;transparency=0,0,0,0,0,0,0,0&amp;center=317830.7287668208,5681392.882425789&amp;zoomlevel=8
+
+new york
+
+- https://gizmodo.com/every-tree-in-new-york-city-mapped-by-species-1698663088?utm_campaign=socialflow_gizmodo_twitter&amp;utm_source=gizmodo_twitter&amp;utm_medium=socialflow
+
+epilog
+„zwischen den straßen und häusern und gärten ist ja ein wald ganz undenkbar. und doch nannte beuys sein werk „die verwaldung von kassel“. bekanntlich hat beuys neben jeden der seiner 7000 bäume eine stange basalt zur hälfte in die erde eingraben lassen. alle diese 7000 basaltblöcke lagen zu beginn der aktion aufgeschichtet auf dem kasseler friedrichsplatz. jeder einwohner von kassel hat sie gesehen. im laufe der pflanzaktion der 7000 bäume wurden die steine abgefahren. wo also in der nähe unserer wohnung oder unseres arbeitsplatzes in kassel ein baum steht, der von einem solchen basaltblock begleitet ist, da wisse wir: solche bäume gibt es 7000. 7000 bäume sind ein ganzer wald. in kassel also steht ein ganzer wald – der wald wurde sichtbar gemacht nicht dadurch, daß 7000 bäume nebeneinander gepflanzt worden wären, was eben als wald nicht wahrgenommen werden kann, sondern dadurch, daß unser kopf eine überlegung anstellt, die auf die zahl der bäume schließt. es ist ein intellektueller, ein künstlicher, ein künstlerischer wald, aber es ist die sichtbarmachung eines waldes in der umwelt, in der der moderne mensch zu leben hat: in der metropole.“
+
+baumkataster: https://www.7000eichen.de/index.php?id=20
+
+lucius burckhardt, ‚ästhetik und ökologie' zuerst in bauwelt # 81/39, 1990, wiederabgedruckt in ‚warum ist landschaft schön? die spaziergangswissenschaft', hrsg. von markus ritter und martin schmitz, berlin 2006.
+https://theoriedergartenkunst.wordpress.com/2021/01/23/mit-beuys-im-wald-aesthetik-und-oekologie-von-lucius-burckhardt/amp/" data-pad="https://unserpad.de/p/OKNRW21Track1Session4" style="grid-row:5;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 14</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 1</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>16:30–17:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 14: Kommunale Baumkataster und Opendata öffnen</button><div class="oksp-part"><h4 class="oksp-title">Kommunale Baumkataster und Opendata</h4><p class="oksp-sub">Chancen und Nutzen angesichts des Klimawandels?</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Michael Felstau, Baumschutzgruppe Wuppertal &amp; talbuddeln</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Freie Baumkataster unter Open-Data-Lizenz haben unter anderem die Städte Münster, Gelsenkirchen, Krefeld, Wesel, Wien, Zürich, Hamburg, Frankfurt, Bonn, Leipzig, Berlin und Chemnitz. Was bieten Baumkataster für die Verwaltung? Wie sehen sie aus, welche Informationen bieten sie, was bieten sie für Chancen für bürgerschaftliches Engagement: Patenschaften (Baumscheiben), Baumpflanzungen, Bewässerung, Citizen Science Projekte?
+
+Urban-Gardening-Manifest.de
+
+In Wuppertal gibt es Streuobstwiesen-Patenbäume.
+Allerdings wird das Obst nicht geerntet und verkommt :-(
+
+Für eine &quot;Aktion Gelbes Band - Pflücken ausdrücklich erlaubt&quot; braucht es Ressourcen (zB Baumflück-Gartengeräte, Anlaufstellen)
+<a href="https://www.zugutfuerdietonne.de/der-bundespreis/2020/gelbes-band-das-ernteprojekt/" target="_blank" rel="noopener">https://www.zugutfuerdietonne.de/der-bundespreis/2020/gelbes-band-das-ernteprojekt/</a>
+<a href="https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/obst-fuer-alle-pirmasenser-100.html" target="_blank" rel="noopener">https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/obst-fuer-alle-pirmasenser-100.html</a>
+Vorlage für einen Bürgerantrag:
+    <a href="https://www.swp.de/suedwesten/staedte/bietigheim-bissingen/weisse-baender-fuer-obstbaeume-32450209.html" target="_blank" rel="noopener">https://www.swp.de/suedwesten/staedte/bietigheim-bissingen/weisse-baender-fuer-obstbaeume-32450209.html</a>
+
+<a href="https://www.mundraub.org/kommunen" target="_blank" rel="noopener">https://www.mundraub.org/kommunen</a>   : Angebot für Kommunen, (Obst-) Bäume als Commons in Form von Baumkataster : <a href="https://essbare-stadt.net/" target="_blank" rel="noopener">https://essbare-stadt.net/</a>
+<a href="https://baumcloud.org/" target="_blank" rel="noopener">https://baumcloud.org/</a>
+
+Vorschlag: Zusammenarbeit Mundraub, Nebenan.de, InteGREAT: alle diese Initiativen und Angebote richten sich an Kommunen
+
+Main StadtBaum: bürgerwissenschaftliches Projekt durch Verleihung von Sensorik-Koffern
+
+Bäume werden identifizierbar durch Nummern oder GIS-Standorte. Städte sind aufgrund von Verkehrssicherung hierzu verpflichtet. Das schließt aber nicht zwingend Parks und Wälder ein. Daher bietet sich hier eine Zusammenarbeit mit bürgerschaftlichem Engagement an.
+
+Auch besteht die Frage: Wie werden Bäume im nichtöffentlichen Bereich erfasst?
+Beteiligung NRW - Das zentrale Beteiligungsportal für Land und Kommunen
+&quot;Es findet eine Baumzählaktion im Wald in Ihrer Kommune statt und sie möchten diese unterstützen? Im Meldeverfahren ist dies mit gezielter Standortfunktion möglich.&quot;
+<a href="https://storymaps.arcgis.com/stories/ca3141ce774e4df7a1ac260adda5477b" target="_blank" rel="noopener">https://storymaps.arcgis.com/stories/ca3141ce774e4df7a1ac260adda5477b</a>
+
+OpenTrees.org ist ein Baumkataster-Standard.
+
+- Open Council Data Standards <a href="http://standards.opencouncildata.org/" target="_blank" rel="noopener">http://standards.opencouncildata.org/</a>
+
+Erweiteru n gen zu Baumkatastern: zB auf Naturdenkmäler. Die vielen Querverbindungen sind aber gleichzeitig eine Herausforderung, da sich eine offizielle Stelle für das Thema niemand zuständig fühlt.
+
+Das Interessanteste Feld ist das Zusammenspiel zwischen Online und Offline rund um die Baumpflege.
+
+Download der Präsentation als PDF zur privaten Nutzung, Quellen in der Linksammlung:
+<a href="http://www.wuppertals-urbane-gaerten.de/wp-content/uploads/2021/11/baumkataster.pdf" target="_blank" rel="noopener">http://www.wuppertals-urbane-gaerten.de/wp-content/uploads/2021/11/baumkataster.pdf</a>
+
+Linksammlung zur geneigten Ergänzung:
+
+Hier was Grundsätzliches zum Thema:
+
+- <a href="http://baumkataster.galk.de/" target="_blank" rel="noopener">http://baumkataster.galk.de/</a> (von 2007)
+- <a href="https://de.wikipedia.org/wiki/Baumkataster" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Baumkataster</a>
+- Open Council Data Standards <a href="http://standards.opencouncildata.org/" target="_blank" rel="noopener">http://standards.opencouncildata.org/</a>
+- <a href="https://netzpolitik.org/2017/offene-baumkataster-welcher-baum-steht-in-meiner-strasse/" target="_blank" rel="noopener">https://netzpolitik.org/2017/offene-baumkataster-welcher-baum-steht-in-meiner-strasse/</a>
+- <a href="https://www.baumkunde.de/baumregister/" target="_blank" rel="noopener">https://www.baumkunde.de/baumregister/</a>
+
+- Kirschblütenkarte
+- <a href="https://www.arcgis.com/apps/webappviewer/index.html?id=bbaf32a97f4d4a209056d1b23efe273d" target="_blank" rel="noopener">https://www.arcgis.com/apps/webappviewer/index.html?id=bbaf32a97f4d4a209056d1b23efe273d</a>
+- <a href="https://datahub.maps.arcgis.com/apps/Media/index.html?appid=7f825b2673724fbe809d7510822ed46a&amp;center=13.4192,52.5159&amp;level=10" target="_blank" rel="noopener">https://datahub.maps.arcgis.com/apps/Media/index.html?appid=7f825b2673724fbe809d7510822ed46a&amp;center=13.4192,52.5159&amp;level=10</a>
+
+Mundraub
+
+- <a href="https://www.mundraub.org/kommunen" target="_blank" rel="noopener">https://www.mundraub.org/kommunen</a>
+- <a href="https://mundraub.org/map#z=7&amp;lat=50.91&amp;lng=11.56" target="_blank" rel="noopener">https://mundraub.org/map#z=7&amp;lat=50.91&amp;lng=11.56</a>
+- <a href="https://essbare-stadt.net/" target="_blank" rel="noopener">https://essbare-stadt.net/</a>
+- <a href="https://baumcloud.org/" target="_blank" rel="noopener">https://baumcloud.org/</a>
+    - <a href="https://baumcloudviewer.meingruen.org/" target="_blank" rel="noopener">https://baumcloudviewer.meingruen.org/</a>
+    - <a href="https://baumcloud.org/#/faq" target="_blank" rel="noopener">https://baumcloud.org/#/faq</a>
+
+OpenData Verzeichnisse
+
+- <a href="https://ckan.open.nrw.de/dataset?q=baumkataster" target="_blank" rel="noopener">https://ckan.open.nrw.de/dataset?q=baumkataster</a>
+
+Freier Baumkataster unter Open-Data-Lizenz
+
+Frankfurt
+
+- <a href="https://geoportal.frankfurt.de/karte/?layerIds=55037,55033,55035,118,28&amp;visibility=true,true,true,true,true&amp;transparency=0,0,0,0,0&amp;center=477500,5551000&amp;zoomLevel=4" target="_blank" rel="noopener">https://geoportal.frankfurt.de/karte/?layerIds=55037,55033,55035,118,28&amp;visibility=true,true,true,true,true&amp;transparency=0,0,0,0,0&amp;center=477500,5551000&amp;zoomLevel=4</a>
+
+Karlsruhe
+
+- <a href="https://bnn.de/karlsruhe/warum-nur-die-wenigsten-baeume-in-karlsruhe-eine-zukunft-haben" target="_blank" rel="noopener">https://bnn.de/karlsruhe/warum-nur-die-wenigsten-baeume-in-karlsruhe-eine-zukunft-haben</a>
+- <a href="https://bnn.de/karlsruhe/kirschbluete-in-karlsruhe-die-schoensten-orte-entdecken-und-erleben" target="_blank" rel="noopener">https://bnn.de/karlsruhe/kirschbluete-in-karlsruhe-die-schoensten-orte-entdecken-und-erleben</a>
+- <a href="https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster/resource/9cd1989f-9720-4621-b171-3c4e56352598" target="_blank" rel="noopener">https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster/resource/9cd1989f-9720-4621-b171-3c4e56352598</a>
+- <a href="https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster" target="_blank" rel="noopener">https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster</a>
+
+Heilbronn
+
+- <a href="https://play.google.com/store/apps/details?id=de.grundid.kastanienapp" target="_blank" rel="noopener">https://play.google.com/store/apps/details?id=de.grundid.kastanienapp</a>
+
+Leipzig
+
+Chemnitz
+
+Magdeburg
+
+- <a href="https://opendata.unser-magdeburg.de/dataset/baumkataster-magdeburg-2021" target="_blank" rel="noopener">https://opendata.unser-magdeburg.de/dataset/baumkataster-magdeburg-2021</a>
+- <a href="https://baumfreunde-md.de" target="_blank" rel="noopener">https://baumfreunde-md.de</a>
+
+Aachen
+
+- <a href="https://www.aachener-zeitung.de/lokales/aachen/120000-strassenbaeume-in-aachen-werden-derzeit-katalogisiert_aid-49317209" target="_blank" rel="noopener">https://www.aachener-zeitung.de/lokales/aachen/120000-strassenbaeume-in-aachen-werden-derzeit-katalogisiert_aid-49317209</a>
+
+Münster
+
+- <a href="https://opendata.stadt-muenster.de/dataset/digitales-baumkataster-m%C3%BCnster" target="_blank" rel="noopener">https://opendata.stadt-muenster.de/dataset/digitales-baumkataster-m%C3%BCnster</a>
+
+Gelsenkirchen
+
+- <a href="https://opendata.ruhr/dataset/baumkataster-gelsenkirchen" target="_blank" rel="noopener">https://opendata.ruhr/dataset/baumkataster-gelsenkirchen</a>
+- <a href="https://www.gelsenkirchen.de/de/_meta/aktuelles/artikel/51436" target="_blank" rel="noopener">https://www.gelsenkirchen.de/de/_meta/aktuelles/artikel/51436</a>
+- <a href="https://www.gelsenkirchen.de/de/stadtprofil/stadtthemen/die_vernetzte_stadt/leitthemen_und_projekte/energie_und_umwelt/Baum-App_Gelsenkirchen.aspx" target="_blank" rel="noopener">https://www.gelsenkirchen.de/de/stadtprofil/stadtthemen/die_vernetzte_stadt/leitthemen_und_projekte/energie_und_umwelt/Baum-App_Gelsenkirchen.aspx</a>
+- <a href="https://ckan.open.nrw.de/dataset/baumkataster-gelsenkirchen-ge" target="_blank" rel="noopener">https://ckan.open.nrw.de/dataset/baumkataster-gelsenkirchen-ge</a>
+
+Essen
+
+- Die Stadt Essen &amp; die Uni Trier arbeiten an einem intelligenten Bewässerungssystem für die Ermittlung des Bewässerungsbedarfs anhand von Bodenfeuchtesensoren &amp; Satellitenbildern. Mit OpenData-App werden auch Bürger mit ihrer Bewässerung miteinbezogen. <a href="https://www.kommune21.de/meldung_38696_Stadtb%C3%A4ume+smart+bew%C3%A4ssern.html" target="_blank" rel="noopener">https://www.kommune21.de/meldung_38696_Stadtb%C3%A4ume+smart+bew%C3%A4ssern.html</a>
+
+Krefeld
+
+- <a href="https://offenesdatenportal.de/dataset/baumstandorte-der-stadt-krefeld" target="_blank" rel="noopener">https://offenesdatenportal.de/dataset/baumstandorte-der-stadt-krefeld</a>
+
+Wesel
+
+- <a href="https://open.nrw/dataset/05170048_0099-odp" target="_blank" rel="noopener">https://open.nrw/dataset/05170048_0099-odp</a>
+
+Wien
+*Quelle <a href="https://www.ots.at/presseaussendung/OTS_20211022_OTS0057/stadt-wien-erhaelt-europaeischen-stadtbaumpreis-ecot-2021" target="_blank" rel="noopener">https://www.ots.at/presseaussendung/OTS_20211022_OTS0057/stadt-wien-erhaelt-europaeischen-stadtbaumpreis-ecot-2021</a>
+
+- <a href="https://data.gv.at/anwendungen/import-baumkataster-wien-in-open-street-map/" target="_blank" rel="noopener">https://data.gv.at/anwendungen/import-baumkataster-wien-in-open-street-map/</a>
+- <a href="https://www.wien.gv.at/umweltgut/public/grafik.aspx?ThemePage=11" target="_blank" rel="noopener">https://www.wien.gv.at/umweltgut/public/grafik.aspx?ThemePage=11</a>
+- <a href="https://www.data.gv.at/anwendungen/cherry-blossom-map-wo-finde-ich-japanische-kirschbluetenbaeume/" target="_blank" rel="noopener">https://www.data.gv.at/anwendungen/cherry-blossom-map-wo-finde-ich-japanische-kirschbluetenbaeume/</a>
+- <a href="https://www.data.gv.at/katalog/dataset/c91a4635-8b7d-43fe-9b27-d95dec8392a7" target="_blank" rel="noopener">https://www.data.gv.at/katalog/dataset/c91a4635-8b7d-43fe-9b27-d95dec8392a7</a>
+
+In nsbruck _
+
+- <a href="https://city-map.innsbruck.gv.at/stadtplan/synserver?project=Innsbruck&amp;client=flex&amp;view=Baum" target="_blank" rel="noopener">https://city-map.innsbruck.gv.at/stadtplan/synserver?project=Innsbruck&amp;client=flex&amp;view=Baum</a>
+
+Zürich
+
+- <a href="https://data.stadt-zuerich.ch/dataset/geo_baumkataster" target="_blank" rel="noopener">https://data.stadt-zuerich.ch/dataset/geo_baumkataster</a>
+- <a href="http://geo.ebp.ch/2015/04/21/informationsvisualisierung-small-multiples/" target="_blank" rel="noopener">http://geo.ebp.ch/2015/04/21/informationsvisualisierung-small-multiples/</a>
+- Urban-Trees-App
+- <a href="https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2020/UrbanTreesApp.html" target="_blank" rel="noopener">https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2020/UrbanTreesApp.html</a>
+
+- <a href="https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2017/iGarten.html" target="_blank" rel="noopener">https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2017/iGarten.html</a>
+
+Basel
+
+- <a href="https://data.bs.ch/explore/dataset/100052/table/" target="_blank" rel="noopener">https://data.bs.ch/explore/dataset/100052/table/</a>
+
+Halle:
+
+- Welches Team gießt die meisten Bäume zu immer kontrollierten Dürrezeiten? PlantGO ist ein Spiel, das uns für unsere Umwelt in der Nachbarschaft sensibilisiert. Mit den offenen Daten (Baumkataster) der Stadt Halle schafft PlantGO ein nützliches Multiplayergame.
+- <a href="https://geoobserver.wordpress.com/2020/07/15/update-baumkataster-halle-saale/" target="_blank" rel="noopener">https://geoobserver.wordpress.com/2020/07/15/update-baumkataster-halle-saale/</a>
+- <a href="http://www.geoobserver.de/HAL_OpenDataExample_Baum/#12/51.4772/11.9720" target="_blank" rel="noopener">http://www.geoobserver.de/HAL_OpenDataExample_Baum/#12/51.4772/11.9720</a>
+
+Hamburg:
+
+- <a href="https://www.hamburg.de/strassenbaeume-online-karte/" target="_blank" rel="noopener">https://www.hamburg.de/strassenbaeume-online-karte/</a>
+- <a href="https://www.hamburg.de/mein-baum-meine-stadt/" target="_blank" rel="noopener">https://www.hamburg.de/mein-baum-meine-stadt/</a>
+- <a href="https://www.smartdicate.eu/wp-content/uploads/20161003_Hamburg_Urban-Story_Strassenbaumkataster_GERMAN.pdf" target="_blank" rel="noopener">https://www.smartdicate.eu/wp-content/uploads/20161003_Hamburg_Urban-Story_Strassenbaumkataster_GERMAN.pdf</a>
+
+Berlin
+
+- <a href="https://www.berlin.de/senuvk/umwelt/stadtgruen/stadtbaeume/de/karte/index.shtml" target="_blank" rel="noopener">https://www.berlin.de/senuvk/umwelt/stadtgruen/stadtbaeume/de/karte/index.shtml</a>
+- <a href="https://www.tursics.de/story/grossstadt-baum/" target="_blank" rel="noopener">https://www.tursics.de/story/grossstadt-baum/</a>
+- <a href="https://www.giessdenkiez.de/" target="_blank" rel="noopener">https://www.giessdenkiez.de/</a>
+- <a href="https://www.citylab-berlin.org/projects/giessdenkiez/" target="_blank" rel="noopener">https://www.citylab-berlin.org/projects/giessdenkiez/</a>
+- Die „Gieß den Kiez“-Plattform ist ein Open-Source-Software-Projekt und läuft unter einer MIT-Lizenz. Dementsprechend kann die Idee, aber auch der Quellcode für die Umsetzung in anderen Städten kostenlos genutzt und erweitert werden. If Du dich dafür interessierst, schau gerne in unserem GitHub Repository vorbei oder kontaktiere uns via Mail.
+
+Göttingen
+
+- <a href="https://www.goettingen.de/aktuelles/88-laubbaeume-muessen-gefaellt-werden-2021-10-11.html" target="_blank" rel="noopener">https://www.goettingen.de/aktuelles/88-laubbaeume-muessen-gefaellt-werden-2021-10-11.html</a>
+- <a href="https://stadt-goettingen.maps.arcgis.com/apps/webappviewer/index.html" target="_blank" rel="noopener">https://stadt-goettingen.maps.arcgis.com/apps/webappviewer/index.html</a>
+
+Köln
+
+- Köln bietet das interaktive Baumkataster
+- <a href="https://offenedaten-koeln.de/dataset/baumkataster-koeln" target="_blank" rel="noopener">https://offenedaten-koeln.de/dataset/baumkataster-koeln</a>
+- <a href="https://giesst.koeln/editor/" target="_blank" rel="noopener">https://giesst.koeln/editor/</a>
+- Baumretter*innen – Erweiterung der Stadt Köln App um eine Bauminfo und -pflegeFunktion (inklusive Schnittstelle zum Baumkataster) für alle Kölner*innen
+
+<a href="https://ratsinformation.stadt-koeln.de/getfile.asp?id=822381&amp;type=do" target="_blank" rel="noopener">https://ratsinformation.stadt-koeln.de/getfile.asp?id=822381&amp;type=do</a>
+
+- Baumkataster Köln Herausgeber
+- <a href="https://codefor.de/projekte/cologne-baumkataster/" target="_blank" rel="noopener">https://codefor.de/projekte/cologne-baumkataster/</a>
+
+Bonn
+
+- <a href="https://opendata.bonn.de/dataset/baumstandorte" target="_blank" rel="noopener">https://opendata.bonn.de/dataset/baumstandorte</a>
+
+Münster
+
+- <a href="https://ckan.open.nrw.de/dataset/digitales-baumkataster-muenster-ms" target="_blank" rel="noopener">https://ckan.open.nrw.de/dataset/digitales-baumkataster-muenster-ms</a>
+
+Wesel
+
+- <a href="https://ckan.open.nrw.de/dataset/05170048_0099-odp" target="_blank" rel="noopener">https://ckan.open.nrw.de/dataset/05170048_0099-odp</a>
+
+Bergheim
+
+- <a href="https://ckan.open.nrw.de/dataset/d30-baumkataster-der-kreisstadt-bergheim-rer" target="_blank" rel="noopener">https://ckan.open.nrw.de/dataset/d30-baumkataster-der-kreisstadt-bergheim-rer</a>
+
+Düsseldorf _ _
+
+- <a href="https://ckan.open.nrw.de/dataset/sommer-baumfaellungen-im-stadtgebiet-von-duesseldorf-2020-d" target="_blank" rel="noopener">https://ckan.open.nrw.de/dataset/sommer-baumfaellungen-im-stadtgebiet-von-duesseldorf-2020-d</a>
+
+Monheim
+
+- <a href="https://www.nabu-kv-mettmann.de/nabu-gruppen-im-kreis-mettmann/monheim-am-rhein/baumkataster/" target="_blank" rel="noopener">https://www.nabu-kv-mettmann.de/nabu-gruppen-im-kreis-mettmann/monheim-am-rhein/baumkataster/</a>
+- <a href="https://geoportal.monheim.de/mapbender/application/geoportal" target="_blank" rel="noopener">https://geoportal.monheim.de/mapbender/application/geoportal</a>
+
+Viersen
+
+- <a href="https://geoportal-niederrhein.de/Verband/?layerIDs=29105,29106,29107,29108,200370,20071,20070,20163&amp;visibility=true,true,true,true,true,true,true,true&amp;transparency=0,0,0,0,0,0,0,0&amp;center=317830.7287668208,5681392.882425789&amp;zoomlevel=8" target="_blank" rel="noopener">https://geoportal-niederrhein.de/Verband/?layerIDs=29105,29106,29107,29108,200370,20071,20070,20163&amp;visibility=true,true,true,true,true,true,true,true&amp;transparency=0,0,0,0,0,0,0,0&amp;center=317830.7287668208,5681392.882425789&amp;zoomlevel=8</a>
+
+New York
+
+- <a href="https://gizmodo.com/every-tree-in-new-york-city-mapped-by-species-1698663088?utm_campaign=socialflow_gizmodo_twitter&amp;utm_source=gizmodo_twitter&amp;utm_medium=socialflow" target="_blank" rel="noopener">https://gizmodo.com/every-tree-in-new-york-city-mapped-by-species-1698663088?utm_campaign=socialflow_gizmodo_twitter&amp;utm_source=gizmodo_twitter&amp;utm_medium=socialflow</a>
+
+EPILOG
+„Zwischen den Straßen und Häusern und Gärten ist ja ein Wald ganz undenkbar. Und doch nannte Beuys sein Werk „Die Verwaldung von Kassel“. Bekanntlich hat Beuys neben jeden der seiner 7000 Bäume eine Stange Basalt zur Hälfte in die Erde eingraben lassen. Alle diese 7000 Basaltblöcke lagen zu Beginn der Aktion aufgeschichtet auf dem Kasseler Friedrichsplatz. Jeder Einwohner von Kassel hat sie gesehen. Im Laufe der Pflanzaktion der 7000 Bäume wurden die Steine abgefahren. Wo also in der Nähe unserer Wohnung oder unseres Arbeitsplatzes in Kassel ein Baum steht, der von einem solchen Basaltblock begleitet ist, da wisse wir: Solche Bäume gibt es 7000. 7000 Bäume sind ein ganzer Wald. In Kassel also steht ein ganzer Wald – der Wald wurde sichtbar gemacht nicht dadurch, daß 7000 Bäume nebeneinander gepflanzt worden wären, was eben als Wald nicht wahrgenommen werden kann, sondern dadurch, daß unser Kopf eine Überlegung anstellt, die auf die Zahl der Bäume schließt. Es ist ein intellektueller, ein künstlicher, ein künstlerischer Wald, aber es ist die Sichtbarmachung eines Waldes in der Umwelt, in der der moderne Mensch zu leben hat: in der Metropole.“
+
+Baumkataster: <a href="https://www.7000eichen.de/index.php?id=20" target="_blank" rel="noopener">https://www.7000eichen.de/index.php?id=20</a>
+
+lucius burckhardt, ‚ästhetik und ökologie' zuerst in bauwelt # 81/39, 1990, wiederabgedruckt in ‚warum ist landschaft schön? die spaziergangswissenschaft', hrsg. von Markus Ritter und Martin Schmitz, Berlin 2006.
+<a href="https://theoriedergartenkunst.wordpress.com/2021/01/23/mit-beuys-im-wald-aesthetik-und-oekologie-von-lucius-burckhardt/amp/" target="_blank" rel="noopener">https://theoriedergartenkunst.wordpress.com/2021/01/23/mit-beuys-im-wald-aesthetik-und-oekologie-von-lucius-burckhardt/amp/</a></div></details></article><article class="oksp-card" id="oksp21-s15" data-id="s15" data-lane="2" data-tags="" data-notes="1" data-search="session 15 der zauberer von oss – endlich digital souverän mit open source? christian nähle, do-foss &amp; anika krellmann, kgst open source software (oss) ist ein baustein für mehr digitale souveränität. doch auch im &quot;land oss&quot; ist der weg zuweilen steinig. es braucht freunde und verbündete, um ihn zu meistern. und: es braucht herz, mut und verstand. was bedeutet das für open-source-software in kommunen? zum einen braucht es für mehr &quot;oss&quot; eine governance, die it-steuerung und -management, organisation und beschaffung sowie personal und finanzen in diesem kontext gleichsam in den blick nimmt. darüber hinaus muss die verwaltung ihren platz im open source-ökosystem finden und teil der community werden. neben der &quot;governance&quot; - dem verstand - braucht es auch herz und mut. wie das in der praxis gelingt? darüber sprechen wir mit euch und freuen uns dies aus unterschiedlichen blickwinkeln zu diskutieren. (christian nähle| do-foss &amp; anika krellmann| kgst)
+
+- sessiongeber: christian nähle (do-foss)
+- offene standards reduzieren die herstellerabhängigkeiten
+    - jenga-turm-beispiel
+    - sollten bei neubeschaffung und ausschreibung stets gefordert werden
+- oss-nutzung strategisch und konsequent vorantreiben
+- nächstes jahr im april: kgst-bericht zum thema open-source-governance
+- public money? public code! =&gt; https://unserpad.de/p/oknrw21track3session2
+- »resilienz ist auch die mündigkeit jeder einzelnen person« — christian nähle" data-pad="https://unserpad.de/p/OKNRW21Track2Session4" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 15</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 2</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>16:30–17:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 15: Der Zauberer von OSS – Endlich digital souverän mit Open Source? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Der Zauberer von OSS – Endlich digital souverän mit Open Source?</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Christian Nähle, Do-FOSS &amp; Anika Krellmann, KGSt</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Open Source Software (OSS) ist ein Baustein für mehr digitale Souveränität. Doch auch im &quot;Land OSS&quot; ist der Weg zuweilen steinig. Es braucht Freunde und Verbündete, um ihn zu meistern. Und: Es braucht Herz, Mut und Verstand. Was bedeutet das für Open-Source-Software in Kommunen? Zum einen braucht es für mehr &quot;OSS&quot; eine Governance, die IT-Steuerung und -Management, Organisation und Beschaffung sowie Personal und Finanzen in diesem Kontext gleichsam in den Blick nimmt. Darüber hinaus muss die Verwaltung ihren Platz im Open Source-Ökosystem finden und Teil der Community werden. Neben der &quot;Governance&quot; - dem Verstand - braucht es auch Herz und Mut. Wie das in der Praxis gelingt? Darüber sprechen wir mit Euch und freuen uns dies aus unterschiedlichen Blickwinkeln zu diskutieren. (Christian Nähle| Do-FOSS &amp; Anika Krellmann| KGSt)
+
+- Sessiongeber: Christian Nähle (DO-FOSS)
+- Offene Standards reduzieren die Herstellerabhängigkeiten
+    - Jenga-Turm-Beispiel
+    - Sollten bei Neubeschaffung und Ausschreibung stets gefordert werden
+- OSS-Nutzung strategisch und konsequent vorantreiben
+- Nächstes Jahr im April: KGST-Bericht zum Thema Open-Source-Governance
+- Public Money? Public Code! =&gt; <a href="https://unserpad.de/p/OKNRW21Track3Session2" target="_blank" rel="noopener">https://unserpad.de/p/OKNRW21Track3Session2</a>
+- »Resilienz ist auch die Mündigkeit jeder einzelnen Person« — Christian Nähle</div></details></article><article class="oksp-card" id="oksp21-s16" data-id="s16" data-lane="3" data-tags="" data-notes="1" data-search="session 16 iris – warum eine offene lösung gut ist und was nrw daraus lernt prof. dr. meyer-falcke, cio des landes nordrhein-westfalen session-beschreibung: iris – warum eine offene lösung gut ist und was nrw daraus lernt
+prof. dr. meyer-falcke – chief information officer (cio) der landesregierung nordrhein-westfalen https://www.wirtschaft.nrw/cio-meyer-falcke
+die diskussion über die corona-maßnahmen der 4. welle ist entbrannt: auch die rückkehr der im august abgeschafften verpflichtenden kontaktdatenerfassung ist möglich. aber nrw ist bereit, schnell, digital zu reagieren. denn die landesregierung hat während der „corona-sommerpause“ die möglichkeiten für die digitale kontaktnachverfolgung konsequent ausgebaut. das land spricht sich nicht für oder gegen eine bestimmte kontaktdatenerfassungs-app aus, sondern überlässt diese entscheidung den lokalen akteuren. jede app kann über die vom land bereitgestellte gateway lösung iris connect mit den kommunalen gesundheitsämtern kommunizieren, sobald beide angeschlossen sind. iris connect stellt das digitale händereichen im pandemiemanagement dar: land, kommunen und lokale wirtschaftsakteure haben eine vernetzung geschaffen und ziehen erfolgreich an einem strang – gemeinsam, innovativ und digital. ein modell mit zukunft auch über corona hinaus? impulsvortrag mit anschließender offener diskussion.
+
+iris gibt allen, die am markt mit einer lösung bereits aktiv sind, dort auch weiter aktiv zu sein.
+der staat hat nur einen ansprechpartner &gt; iris
+32 von 53 gesundheitsämtern in nrw sind mit iris verbunden.
+in 15 gesundheitsämtern gab es erfolgreiche funktionstests.
+9 app-anbieter haben sich an iris angeschlossen.
+wahrscheinlich wrden es mit der verschärfung der corona-krise noch mehr werden.
+
+bisher ist es eine win-win-situation für alle beteiligten.
+auch andere bundesländer wie hessen und thüringen setzen mittlerweile auf iris.
+
+wer mitbauen möchte:
+inög - innovationsverbund öffentlicher gesundheitsdienst :
+aus #wirvsvirus wurde #wirvsbleistift: https://www.inoeg.de/
+https://github.com/iris-connect
+
+cio hat einen mitarbeiter, der als treiber für roll-out und weiterentwicklung für andere anwendungsfälle fungiert. er hält engen kontakt zu den gesundheitsämtern und hat einen ak zum austausch der anwender und praktiker gegründet.
+
+[name entfernt]: es gibt viele möglichkeiten in der öv daten via iris auszutauschen, nicht nur in gesundheitsämtern.
+
+m-f: gewachsene strukturen müssen so verändert werden, dass datenaustausch problemlos möglich wird. föderale strukturen machen das nicht gerade leicht.
+
+[name entfernt]: die kontaktnachverfolgung der corona warn app setzt auf einen netzwerkeffekt, der durch die app-vielfalt quasi unterbunden wird. war das eine bewußte entscheidung?
+antwort: zum zeitpunkt der entscheidung sah man die notwendigkeit der persönlichen identifikation für eine effektive nachverfolgung.
+
+[name entfernt]: kann das beteiligungsportal des landes nrw ein vorbild für künftige lösungen sein? das land baut und betreibt und die kommunen können es einfach nutzen.
+antwort: iris wird vom land nrw bezahlt und zur verfügung gestellt. dieses modell gibt es auch bei anderen portalen, die mandantenfähig sind und von den kommunen genutzt werden können. kommunen müssen und können selber entscheiden, ob sie die lösung des landes nutzen oder eine eigene entwickeln wollen.
+das land hilft den gesundheitsämtern vor ort bei der installation des clients.
+
+hat das land eine qualitätssicherungsaufgabe im hinblick auf die funktionalität der apps, die iris nutzen?
+m-f: nein, die gibt es nicht.
+
+learnings: kooperation ist besser als einzelkämpfertum. kommunikativer autausch und offenheit schafft vertrauen. verwaltungen, die externes know-how nutzen können - sei es eine lokale community oder globale konzerne - sind im vorteil.
+
+[name entfernt]: iris ist gute schnittstelle zwischen staat und wirtschaft. das ist eher selten und lobenswert." data-pad="https://unserpad.de/p/OKNRW21Track3Session4" style="grid-row:5;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 16</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Track 3</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>16:30–17:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 16: IRIS – Warum eine offene Lösung gut ist und was NRW daraus lernt öffnen</button><div class="oksp-part"><h4 class="oksp-title">IRIS – Warum eine offene Lösung gut ist und was NRW daraus lernt</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Prof. Dr. Meyer-Falcke, CIO des Landes Nordrhein-Westfalen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Session-Beschreibung: IRIS – Warum eine offene Lösung gut ist und was NRW daraus lernt
+Prof. Dr. Meyer-Falcke – Chief Information Officer (CIO) der Landesregierung Nordrhein-Westfalen <a href="https://www.wirtschaft.nrw/cio-meyer-falcke" target="_blank" rel="noopener">https://www.wirtschaft.nrw/cio-meyer-falcke</a>
+Die Diskussion über die Corona-Maßnahmen der 4. Welle ist entbrannt: Auch die Rückkehr der im August abgeschafften verpflichtenden Kontaktdatenerfassung ist möglich. Aber NRW ist bereit, schnell, digital zu reagieren. Denn die Landesregierung hat während der „Corona-Sommerpause“ die Möglichkeiten für die digitale Kontaktnachverfolgung konsequent ausgebaut. Das Land spricht sich nicht für oder gegen eine bestimmte Kontaktdatenerfassungs-App aus, sondern überlässt diese Entscheidung den lokalen Akteuren. Jede App kann über die vom Land bereitgestellte Gateway Lösung IRIS connect mit den kommunalen Gesundheitsämtern kommunizieren, sobald beide angeschlossen sind. IRIS connect stellt das digitale Händereichen im Pandemiemanagement dar: Land, Kommunen und lokale Wirtschaftsakteure haben eine Vernetzung geschaffen und ziehen erfolgreich an einem Strang – gemeinsam, innovativ und digital. Ein Modell mit Zukunft auch über Corona hinaus? Impulsvortrag mit anschließender offener Diskussion.
+
+IRIS gibt allen, die am Markt mit einer Lösung bereits aktiv sind, dort auch weiter aktiv zu sein.
+Der Staat hat nur einen Ansprechpartner &gt; IRIS
+32 von 53 Gesundheitsämtern in NRW sind mit IRIS verbunden.
+In 15 Gesundheitsämtern gab es erfolgreiche Funktionstests.
+9 App-Anbieter haben sich an IRIS angeschlossen.
+Wahrscheinlich wrden es mit der Verschärfung der Corona-Krise noch mehr werden.
+
+Bisher ist es eine Win-Win-Situation für alle beteiligten.
+Auch andere Bundesländer wie Hessen und Thüringen setzen mittlerweile auf IRIS.
+
+Wer mitbauen möchte:
+InÖG - Innovationsverbund Öffentlicher Gesundheitsdienst :
+Aus #wirvsvirus wurde #wirvsbleistift: <a href="https://www.inoeg.de/" target="_blank" rel="noopener">https://www.inoeg.de/</a>
+<a href="https://github.com/iris-connect" target="_blank" rel="noopener">https://github.com/iris-connect</a>
+
+CIO hat einen Mitarbeiter, der als Treiber für Roll-out und Weiterentwicklung für andere anwendungsfälle fungiert. Er hält engen Kontakt zu den Gesundheitsämtern und hat einen AK zum Austausch der Anwender und Praktiker gegründet.
+
+[Name entfernt]: es gibt viele Möglichkeiten in der ÖV Daten via IRIS auszutauschen, nicht nur in Gesundheitsämtern.
+
+M-F: Gewachsene Strukturen müssen so verändert werden, dass Datenaustausch problemlos möglich wird. Föderale Strukturen machen das nicht gerade leicht.
+
+[Name entfernt]: Die Kontaktnachverfolgung der Corona Warn App setzt auf einen Netzwerkeffekt, der durch die App-Vielfalt quasi unterbunden wird. War das eine bewußte Entscheidung?
+Antwort: Zum Zeitpunkt der Entscheidung sah man die Notwendigkeit der persönlichen Identifikation für eine effektive Nachverfolgung.
+
+[Name entfernt]: Kann das Beteiligungsportal des Landes NRW ein Vorbild für künftige Lösungen sein? Das Land baut und betreibt und die Kommunen können es einfach nutzen.
+Antwort: IRIS wird vom Land NRW bezahlt und zur Verfügung gestellt. Dieses Modell gibt es auch bei anderen Portalen, die mandantenfähig sind und von den Kommunen genutzt werden können. Kommunen müssen und können selber entscheiden, ob sie die Lösung des Landes nutzen oder eine eigene entwickeln wollen.
+Das Land hilft den Gesundheitsämtern vor Ort bei der Installation des Clients.
+
+Hat das Land eine Qualitätssicherungsaufgabe im Hinblick auf die Funktionalität der Apps, die IRIS nutzen?
+M-F: Nein, die gibt es nicht.
+
+Learnings: Kooperation ist besser als Einzelkämpfertum. Kommunikativer Autausch und Offenheit schafft Vertrauen. Verwaltungen, die externes Know-how nutzen können - sei es eine lokale Community oder globale Konzerne - sind im Vorteil.
+
+[Name entfernt]: IRIS ist gute Schnittstelle zwischen Staat und Wirtschaft. Das ist eher selten und lobenswert.</div></details></article><div class="oksp-gap" style="grid-row:5;grid-column:5" aria-hidden="true"></div><article class="oksp-card" id="oksp21-s17" data-id="s17" data-lane="5" data-tags="" data-notes="1" data-search="session 17 integreat – open source und creative commons im migrationsumfeld tür an tür – digitalfabrik ggmbh tür an tür – digitalfabrik ggmbh
+
+michael mittags [kontaktangabe entfernt]
+
+integreat ist eine eine digitale integrationsplattform bestehend aus offline-nutzbarer app, webseite und pdf-broschüre.
+
+mit integreat können sie zugewanderte menschen schnell und einfach mit lokalen informationen in mehreren sprachen versorgen. während sie als stadt oder landkreis die informations-app mit lokalen inhalten befüllen, kümmern wir uns um die technik im hintergrund. das konzept überzeugt: bundesweit in fast jeder sechsten kommune wird integreat bereits in der integrationsarbeit eingesetzt.
+
+viele angebote, strukturen und wissenswertes zum thema integration sind für zugewanderte schwer zu finden und zu verstehen. vor allem lokalspezifische angebote und informationen sind – sofern sie überhaupt zentral verschriftlicht sind – meist aufgrund von hohem pflegeaufwand nicht mehrsprachig abrufbar. die sprachbarriere kommt somit erschwerend hinzu.
+
+somit sind viele menschen zum einen in ihrer selbstständigkeit eingeschränkt, zum anderen erreichen wichtige informationen die zielgruppe im integrationsprozess zu spät.
+
+die folge: migrantische zielgruppen sind in ihrer gesellschaftlichen teilhabe eingeschränkt und der integrationsprozess droht schon an der grundlegenden informationsversorgung zu scheitern.
+
+integreat ist gleichzeitig app, webseite und broschüre. die inhalte können online und offline abgerufen werden. die pflege erfolgt durch die kommune selbst und erfordert kein it-know-how.
+
+integreat ist eine quelloffene und freie software. neben unseren standardisierten schnittstellen zu hwk und ihk können auch eigenen dienste in eigenregie angebunden werden.
+
+die smartphone app von integreat kann nach dem herunterladen ohne ständige internetverbindung genutzt werden. integreat ist somit offline nutzbar, besonders in regionen oder unterkünften, die keine ständigen internetempfang haben." data-pad="https://unserpad.de/p/OKNRW21ScienceTrackSession4" style="grid-row:5;grid-column:6"><div class="oksp-meta"><span class="oksp-num">Session 17</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Science Track</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>16:30–17:15</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 17: Integreat – Open Source und Creative Commons im Migrationsumfeld öffnen</button><div class="oksp-part"><h4 class="oksp-title">Integreat – Open Source und Creative Commons im Migrationsumfeld</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Tür an Tür – Digitalfabrik gGmbH</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Tür an Tür – Digitalfabrik gGmbH
+
+Michael Mittags [Kontaktangabe entfernt]
+
+Integreat ist eine eine digitale Integrationsplattform bestehend aus offline-nutzbarer App, Webseite und PDF-Broschüre.
+
+Mit Integreat können Sie zugewanderte Menschen schnell und einfach mit lokalen Informationen in mehreren Sprachen versorgen. Während Sie als Stadt oder Landkreis die Informations-App mit lokalen Inhalten befüllen, kümmern wir uns um die Technik im Hintergrund. Das Konzept überzeugt: Bundesweit in fast jeder sechsten Kommune wird Integreat bereits in der Integrationsarbeit eingesetzt.
+
+Viele Angebote, Strukturen und Wissenswertes zum Thema Integration sind für Zugewanderte schwer zu finden und zu verstehen. Vor allem lokalspezifische Angebote und Informationen sind – sofern sie überhaupt zentral verschriftlicht sind – meist aufgrund von hohem Pflegeaufwand nicht mehrsprachig abrufbar. Die Sprachbarriere kommt somit erschwerend hinzu.
+
+Somit sind viele Menschen zum einen in ihrer Selbstständigkeit eingeschränkt, zum anderen erreichen wichtige Informationen die Zielgruppe im Integrationsprozess zu spät.
+
+Die Folge: Migrantische Zielgruppen sind in Ihrer gesellschaftlichen Teilhabe eingeschränkt und der Integrationsprozess droht schon an der grundlegenden Informationsversorgung zu scheitern.
+
+Integreat ist gleichzeitig App, Webseite und Broschüre. Die Inhalte können online und offline abgerufen werden. Die Pflege erfolgt durch die Kommune selbst und erfordert kein IT-Know-how.
+
+Integreat ist eine quelloffene und freie Software. Neben unseren standardisierten Schnittstellen zu HWK und IHK können auch eigenen Dienste in Eigenregie angebunden werden.
+
+Die Smartphone App von Integreat kann nach dem Herunterladen ohne ständige Internetverbindung genutzt werden. Integreat ist somit offline nutzbar, besonders in Regionen oder Unterkünften, die keine ständigen Internetempfang haben.</div></details></article></section>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp21-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp21');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp21-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp21-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    if(mt)mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp21-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp21-s5 */
+    if(/^#oksp21-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

@@ -1,0 +1,10 @@
+Open Source Software (OSS) ist ein Baustein für mehr digitale Souveränität. Doch auch im "Land OSS" ist der Weg zuweilen steinig. Es braucht Freunde und Verbündete, um ihn zu meistern. Und: Es braucht Herz, Mut und Verstand. Was bedeutet das für Open-Source-Software in Kommunen? Zum einen braucht es für mehr "OSS" eine Governance, die IT-Steuerung und -Management, Organisation und Beschaffung sowie Personal und Finanzen in diesem Kontext gleichsam in den Blick nimmt. Darüber hinaus muss die Verwaltung ihren Platz im Open Source-Ökosystem finden und Teil der Community werden. Neben der "Governance" - dem Verstand - braucht es auch Herz und Mut. Wie das in der Praxis gelingt? Darüber sprechen wir mit Euch und freuen uns dies aus unterschiedlichen Blickwinkeln zu diskutieren. (Christian Nähle| Do-FOSS & Anika Krellmann| KGSt)
+
+- Sessiongeber: Christian Nähle (DO-FOSS)
+- Offene Standards reduzieren die Herstellerabhängigkeiten
+    - Jenga-Turm-Beispiel
+    - Sollten bei Neubeschaffung und Ausschreibung stets gefordert werden
+- OSS-Nutzung strategisch und konsequent vorantreiben
+- Nächstes Jahr im April: KGST-Bericht zum Thema Open-Source-Governance
+- Public Money? Public Code! => https://unserpad.de/p/OKNRW21Track3Session2
+- »Resilienz ist auch die Mündigkeit jeder einzelnen Person« — Christian Nähle

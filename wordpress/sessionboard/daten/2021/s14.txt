@@ -1,0 +1,220 @@
+Freie Baumkataster unter Open-Data-Lizenz haben unter anderem die Städte Münster, Gelsenkirchen, Krefeld, Wesel, Wien, Zürich, Hamburg, Frankfurt, Bonn, Leipzig, Berlin und Chemnitz. Was bieten Baumkataster für die Verwaltung? Wie sehen sie aus, welche Informationen bieten sie, was bieten sie für Chancen für bürgerschaftliches Engagement: Patenschaften (Baumscheiben), Baumpflanzungen, Bewässerung, Citizen Science Projekte?
+
+Urban-Gardening-Manifest.de
+
+In Wuppertal gibt es Streuobstwiesen-Patenbäume.
+Allerdings wird das Obst nicht geerntet und verkommt :-(
+
+Für eine "Aktion Gelbes Band - Pflücken ausdrücklich erlaubt" braucht es Ressourcen (zB Baumflück-Gartengeräte, Anlaufstellen)
+https://www.zugutfuerdietonne.de/der-bundespreis/2020/gelbes-band-das-ernteprojekt/
+https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/obst-fuer-alle-pirmasenser-100.html
+Vorlage für einen Bürgerantrag:
+    https://www.swp.de/suedwesten/staedte/bietigheim-bissingen/weisse-baender-fuer-obstbaeume-32450209.html
+
+https://www.mundraub.org/kommunen   : Angebot für Kommunen, (Obst-) Bäume als Commons in Form von Baumkataster : https://essbare-stadt.net/
+https://baumcloud.org/
+
+Vorschlag: Zusammenarbeit Mundraub, Nebenan.de, InteGREAT: alle diese Initiativen und Angebote richten sich an Kommunen
+
+Main StadtBaum: bürgerwissenschaftliches Projekt durch Verleihung von Sensorik-Koffern
+
+Bäume werden identifizierbar durch Nummern oder GIS-Standorte. Städte sind aufgrund von Verkehrssicherung hierzu verpflichtet. Das schließt aber nicht zwingend Parks und Wälder ein. Daher bietet sich hier eine Zusammenarbeit mit bürgerschaftlichem Engagement an.
+
+Auch besteht die Frage: Wie werden Bäume im nichtöffentlichen Bereich erfasst?
+Beteiligung NRW - Das zentrale Beteiligungsportal für Land und Kommunen
+"Es findet eine Baumzählaktion im Wald in Ihrer Kommune statt und sie möchten diese unterstützen? Im Meldeverfahren ist dies mit gezielter Standortfunktion möglich."
+https://storymaps.arcgis.com/stories/ca3141ce774e4df7a1ac260adda5477b
+
+OpenTrees.org ist ein Baumkataster-Standard.
+
+- Open Council Data Standards http://standards.opencouncildata.org/
+
+Erweiteru n gen zu Baumkatastern: zB auf Naturdenkmäler. Die vielen Querverbindungen sind aber gleichzeitig eine Herausforderung, da sich eine offizielle Stelle für das Thema niemand zuständig fühlt.
+
+Das Interessanteste Feld ist das Zusammenspiel zwischen Online und Offline rund um die Baumpflege.
+
+Download der Präsentation als PDF zur privaten Nutzung, Quellen in der Linksammlung:
+http://www.wuppertals-urbane-gaerten.de/wp-content/uploads/2021/11/baumkataster.pdf
+
+Linksammlung zur geneigten Ergänzung:
+
+Hier was Grundsätzliches zum Thema:
+
+- http://baumkataster.galk.de/ (von 2007)
+- https://de.wikipedia.org/wiki/Baumkataster
+- Open Council Data Standards http://standards.opencouncildata.org/
+- https://netzpolitik.org/2017/offene-baumkataster-welcher-baum-steht-in-meiner-strasse/
+- https://www.baumkunde.de/baumregister/
+
+- Kirschblütenkarte
+- https://www.arcgis.com/apps/webappviewer/index.html?id=bbaf32a97f4d4a209056d1b23efe273d
+- https://datahub.maps.arcgis.com/apps/Media/index.html?appid=7f825b2673724fbe809d7510822ed46a&center=13.4192,52.5159&level=10
+
+Mundraub
+
+- https://www.mundraub.org/kommunen
+- https://mundraub.org/map#z=7&lat=50.91&lng=11.56
+- https://essbare-stadt.net/
+- https://baumcloud.org/
+    - https://baumcloudviewer.meingruen.org/
+    - https://baumcloud.org/#/faq
+
+OpenData Verzeichnisse
+
+- https://ckan.open.nrw.de/dataset?q=baumkataster
+
+Freier Baumkataster unter Open-Data-Lizenz
+
+Frankfurt
+
+- https://geoportal.frankfurt.de/karte/?layerIds=55037,55033,55035,118,28&visibility=true,true,true,true,true&transparency=0,0,0,0,0&center=477500,5551000&zoomLevel=4
+
+Karlsruhe
+
+- https://bnn.de/karlsruhe/warum-nur-die-wenigsten-baeume-in-karlsruhe-eine-zukunft-haben
+- https://bnn.de/karlsruhe/kirschbluete-in-karlsruhe-die-schoensten-orte-entdecken-und-erleben
+- https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster/resource/9cd1989f-9720-4621-b171-3c4e56352598
+- https://transparenz.karlsruhe.de/dataset/fachplane-baumkataster
+
+Heilbronn
+
+- https://play.google.com/store/apps/details?id=de.grundid.kastanienapp
+
+Leipzig
+
+Chemnitz
+
+Magdeburg
+
+- https://opendata.unser-magdeburg.de/dataset/baumkataster-magdeburg-2021
+- https://baumfreunde-md.de
+
+Aachen
+
+- https://www.aachener-zeitung.de/lokales/aachen/120000-strassenbaeume-in-aachen-werden-derzeit-katalogisiert_aid-49317209
+
+Münster
+
+- https://opendata.stadt-muenster.de/dataset/digitales-baumkataster-m%C3%BCnster
+
+Gelsenkirchen
+
+- https://opendata.ruhr/dataset/baumkataster-gelsenkirchen
+- https://www.gelsenkirchen.de/de/_meta/aktuelles/artikel/51436
+- https://www.gelsenkirchen.de/de/stadtprofil/stadtthemen/die_vernetzte_stadt/leitthemen_und_projekte/energie_und_umwelt/Baum-App_Gelsenkirchen.aspx
+- https://ckan.open.nrw.de/dataset/baumkataster-gelsenkirchen-ge
+
+Essen
+
+- Die Stadt Essen & die Uni Trier arbeiten an einem intelligenten Bewässerungssystem für die Ermittlung des Bewässerungsbedarfs anhand von Bodenfeuchtesensoren & Satellitenbildern. Mit OpenData-App werden auch Bürger mit ihrer Bewässerung miteinbezogen. https://www.kommune21.de/meldung_38696_Stadtb%C3%A4ume+smart+bew%C3%A4ssern.html
+
+Krefeld
+
+- https://offenesdatenportal.de/dataset/baumstandorte-der-stadt-krefeld
+
+Wesel
+
+- https://open.nrw/dataset/05170048_0099-odp
+
+Wien
+*Quelle https://www.ots.at/presseaussendung/OTS_20211022_OTS0057/stadt-wien-erhaelt-europaeischen-stadtbaumpreis-ecot-2021
+
+- https://data.gv.at/anwendungen/import-baumkataster-wien-in-open-street-map/
+- https://www.wien.gv.at/umweltgut/public/grafik.aspx?ThemePage=11
+- https://www.data.gv.at/anwendungen/cherry-blossom-map-wo-finde-ich-japanische-kirschbluetenbaeume/
+- https://www.data.gv.at/katalog/dataset/c91a4635-8b7d-43fe-9b27-d95dec8392a7
+
+In nsbruck _
+
+- https://city-map.innsbruck.gv.at/stadtplan/synserver?project=Innsbruck&client=flex&view=Baum
+
+Zürich
+
+- https://data.stadt-zuerich.ch/dataset/geo_baumkataster
+- http://geo.ebp.ch/2015/04/21/informationsvisualisierung-small-multiples/
+- Urban-Trees-App
+- https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2020/UrbanTreesApp.html
+
+- https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2017/iGarten.html
+
+Basel
+
+- https://data.bs.ch/explore/dataset/100052/table/
+
+Halle:
+
+- Welches Team gießt die meisten Bäume zu immer kontrollierten Dürrezeiten? PlantGO ist ein Spiel, das uns für unsere Umwelt in der Nachbarschaft sensibilisiert. Mit den offenen Daten (Baumkataster) der Stadt Halle schafft PlantGO ein nützliches Multiplayergame.
+- https://geoobserver.wordpress.com/2020/07/15/update-baumkataster-halle-saale/
+- http://www.geoobserver.de/HAL_OpenDataExample_Baum/#12/51.4772/11.9720
+
+Hamburg:
+
+- https://www.hamburg.de/strassenbaeume-online-karte/
+- https://www.hamburg.de/mein-baum-meine-stadt/
+- https://www.smartdicate.eu/wp-content/uploads/20161003_Hamburg_Urban-Story_Strassenbaumkataster_GERMAN.pdf
+
+Berlin
+
+- https://www.berlin.de/senuvk/umwelt/stadtgruen/stadtbaeume/de/karte/index.shtml
+- https://www.tursics.de/story/grossstadt-baum/
+- https://www.giessdenkiez.de/
+- https://www.citylab-berlin.org/projects/giessdenkiez/
+- Die „Gieß den Kiez“-Plattform ist ein Open-Source-Software-Projekt und läuft unter einer MIT-Lizenz. Dementsprechend kann die Idee, aber auch der Quellcode für die Umsetzung in anderen Städten kostenlos genutzt und erweitert werden. If Du dich dafür interessierst, schau gerne in unserem GitHub Repository vorbei oder kontaktiere uns via Mail.
+
+Göttingen
+
+- https://www.goettingen.de/aktuelles/88-laubbaeume-muessen-gefaellt-werden-2021-10-11.html
+- https://stadt-goettingen.maps.arcgis.com/apps/webappviewer/index.html
+
+Köln
+
+- Köln bietet das interaktive Baumkataster
+- https://offenedaten-koeln.de/dataset/baumkataster-koeln
+- https://giesst.koeln/editor/
+- Baumretter*innen – Erweiterung der Stadt Köln App um eine Bauminfo und -pflegeFunktion (inklusive Schnittstelle zum Baumkataster) für alle Kölner*innen
+
+https://ratsinformation.stadt-koeln.de/getfile.asp?id=822381&type=do
+
+- Baumkataster Köln Herausgeber
+- https://codefor.de/projekte/cologne-baumkataster/
+
+Bonn
+
+- https://opendata.bonn.de/dataset/baumstandorte
+
+Münster
+
+- https://ckan.open.nrw.de/dataset/digitales-baumkataster-muenster-ms
+
+Wesel
+
+- https://ckan.open.nrw.de/dataset/05170048_0099-odp
+
+Bergheim
+
+- https://ckan.open.nrw.de/dataset/d30-baumkataster-der-kreisstadt-bergheim-rer
+
+Düsseldorf _ _
+
+- https://ckan.open.nrw.de/dataset/sommer-baumfaellungen-im-stadtgebiet-von-duesseldorf-2020-d
+
+Monheim
+
+- https://www.nabu-kv-mettmann.de/nabu-gruppen-im-kreis-mettmann/monheim-am-rhein/baumkataster/
+- https://geoportal.monheim.de/mapbender/application/geoportal
+
+Viersen
+
+- https://geoportal-niederrhein.de/Verband/?layerIDs=29105,29106,29107,29108,200370,20071,20070,20163&visibility=true,true,true,true,true,true,true,true&transparency=0,0,0,0,0,0,0,0&center=317830.7287668208,5681392.882425789&zoomlevel=8
+
+New York
+
+- https://gizmodo.com/every-tree-in-new-york-city-mapped-by-species-1698663088?utm_campaign=socialflow_gizmodo_twitter&utm_source=gizmodo_twitter&utm_medium=socialflow
+
+EPILOG
+„Zwischen den Straßen und Häusern und Gärten ist ja ein Wald ganz undenkbar. Und doch nannte Beuys sein Werk „Die Verwaldung von Kassel“. Bekanntlich hat Beuys neben jeden der seiner 7000 Bäume eine Stange Basalt zur Hälfte in die Erde eingraben lassen. Alle diese 7000 Basaltblöcke lagen zu Beginn der Aktion aufgeschichtet auf dem Kasseler Friedrichsplatz. Jeder Einwohner von Kassel hat sie gesehen. Im Laufe der Pflanzaktion der 7000 Bäume wurden die Steine abgefahren. Wo also in der Nähe unserer Wohnung oder unseres Arbeitsplatzes in Kassel ein Baum steht, der von einem solchen Basaltblock begleitet ist, da wisse wir: Solche Bäume gibt es 7000. 7000 Bäume sind ein ganzer Wald. In Kassel also steht ein ganzer Wald – der Wald wurde sichtbar gemacht nicht dadurch, daß 7000 Bäume nebeneinander gepflanzt worden wären, was eben als Wald nicht wahrgenommen werden kann, sondern dadurch, daß unser Kopf eine Überlegung anstellt, die auf die Zahl der Bäume schließt. Es ist ein intellektueller, ein künstlicher, ein künstlerischer Wald, aber es ist die Sichtbarmachung eines Waldes in der Umwelt, in der der moderne Mensch zu leben hat: in der Metropole.“
+
+Baumkataster: https://www.7000eichen.de/index.php?id=20
+
+lucius burckhardt, ‚ästhetik und ökologie' zuerst in bauwelt # 81/39, 1990, wiederabgedruckt in ‚warum ist landschaft schön? die spaziergangswissenschaft', hrsg. von Markus Ritter und Martin Schmitz, Berlin 2006.
+https://theoriedergartenkunst.wordpress.com/2021/01/23/mit-beuys-im-wald-aesthetik-und-oekologie-von-lucius-burckhardt/amp/

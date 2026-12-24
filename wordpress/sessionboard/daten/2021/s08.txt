@@ -1,0 +1,29 @@
+Öffentlich finanzierte Software soll unter einer Freien Software-Lizenz öffentlich zugänglich gemacht werden. Im Rahmen der Initiative “Public Money? Public Code!“ wird diese Forderung bereits von mehr als 200 Organisationen und rund 31.000 Einzelpersonen unterstützt.
+Gemeinsam können wir Software Freiheit in der öffentlichen Verwaltung weiter voranbringen. Die "Public Money? Public Code!"-Initiative bietet dafür die passenden Werkzeuge und Materialien. Egal, ob ihr als Einzelperson oder als Gruppe aktiv sein wollt; ob ihr ein kleines oder großes Zeitbudget habt bei “Public Money? Public Code!“ ist für jede*n etwas dabei. In dem Workshop möchte ich mit euch gemeinsam besprechen, wie die "Public Money? Public Code!"-Kampagne genutzt werden kann, um Freie-Software-freundliche Politik voranzutreiben; sei es die lokale öffentliche Verwaltung, die eigene Universität, die eigene Stadt oder Region.
+
+- Sessiongeber: Bonnie Mehring (FSFE)
+- Protokoll: [Name entfernt] (OKNRW, Host)
+- FSFE: Free Software Foundation Europe
+    - https://publiccode.eu/de/
+- Warum Public Money? Public Code!
+    - Steuereinsparung
+    - Zusammenarbeit
+    - Allgemeinwohl
+    - Innovation
+- Es gibt einen offenen Brief
+    - bereits von über 31000 Privatpersonen unterzeichnet
+    - von über 200 Unternehmen
+    - und 5 Verwaltungen
+- Auch die CDU und die Stadt Dortmund unterstützen Open Source Software
+- Barcelona
+    - 70% des IT-Budgets in lokale Open Source Entwicklung
+- Hacklab PicaPica hat in Asturien erfolgreich lobbiert
+- Die Kampagnenseite gerne in mehr Sprachen übersetzen
+- Codeownership
+    - Stichwort: Nachhaltige IT-Wirtschaft
+    - Herstellerunabhängigkeit
+- Betriebsmodi in den Kommunen ändern!
+    - Linuxsysteme als Container ausrollen
+- Thema langsam einsickern lassen
+- FSFE im Bildungsbereich:
+    - https://wiki.fsfe.org/Activities/Education

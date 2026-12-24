@@ -1,0 +1,39 @@
+Matthew Fullerton, HawaDawa
+
+Presentation: https://simplestorage.svc.hawadawa.com/public/211120_HawaDawa_OKNRW_Barcamp.pdf
+
+Überblick zu öffentlichen Luftqualitätsdaten:
+    Offenlegung nach Umweltinformationsgesetz
+    16 unterschiedliche Webangebote (Landesbehörden sind Hauptquellen)
+    Bund/EU mit eigenen Messstationen
+    Es werden Schadstoffe, NOx gemessen.
+
+Beispiel München: Daten werden bereitgestellt mit Verzug, nicht an andere Stellen verbreitet; kein Format wie csv/Excel angeboten
+
+Beispiel: Sachsen-Anhalt: Tabellendarstellung im uralten Tabellenformat
+
+Beispiele Hessen/Berlin/Bremen: moderne Werportale
+
+Portal des Umweltbundesamtes mit größtem Angebot
+
+API: vorhanden beim UBA und Land SH in moderner Form
+schwache APIs in 10 Ländern
+HTML-Grabbing möglich bei 5 weiteren Ländern
+
+Luftqualitätsdaten: Länder unterstützen Open Data, kann es aber technisch meistens nicht
+
+Idee: API extern schaffen über Skript, das vorhandenes System ausliest (grabbt) oder über Push-Datei; weitere APIs können integriert werden
+
+Geschäfts-/Anwendungsfall:
+    Immobilienvermittlung und Kaufinteressierte beim Verschneiden mit Pollendaten um so Allergiker:innen informierte Kauf- und Mietentscheidungen zu ermöglichen. Bedarf an der Lokalisierung von Pollen scheint zu bestehen, siehe:
+        *Husteblume
+        https://www.tk.de/techniker/magazin/digitale-gesundheit/apps/husteblume-allergie-app-2025388
+        * Zaum
+        https://www.zaum-online.de/news-press/news/news/article/28994.html
+        * Baumkataster + Windrichtung = Pollenbelastung
+        https://www.data.gv.at/anwendungen/pollenradar-wien/
+        * Bodequalität + Windrichtung = poenteille Belastung durch Landwirtschaft
+
+Luftqualitätsdaten von Bürgern
+zB https://luftdaten.info   vom OK Lab aus Stuttgart
+https://fzj.de/iek/iek-8/DE/UeberUns/Projekte/SMARAGD/SMARAGD_node.html Citizen Science Projekt aus dem Rheinland

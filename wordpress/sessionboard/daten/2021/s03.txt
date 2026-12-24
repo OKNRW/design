@@ -1,0 +1,51 @@
+- Sessiongeber: Andreas Helsper, Stadt Solingen
+- Protokoll: [Name entfernt] (OKNRW, Host)
+- Stadt Solingen ist seit 2019 Modellstadt für Digitalisierung
+- Es gibt viele interne, städtische Daten, die aber auch für die Bürger*innen interessant sein können
+- Open Smart City Hub
+    - Alles Open Source!
+    - Standardisierte Schnittstellen
+    - Wichtig ist, dass die Daten teilbar sind!
+- Krisenarbeit ist in diesem Jahr noch einmal deutlich in den Vordergrund gerückt
+- Warnungen sind gut und richtig, aber Details sind wichtiger!
+    - Sensorik
+    - Modellierung
+    - Handlungsfähig werden!
+- Entwicklungspartnerschaft
+    - Nicht jede Kommune muss Apps/Module selbst programmieren
+    - Nachhaltigkeit!
+- Alle Datenquellen sind nicht nur für die App eingebunden, sondern auch für Fachanwendungen nutzbar
+- Konkrete Anwendungsfälle als Quickwins realisieren können (z.B. mit LoRaWAN)
+- Auch Transparenz spielt auf der App eine Rolle
+- Info-Stelen sind seit Juli im Einsatz
+    - Touristisch sinnvoll
+- Vorschlag:
+    - Stadtnavi als Mobilitätsdienst einbinden
+- Mut kommt von oben
+    - OB Tim Kurzbach
+    - Stellenwert von Digitalisierung
+- Mindset muss stimmen
+    - Open Source
+    - Mehrere Städte
+    - Plattformarchitektur muss stimmen
+    - Linzenzen
+- DKSR
+    - https://www.dksr.city
+    - Es gibt Intresse in Solingen zur Zusammenarbeit
+    - FiWare-Ansatz wird auch betrachtet
+- Innenstadt NRW ist bekannt und man ist im Austausch
+- Ist es einfacher bei kleineren Kommunen?
+    - Nein, bspw. Hamburg, Dortmund
+    - Kleinere Städte können ggfs. über Landkreise an Apps
+    - Jede Stadt hat ihre eigenen Herausforderungen
+- Wie ist die Bürgerschaft eingebunden?
+    - Themen:
+        - Dokumentation
+        - Offenheit/Transparenz
+        - Schulung
+    - GitLab wurde angeschaut, ein Dokumentationstool ist aber noch nicht festgelegt
+    - Hackathons und Design-Thinking-Workshops sind in Planung
+    - Darstellung auf diversen Veranstaltungen (Mobilitätstag etc.)
+    - Mehr partizipatorische Entwicklungen in Zukunft
+- FROST-Server sind im Einsatz
+- In Zukunft wahrscheinlich DKSR-Konnektoren in treuhänderischer Funktion

@@ -1,0 +1,30 @@
+Learnings aus der Entwicklung der Open Source Plattform IRIS connect in vier Bundesländern.
+
+Wie kamen wir auf die technischen Lösungen?
+Wie bringt man Open Source und Verwaltungen zusammen?
+Wie lässt sich so etwas Sinnvolles verdienen?
+Wie funktionieren dezentrale Architekturen?
+Und wie ist das eigentlich mitten in einer Pandemie Software in Gesundheitsämtern auszurollen?
+
+(Eher die technische Umsetzungssicht ergänzend zu "Iris - Warum eine offene Lösung gut ist und was NRW daraus lernt - Prof. Meyer-Falcke)
+
+- Sessiongeber: Bianca Kastl (Digitalisierungsbeauftragte in Frankfurt)
+- Entstanden aus dem Wir-vs-Virus Hackathon
+- Initiative "Wir für Digitalisierung"
+- IRIS Connect
+    - ist eine digitale Schnittstelle
+    - ist Open Source https://github.com/iris-connect
+    - fungiert als Gateway zu diversen Kontaktverfolgungsapplikationen
+- Hauptsponsor ist die Björn Steiger Stiftung
+- Fertige Kommunikation als Software
+    - Anbieter bekommen eine Komponente
+    - Anbieter implementiert
+    - IRIS zertifiziert
+- Zertifikatsprozess ist komplett ausgelagert
+- Hosting und Telefonsupport ist ebenfalls ausgelagert
+- Erstes Rollout war tatsächlich in NRW
+- ca. 110 Gesundheitsämter in 4 Bundesländern
+- Behörden-zu-Behörden-Kommunikation ist (gerade in einer Pandemie) ein Problem
+    - Länderübergreifend
+    - Ende-zu-Ende-Verschlüsselt
+- Zukünftig vielleicht als Opendata-Aggregator: Teilveröffentlichung von sensiblen Daten?
