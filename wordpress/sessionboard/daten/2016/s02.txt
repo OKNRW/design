@@ -1,0 +1,46 @@
+Sessiongeber
+
+Moritz Zajonz
+
+Sophie Rotgeri
+Journocode
+
+Fragen (Welche Fragen / Probleme gibt es)?
+
+- Behördenkommunikation
+
+Der Stand der Behörden ist sehr unterschiedlich
+sehr oft wird von den Behörden im PDF-Format geliefert
+
+Daten sollten Maschinenlesbar sein,
+um diese zu befreien
+
+Stadt Moers hat Tabellen zerlegt
+am Anfang wurde der Fehler gemacht aus Excel eine CSV-Dateien
+zu generieren
+
+Am Beispiel eines Veranstaltungskalender,
+sind nicht alle Daten interessant,
+datenschutzrelevant oder metadaten
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+Es wird eine Ansprechpartnerliste vorgeschlagen
+
+Pressesprecher und Open-Data-Beauftragte beide in CC setzen bei Anfragen
+
+Liste von interessanten Datensätzen an die Verwaltung (-> Moers, Bonn)
+
+Datenjournalisten könnten auch mehr freigemachten Daten hochladen
+
+Wenn Daten herausgegeben werden, am besten
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+Verne
+
+Ansprechpartner-Liste für Daten-Interessenten: OpenData-erfahrene Mitarbeiter in Kommunen
+
+Name (Kommune): Kontakt
+
+[Namen und Kontaktangaben entfernt]

@@ -1,0 +1,1863 @@
+<div class="oksp" id="oksp16" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp16{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp16 .oksp-grid{grid-template-columns:64px repeat(var(--oksp-spalten),minmax(0,1fr))}
+#oksp16 .oksp-btn,#oksp16 .oksp-filter[aria-pressed="true"],#oksp16 .oksp-onlynotes[aria-pressed="true"],#oksp16 .oksp-tag.is-on,#oksp16 .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp16 .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp16 .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp16 .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp16 .oksp-btn,#oksp16 .oksp-search,#oksp16 .oksp-view,#oksp16 .oksp-d-nav{min-height:48px}
+#oksp16 .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp16 .oksp-filters .oksp-tag,#oksp16 .oksp-moretoggle,#oksp16 .oksp-reset{min-height:48px;font-size:14px}
+#oksp16 .oksp-count,#oksp16 .oksp-head-r,#oksp16 .oksp-slot-h small,#oksp16 .oksp-meta,#oksp16 .oksp-num,#oksp16 .oksp-sub,#oksp16 .oksp-host,#oksp16 .oksp-tags .oksp-tag,#oksp16 .oksp-flag,#oksp16 .oksp-d-pos{font-size:14px}
+#oksp16 .oksp-d-body .oksp-sub,#oksp16 .oksp-d-body .oksp-host{font-size:16px}
+#oksp16 .oksp-notes-body,#oksp16 .oksp-d-notes{tab-size:2}
+#oksp16 .oksp-sub,#oksp16 .oksp-host span{overflow-wrap:anywhere;hyphens:auto}
+#oksp16 .oksp-tags .oksp-tag{max-width:100%;overflow-wrap:anywhere;text-align:left}
+@media (prefers-reduced-motion:reduce){#oksp16 .oksp-btn:hover,#oksp16 .oksp-card:hover{transform:none}}
+#oksp16 .oksp-day{font-family:var(--oksp-head);font-weight:700;font-size:22px;line-height:1.3;margin:28px 0 12px}
+#oksp16 .oksp-day:first-of-type{margin-top:0}
+#oksp16 .oksp-day span{font-weight:500;color:var(--ok-text-2)}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp16-q">Sessions durchsuchen</label>
+    <input id="oksp16-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <div class="oksp-views" role="group" aria-label="Ansicht">
+    <button type="button" class="oksp-view" data-view="grid" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Raster</button>
+    <button type="button" class="oksp-view" data-view="list" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>Liste</button>
+  </div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<h3 class="oksp-day">Samstag <span>12. November</span></h3>
+<div class="oksp-grid" style="--oksp-spalten:4">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Raum B127</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">Raum B131</span></div><div class="oksp-head" style="grid-row:1;grid-column:4" aria-hidden="true"><span class="oksp-head-t">Raum B220</span></div><div class="oksp-head" style="grid-row:1;grid-column:5" aria-hidden="true"><span class="oksp-head-t">Raum B222</span></div>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-1-1130"><h4 class="oksp-slot-h" id="oksp16-slot-1-1130" style="grid-row:2;grid-column:1"><span>11:30</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s1" data-id="s1" data-lane="1" data-tags="" data-notes="1" data-search="session 1 open knowledge round table / open gov pakt björn fleischer links zur session (präsentationen, etc):
+open government pakt nrw https://open.nrw/sites/default/files/asset/document/rahmenvereinbarung_zum_open_government_pakt_nrw.pdf" data-pad="https://unserpad.de/p/OKNRW2016-S1-B127" style="grid-row:2;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 1</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 11:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Open Knowledge Round Table / Open Gov Pakt öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Knowledge Round Table / Open Gov Pakt</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Björn Fleischer</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Links zur Session (Präsentationen, etc):
+Open Government Pakt NRW <a href="https://open.nrw/sites/default/files/asset/document/rahmenvereinbarung_zum_open_government_pakt_nrw.pdf" target="_blank" rel="noopener">https://open.nrw/sites/default/files/asset/document/rahmenvereinbarung_zum_open_government_pakt_nrw.pdf</a></div></details></article><article class="oksp-card" id="oksp16-s2" data-id="s2" data-lane="2" data-tags="" data-notes="1" data-search="session 2 zusammenarbeit datenjournalisten und kommunen kira schacht, moritz zajonz, sophie rotgeri sessiongeber
+
+moritz zajonz
+
+sophie rotgeri
+journocode
+
+fragen (welche fragen / probleme gibt es)?
+
+- behördenkommunikation
+
+der stand der behörden ist sehr unterschiedlich
+sehr oft wird von den behörden im pdf-format geliefert
+
+daten sollten maschinenlesbar sein,
+um diese zu befreien
+
+stadt moers hat tabellen zerlegt
+am anfang wurde der fehler gemacht aus excel eine csv-dateien
+zu generieren
+
+am beispiel eines veranstaltungskalender,
+sind nicht alle daten interessant,
+datenschutzrelevant oder metadaten
+
+ideen (welche lösungen wurden vorgeschlagen)?
+
+es wird eine ansprechpartnerliste vorgeschlagen
+
+pressesprecher und open-data-beauftragte beide in cc setzen bei anfragen
+
+liste von interessanten datensätzen an die verwaltung (-&gt; moers, bonn)
+
+datenjournalisten könnten auch mehr freigemachten daten hochladen
+
+wenn daten herausgegeben werden, am besten
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+
+verne
+
+ansprechpartner-liste für daten-interessenten: opendata-erfahrene mitarbeiter in kommunen
+
+name (kommune): kontakt
+
+[namen und kontaktangaben entfernt]" data-pad="https://unserpad.de/p/OKNRW2016-S1-B131" style="grid-row:2;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 2</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 11:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Zusammenarbeit Datenjournalisten und Kommunen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Zusammenarbeit Datenjournalisten und Kommunen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Kira Schacht, Moritz Zajonz, Sophie Rotgeri</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Sessiongeber
+
+Moritz Zajonz
+
+Sophie Rotgeri
+Journocode
+
+Fragen (Welche Fragen / Probleme gibt es)?
+
+- Behördenkommunikation
+
+Der Stand der Behörden ist sehr unterschiedlich
+sehr oft wird von den Behörden im PDF-Format geliefert
+
+Daten sollten Maschinenlesbar sein,
+um diese zu befreien
+
+Stadt Moers hat Tabellen zerlegt
+am Anfang wurde der Fehler gemacht aus Excel eine CSV-Dateien
+zu generieren
+
+Am Beispiel eines Veranstaltungskalender,
+sind nicht alle Daten interessant,
+datenschutzrelevant oder metadaten
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+Es wird eine Ansprechpartnerliste vorgeschlagen
+
+Pressesprecher und Open-Data-Beauftragte beide in CC setzen bei Anfragen
+
+Liste von interessanten Datensätzen an die Verwaltung (-&gt; Moers, Bonn)
+
+Datenjournalisten könnten auch mehr freigemachten Daten hochladen
+
+Wenn Daten herausgegeben werden, am besten
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+Verne
+
+Ansprechpartner-Liste für Daten-Interessenten: OpenData-erfahrene Mitarbeiter in Kommunen
+
+Name (Kommune): Kontakt
+
+[Namen und Kontaktangaben entfernt]</div></details></article><article class="oksp-card" id="oksp16-s3" data-id="s3" data-lane="3" data-tags="" data-notes="1" data-search="session 3 vissim manfred kreische rahmen der session
+
+dfs
+
+verlauf / inhalte der session
+
+problemstellung: fünf zusammenhängende bebauungsplanverfahren im kölner osten (rechtsrheinisch). die dazugehörigen verkehrsgutachten sind nicht öffentlich!
+
+1) anregung: sich nicht auf die fertigen gutachten kaprizieren, sondern abfragen welche grundannahmen den modellen zugrunde liegen.
+
+2) abklärung wie emissionen in die gutachten eingehen.
+
+3) weiterer erfahrungsaustausch
+
+für das eigentliche problem - daß die vorhandenen verkehrsgutachten unter verschluss gehalten werden - konnten leider keine direkten lösungsansätze gefunden werden. allerdings verursachte es erstaunen, daß in köln vorhandenes wissen nicht in form von anlagen zur beschlussvorlage zur verfügung gestellt wird. in anderen kommunen ist dies - wenigstens im nichtöffenlichen teil - selbstverständlich." data-pad="https://unserpad.de/p/OKNRW2016-S1-B220" style="grid-row:2;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 3</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B220</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 11:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: VISSIM öffnen</button><div class="oksp-part"><h4 class="oksp-title">VISSIM</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Manfred Kreische</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Rahmen der Session
+
+dfs
+
+Verlauf / Inhalte der Session
+
+Problemstellung: Fünf zusammenhängende Bebauungsplanverfahren im kölner Osten (rechtsrheinisch). Die dazugehörigen Verkehrsgutachten sind nicht öffentlich!
+
+1) Anregung: Sich nicht auf die fertigen Gutachten kaprizieren, sondern abfragen welche Grundannahmen den Modellen zugrunde liegen.
+
+2) Abklärung wie Emissionen in die Gutachten eingehen.
+
+3) Weiterer Erfahrungsaustausch
+
+Für das eigentliche Problem - daß die vorhandenen Verkehrsgutachten unter Verschluss gehalten werden - konnten leider keine direkten Lösungsansätze gefunden werden. Allerdings verursachte es Erstaunen, daß in Köln vorhandenes Wissen nicht in Form von Anlagen zur Beschlussvorlage zur Verfügung gestellt wird. In anderen Kommunen ist dies - wenigstens im nichtöffenlichen Teil - selbstverständlich.</div></details></article><article class="oksp-card" id="oksp16-s4" data-id="s4" data-lane="4" data-tags="" data-notes="1" data-search="session 4 learnings einer bürgermeisterkandidatin anke knopp sessiongeber
+
+google: mehr für gütersloh
+
+ausgangslage (um was geht es in der session?):
+- anke hat als bürgermeisterin in gütersloh kandidiert
+
+fragen (welche fragen / probleme gibt es)?
+- stadt verliert an charakter : gentrifizierung greift, demowandel tickt
+- digitales oder generationsübergreifenes leben und wohnen wird nicht angeboten
+
+ergebnis:
+- mit digitalen themen kann man (noch) keine wahl gewinnen
+- man muss die menschen da abholen wo sie stehen
+- wichtig ist die suche und das netzwerken mit innovativen treibern
+- gute beispiele sind gefragt, wie sich der alltag der menschen digital verändert
+- der druck auf verwaltung und politik steigt: es zeigen sich unterschiedliche geschwindigkeiten, pol&amp;verwaltg. am langsamsten
+- ohne digitale infrastruktur werden die chancen nicht genutzt, zukunft heißt glasfaser
+
+    links zur session (präsentationen, etc):
+        https://www.mehr-digitale-kommunen.de/" data-pad="https://unserpad.de/p/OKNRW2016-S1-B222" style="grid-row:2;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 4</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B222</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 11:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: Learnings einer Bürgermeisterkandidatin öffnen</button><div class="oksp-part"><h4 class="oksp-title">Learnings einer Bürgermeisterkandidatin</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Anke Knopp</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Sessiongeber
+
+Google: mehr für Gütersloh
+
+Ausgangslage (Um was geht es in der Session?):
+- Anke hat als Bürgermeisterin in Gütersloh kandidiert
+
+Fragen (Welche Fragen / Probleme gibt es)?
+- Stadt verliert an Charakter : Gentrifizierung greift, DemoWandel tickt
+- digitales oder generationsübergreifenes Leben und Wohnen wird nicht angeboten
+
+Ergebnis:
+- Mit digitalen Themen kann man (noch) keine Wahl gewinnen
+- Man muss die Menschen da abholen wo sie stehen
+- wichtig ist die Suche und das Netzwerken mit innovativen Treibern
+- Gute Beispiele sind gefragt, wie sich der Alltag der Menschen digital verändert
+- der Druck auf Verwaltung und Politik steigt: es zeigen sich unterschiedliche Geschwindigkeiten, Pol&amp;Verwaltg. am langsamsten
+- Ohne digitale Infrastruktur werden die Chancen nicht genutzt, Zukunft heißt Glasfaser
+
+    Links zur Session (Präsentationen, etc):
+        <a href="https://www.mehr-digitale-kommunen.de/" target="_blank" rel="noopener">https://www.mehr-digitale-kommunen.de/</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-1-1230"><h4 class="oksp-slot-h" id="oksp16-slot-1-1230" style="grid-row:3;grid-column:1"><span>12:30</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s5" data-id="s5" data-lane="1" data-tags="" data-notes="1" data-search="session 5 ideen verstetigen – vom hackathon zum förderprojekt marc kleemann ausgangslage (um was geht es in der session?):
+es fehlt an der nachhaltigen nutzung von ergebnissen aus hackathons
+
+fragen (welche fragen / probleme gibt es)?
+ es fehlt an
+- unterstützung der antragstellung für (ehrenamtliche) programmierer
+- coaches, expertenwissen (vertragsrecht, kommunikation)
+
+ist preisgeld für hackathons eine gute oder schlechte sache?
+- behinderung des strategischen aufbaus von communities wurde befürchtet
+- interesse am preisgeld steht nicht im vordergrund, der wissensaustausch wurde nicht behindert
+
+ist das bereitstellen offenen öffentlicher daten ausreichend für das gründen von startups?
+- es ist hilfreich,
+
+die nachhaltige nutzung von offenen daten bedarf einer vorhersehbarkeit/planbarkeit hinsichtlich der verfügbarkeit der daten und infrastruktur, d.h. auch die finanzierung der open.nrw geschäftsstelle / des open.nrw portals muss über 2018 hinaus gesichert sein. ist sie das?
+
+ideen (welche lösungen wurden vorgeschlagen)?
+
+preisgeld für hackathons ist gut, weil
+- weiterer sachverstand kann eingekauft werden
+- gerade selbständige sich (mehr) zeit für die weiterentwicklung der sache nehmen können
+- kleinere sachmittel (infrastruktur, ausstattung) beschafft werden können
+
+preisgeld für hackathons reicht aber nicht, man braucht
+- weniger ehrenamt, mehr öffentliche aufmerksamkeit und nachhaltige lösungen
+dazu hilft
+- das &quot;anflantschen&quot; / das anbinden anderer communities mit wirtschaftlichen hintergrund,
+d.h. andere institutionen und akteure (z.b. andere ressorts, ihk, startups förderung (hubs)) einbinden.
+
+wer (wer will weiter daran arbeiten / hat input gegeben)?
+[name entfernt]" data-pad="https://unserpad.de/p/OKNRW2016-S2-B127" style="grid-row:3;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 5</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 12:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: Ideen verstetigen – vom Hackathon zum Förderprojekt öffnen</button><div class="oksp-part"><h4 class="oksp-title">Ideen verstetigen – vom Hackathon zum Förderprojekt</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Marc Kleemann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+Es fehlt an der nachhaltigen Nutzung von Ergebnissen aus Hackathons
+
+Fragen (Welche Fragen / Probleme gibt es)?
+ Es fehlt an
+- Unterstützung der Antragstellung für (ehrenamtliche) Programmierer
+- Coaches, Expertenwissen (Vertragsrecht, Kommunikation)
+
+Ist Preisgeld für Hackathons eine gute oder schlechte Sache?
+- Behinderung des strategischen Aufbaus von Communities wurde befürchtet
+- Interesse am Preisgeld steht nicht im Vordergrund, der Wissensaustausch wurde nicht behindert
+
+Ist das Bereitstellen offenen öffentlicher Daten ausreichend für das Gründen von Startups?
+- es ist hilfreich,
+
+Die nachhaltige Nutzung von offenen Daten bedarf einer Vorhersehbarkeit/Planbarkeit hinsichtlich der Verfügbarkeit der Daten und Infrastruktur, d.h. auch die Finanzierung der Open.NRW Geschäftsstelle / des Open.NRW Portals muss über 2018 hinaus gesichert sein. Ist sie das?
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+Preisgeld für Hackathons ist gut, weil
+- weiterer Sachverstand kann eingekauft werden
+- gerade Selbständige sich (mehr) Zeit für die Weiterentwicklung der Sache nehmen können
+- kleinere Sachmittel (Infrastruktur, Ausstattung) beschafft werden können
+
+Preisgeld für Hackathons reicht aber nicht, man braucht
+- weniger Ehrenamt, mehr öffentliche Aufmerksamkeit und nachhaltige Lösungen
+Dazu hilft
+- das &quot;Anflantschen&quot; / das Anbinden anderer Communities mit wirtschaftlichen Hintergrund,
+d.h. andere Institutionen und Akteure (z.B. andere Ressorts, IHK, Startups Förderung (HUBS)) einbinden.
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+[Name entfernt]</div></details></article><article class="oksp-card" id="oksp16-s6" data-id="s6" data-lane="2" data-tags="" data-notes="1" data-search="session 6 politik bei uns ernesto ruge rahmen der session
+
+- oparl 1.0, die schnittstelle für ratsinformationssysteme: flächendeckende kommunale transparenz (oparl: https://oparl.org/ + politik bei uns: https://politik-bei-uns.de/ )
+
+ausgangslage (um was geht es in der session?):
+- offene ratsinformationssysteme
+- &quot;politik bei uns&quot;
+- oparl: https://oparl.org/
+
+fragen (welche fragen / probleme gibt es)?
+- ratsinformationssysteme sind oftmals nur umständlich zu benutzen
+- scraper, die daten aus den ratsinformationen ziehen, müssen stetig zeitintensiv angepasst werden
+- wie können sich transparenzplattformen wie &quot;politik bei uns&quot; langfristig finanzieren?
+- urheberechtsproblematiken bei gescrapten und wiederveröffentichen dokumenten
+- moers ist einzige stadt, die ratsinformationsdaten unter einer freien lizenz bereit stellen.
+
+ideen (welche lösungen wurden vorgeschlagen)?
+- eu mittel/förderungen wenn kommunen/städte (europaweit)  gemeinsam projektmittel benatragen - horizon 2020 (?)
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+- &quot;politik bei uns&quot; braucht zusätzliche woman-power
+- das projekt kann weder ehrenamtlich noch durch eine person alleine  nachhaltig betreut werden
+- politik/verwaltung nutzt den dienst selber häufig
+- vor der einführung einer oparl-schnittstelle muss zuerst open data &quot;betrieben&quot; werden
+- offene ris sind in der community zur zeit besser aufgehoben bzw. realistisch
+- möglicherweise benötigt es noch viel zeit bis kommunen bereit sind ihre daten aus den ratsinformationssystemen unter einer offenen lizen bereitzustellen, vermutet [kontaktangabe entfernt]. das gilt genauso für den export im oparl format.
+- es braucht eine politische entscheidung" data-pad="https://unserpad.de/p/OKNRW2016-S2-B131" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 6</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 12:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Politik bei uns öffnen</button><div class="oksp-part"><h4 class="oksp-title">Politik bei uns</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ernesto Ruge</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Rahmen der Session
+
+- OParl 1.0, die Schnittstelle für Ratsinformationssysteme: flächendeckende kommunale Transparenz (OParl: <a href="https://oparl.org/" target="_blank" rel="noopener">https://oparl.org/</a> + Politik bei Uns: <a href="https://politik-bei-uns.de/" target="_blank" rel="noopener">https://politik-bei-uns.de/</a> )
+
+Ausgangslage (Um was geht es in der Session?):
+- Offene Ratsinformationssysteme
+- &quot;Politik bei uns&quot;
+- OPARL: <a href="https://oparl.org/" target="_blank" rel="noopener">https://oparl.org/</a>
+
+Fragen (Welche Fragen / Probleme gibt es)?
+- Ratsinformationssysteme sind oftmals nur umständlich zu benutzen
+- Scraper, die Daten aus den Ratsinformationen ziehen, müssen stetig zeitintensiv angepasst werden
+- Wie können sich Transparenzplattformen wie &quot;Politik bei uns&quot; langfristig finanzieren?
+- Urheberechtsproblematiken bei gescrapten und wiederveröffentichen Dokumenten
+- Moers ist einzige Stadt, die Ratsinformationsdaten unter einer freien Lizenz bereit stellen.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+- EU Mittel/Förderungen wenn Kommunen/Städte (europaweit)  gemeinsam Projektmittel benatragen - Horizon 2020 (?)
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+- &quot;Politik bei uns&quot; braucht zusätzliche WoMan-Power
+- Das Projekt kann weder ehrenamtlich noch durch eine Person alleine  nachhaltig betreut werden
+- Politik/Verwaltung nutzt den Dienst selber häufig
+- Vor der Einführung einer OPARL-Schnittstelle muss zuerst Open Data &quot;betrieben&quot; werden
+- Offene RIS sind in der Community zur Zeit besser aufgehoben bzw. realistisch
+- Möglicherweise benötigt es noch viel Zeit bis Kommunen bereit sind ihre Daten aus den Ratsinformationssystemen unter einer offenen Lizen bereitzustellen, vermutet [Kontaktangabe entfernt]. Das gilt genauso für den Export im Oparl Format.
+- Es braucht eine politische Entscheidung</div></details></article><article class="oksp-card" id="oksp16-s7" data-id="s7" data-lane="3" data-tags="" data-notes="1" data-search="session 7 wie schulden unsichtbar werden – vom öpp zum investorenauswahlverfahren anne schulze-allen rahmen der session
+
+anne schulze-allen, gemeingut in bürgerinnenhand
+kontakt siehe präsentation
+
+anne schulze-allen, gemeingut in bürgerinnenhand
+kontakt siehe präsentation
+
+ausgangslage (um was geht es in der session?):
+es geht um die verschleierung einer privatisierungsmaßnahme bei einem öffentlichen bauvorhaben.  am beispiel von 2 berufskollegs am dortmunder u wird aufgezeigt, dass die dortmunder stadtverwaltung im gegensatz zu den beteiligten investoren und der baufirma hochtief leugnet, dass es sich um ein öpp-projekt handelt. es geht auch um die frage, wie sich diese beschaffungsvariante auf zukünftige haushalte auswirken wird.
+
+fragen (welche fragen / probleme gibt es)?
+es gab fragen zu alternativen finanzierungsmodellen im zeitalter der schuldenbremse bzw. wie kann man als interessierter bürger oder stadtrat auf eine solche politik reagieren?
+ideen (welche lösungen wurden vorgeschlagen)?
+um transparenz herzustellen, könnte man für ein transparenzgesetz wie es in hamburg bereits existiert, kämpfen
+
+links zur session (präsentationen, etc):
+präsentation: wie schulden unsichtbar werden http://oknrw.de/wordpress/wp-content/uploads/2016/11/input_ppp_kommunen_oknrw_2016-11-12.pdf
+
+muster kommunale transparenzsatzung http://www.nrw-blickt-durch.de/mitmachen/transparenzsatzung/" data-pad="https://unserpad.de/p/OKNRW2016-S2-B220" style="grid-row:3;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 7</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B220</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 12:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: Wie Schulden unsichtbar werden – vom ÖPP zum Investorenauswahlverfahren öffnen</button><div class="oksp-part"><h4 class="oksp-title">Wie Schulden unsichtbar werden – vom ÖPP zum Investorenauswahlverfahren</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Anne Schulze-Allen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Rahmen der Session
+
+Anne Schulze-Allen, Gemeingut in BürgerInnenhand
+Kontakt siehe Präsentation
+
+Anne Schulze-Allen, Gemeingut in BürgerInnenhand
+Kontakt siehe Präsentation
+
+Ausgangslage (Um was geht es in der Session?):
+Es geht um die Verschleierung einer Privatisierungsmaßnahme bei einem öffentlichen Bauvorhaben.  Am Beispiel von 2 Berufskollegs am Dortmunder U wird aufgezeigt, dass die Dortmunder Stadtverwaltung im Gegensatz zu den beteiligten Investoren und der Baufirma Hochtief leugnet, dass es sich um ein ÖPP-Projekt handelt. Es geht auch um die Frage, wie sich diese Beschaffungsvariante auf zukünftige Haushalte auswirken wird.
+
+Fragen (Welche Fragen / Probleme gibt es)?
+Es gab Fragen zu alternativen Finanzierungsmodellen im Zeitalter der Schuldenbremse bzw. wie kann man als interessierter Bürger oder Stadtrat auf eine solche Politik reagieren?
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Um Transparenz herzustellen, könnte man für ein Transparenzgesetz wie es in Hamburg bereits existiert, kämpfen
+
+Links zur Session (Präsentationen, etc):
+Präsentation: Wie Schulden unsichtbar werden <a href="http://oknrw.de/wordpress/wp-content/uploads/2016/11/Input_PPP_Kommunen_OKNRW_2016-11-12.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2016/11/Input_PPP_Kommunen_OKNRW_2016-11-12.pdf</a>
+
+Muster kommunale Transparenzsatzung <a href="http://www.nrw-blickt-durch.de/mitmachen/transparenzsatzung/" target="_blank" rel="noopener">http://www.nrw-blickt-durch.de/mitmachen/transparenzsatzung/</a></div></details></article><article class="oksp-card" id="oksp16-s8" data-id="s8" data-lane="4" data-tags="" data-notes="1" data-search="session 8 lokale netzwerke für nachhaltige mobilität katharina uhlig und cora arbach, verbraucherzentrale nrw verlauf / inhalte der session
+
+ausgangslage (um was geht es in der session?): es geht bei projekt mehrwert nrw u.a. um mobilität und ernährung. es werden initiativen unterstützt, z.b. indem mach referenten einläd für veranstaltungen. auch für den außerschulischen bereich werden materialien angefertigt. mit welchen akteuern kann ein netzwerk gebiltet werden um die arbeit voran zu bringen. im fokus steht für uns die mobilität.
+
+fragen (welche fragen / probleme gibt es)? welche netzwerke, akteure, initiativen gibt es? es sollen beispiele gesammelt werden.
+die kommunikation ist problematisch, so [name entfernt] diskussionen wird aus dem weg gegangen. schwer ist es auch, wenn nicht auf augenhöhe kommuniziert wird und die sprache, die verwendet wird, nicht lebensnah ist.
+es gibt verschiedene nachhaltige mobilitätsformen, die alle einen raum für sich einnehmen wollen. die akteure reden nicht miteinander und so entstehen abgeschlossene gruppen.
+man hat grundsätzlichh das problem auch die zu aktivieren, die sich nicht beteiligen wollen. aber auch aus dieser gruppe benötigt man den ein oder anderen für ein solches netzwerk.
+wenn man ein netzwerk gefunden ist, wie bekommt man diese akteure dann tatsächlich an einen tisch? man könnte sie über ihre persönliche betroffenheit ködern.
+auch die zeit für eine aktive teilnahme ist schwer. ideal wäre es jemanden zu finden, der dieses thema zu seinem macht.
+
+ideen (welche lösungen wurden vorgeschlagen)?
+man sollte verschiedene akteure in einem netzwerk zusammen fassen.
+diskutiert man das nur an einem schwerpunkt oder macht man zum beispiel ein netzwerk für alternative mobilität erscheint sinnvoller als ein netzwerk für den radverkehr. sonst entstehen wieder abgeschlossene arbeitsbereiche. es werden nun akteure gesammelt um so ein netzwerk entstehen zu lassen. wichtig ist ein respektvoller umgang in den netzwerken.
+anstelle eines &quot;runden&quot; tisches sollte man vielleicht einen &quot;eckigen&quot; nehmen. dort könnten die eckigen meinungen dann auch wirklich &quot;auf den tisch kommen&quot;.
+man könnte in folgende oberpunkte kategorisieren:
+    wissenschaft
+    politik
+    innitiativen...
+
+wer (wer will weiter daran arbeiten / hat input gegeben)?
+[namen entfernt]
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+eventuell bestehen diese netzwerke schon. man kann bestehende nutzen. man sieht das problem, dass es wahrscheinlich unmöglich ist alle akteure zu greifen und an einen tisch zu setzen. außerdem ist es schön, wenn die ergebnisse in der politik gehör finden und entscheidungen auch politisch binden sind. ein beispiel dafür, wie es laufen könnte sind die ernährungsräte (wie in berlin und köln)
+mann kann sich auch einmal best practice beispiele aus anderen europäischen städten anschauen
+
+links
+
+genannte links: http://ernährungsrat-köln.de" data-pad="https://unserpad.de/p/OKNRW2016-S2-B222" style="grid-row:3;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 8</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B222</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 12:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: Lokale Netzwerke für nachhaltige Mobilität öffnen</button><div class="oksp-part"><h4 class="oksp-title">Lokale Netzwerke für nachhaltige Mobilität</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Katharina Uhlig und Cora Arbach, Verbraucherzentrale NRW</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Verlauf / Inhalte der Session
+
+Ausgangslage (Um was geht es in der Session?): Es geht bei Projekt MehrWert NRW u.a. um Mobilität und Ernährung. Es werden Initiativen unterstützt, z.B. indem mach referenten einläd für veranstaltungen. Auch für den Außerschulischen Bereich werden Materialien angefertigt. Mit welchen Akteuern kann ein Netzwerk gebiltet werden um die Arbeit voran zu bringen. Im Fokus steht für uns die Mobilität.
+
+Fragen (Welche Fragen / Probleme gibt es)? Welche Netzwerke, Akteure, Initiativen gibt es? Es sollen Beispiele gesammelt werden.
+Die Kommunikation ist problematisch, so [Name entfernt] Diskussionen wird aus dem Weg gegangen. Schwer ist es auch, wenn nicht auf Augenhöhe kommuniziert wird und die Sprache, die verwendet wird, nicht Lebensnah ist.
+Es gibt verschiedene nachhaltige Mobilitätsformen, die alle einen Raum für sich einnehmen wollen. Die Akteure reden nicht miteinander und so entstehen abgeschlossene Gruppen.
+Man hat grundsätzlichh das Problem auch die zu aktivieren, die sich nicht beteiligen wollen. Aber auch aus dieser Gruppe benötigt man den ein oder anderen für ein solches Netzwerk.
+Wenn man ein Netzwerk gefunden ist, wie bekommt man diese Akteure dann tatsächlich an einen Tisch? Man könnte sie über ihre persönliche Betroffenheit ködern.
+Auch die Zeit für eine aktive Teilnahme ist schwer. Ideal wäre es jemanden zu finden, der dieses Thema zu seinem macht.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Man sollte verschiedene Akteure in einem Netzwerk zusammen fassen.
+Diskutiert man das nur an einem Schwerpunkt oder macht man zum Beispiel ein Netzwerk für alternative Mobilität erscheint sinnvoller als ein Netzwerk für den Radverkehr. Sonst entstehen wieder abgeschlossene Arbeitsbereiche. Es werden nun Akteure gesammelt um so ein Netzwerk entstehen zu lassen. Wichtig ist ein respektvoller Umgang in den Netzwerken.
+Anstelle eines &quot;runden&quot; Tisches sollte man vielleicht einen &quot;eckigen&quot; nehmen. Dort könnten die eckigen Meinungen dann auch wirklich &quot;auf den Tisch kommen&quot;.
+Man könnte in folgende Oberpunkte kategorisieren:
+    Wissenschaft
+    Politik
+    Innitiativen...
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+[Namen entfernt]
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+Eventuell bestehen diese Netzwerke schon. Man kann bestehende nutzen. Man sieht das Problem, dass es wahrscheinlich unmöglich ist alle Akteure zu greifen und an einen Tisch zu setzen. Außerdem ist es schön, wenn die Ergebnisse in der Politik Gehör finden und Entscheidungen auch politisch binden sind. Ein Beispiel dafür, wie es laufen könnte sind die Ernährungsräte (wie in Berlin und Köln)
+Mann kann sich auch einmal Best Practice Beispiele aus anderen europäischen Städten anschauen
+
+Links
+
+Genannte Links: <a href="http://ernährungsrat-köln.de" target="_blank" rel="noopener">http://ernährungsrat-köln.de</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-1-1430"><h4 class="oksp-slot-h" id="oksp16-slot-1-1430" style="grid-row:4;grid-column:1"><span>14:30</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s9" data-id="s9" data-lane="1" data-tags="" data-notes="1" data-search="session 9 begeisterung und vision ok labs martin schurig verlauf / inhalte der session
+
+meet-ups z.b. ok labs: freiwillige leute motivieren, gemeinsame ziele finden
+
+wie kann man leute motivieren? wie neue leute einbinden? wie arbeiten alle zusammen, anstatt, dass einer redet und sich die anderen berieseln lassen?
+
+ideen (welche lösungen wurden vorgeschlagen)?
+
+gemeinsame ziele sollten nicht schwammig sein, sondern konkret formuliert werden.
+
+verantwortung verteilen! stop, nein, verantwortlichkeit ist negativ besetzt. wir wollen koodinatoren:
+koordinatoren haben den überbick und sind ansprechpartner, für alle, die sich einbringen wollen. sie deligieren und verteilen aufgaben an andere.
+
+wenn neue leute mit ganz viel motivation kommen, kann man die ziele als ausgangspunkt nehmen, damit die neuen anschluss finden.
+
+wenn  man ziele hat, kann man auch erfolge feiern.
+
+beispiel-projekt aus dem oklab berlin:
+
+ziele:
+- mit einer behörde kontakt haben
+- mit dieser behörde ein projekt umgesetzt
+
+ziele haben unter- oder zwischenziele
+
+mit dieser behörde ein projekt umgesetzt:
+- wir haben einen datensatz
+- die projektidee ist entwickelt
+- das team für die umsetzung ist festgelegt
+- es steht ein plan für die veröffentlichung und die vermarktung
+
+zwischenziele haben weitere zwischenziele
+
+auf der untersten ebene einfach umzusetzten
+
+wann unterziele ausformulieren?
+manche zwischenziele ergeben sich erst.
+
+beispiel aus dem oklab ruhrgebiet:
+
+- unsere ziele sind in einem dokument eingetragen (100%)
+- unsere aktuellen projekte sind auf der website aufgelistet (0%)
+- die marketing-texte auf der website sind unserem aktuellen status angepasst (wir sind nicht mehr im aufbau) (0%)
+- der twitter-account wird regelmäßig bespielt doof! messbar machen: der twitter-account wird 2x wöchentlich bespielt (0%)
+- es können min. zwei personen treffen einleiten und veranstalten (0%)
+
+ungefähren fortschritt eintragen und bei jedem treffen auf den neusten stand bringen.
+wenn neue leute kommen, kann man denen so konkret sagen, was getan werden muss und welche aufgaben zu ihren fähigkeiten passen.
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+
+hilfstools für die projektübersicht auf einer homepage:
+- http://codeformuenster.org/ siehe dort unter &quot;projekte&quot;
+- quellcode dazu: https://github.com/codeformuenster/codeformuenster.github.io
+- anfragen dazu gerne einfach in die issues dort :)" data-pad="https://unserpad.de/p/OKNRW2016-S3-B127" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 9</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 14:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: Begeisterung und Vision öffnen</button><div class="oksp-part"><h4 class="oksp-title">Begeisterung und Vision</h4><p class="oksp-sub">OK Labs</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Martin Schurig</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Verlauf / Inhalte der Session
+
+Meet-ups z.b. OK Labs: freiwillige Leute motivieren, gemeinsame Ziele finden
+
+Wie kann man Leute motivieren? Wie neue Leute einbinden? Wie arbeiten alle zusammen, anstatt, dass einer redet und sich die anderen berieseln lassen?
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+Gemeinsame Ziele sollten nicht schwammig sein, sondern konkret formuliert werden.
+
+Verantwortung verteilen! STOP, nein, Verantwortlichkeit ist negativ besetzt. Wir wollen Koodinatoren:
+Koordinatoren haben den Überbick und sind Ansprechpartner, für alle, die sich einbringen wollen. Sie deligieren und verteilen Aufgaben an andere.
+
+Wenn neue Leute mit ganz viel Motivation kommen, kann man die Ziele als Ausgangspunkt nehmen, damit die Neuen Anschluss finden.
+
+Wenn  man Ziele hat, kann man auch Erfolge feiern.
+
+Beispiel-Projekt aus dem OKLab Berlin:
+
+Ziele:
+- Mit einer Behörde Kontakt haben
+- Mit dieser Behörde ein Projekt umgesetzt
+
+Ziele haben Unter- oder Zwischenziele
+
+Mit dieser Behörde ein Projekt umgesetzt:
+- Wir haben einen Datensatz
+- Die Projektidee ist entwickelt
+- Das Team für die Umsetzung ist festgelegt
+- Es steht ein Plan für die Veröffentlichung und die Vermarktung
+
+Zwischenziele haben weitere Zwischenziele
+
+Auf der untersten Ebene einfach umzusetzten
+
+Wann Unterziele ausformulieren?
+Manche Zwischenziele ergeben sich erst.
+
+Beispiel aus dem OKLab Ruhrgebiet:
+
+- Unsere Ziele sind in einem Dokument eingetragen (100%)
+- Unsere aktuellen Projekte sind auf der Website aufgelistet (0%)
+- Die Marketing-Texte auf der Website sind unserem aktuellen Status angepasst (Wir sind nicht mehr im Aufbau) (0%)
+- Der Twitter-Account wird regelmäßig bespielt DOOF! messbar machen: Der Twitter-Account wird 2x wöchentlich bespielt (0%)
+- Es können min. zwei Personen Treffen einleiten und veranstalten (0%)
+
+Ungefähren Fortschritt eintragen und bei jedem Treffen auf den neusten Stand bringen.
+Wenn neue Leute kommen, kann man denen so konkret sagen, was getan werden muss und welche Aufgaben zu ihren Fähigkeiten passen.
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+Hilfstools für die Projektübersicht auf einer Homepage:
+- <a href="http://codeformuenster.org/" target="_blank" rel="noopener">http://codeformuenster.org/</a> siehe dort unter &quot;Projekte&quot;
+- Quellcode dazu: <a href="https://github.com/codeformuenster/codeformuenster.github.io" target="_blank" rel="noopener">https://github.com/codeformuenster/codeformuenster.github.io</a>
+- Anfragen dazu gerne einfach in die Issues dort :)</div></details></article><article class="oksp-card" id="oksp16-s10" data-id="s10" data-lane="2" data-tags="" data-notes="1" data-search="session 10 digitale mobilität ernesto ruge ausgangslage (um was geht es in der session?):
+## standardisierung bei mobilitätsdaten im egovernment
+## datenquellen von mobilitätsddaten
+
+fragen (welche fragen / probleme gibt es)?
+## kein standard, oder doch?
+standard: datex2
+europäischer mobilitätsmartkplatz mit fax anmelden
+xml, lcl man arbeite mit offsets die geroutet werden müssen
+
+##daten für standorte von ladesäulen
+keine wirkliche datenschnittstelle
+- open intercharge protocol (oicp, soap/xml), von hubject, kann auf deren webseite runtergeladen werden. frei, aber seltsame agbs und dokumentation eher mäsig.
+- open clearing house protocol (ochp, soap/xml), von ladenetz/smartlab/e-clearing/et.al, https://ochp.eu. frei, issues auf github, aber keine echter offener entwicklungsprozess.
+- open charge point interface (ocpi, http/json), von div., https://github.com/ocpi. frei, issues auf github, aber keine echter offener entwicklungsprozess.
+
+ideen (welche lösungen wurden vorgeschlagen)?
+##gutes beispiel zürich - baustellen
+umgesetzt mit geo json
+
+wer (wer will weiter daran arbeiten / hat input gegeben)?
+##was kommt in nrw
+daten werden mehr oder weniger interpretierbar sein
+bai baustellen z.b. timeslider (anfang und ende der baustelle)
+
+##beispiel düsseldorf
+
+##mobilität finden
+beitrag vom letzen hackathon
+wie kommt man an daten?
+1. api
+2. scrapen
+viele lokale anbieter wie z.b. stadtmobil, next bike, greenwheels, db bikesharing, freies lastenrad sind dabei
+
+##feature fetcher
+##overpass api
+
+##standards für daten
+überall datenportale, überall andere struktur
+geodaten, koordinatensysteme
+
+##etrs89
+inspire konform
+
+##roundtable open data, datenschutz geleitet von andre carfier, timo wandhöfer?
+innenministerium, open nrw, versicherungs-, beratungs-, geowirtschaft und ministerium für verkehr, bauen und wohnen
+
+##ansatz mcloud
+
+##osm routing
+- https://graphhopper.com
+
+##live-stau-daten sollen jetzt auch veröffentlicht werden
+
+##zwei applications weiter entwickeln
+1. mobil-bei-uns.de
+2. ?
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+##satellitendaten von copernicus
+dlr arbeitet mit codefor.de
+
+links zur session (präsentationen, etc):
+    mobil-bei-uns.de
+was kann wissenschaft mit open transport data anfangen? @irail hat eine publikationsliste https://hello.irail.be/publications/" data-pad="https://unserpad.de/p/OKNRW2016-S3-B131" style="grid-row:4;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 10</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 14:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: Digitale Mobilität öffnen</button><div class="oksp-part"><h4 class="oksp-title">Digitale Mobilität</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Ernesto Ruge</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+## Standardisierung bei Mobilitätsdaten im eGovernment
+## Datenquellen von Mobilitätsddaten
+
+Fragen (Welche Fragen / Probleme gibt es)?
+## Kein Standard, oder doch?
+Standard: Datex2
+Europäischer Mobilitätsmartkplatz mit Fax anmelden
+XML, LCL man arbeite mit Offsets die geroutet werden müssen
+
+##Daten für Standorte von Ladesäulen
+Keine wirkliche Datenschnittstelle
+- Open InterCharge Protocol (OICP, SOAP/XML), von Hubject, kann auf deren Webseite runtergeladen werden. Frei, aber seltsame AGBs und Dokumentation eher mäsig.
+- Open Clearing House Protocol (OCHP, SOAP/XML), von Ladenetz/SmartLab/e-Clearing/et.al, <a href="https://ochp.eu" target="_blank" rel="noopener">https://ochp.eu</a>. Frei, Issues auf GitHub, aber keine echter offener Entwicklungsprozess.
+- Open Charge Point Interface (OCPI, HTTP/JSON), von div., <a href="https://github.com/ocpi" target="_blank" rel="noopener">https://github.com/ocpi</a>. Frei, Issues auf GitHub, aber keine echter offener Entwicklungsprozess.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+##Gutes Beispiel Zürich - Baustellen
+Umgesetzt mit Geo json
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+##Was kommt in NRW
+Daten werden mehr oder weniger interpretierbar sein
+Bai Baustellen z.B. Timeslider (Anfang und Ende der Baustelle)
+
+##Beispiel Düsseldorf
+
+##Mobilität finden
+Beitrag vom letzen Hackathon
+Wie kommt man an Daten?
+1. API
+2. Scrapen
+Viele lokale Anbieter wie z.B. Stadtmobil, Next Bike, Greenwheels, DB Bikesharing, freies Lastenrad sind dabei
+
+##Feature Fetcher
+##Overpass API
+
+##Standards für Daten
+Überall Datenportale, überall andere Struktur
+Geodaten, Koordinatensysteme
+
+##Etrs89
+Inspire konform
+
+##Roundtable Open Data, Datenschutz geleitet von Andre Carfier, Timo Wandhöfer?
+Innenministerium, Open NRW, Versicherungs-, Beratungs-, Geowirtschaft und MInisterium für Verkehr, Bauen und Wohnen
+
+##Ansatz mCloud
+
+##OSM Routing
+- <a href="https://graphhopper.com" target="_blank" rel="noopener">https://graphhopper.com</a>
+
+##Live-Stau-Daten sollen jetzt auch veröffentlicht werden
+
+##Zwei Applications weiter entwickeln
+1. mobil-bei-uns.de
+2. ?
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+##Satellitendaten von Copernicus
+DLR arbeitet mit Codefor.de
+
+Links zur Session (Präsentationen, etc):
+    mobil-bei-uns.de
+Was kann Wissenschaft mit Open Transport Data anfangen? @iRail hat eine Publikationsliste <a href="https://hello.irail.be/publications/" target="_blank" rel="noopener">https://hello.irail.be/publications/</a></div></details></article><article class="oksp-card" id="oksp16-s11" data-id="s11" data-lane="3" data-tags="" data-notes="1" data-search="session 11 chatbots in der verwaltung theo steinhardt &amp; michael ausgangslage (um was geht es in der session?):
+
+chatbot's
+kumpel krefeld (vorführung konzept chatbot)
+
+fragen (welche fragen / probleme gibt es)?
+
+nimmt der chatbot arbeitsplätze weg?
+
+- unterstützt supportkräfte bei der wegnahme von unnötigen daten
+- schafft arbeitsplätze durch das füttern des bots
+- blick zur industrialisierung =&gt; ist das wirklich der job, der ein mensch will?`glückliche fließbandarbeit?
+- verlagerung von arbeitsplätzen
+- verständnis von slang
+
+lernquellen:
+    - chat selber (anonymisiert)
+    - microsoft mag den holocaust (wie schnell kann man eine ki vom bösen überzeugen? schutzmechanismen?)
+    =&gt; verwaltungsbots lesen den satzbau und generieren nicht den text basierend auf input
+
+datenquellen / intents:
+    - wetter
+    - knöllchen / parkinformationssysteme
+    - kitas
+    - anträge
+    - parkapp
+    - arbeitsamt
+
+großes thema: datenschutz
+    - inhaus / mittelmann
+
+zu komplexe fragestellungen
+
+optional:
+name: oknrw_chatbot_6513.zip
+größe: 287051024 bytes (273 mb)
+crc32: 59f627dd
+crc64: 4986264ad5687e2a
+sha256: d02c8ef297d652d7c8f76226cf30ab712d9700fef1a11207e3d1f86ef5a6a1de
+sha1: e3cbe68a1ad8c4c14dcc8e4a0f4c5ce72ccc2be2
+https://drive.google.com/file/d/0b6bnohn99bfaeghwquuya1pkogc/view?usp=sharing" data-pad="https://unserpad.de/p/OKNRW2016-S3-B220" style="grid-row:4;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 11</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B220</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 14:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 11: ChatBots in der Verwaltung öffnen</button><div class="oksp-part"><h4 class="oksp-title">ChatBots in der Verwaltung</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Theo Steinhardt &amp; Michael</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+
+Chatbot's
+Kumpel Krefeld (Vorführung Konzept Chatbot)
+
+Fragen (Welche Fragen / Probleme gibt es)?
+
+Nimmt der Chatbot Arbeitsplätze weg?
+
+- Unterstützt Supportkräfte bei der wegnahme von unnötigen Daten
+- Schafft Arbeitsplätze durch das Füttern des Bots
+- Blick zur Industrialisierung =&gt; Ist das wirklich der Job, der ein Mensch will?`Glückliche Fließbandarbeit?
+- Verlagerung von Arbeitsplätzen
+- Verständnis von Slang
+
+Lernquellen:
+    - Chat selber (anonymisiert)
+    - Microsoft mag den Holocaust (Wie schnell kann man eine KI vom Bösen überzeugen? Schutzmechanismen?)
+    =&gt; Verwaltungsbots lesen den Satzbau und generieren nicht den Text basierend auf Input
+
+Datenquellen / Intents:
+    - Wetter
+    - Knöllchen / Parkinformationssysteme
+    - Kitas
+    - Anträge
+    - Parkapp
+    - Arbeitsamt
+
+Großes Thema: Datenschutz
+    - Inhaus / Mittelmann
+
+Zu komplexe Fragestellungen
+
+Optional:
+Name: oknrw_chatbot_6513.zip
+Größe: 287051024 Bytes (273 MB)
+CRC32: 59F627DD
+CRC64: 4986264AD5687E2A
+SHA256: D02C8EF297D652D7C8F76226CF30AB712D9700FEF1A11207E3D1F86EF5A6A1DE
+SHA1: E3CBE68A1AD8C4C14DCC8E4A0F4C5CE72CCC2BE2
+<a href="https://drive.google.com/file/d/0B6Bnohn99BfaeGhwQUUya1pKOGc/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/0B6Bnohn99BfaeGhwQUUya1pKOGc/view?usp=sharing</a></div></details></article><article class="oksp-card" id="oksp16-s12" data-id="s12" data-lane="4" data-tags="" data-notes="1" data-search="session 12 e-mobilität in wuppertal / fahrgastbeirat wuppertal reiner niessen sessiongeber
+
+name(n) reiner niessen
+
+ausgangslage (um was geht es in der session?)
+fahrgastbeirat, e-mobilität: - am bsp. sg
+
+bsp. sg:
+    dort  entstanden aus aktualisierung des nvp
+    beirat ist  beratendes gremium - ohne stimmrecht von  stadtwerke, stadt
+     23 mitglieder aus fraktionen, institutionen, abo-kunden
+    ag-liniennetz, marketing,
+    vorschläge für qulitätskriterien aus ag marketing
+    kenntnisse über ort, in deutsch
+    wo sind die fahrer angestellt?
+    wieviele anteile fremd vergeben
+    aussattung der busse: mit klimaanlage
+    haltestellen-info: info-system in sg funktioniert nicht, hat auch nie funktioniert
+    umsteigepunkte 3 abstufungen, wie wichtig? min/max. auch eher theorie
+
+    2010-2013:
+        erfolge: kleinbusse durchgesetzt,
+        verhindert, dass busverkehr erheblich gekürzt wurde (je 0,5 mio. eur)
+        aktuell wieder 2016: kürzung geplant
+        problem: verzögerte übergabe der tischvorlagen
+
+    stadt ist an nvp gebunden, wurde nach 6 mon umgesetzt
+
+bsp. w
+bürgergruppe hat eigeninitiative ergriffen und beschäftigt sich seit jahren mit nvp-aktualisiereung
+soll nvp-aktualisierung nun dennoch  im stillen kämmerlein erfolgen?
+
+2. e-mobilität
+
+sg ist o-bus-stadt
+o-busse in sg sparen tgl. 13.000 autos (&amp; parkraum)
+o-busse günstiger
+
+w: meint bei emobilität nur eautos,
+aber:
+schwebebahn und öpnv gehören auch dazu und die pedelecs
+schwebebahnist haupt-transportmittel, transportiert deutlich mehr personen als bahn, str-bahn, busse
+
+ladeinfrastruktur, mittelstromnetz
+
+fragen (welche fragen / probleme gibt es)?
+
+kritikpunkte?
+verläßlichkeit des fahrplans
+wartezeiten ohne info der dauer
+menschliche fehler
+
+sauberkeit?
+taktung?
+bereiche, die nicht bedient werden?
+
+wo könnte man mitstreiter finden?
+innenstadtbewohner, die parkraum suchen
+umweltverbände
+miv frißt raum für ruhenden verkehr
+
+radwege hören plötzlich auf, orts-land-bundesstr.
+dem ruhenden und fahrenden autoverkehr platz wegnehmen
+ wenn an den punkt rad vs. ruhender verkehr, dann ist situation verfahren
+
+d = automobilland, wo db für miv eingeschränkt wurde
+öpnv so ausgetaktet
+wg. zu enger str. gefährlich!
+
+mgl. mit einbinden, an die heute noch nicht gedacht wird…
+
+ideen (welche lösungen wurden vorgeschlagen)?
+
+was könnte man tun?
+anruf-sammeltaxi? nein, da teurer
+kleinbusse angemietet für schlecht zugängliche quartiere
+taxibusse : nur auf tel. anforderung, werden schlecht angenommen, teuer (zuschuß 7.- je fahrgast)
+
+niederrhein:
+dem rad raum geben,
+
+dem öpnv notwendigen raum schaffen
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+
+generelle kritik
+verzögerte übergabe der tischvorlagen
+auch iin w, auch an stv.:
+
+lücken, die nicht angemessen bedient werden?
+eher nur zeiten, nicht strecken
+wie verschieben zuschuß, linien...
+
+was heißt: &quot;bedient&quot;
+in w: verweiß auf anrufsammeltaxi
+
+links zur session (präsentationen, etc):
+ abschlussberichte der vom vcd bergisches land initiierten o-bus-untersuchungen.
+mailt der sessiongeber an interessierte teilnehmer*innen" data-pad="https://unserpad.de/p/OKNRW2016-S3-B222" style="grid-row:4;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 12</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B222</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 14:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 12: E-Mobilität in Wuppertal / Fahrgastbeirat Wuppertal öffnen</button><div class="oksp-part"><h4 class="oksp-title">E-Mobilität in Wuppertal / Fahrgastbeirat Wuppertal</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Reiner Niessen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Sessiongeber
+
+Name(n) Reiner Niessen
+
+Ausgangslage (Um was geht es in der Session?)
+Fahrgastbeirat, E-Mobilität: - am Bsp. SG
+
+Bsp. SG:
+    dort  entstanden aus Aktualisierung des NVP
+    Beirat ist  beratendes Gremium - ohne Stimmrecht von  Stadtwerke, Stadt
+     23 Mitglieder aus Fraktionen, Institutionen, Abo-Kunden
+    AG-Liniennetz, Marketing,
+    Vorschläge für Qulitätskriterien aus AG Marketing
+    Kenntnisse über Ort, in Deutsch
+    wo sind die Fahrer angestellt?
+    wieviele Anteile fremd vergeben
+    Aussattung der Busse: mit Klimaanlage
+    Haltestellen-Info: Info-system in SG funktioniert nicht, hat auch nie funktioniert
+    Umsteigepunkte 3 Abstufungen, wie wichtig? Min/Max. auch eher Theorie
+
+    2010-2013:
+        Erfolge: Kleinbusse durchgesetzt,
+        Verhindert, dass Busverkehr erheblich gekürzt wurde (je 0,5 Mio. EUR)
+        aktuell wieder 2016: Kürzung geplant
+        Problem: verzögerte Übergabe der Tischvorlagen
+
+    Stadt ist an NVP gebunden, wurde nach 6 Mon umgesetzt
+
+Bsp. W
+Bürgergruppe hat Eigeninitiative ergriffen und beschäftigt sich seit Jahren mit NVP-Aktualisiereung
+soll NVP-Aktualisierung nun dennoch  im stillen Kämmerlein erfolgen?
+
+2. E-Mobilität
+
+SG ist O-Bus-Stadt
+O-Busse in SG sparen tgl. 13.000 Autos (&amp; Parkraum)
+O-Busse günstiger
+
+W: meint bei eMobilität nur eAutos,
+aber:
+Schwebebahn und ÖPNV gehören auch dazu und die pedelecs
+Schwebebahnist Haupt-Transportmittel, transportiert deutlich mehr Personen als Bahn, Str-Bahn, Busse
+
+Ladeinfrastruktur, Mittelstromnetz
+
+Fragen (Welche Fragen / Probleme gibt es)?
+
+Kritikpunkte?
+Verläßlichkeit des Fahrplans
+Wartezeiten ohne Info der Dauer
+menschliche Fehler
+
+Sauberkeit?
+Taktung?
+Bereiche, die nicht bedient werden?
+
+Wo könnte man Mitstreiter finden?
+Innenstadtbewohner, die Parkraum suchen
+Umweltverbände
+MIV frißt Raum für ruhenden Verkehr
+
+Radwege hören plötzlich auf, Orts-Land-Bundesstr.
+Dem ruhenden und fahrenden Autoverkehr Platz wegnehmen
+ Wenn an den Punkt Rad vs. Ruhender Verkehr, dann ist Situation verfahren
+
+D = Automobilland, wo DB für MIV eingeschränkt wurde
+ÖPNV so ausgetaktet
+Wg. zu enger Str. gefährlich!
+
+Mgl. mit einbinden, an die heute noch nicht gedacht wird…
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+was könnte man tun?
+Anruf-sammeltaxi? nein, da teurer
+Kleinbusse angemietet für schlecht zugängliche Quartiere
+Taxibusse : nur auf tel. Anforderung, werden schlecht angenommen, teuer (Zuschuß 7.- je Fahrgast)
+
+Niederrhein:
+Dem Rad Raum geben,
+
+Dem ÖPNV notwendigen Raum schaffen
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+generelle KRITIK
+verzögerte Übergabe der Tischvorlagen
+auch iin W, auch an Stv.:
+
+Lücken, die nicht angemessen bedient werden?
+eher nur Zeiten, nicht Strecken
+wie verschieben Zuschuß, Linien...
+
+was heißt: &quot;bedient&quot;
+in W: Verweiß auf Anrufsammeltaxi
+
+Links zur Session (Präsentationen, etc):
+ Abschlussberichte der vom VCD Bergisches Land initiierten O-Bus-Untersuchungen.
+mailt der Sessiongeber an interessierte Teilnehmer*innen</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-1-1530"><h4 class="oksp-slot-h" id="oksp16-slot-1-1530" style="grid-row:5;grid-column:1"><span>15:30</span><small>Uhr</small></h4><article class="oksp-card oksp-card--empty" id="oksp16-s13" data-id="s13" data-lane="1" data-tags="" data-notes="0" data-search="session 13 architektur von e-partizipationswerkzeug björn fleischer" data-pad="https://unserpad.de/p/OKNRW2016-S4-B127" style="grid-row:5;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 13</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 13: Architektur von E-Partizipationswerkzeug öffnen</button><div class="oksp-part"><h4 class="oksp-title">Architektur von E-Partizipationswerkzeug</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Björn Fleischer</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp16-s14" data-id="s14" data-lane="2" data-tags="" data-notes="1" data-search="session 14 haushaltsdaten öffnen verlauf / inhalte der session
+
+http://offenerhaushalt.de/
+http://next.openspending.org/
+beispiel: berlin: http://bit.ly/2erzumi
+
+wo finde ich haushaltdaten:
+beispiel: http://www.offenedaten-wuppertal.de/dataset/haushaltsplan-20162017
+beispiel: http://www.haushalt.fm.nrw.de/grafik/index.php und" data-pad="https://unserpad.de/p/OKNRW2016-S4-B131" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 14</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 14: Haushaltsdaten öffnen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Haushaltsdaten öffnen</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Verlauf / Inhalte der Session
+
+<a href="http://offenerhaushalt.de/" target="_blank" rel="noopener">http://offenerhaushalt.de/</a>
+<a href="http://next.openspending.org/" target="_blank" rel="noopener">http://next.openspending.org/</a>
+Beispiel: Berlin: <a href="http://bit.ly/2eRZumi" target="_blank" rel="noopener">http://bit.ly/2eRZumi</a>
+
+Wo finde ich Haushaltdaten:
+Beispiel: <a href="http://www.offenedaten-wuppertal.de/dataset/haushaltsplan-20162017" target="_blank" rel="noopener">http://www.offenedaten-wuppertal.de/dataset/haushaltsplan-20162017</a>
+Beispiel: <a href="http://www.haushalt.fm.nrw.de/grafik/index.php" target="_blank" rel="noopener">http://www.haushalt.fm.nrw.de/grafik/index.php</a> und</div></details></article><article class="oksp-card" id="oksp16-s15" data-id="s15" data-lane="3" data-tags="" data-notes="1" data-search="session 15 open government manifest nrw: was ist das? was soll das? wie geht es weiter? dieter hofmann ausgangslage (um was geht es in der session?):
+    es wird vorgestellt, wie der findungsprozess des manifestes war.
+
+fragen (welche fragen / probleme gibt es)?
+- das manifest wurde so geschrieben, dass es von jedem unterzeichnet werden kann. open government ist ein thema, das zu sehr über den dingen schwebt. deswegen war es ziel, das ganze so zu gestalten, dass jeder etwas damit anfangen kann. es ist als aufgabe für alle adressiert. manchmal muss man aufeinander zugehen: die leute sitzen alle in ihren gruppen und machen einfach, anstatt sich mit den städten in verbindung zu setzten.
+- in wuppertal ist das manifest gut aufgenommen worden. dieter hatte dazu einen termin mit dem oberbürgermeister und dem dezernet für bürgerbeteiligung und e-governence. diese stabstelle hat das manifest auch auf die eigene webseite gesetzt und hat interesse an dem weiteren werdegang gezeigt.
+- nun ist die frage: wie kann es weiter gehen?
+- wer sind die bausteine, die das manifest tragen können?
+
+ideen (welche lösungen wurden vorgeschlagen)?
+- könnte man mit [name entfernt] enger zusammen arbeiten und einfordern, dass er das manifest mit in den rat nimmt.
+- zusätzlich braucht man akteure, die das manifest verbreiten / die inhalte wieter trägt.
+- es darf nicht zum stillstand kommen, aber auch kleine schritte sind wichtig. vor allem weil es in der arbeit mit kommunen oftmals langsam geht.
+- man sollte die bürgerinnen dazu bringen, das manifest zu lesen, denn genau die braucht es. je mehr leute zu politikerinnen gehen und das einfordern, was im manifest steht, desdo besser.
+- man sollte unter akteure des wandels die reihenfolge der akteure anpassen. warum stehen bürgerinnen so weit unten in der aufzählung?
+- was noch fehlt ist das interesse der medien. das wird aber auch angegangen – mit storys aus dem alltag. leider bisher ohne erfolg.
+- wenn nicht die medien, dann vieleicht über personen / kampagnen. da ist nur die frage: wer? politikerinnen?
+- man kann die geschichte zum manifest über betroffenheiten vielleicht gut in die medien tragen: in wuppertal z.b. über das einwohnermeldeamt, oder über den ausgang der wahlen in den usa
+- kernbegriffe für eine kampagne: ängste überbrücken, aufeinander zugehen
+- [name entfernt] schaut sich das manifest noch einmal an und schaut wie sie diese kernbegriffe in eine geschichte übersetzt.
+- es werden noch finanzielle mittel benötigt.
+- es benötigt einen weiteren haushaltsposten, den man mit einbringen muss: den digitalen hauskümmerer digitalen dorfkümmerer  in jeder kommuen , so wie gleichstellungsbeauftragte oder demographiebeauftragte
+- hearing im landtag? &gt;&gt; [name entfernt] fragen  &gt; ausschüsse des landtags können anhörung zu anträgen beschließen, die von mind. einer fraktion eingebracht wurden. ein externes anhörungsrecht ist nach der geschäftsordnung nicht vorgesehen.
+- &gt;&gt;&gt; ogp-beitritt als aufhänger für ein hearing im landtag nehmen?
+- bürgermeisterkonferenz
+- auf die open data-städte zugehen
+- bürgermeister abfragen_ wie halten sie es mit open government in ihrer kommune? statements sammeln. progressive landkarte erstellen. akteure und fortschritt sichtbar machen. wer macht was?
+- fragenkatalog mit 3 oder 4 fragen, um vergleichbarkeit herzustellen?
+- digitalpolitische veranstaltung mit fraktionsvertretern und beus in wuppertal noch vor der landtagswahl? moderation durch beteiligungsdezernent? &gt;&gt;&gt; abklärung der landespolitischen terminsituation durch [name entfernt]; optionen nach karnelval und vor ostern prüfen
+
+- bürgermeister: anschreiben gemeinsam formulieren (kurz!) und 3 fragen entwickeln
+- wir schreiben gemeinsam alle bürgermeister an &gt; zunächst mal nur 20 aus den vorreiterkommunen, sobald wir von denen statements haben, gehen wir mit einer karte an die öffentlichkeit
+- wir brauchen dazu eine digitale landkarte (siehe den link von [name entfernt] zu opendata-map)
+- einbringen der kollegen von correlaid
+- wer ist der versender der mail? &gt;&gt;&gt; wir autoren des manifestes? ogmnrw-team
+
+fragen an die bürgermeister (ideensammlung)
+- haben sie interesse an einer bürgermeisterkonferenz zu open government?
+- in welcher form hat sich ihrer kommune bisher mit open government und open data befasst?
+- mit wem arbeiten sie bei open government und open data zusammen?
+- kennen sie den open government pakt nrw und falls ja, was erhoffen sie sich davon?
+- ihr /ihre tipps für ihre kollegen, damit sie loslegen?
+- wer macht was?
+- hier ein erstes beispiel: [kontaktangabe entfernt]
+
+&gt;&gt; online-survey
+ http://survey.netzbewusst.de/     die umfrage hatte [name entfernt] fürs colab gemacht. lief super!  [name entfernt]
+
+- timeline? mai 2017 sind die wahlen
+- anfang des jahres fragen an bürgermeister schicken (bis 15. januar?)
+- [name entfernt] und [name entfernt] formulieren fragen und anschreibentext 10.01 - 14.01
+- absprache der fragen im pad - alle beteiligten werden per email benachrichtigt, wenn wir einen ersten entwurf haben
+- mindestens 6 bürgermeister müssen zum start in die karte ap nach landkarte von [name entfernt] indentifizieren
+- umfrage anfang 2017 rausschicken
+
+[name entfernt]:
+- infokanal für die interessierte öffentlichkeit entwickeln, z.b. blog oknrw,
+- opengovernment-manifest in die oknrw-kommunikation einbetten
+- #ogmnrw tweets auf der manifest-seite einbetten
+- website sollte lebendig aktuelle informationen vermitteln
+- open gov manifest - einstiegsseite für interessierte sollte zu oknrw führen
+- implementierung
+
+wer (wer will weiter daran arbeiten / hat input gegeben)?
+[name entfernt]
+
+presse
+
+ddj-stammtisch einladen bzw. sich einladen lassen
+- ist das: http://ddjnrw.de &lt; ja mailingliste http://medienweb.de/mailinglisten/ddjnrw/
+- gibt auch noch: https://correctiv.org/bildung/ddj/
+
+welche journalisten in nrw interessieren sich für open government und open data?
+[namen und kontaktangaben entfernt]
+
+stichwort datensicherheit für mögliche weitere pressemitteilungen
+transparenz über fehler und wie man diese fehler beheben kann
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+oftmals hapert es am geld: wenn es darum geht, dass gute projekte, die auch von verwaltung und politik gelobt werden (wie politik bei uns) geht, dann gibt es keinen der geld geben möchte, auch wenn die projekte aus dem grund vor dem aus stehen.
+
+links
+
+link zu opendata gemeinden in nrw: https://www.govdata.de/daten/-/details/opendatalandkartenrw
+open data map nrw http://data.paderta.com/opendata-nrw-map/
+bürgermeister emailadressen: http://www.mik.nrw.de/nc/themen-aufgaben/kommunales/kommunale-adressen.html
+open government pakt nrw https://open.nrw/sites/default/files/asset/document/rahmenvereinbarung_zum_open_government_pakt_nrw.pdf
+adressen https://docs.google.com/spreadsheets/d/1m2bhj1csxbwt3dbpjikx1rbkh4azwnliu84ewguswfm/edit#gid=1888173880
+städte und gemeinde nrw https://de.wikipedia.org/wiki/liste_der_st%c3%a4dte_und_gemeinden_in_nordrhein-westfalen" data-pad="https://unserpad.de/p/OKNRW2016-S4-B220" style="grid-row:5;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 15</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B220</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 15: Open Government Manifest NRW: Was ist das? Was soll das? Wie geht es weiter? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Government Manifest NRW: Was ist das? Was soll das? Wie geht es weiter?</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Dieter Hofmann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+    Es wird vorgestellt, wie der Findungsprozess des Manifestes war.
+
+Fragen (Welche Fragen / Probleme gibt es)?
+- Das Manifest wurde so geschrieben, dass es von jedem unterzeichnet werden kann. Open Government ist ein Thema, das zu sehr über den Dingen schwebt. Deswegen war es Ziel, das ganze so zu gestalten, dass jeder etwas damit anfangen kann. Es ist als Aufgabe für alle adressiert. Manchmal muss man aufeinander zugehen: Die Leute sitzen alle in ihren Gruppen und machen einfach, anstatt sich mit den Städten in Verbindung zu setzten.
+- In Wuppertal ist das Manifest gut aufgenommen worden. Dieter hatte dazu einen Termin mit dem Oberbürgermeister und dem Dezernet für Bürgerbeteiligung und E-Governence. Diese Stabstelle hat das Manifest auch auf die eigene Webseite gesetzt und hat Interesse an dem weiteren Werdegang gezeigt.
+- Nun ist die Frage: Wie kann es weiter gehen?
+- Wer sind die Bausteine, die das Manifest tragen können?
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+- Könnte man mit [Name entfernt] enger zusammen arbeiten und einfordern, dass er das Manifest mit in den Rat nimmt.
+- Zusätzlich braucht man Akteure, die das Manifest verbreiten / die Inhalte wieter trägt.
+- Es darf nicht zum Stillstand kommen, aber auch kleine Schritte sind wichtig. Vor allem weil es in der Arbeit mit Kommunen oftmals langsam geht.
+- Man sollte die BürgerInnen dazu bringen, das Manifest zu lesen, denn genau die braucht es. Je mehr Leute zu PolitikerInnen gehen und das einfordern, was im Manifest steht, desdo besser.
+- Man sollte unter Akteure des Wandels die Reihenfolge der Akteure anpassen. Warum stehen BürgerInnen so weit unten in der Aufzählung?
+- Was noch fehlt ist das Interesse der Medien. Das wird aber auch angegangen – mit Storys aus dem Alltag. Leider bisher ohne Erfolg.
+- Wenn nicht die Medien, dann vieleicht über Personen / Kampagnen. Da ist nur die Frage: wer? PolitikerInnen?
+- Man kann die Geschichte zum Manifest über Betroffenheiten vielleicht gut in die Medien tragen: in Wuppertal z.B. über das Einwohnermeldeamt, oder über den Ausgang der Wahlen in den USA
+- Kernbegriffe für eine Kampagne: Ängste überbrücken, aufeinander zugehen
+- [Name entfernt] schaut sich das Manifest noch einmal an und schaut wie sie diese Kernbegriffe in eine geschichte übersetzt.
+- Es werden noch finanzielle Mittel benötigt.
+- Es benötigt einen weiteren Haushaltsposten, den man mit einbringen muss: den digitalen Hauskümmerer digitalen Dorfkümmerer  in jeder Kommuen , so wie Gleichstellungsbeauftragte oder Demographiebeauftragte
+- Hearing im Landtag? &gt;&gt; [Name entfernt] fragen  &gt; Ausschüsse des Landtags können Anhörung zu Anträgen beschließen, die von mind. einer Fraktion eingebracht wurden. Ein externes Anhörungsrecht ist nach der Geschäftsordnung nicht vorgesehen.
+- &gt;&gt;&gt; OGP-Beitritt als Aufhänger für ein Hearing im Landtag nehmen?
+- Bürgermeisterkonferenz
+- auf die Open Data-Städte zugehen
+- Bürgermeister abfragen_ Wie halten Sie es mit Open Government in Ihrer Kommune? Statements sammeln. Progressive Landkarte erstellen. Akteure und Fortschritt sichtbar machen. Wer macht was?
+- Fragenkatalog mit 3 oder 4 Fragen, um Vergleichbarkeit herzustellen?
+- Digitalpolitische Veranstaltung mit Fraktionsvertretern und Beus in Wuppertal noch vor der Landtagswahl? Moderation durch Beteiligungsdezernent? &gt;&gt;&gt; Abklärung der landespolitischen Terminsituation durch [Name entfernt]; Optionen nach Karnelval und vor Ostern prüfen
+
+- Bürgermeister: Anschreiben gemeinsam formulieren (kurz!) und 3 Fragen entwickeln
+- wir schreiben gemeinsam alle Bürgermeister an &gt; zunächst mal nur 20 aus den Vorreiterkommunen, sobald wir von denen Statements haben, gehen wir mit einer Karte an die Öffentlichkeit
+- wir brauchen dazu eine digitale Landkarte (siehe den Link von [Name entfernt] zu OpenData-Map)
+- Einbringen der Kollegen von CorrelAid
+- wer ist der Versender der Mail? &gt;&gt;&gt; Wir Autoren des Manifestes? OGMNRW-Team
+
+Fragen an die Bürgermeister (Ideensammlung)
+- Haben Sie Interesse an einer Bürgermeisterkonferenz zu Open Government?
+- In welcher Form hat sich Ihrer Kommune bisher mit Open Government und Open Data befasst?
+- Mit wem arbeiten Sie bei Open Government und Open Data zusammen?
+- Kennen Sie den Open Government Pakt NRW und falls ja, was erhoffen Sie sich davon?
+- Ihr /Ihre Tipps für Ihre Kollegen, damit sie loslegen?
+- Wer macht was?
+- Hier ein erstes Beispiel: [Kontaktangabe entfernt]
+
+&gt;&gt; Online-Survey
+ <a href="http://survey.netzbewusst.de/" target="_blank" rel="noopener">http://survey.netzbewusst.de/</a>     die Umfrage hatte [Name entfernt] fürs Colab gemacht. lief super!  [Name entfernt]
+
+- Timeline? Mai 2017 sind die Wahlen
+- Anfang des Jahres Fragen an Bürgermeister schicken (bis 15. Januar?)
+- [Name entfernt] und [Name entfernt] formulieren Fragen und Anschreibentext 10.01 - 14.01
+- Absprache der Fragen im Pad - Alle beteiligten werden per Email benachrichtigt, wenn wir einen ersten Entwurf haben
+- mindestens 6 Bürgermeister müssen zum Start in die Karte AP nach Landkarte von [Name entfernt] indentifizieren
+- Umfrage Anfang 2017 rausschicken
+
+[Name entfernt]:
+- Infokanal für die interessierte Öffentlichkeit entwickeln, z.B. Blog OKNRW,
+- Opengovernment-Manifest in die OKNRW-Kommunikation einbetten
+- #ogmnrw Tweets auf der Manifest-Seite einbetten
+- Website sollte lebendig aktuelle Informationen vermitteln
+- Open Gov Manifest - Einstiegsseite für interessierte sollte zu OKNRW führen
+- Implementierung
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+[Name entfernt]
+
+PRESSE
+
+DDJ-Stammtisch einladen bzw. sich einladen lassen
+- Ist das: <a href="http://ddjnrw.de" target="_blank" rel="noopener">http://ddjnrw.de</a> &lt; ja Mailingliste <a href="http://medienweb.de/mailinglisten/ddjnrw/" target="_blank" rel="noopener">http://medienweb.de/mailinglisten/ddjnrw/</a>
+- Gibt auch noch: <a href="https://correctiv.org/bildung/ddj/" target="_blank" rel="noopener">https://correctiv.org/bildung/ddj/</a>
+
+Welche Journalisten in NRW interessieren sich für Open Government und Open Data?
+[Namen und Kontaktangaben entfernt]
+
+Stichwort Datensicherheit für mögliche weitere Pressemitteilungen
+Transparenz über Fehler und wie man diese Fehler beheben kann
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+Oftmals hapert es am Geld: Wenn es darum geht, dass gute Projekte, die auch von Verwaltung und Politik gelobt werden (wie Politik bei uns) geht, dann gibt es keinen der Geld geben möchte, auch wenn die Projekte aus dem Grund vor dem Aus stehen.
+
+Links
+
+Link zu OpenData Gemeinden in NRW: <a href="https://www.govdata.de/daten/-/details/opendatalandkartenrw" target="_blank" rel="noopener">https://www.govdata.de/daten/-/details/opendatalandkartenrw</a>
+Open Data Map NRW <a href="http://data.paderta.com/OpenData-NRW-Map/" target="_blank" rel="noopener">http://data.paderta.com/OpenData-NRW-Map/</a>
+Bürgermeister Emailadressen: <a href="http://www.mik.nrw.de/nc/themen-aufgaben/kommunales/kommunale-adressen.html" target="_blank" rel="noopener">http://www.mik.nrw.de/nc/themen-aufgaben/kommunales/kommunale-adressen.html</a>
+Open Government Pakt NRW <a href="https://open.nrw/sites/default/files/asset/document/rahmenvereinbarung_zum_open_government_pakt_nrw.pdf" target="_blank" rel="noopener">https://open.nrw/sites/default/files/asset/document/rahmenvereinbarung_zum_open_government_pakt_nrw.pdf</a>
+Adressen <a href="https://docs.google.com/spreadsheets/d/1M2bhJ1cSXbWT3dbPjIKx1Rbkh4aZWnlIU84eWgUSWfM/edit#gid=1888173880" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1M2bhJ1cSXbWT3dbPjIKx1Rbkh4aZWnlIU84eWgUSWfM/edit#gid=1888173880</a>
+Städte und Gemeinde NRW <a href="https://de.wikipedia.org/wiki/Liste_der_St%C3%A4dte_und_Gemeinden_in_Nordrhein-Westfalen" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Liste_der_St%C3%A4dte_und_Gemeinden_in_Nordrhein-Westfalen</a></div></details></article><article class="oksp-card oksp-card--empty" id="oksp16-s16" data-id="s16" data-lane="4" data-tags="" data-notes="0" data-search="session 16 kritischer blick auf wuppertaler mobilität + lösungsansätze" data-pad="https://unserpad.de/p/OKNRW2016-S4-B222" style="grid-row:5;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 16</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B222</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 15:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 16: Kritischer Blick auf Wuppertaler Mobilität + Lösungsansätze öffnen</button><div class="oksp-part"><h4 class="oksp-title">Kritischer Blick auf Wuppertaler Mobilität + Lösungsansätze</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-1-1630"><h4 class="oksp-slot-h" id="oksp16-slot-1-1630" style="grid-row:6;grid-column:1"><span>16:30</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s17" data-id="s17" data-lane="1" data-tags="" data-notes="1" data-search="session 17 open knowledge foundation fiona krakenbürger ausgangslage (um was geht es in der session?):
+vorstellung der open knowledge foundation
+
+links zur session (präsentationen, etc):
+## frag den bundesstag
+gutachten des bundestags sind auf dieser website auffindbar.
+https://fragdenstaat.de/fragdenbundestag/
+db: https://fragdenstaat.de/kampagne/wissenschaftlicher-dienst/
+
+## sehrgutachten
+aufbereitung von gutachen, um diese öffentlichkeit nutzbar zu machen.
+https://sehrgutachten.de
+
+## codefor
+hackathons waren nicht nachhaltig, daher wurde ok lab gegründet um sich regelmäßig an langristigen projekten zu ermöglichen.
+http://codefor.de
+
+## jugend hackt
+herzensprojekt der okfn. nach 4 jahren sind es schon 150 jungendliche bei den hackathons.
+https://jugendhackt.org
+
+## protoype fund
+10 open source projekte sollen durch dieses projekt gefördert werden. der bewerbungsprozess wurde vereinfacht und ist mit 5 fragen beantwortbar. 550 einreichungen gab es.
+am 1. dezember sollen die ersten geforderten projekte vorgestellt werden.
+
+## andere projekte
+### openbudgets openbudgets ist ein von der eu finanziertes projekt, mit dem ziel, journalisten, organisationen, ngos, bürger
+und öffentliche verwaltungen zu unterstützen, indem sie einen überblick über die öffentlichen ausgaben zur förderung und bekämpfung der finanztransparenz bietet.
+http://openbudgets.eu
+
+### abgasskandal
+die antwort des bundeswirtschaftsministeriums auf eine anfrage im zusammenhang mit volkswagen und anderen autokonzernen.
+http://000000.limited
+
+ weihnachtsgeschenke:   http://000000.limited/ (die vorlage der edition ist eine antwort des bundeswirtschaftsministeriums auf eine anfrage im zusammenhang mit volkswagen und anderen autokonzernen.)" data-pad="https://unserpad.de/p/OKNRW2016-S5-B127" style="grid-row:6;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 17</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 16:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 17: Open Knowledge Foundation öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Knowledge Foundation</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Fiona Krakenbürger</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+Vorstellung der Open Knowledge Foundation
+
+Links zur Session (Präsentationen, etc):
+## Frag den Bundesstag
+Gutachten des Bundestags sind auf dieser Website auffindbar.
+<a href="https://fragdenstaat.de/fragdenbundestag/" target="_blank" rel="noopener">https://fragdenstaat.de/fragdenbundestag/</a>
+DB: <a href="https://fragdenstaat.de/kampagne/wissenschaftlicher-dienst/" target="_blank" rel="noopener">https://fragdenstaat.de/kampagne/wissenschaftlicher-dienst/</a>
+
+## Sehrgutachten
+Aufbereitung von Gutachen, um diese Öffentlichkeit nutzbar zu machen.
+<a href="https://sehrgutachten.de" target="_blank" rel="noopener">https://sehrgutachten.de</a>
+
+## CodeFor
+Hackathons waren nicht nachhaltig, daher wurde OK Lab gegründet um sich regelmäßig an langristigen Projekten zu ermöglichen.
+<a href="http://codefor.de" target="_blank" rel="noopener">http://codefor.de</a>
+
+## Jugend hackt
+Herzensprojekt der OKFN. Nach 4 Jahren sind es schon 150 Jungendliche bei den Hackathons.
+<a href="https://jugendhackt.org" target="_blank" rel="noopener">https://jugendhackt.org</a>
+
+## Protoype Fund
+10 Open Source Projekte sollen durch dieses Projekt gefördert werden. Der Bewerbungsprozess wurde vereinfacht und ist mit 5 Fragen beantwortbar. 550 Einreichungen gab es.
+Am 1. Dezember sollen die ersten geforderten Projekte vorgestellt werden.
+
+## Andere Projekte
+### OpenBudgets OpenBudgets ist ein von der EU finanziertes Projekt, mit dem Ziel, Journalisten, Organisationen, NGOs, Bürger
+und öffentliche Verwaltungen zu unterstützen, indem sie einen Überblick über die öffentlichen Ausgaben zur Förderung und Bekämpfung der Finanztransparenz bietet.
+<a href="http://openbudgets.eu" target="_blank" rel="noopener">http://openbudgets.eu</a>
+
+### Abgasskandal
+Die Antwort des Bundeswirtschaftsministeriums auf eine Anfrage im Zusammenhang mit Volkswagen und anderen Autokonzernen.
+<a href="http://000000.limited" target="_blank" rel="noopener">http://000000.limited</a>
+
+ Weihnachtsgeschenke:   <a href="http://000000.limited/" target="_blank" rel="noopener">http://000000.limited/</a> (Die Vorlage der Edition ist eine Antwort des Bundeswirtschaftsministeriums auf eine Anfrage im Zusammenhang mit Volkswagen und anderen Autokonzernen.)</div></details></article><article class="oksp-card oksp-card--empty" id="oksp16-s18" data-id="s18" data-lane="2" data-tags="" data-notes="0" data-search="session 18 wie soll eine lokale mobilitätsplattform aussehen?" data-pad="https://unserpad.de/p/OKNRW2016-S5-B131" style="grid-row:6;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 18</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Samstag, 16:30 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 18: Wie soll eine lokale Mobilitätsplattform aussehen? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Wie soll eine lokale Mobilitätsplattform aussehen?</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><div class="oksp-gap" style="grid-row:6;grid-column:4" aria-hidden="true"></div><div class="oksp-gap" style="grid-row:6;grid-column:5" aria-hidden="true"></div></section>
+</div>
+<h3 class="oksp-day">Sonntag <span>13. November</span></h3>
+<div class="oksp-grid" style="--oksp-spalten:2">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Raum B127</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">Raum B131</span></div>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-2-1100"><h4 class="oksp-slot-h" id="oksp16-slot-2-1100" style="grid-row:2;grid-column:1"><span>11:00</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s19" data-id="s19" data-lane="1" data-tags="" data-notes="1" data-search="session 19 finanzdatenhack zum offenen haushalt (datenfrust!) anna alberts, open knowledge foundation ausgangslage (um was geht es in der session?):
+
+openbudgets.eu will provide an open-source software framework and accompanying saas (software-as-a-service) platform for supporting financial transparency, thus enhancing accountability within public sectors, and as a result preventing corruption.
+a key challenge addressed by openbudgets.eu is to provide a multi-stakeholder framework which is scalable, easy-to-use, flexible and attractive.
+the core objectives of openbudgets.eu project are:
+- a semantic data model
+- this model will be used to integrate all relevant budget and transaction data, giving a pre-defined structure to the input data. this will enable the integration of data from different public sectors at different levels. this integration can then be exploited by comparing different datasets.
+
+- a library of visualisation tools
+- this library will enable stakeholders to visualise available data in different granularity and in different modalities (spatial, temporal, administrative). these tools will enable the scrutiny of data under different lenses, enabling stakeholders to explore any relevant budget allocation.
+
+- a library of data mining and comparative analysis tools
+- this library will enable the aggregation of existing data in order to obtain new outcomes and discover trends and patterns, and potentially forecasting budget measures.
+
+- a feedback and citizen engagement interface
+- this will enable users to discuss and give feed-back on the provided data, for example, suggesting different priorities for budgeting, or discussing a particular transaction.
+
+the openbudgets.eu open-source framework and portal will integrate these components into a comprehensive portal. the framework will be deployed as a software-as-a-service for thousands of public administrations and millions of citizens.
+
+we will apply the project concept to three large-scale pilot scenarios in the domains participatory budgeting, data journalism and corruption prevention.
+
+ideen (welche lösungen wurden vorgeschlagen)?
+
+nur haushaltszahlen reichen für eine datenvisualisierung nicht aus. benötigt wird eine metadatenliste und beschreibung, siehe z.b. hier http://ogdcockpit.bonn.de/index.php/api_beschreibungen
+
+links
+
+http://offenerhaushalt.de/
+http://db.offenerhaushalt.de/
+
+http://next.openspending.org/
+beispiel: berlin: http://bit.ly/2erzumi
+
+wo finde ich haushaltdaten:
+beispiel: http://www.offenedaten-wuppertal.de/dataset/haushaltsplan-20162017
+beispiel: http://www.haushalt.fm.nrw.de/grafik/index.php und
+
+köln:
+http://haushaltsplan.koeln/#/" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S1-B127" style="grid-row:2;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 19</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 19: Finanzdatenhack zum offenen Haushalt (Datenfrust!) öffnen</button><div class="oksp-part"><h4 class="oksp-title">Finanzdatenhack zum offenen Haushalt (Datenfrust!)</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Anna Alberts, Open Knowledge Foundation</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+
+OpenBudgets.eu will provide an open-source software framework and accompanying SAAS (Software-As-A-Service) platform for supporting financial transparency, thus enhancing accountability within public sectors, and as a result preventing corruption.
+A key challenge addressed by OpenBudgets.eu is to provide a multi-stakeholder framework which is scalable, easy-to-use, flexible and attractive.
+The core objectives of OpenBudgets.eu project are:
+- A semantic data model
+- This model will be used to integrate all relevant budget and transaction data, giving a pre-defined structure to the input data. This will enable the integration of data from different public sectors at different levels. This integration can then be exploited by comparing different datasets.
+
+- A library of visualisation tools
+- This library will enable stakeholders to visualise available data in different granularity and in different modalities (spatial, temporal, administrative). These tools will enable the scrutiny of data under different lenses, enabling stakeholders to explore any relevant budget allocation.
+
+- A library of data mining and comparative analysis tools
+- This library will enable the aggregation of existing data in order to obtain new outcomes and discover trends and patterns, and potentially forecasting budget measures.
+
+- A feedback and citizen engagement interface
+- This will enable users to discuss and give feed-back on the provided data, for example, suggesting different priorities for budgeting, or discussing a particular transaction.
+
+The OpenBudgets.eu open-source framework and portal will integrate these components into a comprehensive portal. The framework will be deployed as a software-as-a-service for thousands of public administrations and millions of citizens.
+
+We will apply the project concept to three large-scale pilot scenarios in the domains participatory budgeting, data journalism and corruption prevention.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+Nur Haushaltszahlen reichen für eine Datenvisualisierung nicht aus. Benötigt wird eine Metadatenliste und Beschreibung, siehe z.B. hier <a href="http://ogdcockpit.bonn.de/index.php/API_Beschreibungen" target="_blank" rel="noopener">http://ogdcockpit.bonn.de/index.php/API_Beschreibungen</a>
+
+Links
+
+<a href="http://offenerhaushalt.de/" target="_blank" rel="noopener">http://offenerhaushalt.de/</a>
+<a href="http://db.offenerhaushalt.de/" target="_blank" rel="noopener">http://db.offenerhaushalt.de/</a>
+
+<a href="http://next.openspending.org/" target="_blank" rel="noopener">http://next.openspending.org/</a>
+Beispiel: Berlin: <a href="http://bit.ly/2eRZumi" target="_blank" rel="noopener">http://bit.ly/2eRZumi</a>
+
+Wo finde ich Haushaltdaten:
+Beispiel: <a href="http://www.offenedaten-wuppertal.de/dataset/haushaltsplan-20162017" target="_blank" rel="noopener">http://www.offenedaten-wuppertal.de/dataset/haushaltsplan-20162017</a>
+Beispiel: <a href="http://www.haushalt.fm.nrw.de/grafik/index.php" target="_blank" rel="noopener">http://www.haushalt.fm.nrw.de/grafik/index.php</a> und
+
+Köln:
+<a href="http://haushaltsplan.koeln/#/" target="_blank" rel="noopener">http://haushaltsplan.koeln/#/</a></div></details></article><article class="oksp-card" id="oksp16-s20" data-id="s20" data-lane="2" data-tags="" data-notes="1" data-search="session 20 nachhaltige mobilitätskultur zwischen wissenschaft und reallabor claus seibt &amp; jan lutz verlauf / inhalte der session
+
+ausgangslage (um was geht es in der session?): durch die vernetzung (grade die digitale) entsteht mehr verkehr. das wird sich noch um 40% steigern.
+
+fragen (welche fragen / probleme gibt es)?
+bei einer solchen steigerung laufen die straßen voll.
+
+ideen (welche lösungen wurden vorgeschlagen)?
+digitale konferenzen &amp; besprechungen um nicht reisen zu müssen.
+legt man arbeit und leben wieder näher zusammen um stress und verkehr zu vermeiden?
+
+links zur session (präsentationen, etc):
+    büro für gestalten: http://fuergestalten.de
+    kesselrollen teaser: https://vimeo.com/190195157" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S1-B131" style="grid-row:2;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 20</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 20: Nachhaltige Mobilitätskultur öffnen</button><div class="oksp-part"><h4 class="oksp-title">Nachhaltige Mobilitätskultur</h4><p class="oksp-sub">Zwischen Wissenschaft und Reallabor</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Claus Seibt &amp; Jan Lutz</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Verlauf / Inhalte der Session
+
+Ausgangslage (Um was geht es in der Session?): Durch die Vernetzung (grade die digitale) entsteht mehr Verkehr. Das wird sich noch um 40% steigern.
+
+Fragen (Welche Fragen / Probleme gibt es)?
+Bei einer solchen Steigerung laufen die Straßen voll.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Digitale Konferenzen &amp; Besprechungen um nicht reisen zu müssen.
+Legt man Arbeit und Leben wieder näher zusammen um Stress und Verkehr zu vermeiden?
+
+Links zur Session (Präsentationen, etc):
+    Büro für Gestalten: <a href="http://fuergestalten.de" target="_blank" rel="noopener">http://fuergestalten.de</a>
+    Kesselrollen Teaser: <a href="https://vimeo.com/190195157" target="_blank" rel="noopener">https://vimeo.com/190195157</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-2-1200"><h4 class="oksp-slot-h" id="oksp16-slot-2-1200" style="grid-row:3;grid-column:1"><span>12:00</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s21" data-id="s21" data-lane="1" data-tags="" data-notes="1" data-search="session 21 handycaps (sprachbarrieren zwischen communities und verwaltungen) und code sprint (zwischen hackathon und start-up) sven hense, jörg werbeck verlauf / inhalte der session
+
+- das verständnis das andere anders sprechen muss erst entstehen
+- http://opengovernmentmanifest.nrw ist ein versuch eine brücke zu schlagen und viele anzusprechen
+- englisch ist für viele ältere semester schwierig
+- abkürzungen sind noch schwieriger
+- abgrenzung verschiedener gruppen
+- warum gibt es jugendsprache, dialekte etc.?
+- behörden (paragraphen etc.)
+- fachbegriffe gibt es in jedem bereich
+- übersetzung allein muss nicht unbedingt helfen
+- hantierungsanweisungen, ansprechpartner
+- digitale förderung fehlt
+- begriffserklärung und handlungen müssen hand in hand gehen
+- thema »code sprint«
+- bei hackathons entstehen coole prototypen aus ideen aus der stadtgesellschaft
+- was ist erforderlich um ein kleines ökosystem für solche prototypen lokal zu etablieren
+- microprojekte
+- geld ist aber nicht alles
+- serverinfrastruktur der kommunen
+- aufmerksamkeit der kommunen
+- projekt-präsentation
+- bürgervoting
+- mentoring
+- auf der stadtseite verlinken
+- präsentation von vereinen etc. auf kommunalen seiten ist inhaltsleer
+- die kommune muss offener sein in der beteiligung bei kleinstprojekten sein
+- http://www.hannoverliebe.de ist für hannoveraner aktivisten sehr motivierend" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S2-B127" style="grid-row:3;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 21</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 12:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 21: Handycaps (Sprachbarrieren zwischen Communities und Verwaltungen) und Code Sprint (Zwischen Hackathon und Start-Up) öffnen</button><div class="oksp-part"><h4 class="oksp-title">Handycaps (Sprachbarrieren zwischen Communities und Verwaltungen) und Code Sprint (Zwischen Hackathon und Start-Up)</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sven Hense, Jörg Werbeck</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Verlauf / Inhalte der Session
+
+- Das Verständnis das Andere anders sprechen muss erst entstehen
+- <a href="http://opengovernmentmanifest.nrw" target="_blank" rel="noopener">http://opengovernmentmanifest.nrw</a> ist ein Versuch eine Brücke zu schlagen und viele anzusprechen
+- Englisch ist für viele ältere Semester schwierig
+- Abkürzungen sind noch schwieriger
+- Abgrenzung verschiedener Gruppen
+- Warum gibt es Jugendsprache, Dialekte etc.?
+- Behörden (Paragraphen etc.)
+- Fachbegriffe gibt es in jedem Bereich
+- Übersetzung allein muss nicht unbedingt helfen
+- Hantierungsanweisungen, Ansprechpartner
+- Digitale Förderung fehlt
+- Begriffserklärung und Handlungen müssen Hand in Hand gehen
+- Thema »Code Sprint«
+- Bei Hackathons entstehen coole Prototypen aus Ideen aus der Stadtgesellschaft
+- Was ist erforderlich um ein kleines Ökosystem für solche Prototypen lokal zu etablieren
+- Microprojekte
+- Geld ist aber nicht alles
+- Serverinfrastruktur der Kommunen
+- Aufmerksamkeit der Kommunen
+- Projekt-Präsentation
+- Bürgervoting
+- Mentoring
+- Auf der Stadtseite verlinken
+- Präsentation von Vereinen etc. auf kommunalen Seiten ist inhaltsleer
+- Die Kommune muss offener sein in der Beteiligung bei Kleinstprojekten sein
+- <a href="http://www.hannoverliebe.de" target="_blank" rel="noopener">http://www.hannoverliebe.de</a> ist für Hannoveraner Aktivisten sehr motivierend</div></details></article><article class="oksp-card" id="oksp16-s22" data-id="s22" data-lane="2" data-tags="" data-notes="1" data-search="session 22 mobilitätshacks am beispiel von cyclehack / fahrrad in köln sam und wolfram links zur session (präsentationen, etc):
+    http://www.cyclehack.com/
+    http://codefor.de/blog/cyclehack
+    https://www.flickr.com/photos/133359143@n04/sets/72157654215552504/
+    http://cyclehack-wuppertal.de/
+    http://talradparken.kartenkarte.org/
+    https://www.facebook.com/cyclehackstuttgart/
+    http://cyclehackberlin.de/2016/06/30/rueckblick.html
+    https://github.com/stefanw/verkehrsunfallstatistik
+    https://github.com/croepke/berlinbikebot
+    http://www.cyclehack.com/catalogue/smartdynamo/
+    http://halbrad.de/
+http://www.rp-online.de/nrw/staedte/duesseldorf/duesseldorf-app-erfasst-beliebteste-rad-routen-aid-1.5902250
+https://github.com/codeforfrankfurt/cyclefrankfurtandroid
+
+fahrräder in köln:
+https://tom.cologne.codefor.de/kvbrad/
+https://github.com/codeforcologne/kvbrad" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S2-B131" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 22</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 12:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 22: Mobilitätshacks am Beispiel von Cyclehack / Fahrrad in Köln öffnen</button><div class="oksp-part"><h4 class="oksp-title">Mobilitätshacks am Beispiel von Cyclehack / Fahrrad in Köln</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sam und Wolfram</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Links zur Session (Präsentationen, etc):
+    <a href="http://www.cyclehack.com/" target="_blank" rel="noopener">http://www.cyclehack.com/</a>
+    <a href="http://codefor.de/blog/cyclehack" target="_blank" rel="noopener">http://codefor.de/blog/cyclehack</a>
+    <a href="https://www.flickr.com/photos/133359143@N04/sets/72157654215552504/" target="_blank" rel="noopener">https://www.flickr.com/photos/133359143@N04/sets/72157654215552504/</a>
+    <a href="http://cyclehack-wuppertal.de/" target="_blank" rel="noopener">http://cyclehack-wuppertal.de/</a>
+    <a href="http://talradparken.kartenkarte.org/" target="_blank" rel="noopener">http://talradparken.kartenkarte.org/</a>
+    <a href="https://www.facebook.com/CycleHackStuttgart/" target="_blank" rel="noopener">https://www.facebook.com/CycleHackStuttgart/</a>
+    <a href="http://cyclehackberlin.de/2016/06/30/rueckblick.html" target="_blank" rel="noopener">http://cyclehackberlin.de/2016/06/30/rueckblick.html</a>
+    <a href="https://github.com/stefanw/verkehrsunfallstatistik" target="_blank" rel="noopener">https://github.com/stefanw/verkehrsunfallstatistik</a>
+    <a href="https://github.com/croepke/berlinbikebot" target="_blank" rel="noopener">https://github.com/croepke/berlinbikebot</a>
+    <a href="http://www.cyclehack.com/catalogue/smartdynamo/" target="_blank" rel="noopener">http://www.cyclehack.com/catalogue/smartdynamo/</a>
+    <a href="http://halbrad.de/" target="_blank" rel="noopener">http://halbrad.de/</a>
+<a href="http://www.rp-online.de/nrw/staedte/duesseldorf/duesseldorf-app-erfasst-beliebteste-rad-routen-aid-1.5902250" target="_blank" rel="noopener">http://www.rp-online.de/nrw/staedte/duesseldorf/duesseldorf-app-erfasst-beliebteste-rad-routen-aid-1.5902250</a>
+<a href="https://github.com/codeforfrankfurt/CycleFrankfurtAndroid" target="_blank" rel="noopener">https://github.com/codeforfrankfurt/CycleFrankfurtAndroid</a>
+
+Fahrräder in Köln:
+<a href="https://tom.cologne.codefor.de/kvbrad/" target="_blank" rel="noopener">https://tom.cologne.codefor.de/kvbrad/</a>
+<a href="https://github.com/codeforcologne/kvbrad" target="_blank" rel="noopener">https://github.com/codeforcologne/kvbrad</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-2-1400"><h4 class="oksp-slot-h" id="oksp16-slot-2-1400" style="grid-row:4;grid-column:1"><span>14:00</span><small>Uhr</small></h4><article class="oksp-card oksp-card--empty" id="oksp16-s23" data-id="s23" data-lane="1" data-tags="" data-notes="0" data-search="session 23 smalltalk zu wahldaten fiona" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S3-B127" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 23</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 14:30–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 23: Smalltalk zu Wahldaten öffnen</button><div class="oksp-part"><h4 class="oksp-title">Smalltalk zu Wahldaten</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Fiona</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp16-s24" data-id="s24" data-lane="2" data-tags="" data-notes="1" data-search="session 24 bericht von un habitat iii in quito (suppenlochfüller) und mobilitätslabor stuttgart claus seibt ausgangslage (um was geht es in der session?):
+habitat 3 konferenz in quito im oktober 2016: new urban agenda https://habitat3.org/
+
+&quot;wir brauchen eine weltweite verkehrswende&quot; https://www.kfw-entwicklungsbank.de/internationale-finanzierung/kfw-entwicklungsbank/news/news-details_358528.html
+
+bmz mit neuer mobilitätsinitiative zur stadtentwicklungskonferenz in ecuador http://www.bmz.de/de/presse/aktuellemeldungen/2016/oktober/161014_bmz-mit-neuer-mobilitaetsinitiative-zur-stadtentwicklungskonferenz-in-ecuador/index.jsp
+
+lösungsansätze aus dem mobilitätslabor stuttgart
+
+fragen (welche fragen / probleme gibt es)?
+wirtschaftswachstum verursacht mobilitätswachstum
+
+ideen (welche lösungen wurden vorgeschlagen)?
+siehe präsentation  http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_oknrw_pr_strategien_nachhaltige_mobilitaetskultur_lores.pdf
+
+video do it yourself-feinstaubmessung https://www.youtube.com/watch?v=8olctecfabu&amp;feature=youtu.be
+https://www.bleeptrack.de/feinstaub/ ?
+http://www.luftdaten.info
+http://opendata-stuttgart.github.io/feinstaub-map/
+
+weitere zentrale diskussionsbeiträge / erkenntnisse
+auch im mobilitätssektor muss das wachstumsparadigma durch die entwicklung von strategien für suffiziente mobilität überwunden werden.
+
+links zur session (präsentationen, etc):
+pr-strategien zur nachhaltigen mobilitätskultur vom &quot;büro für gestalten&quot; http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_oknrw_pr_strategien_nachhaltige_mobilitaetskultur_lores.pdf
+
+genannte links:
+das future city lab -   reallabor für nachhaltige mobilität stuttgart http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html
+
+18.03.2015 - abenteuer fahrradweg - kontext:wochenzeitung
+http://www.kontextwochenzeitung.de/schaubuehne/207/abenteuer-fahrradweg-2794.html
+
+    06.05.2015 - dicke luft im kessel - kontext:wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/214/dicke-luft-im-kessel-2870.html
+
+    07.05.2015 - präsentation von luftdaten.info - re:publica 2015
+https://www.youtube.com/watch?v=esjppuaszja&amp;feature=youtu.be&amp;t=32m30s
+
+    07.05.2015 - hacker wollen schadstoffe sichtbar machen - stuttgarter    zeitung
+http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-stuttgart-hacker-wollen-schadstoffe-sichtbar-machen.70abd249-a2e7-469e-b627-e0c86a0fda93.html
+
+    13.05.2015 - feine dosen von gift - kontext:wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/215/feine-dosen-von-gift-2891.html
+
+    01.12.2015 - nicht jeder weihnachtsbaum ist grün - stuttgarter    zeitung
+http://www.stuttgarter-nachrichten.de/inhalt.aktion-jugendinitiative-bawue-nicht-jeder-weihnachtsbaum-ist-gruen.85217ed4-4daf-494e-8cb2-d7160288ff87.html
+
+    30.12.2015 - feinstaub selber messen - kontext:wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/248/feinstaub-selber-messen-3349.html
+
+    11.01.2016 - feinstaub selber messen - stuttgarter zeitung
+http://www.stuttgarter-zeitung.de/inhalt.luftdaten-in-stuttgart-feinstaub-selber-messen.837ad3fd-d121-4cbe-9d1a-376c98fc1fba.html
+
+    24.02.2016 - messgeräte für jedermann - stuttgarter zeitung
+http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-der-innenstadt-messgeraete-fuer-jedermann.3a60e3e2-7c39-43e3-a304-7e5705210c68.html
+
+    21.03.2016 - dicke luft in stuttgart - swr2
+http://www.swr.de/swr2/programm/sendungen/wissen/wenn-buerger-feinstaub-selber-messen-dicke-luft-in-stuttgart/-/id=660374/did=17135824/nid=660374/18uvbqv/index.html
+
+    23.03.2016 - der kessel soll surren - stuttgarter nachrichten
+http://www.stuttgarter-nachrichten.de/inhalt.film-ueber-radfahren-in-stuttgart-der-kessel-soll-surren.c33bad28-c4f1-46ca-a32a-d5ade6ed8781.html
+
+    30.03.2016 - die stadt als labor - kontext:wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html
+
+    01.04.2016 - die stadt der zukunft - stuttgarter nachrichten
+http://www.stuttgarter-nachrichten.de/inhalt.neue-mobilitaet-die-stadt-der-zukunft.5f104004-4d29-467e-a960-ed1a7f709b92.html
+
+    24.10.2016 - feinstaub messen selbst gemacht - stuttgarter zeitung
+http://www.stuttgarter-zeitung.de/inhalt.keine-offiziellen-messstationen-in-stuttgart-nord-feinstaub-messen-selbst-gemacht.6566661c-8fab-46a2-94d7-cc6ae45ececa.html
+
+    14.11.2016 - landesschau (stuttgarter tüftler haben ein    kostengünstiges feinstaub-messgerät entwickelt):
+http://www.swr.de/landesschau-bw/gesamtsendung-landesschau-baden-wuerttemberg-vom-14/-/id=122182/did=18483230/nid=122182/9fostz/index.html
+
+    teaser kesselrollen:
+    https://vimeo.com/190195157" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S3-B131" style="grid-row:4;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 24</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 24: Bericht von UN Habitat III in Quito (Suppenlochfüller) und Mobilitätslabor Stuttgart öffnen</button><div class="oksp-part"><h4 class="oksp-title">Bericht von UN Habitat III in Quito (Suppenlochfüller) und Mobilitätslabor Stuttgart</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Claus Seibt</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Ausgangslage (Um was geht es in der Session?):
+Habitat 3 Konferenz in Quito im Oktober 2016: New Urban Agenda <a href="https://habitat3.org/" target="_blank" rel="noopener">https://habitat3.org/</a>
+
+&quot;Wir brauchen eine weltweite Verkehrswende&quot; <a href="https://www.kfw-entwicklungsbank.de/Internationale-Finanzierung/KfW-Entwicklungsbank/News/News-Details_358528.html" target="_blank" rel="noopener">https://www.kfw-entwicklungsbank.de/Internationale-Finanzierung/KfW-Entwicklungsbank/News/News-Details_358528.html</a>
+
+BMZ mit neuer Mobilitätsinitiative zur Stadtentwicklungskonferenz in Ecuador <a href="http://www.bmz.de/de/presse/aktuelleMeldungen/2016/oktober/161014_BMZ-mit-neuer-Mobilitaetsinitiative-zur-Stadtentwicklungskonferenz-in-Ecuador/index.jsp" target="_blank" rel="noopener">http://www.bmz.de/de/presse/aktuelleMeldungen/2016/oktober/161014_BMZ-mit-neuer-Mobilitaetsinitiative-zur-Stadtentwicklungskonferenz-in-Ecuador/index.jsp</a>
+
+Lösungsansätze aus dem Mobilitätslabor Stuttgart
+
+Fragen (Welche Fragen / Probleme gibt es)?
+Wirtschaftswachstum verursacht Mobilitätswachstum
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+siehe Präsentation  <a href="http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_OKNRW_PR_Strategien_nachhaltige_Mobilitaetskultur_LoRes.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_OKNRW_PR_Strategien_nachhaltige_Mobilitaetskultur_LoRes.pdf</a>
+
+Video Do it yourself-Feinstaubmessung <a href="https://www.youtube.com/watch?v=8oLCTeCfabU&amp;feature=youtu.be" target="_blank" rel="noopener">https://www.youtube.com/watch?v=8oLCTeCfabU&amp;feature=youtu.be</a>
+<a href="https://www.bleeptrack.de/feinstaub/" target="_blank" rel="noopener">https://www.bleeptrack.de/feinstaub/</a> ?
+<a href="http://www.luftdaten.info" target="_blank" rel="noopener">http://www.luftdaten.info</a>
+<a href="http://opendata-stuttgart.github.io/feinstaub-map/" target="_blank" rel="noopener">http://opendata-stuttgart.github.io/feinstaub-map/</a>
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+Auch im Mobilitätssektor muss das Wachstumsparadigma durch die Entwicklung von Strategien für suffiziente Mobilität überwunden werden.
+
+Links zur Session (Präsentationen, etc):
+PR-Strategien zur Nachhaltigen Mobilitätskultur vom &quot;Büro für Gestalten&quot; <a href="http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_OKNRW_PR_Strategien_nachhaltige_Mobilitaetskultur_LoRes.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_OKNRW_PR_Strategien_nachhaltige_Mobilitaetskultur_LoRes.pdf</a>
+
+Genannte Links:
+Das Future City Lab -   Reallabor für nachhaltige Mobilität Stuttgart <a href="http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html" target="_blank" rel="noopener">http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html</a>
+
+18.03.2015 - Abenteuer Fahrradweg - KONTEXT:Wochenzeitung
+<a href="http://www.kontextwochenzeitung.de/schaubuehne/207/abenteuer-fahrradweg-2794.html" target="_blank" rel="noopener">http://www.kontextwochenzeitung.de/schaubuehne/207/abenteuer-fahrradweg-2794.html</a>
+
+    06.05.2015 - Dicke Luft im Kessel - KONTEXT:Wochenzeitung
+<a href="http://www.kontextwochenzeitung.de/gesellschaft/214/dicke-luft-im-kessel-2870.html" target="_blank" rel="noopener">http://www.kontextwochenzeitung.de/gesellschaft/214/dicke-luft-im-kessel-2870.html</a>
+
+    07.05.2015 - Präsentation von luftdaten.info - re:publica 2015
+<a href="https://www.youtube.com/watch?v=esJpPUaSZjA&amp;feature=youtu.be&amp;t=32m30s" target="_blank" rel="noopener">https://www.youtube.com/watch?v=esJpPUaSZjA&amp;feature=youtu.be&amp;t=32m30s</a>
+
+    07.05.2015 - Hacker wollen Schadstoffe sichtbar machen - Stuttgarter    Zeitung
+<a href="http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-stuttgart-hacker-wollen-schadstoffe-sichtbar-machen.70abd249-a2e7-469e-b627-e0c86a0fda93.html" target="_blank" rel="noopener">http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-stuttgart-hacker-wollen-schadstoffe-sichtbar-machen.70abd249-a2e7-469e-b627-e0c86a0fda93.html</a>
+
+    13.05.2015 - Feine Dosen von Gift - KONTEXT:Wochenzeitung
+<a href="http://www.kontextwochenzeitung.de/gesellschaft/215/feine-dosen-von-gift-2891.html" target="_blank" rel="noopener">http://www.kontextwochenzeitung.de/gesellschaft/215/feine-dosen-von-gift-2891.html</a>
+
+    01.12.2015 - Nicht jeder Weihnachtsbaum ist grün - Stuttgarter    Zeitung
+<a href="http://www.stuttgarter-nachrichten.de/inhalt.aktion-jugendinitiative-bawue-nicht-jeder-weihnachtsbaum-ist-gruen.85217ed4-4daf-494e-8cb2-d7160288ff87.html" target="_blank" rel="noopener">http://www.stuttgarter-nachrichten.de/inhalt.aktion-jugendinitiative-bawue-nicht-jeder-weihnachtsbaum-ist-gruen.85217ed4-4daf-494e-8cb2-d7160288ff87.html</a>
+
+    30.12.2015 - Feinstaub selber messen - KONTEXT:Wochenzeitung
+<a href="http://www.kontextwochenzeitung.de/gesellschaft/248/feinstaub-selber-messen-3349.html" target="_blank" rel="noopener">http://www.kontextwochenzeitung.de/gesellschaft/248/feinstaub-selber-messen-3349.html</a>
+
+    11.01.2016 - Feinstaub selber messen - Stuttgarter Zeitung
+<a href="http://www.stuttgarter-zeitung.de/inhalt.luftdaten-in-stuttgart-feinstaub-selber-messen.837ad3fd-d121-4cbe-9d1a-376c98fc1fba.html" target="_blank" rel="noopener">http://www.stuttgarter-zeitung.de/inhalt.luftdaten-in-stuttgart-feinstaub-selber-messen.837ad3fd-d121-4cbe-9d1a-376c98fc1fba.html</a>
+
+    24.02.2016 - Messgeräte für jedermann - Stuttgarter Zeitung
+<a href="http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-der-innenstadt-messgeraete-fuer-jedermann.3a60e3e2-7c39-43e3-a304-7e5705210c68.html" target="_blank" rel="noopener">http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-der-innenstadt-messgeraete-fuer-jedermann.3a60e3e2-7c39-43e3-a304-7e5705210c68.html</a>
+
+    21.03.2016 - Dicke Luft in Stuttgart - SWR2
+<a href="http://www.swr.de/swr2/programm/sendungen/wissen/wenn-buerger-feinstaub-selber-messen-dicke-luft-in-stuttgart/-/id=660374/did=17135824/nid=660374/18uvbqv/index.html" target="_blank" rel="noopener">http://www.swr.de/swr2/programm/sendungen/wissen/wenn-buerger-feinstaub-selber-messen-dicke-luft-in-stuttgart/-/id=660374/did=17135824/nid=660374/18uvbqv/index.html</a>
+
+    23.03.2016 - Der Kessel soll surren - Stuttgarter Nachrichten
+<a href="http://www.stuttgarter-nachrichten.de/inhalt.film-ueber-radfahren-in-stuttgart-der-kessel-soll-surren.c33bad28-c4f1-46ca-a32a-d5ade6ed8781.html" target="_blank" rel="noopener">http://www.stuttgarter-nachrichten.de/inhalt.film-ueber-radfahren-in-stuttgart-der-kessel-soll-surren.c33bad28-c4f1-46ca-a32a-d5ade6ed8781.html</a>
+
+    30.03.2016 - Die Stadt als Labor - KONTEXT:Wochenzeitung
+<a href="http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html" target="_blank" rel="noopener">http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html</a>
+
+    01.04.2016 - Die Stadt der Zukunft - Stuttgarter Nachrichten
+<a href="http://www.stuttgarter-nachrichten.de/inhalt.neue-mobilitaet-die-stadt-der-zukunft.5f104004-4d29-467e-a960-ed1a7f709b92.html" target="_blank" rel="noopener">http://www.stuttgarter-nachrichten.de/inhalt.neue-mobilitaet-die-stadt-der-zukunft.5f104004-4d29-467e-a960-ed1a7f709b92.html</a>
+
+    24.10.2016 - Feinstaub messen selbst gemacht - Stuttgarter Zeitung
+<a href="http://www.stuttgarter-zeitung.de/inhalt.keine-offiziellen-messstationen-in-stuttgart-nord-feinstaub-messen-selbst-gemacht.6566661c-8fab-46a2-94d7-cc6ae45ececa.html" target="_blank" rel="noopener">http://www.stuttgarter-zeitung.de/inhalt.keine-offiziellen-messstationen-in-stuttgart-nord-feinstaub-messen-selbst-gemacht.6566661c-8fab-46a2-94d7-cc6ae45ececa.html</a>
+
+    14.11.2016 - Landesschau (Stuttgarter Tüftler haben ein    kostengünstiges Feinstaub-Messgerät entwickelt):
+<a href="http://www.swr.de/landesschau-bw/gesamtsendung-landesschau-baden-wuerttemberg-vom-14/-/id=122182/did=18483230/nid=122182/9fostz/index.html" target="_blank" rel="noopener">http://www.swr.de/landesschau-bw/gesamtsendung-landesschau-baden-wuerttemberg-vom-14/-/id=122182/did=18483230/nid=122182/9fostz/index.html</a>
+
+    Teaser Kesselrollen:
+    <a href="https://vimeo.com/190195157" target="_blank" rel="noopener">https://vimeo.com/190195157</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp16-slot-2-1500"><h4 class="oksp-slot-h" id="oksp16-slot-2-1500" style="grid-row:5;grid-column:1"><span>15:00</span><small>Uhr</small></h4><article class="oksp-card" id="oksp16-s25" data-id="s25" data-lane="1" data-tags="" data-notes="1" data-search="session 25 gis (grafische informationssysteme) besser vernetzen jörg werbeck verlauf / inhalte der session
+
+- geoportale oder gis sind begrenzt und nicht kooperativ
+- beispiele: regionalbebauungspläne
+- www.geoportal.nrw
+- regionalplan auf der seite der bundesregierung:
+- http://www.brd.nrw.de/planen_bauen/regionalplan/regionalplanfortschreibung.html
+- wtf-url des wuppertaler geoportals:
+- http://geoportal.wuppertal.de/deegree/invoke.jsp
+- openstreetmap (osm)
+- www.kartenkarte.org
+- http://overpass-turbo.eu
+- geo json
+- muss es nicht von der verwaltung aus in osm gepusht werden?
+- wms ist die beschreibung einer serviceschnittstelle
+- im prinzip sammeln firmen die geo-daten, die dann nicht mehr offen sind
+- nur sehr spezielle datensätze werden noch von den städten selbst gesammelt
+- es gibt dann nutzungsverträge
+- eigentümerrecht
+- es gibt keinen geo-service der kommunen mehr
+- osm ist immer der badguy
+- ungenau
+- da können falsche daten eingebracht werden
+- etc. pp
+- trotzdem brauchen es alle
+- verschlagwortung!
+- bei der uni münster wird auch geo-mathematik studiert.
+- der einfache mitbürger muss mitgenommen werden. karten können da gut helfen.
+www.opengeospatial.org
+
+ausgangslage (um was geht es in der session?)
+veschiedene behörden unterschiedliche geoportale / gis lösungen" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S4-B127" style="grid-row:5;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 25</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B127</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 25: GIS (Grafische Informationssysteme) besser vernetzen öffnen</button><div class="oksp-part"><h4 class="oksp-title">GIS (Grafische Informationssysteme) besser vernetzen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Jörg Werbeck</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Verlauf / Inhalte der Session
+
+- Geoportale oder GIS sind begrenzt und nicht kooperativ
+- Beispiele: Regionalbebauungspläne
+- www.geoportal.nrw
+- Regionalplan auf der Seite der Bundesregierung:
+- <a href="http://www.brd.nrw.de/planen_bauen/regionalplan/regionalplanfortschreibung.html" target="_blank" rel="noopener">http://www.brd.nrw.de/planen_bauen/regionalplan/regionalplanfortschreibung.html</a>
+- WTF-URL des Wuppertaler Geoportals:
+- <a href="http://geoportal.wuppertal.de/deegree/invoke.jsp" target="_blank" rel="noopener">http://geoportal.wuppertal.de/deegree/invoke.jsp</a>
+- OpenStreetMap (OSM)
+- www.kartenkarte.org
+- <a href="http://overpass-turbo.eu" target="_blank" rel="noopener">http://overpass-turbo.eu</a>
+- GEO JSON
+- Muss es nicht von der Verwaltung aus in OSM gepusht werden?
+- WMS ist die Beschreibung einer Serviceschnittstelle
+- Im Prinzip sammeln Firmen die Geo-Daten, die dann nicht mehr offen sind
+- Nur sehr spezielle Datensätze werden noch von den Städten selbst gesammelt
+- Es gibt dann Nutzungsverträge
+- Eigentümerrecht
+- Es gibt keinen Geo-Service der Kommunen mehr
+- OSM ist immer der Badguy
+- ungenau
+- da können falsche Daten eingebracht werden
+- etc. pp
+- Trotzdem brauchen es alle
+- Verschlagwortung!
+- Bei der Uni Münster wird auch Geo-Mathematik studiert.
+- Der einfache Mitbürger muss mitgenommen werden. Karten können da gut helfen.
+www.opengeospatial.org
+
+Ausgangslage (Um was geht es in der Session?)
+Veschiedene Behörden unterschiedliche GeoPortale / GIS Lösungen</div></details></article><article class="oksp-card oksp-card--empty" id="oksp16-s26" data-id="s26" data-lane="2" data-tags="" data-notes="0" data-search="session 26 was wird der nachfolger von „wo ist markt“ für 2017" data-pad="https://unserpad.de/p/OKNRW2016-Tag2-S4-B131" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 26</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B131</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Sonntag, 15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 26: Was wird der Nachfolger von „Wo ist Markt“ für 2017 öffnen</button><div class="oksp-part"><h4 class="oksp-title">Was wird der Nachfolger von „Wo ist Markt“ für 2017</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article></section>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp16-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp16');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp16-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp16-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    if(mt)mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp16-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp16-s5 */
+    if(/^#oksp16-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

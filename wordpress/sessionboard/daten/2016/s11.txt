@@ -1,0 +1,41 @@
+Ausgangslage (Um was geht es in der Session?):
+
+Chatbot's
+Kumpel Krefeld (Vorführung Konzept Chatbot)
+
+Fragen (Welche Fragen / Probleme gibt es)?
+
+Nimmt der Chatbot Arbeitsplätze weg?
+
+- Unterstützt Supportkräfte bei der wegnahme von unnötigen Daten
+- Schafft Arbeitsplätze durch das Füttern des Bots
+- Blick zur Industrialisierung => Ist das wirklich der Job, der ein Mensch will?`Glückliche Fließbandarbeit?
+- Verlagerung von Arbeitsplätzen
+- Verständnis von Slang
+
+Lernquellen:
+    - Chat selber (anonymisiert)
+    - Microsoft mag den Holocaust (Wie schnell kann man eine KI vom Bösen überzeugen? Schutzmechanismen?)
+    => Verwaltungsbots lesen den Satzbau und generieren nicht den Text basierend auf Input
+
+Datenquellen / Intents:
+    - Wetter
+    - Knöllchen / Parkinformationssysteme
+    - Kitas
+    - Anträge
+    - Parkapp
+    - Arbeitsamt
+
+Großes Thema: Datenschutz
+    - Inhaus / Mittelmann
+
+Zu komplexe Fragestellungen
+
+Optional:
+Name: oknrw_chatbot_6513.zip
+Größe: 287051024 Bytes (273 MB)
+CRC32: 59F627DD
+CRC64: 4986264AD5687E2A
+SHA256: D02C8EF297D652D7C8F76226CF30AB712D9700FEF1A11207E3D1F86EF5A6A1DE
+SHA1: E3CBE68A1AD8C4C14DCC8E4A0F4C5CE72CCC2BE2
+https://drive.google.com/file/d/0B6Bnohn99BfaeGhwQUUya1pKOGc/view?usp=sharing

@@ -1,0 +1,18 @@
+Links zur Session (Präsentationen, etc):
+    http://www.cyclehack.com/
+    http://codefor.de/blog/cyclehack
+    https://www.flickr.com/photos/133359143@N04/sets/72157654215552504/
+    http://cyclehack-wuppertal.de/
+    http://talradparken.kartenkarte.org/
+    https://www.facebook.com/CycleHackStuttgart/
+    http://cyclehackberlin.de/2016/06/30/rueckblick.html
+    https://github.com/stefanw/verkehrsunfallstatistik
+    https://github.com/croepke/berlinbikebot
+    http://www.cyclehack.com/catalogue/smartdynamo/
+    http://halbrad.de/
+http://www.rp-online.de/nrw/staedte/duesseldorf/duesseldorf-app-erfasst-beliebteste-rad-routen-aid-1.5902250
+https://github.com/codeforfrankfurt/CycleFrankfurtAndroid
+
+Fahrräder in Köln:
+https://tom.cologne.codefor.de/kvbrad/
+https://github.com/codeforcologne/kvbrad

@@ -1,0 +1,65 @@
+Ausgangslage (Um was geht es in der Session?):
+## Standardisierung bei Mobilitätsdaten im eGovernment
+## Datenquellen von Mobilitätsddaten
+
+Fragen (Welche Fragen / Probleme gibt es)?
+## Kein Standard, oder doch?
+Standard: Datex2
+Europäischer Mobilitätsmartkplatz mit Fax anmelden
+XML, LCL man arbeite mit Offsets die geroutet werden müssen
+
+##Daten für Standorte von Ladesäulen
+Keine wirkliche Datenschnittstelle
+- Open InterCharge Protocol (OICP, SOAP/XML), von Hubject, kann auf deren Webseite runtergeladen werden. Frei, aber seltsame AGBs und Dokumentation eher mäsig.
+- Open Clearing House Protocol (OCHP, SOAP/XML), von Ladenetz/SmartLab/e-Clearing/et.al, https://ochp.eu. Frei, Issues auf GitHub, aber keine echter offener Entwicklungsprozess.
+- Open Charge Point Interface (OCPI, HTTP/JSON), von div., https://github.com/ocpi. Frei, Issues auf GitHub, aber keine echter offener Entwicklungsprozess.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+##Gutes Beispiel Zürich - Baustellen
+Umgesetzt mit Geo json
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+##Was kommt in NRW
+Daten werden mehr oder weniger interpretierbar sein
+Bai Baustellen z.B. Timeslider (Anfang und Ende der Baustelle)
+
+##Beispiel Düsseldorf
+
+##Mobilität finden
+Beitrag vom letzen Hackathon
+Wie kommt man an Daten?
+1. API
+2. Scrapen
+Viele lokale Anbieter wie z.B. Stadtmobil, Next Bike, Greenwheels, DB Bikesharing, freies Lastenrad sind dabei
+
+##Feature Fetcher
+##Overpass API
+
+##Standards für Daten
+Überall Datenportale, überall andere Struktur
+Geodaten, Koordinatensysteme
+
+##Etrs89
+Inspire konform
+
+##Roundtable Open Data, Datenschutz geleitet von Andre Carfier, Timo Wandhöfer?
+Innenministerium, Open NRW, Versicherungs-, Beratungs-, Geowirtschaft und MInisterium für Verkehr, Bauen und Wohnen
+
+##Ansatz mCloud
+
+##OSM Routing
+- https://graphhopper.com
+
+##Live-Stau-Daten sollen jetzt auch veröffentlicht werden
+
+##Zwei Applications weiter entwickeln
+1. mobil-bei-uns.de
+2. ?
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+##Satellitendaten von Copernicus
+DLR arbeitet mit Codefor.de
+
+Links zur Session (Präsentationen, etc):
+    mobil-bei-uns.de
+Was kann Wissenschaft mit Open Transport Data anfangen? @iRail hat eine Publikationsliste https://hello.irail.be/publications/
