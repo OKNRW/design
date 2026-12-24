@@ -2499,6 +2499,75 @@ body.single-post .the_content_wrapper > blockquote {
   background: var(--ok-bg-mint);
 }
 
+body.single-post .the_content_wrapper > blockquote p {
+  margin: 0;
+  font: 600 var(--ok-font-size-h4) / 1.4 var(--ok-font-headline);
+  color: var(--ok-text-primary);
+}
+body.single-post .the_content_wrapper > blockquote cite {
+  display: block;
+  margin-top: var(--ok-space-3);
+  font: italic 400 var(--ok-font-size-klein) / 1.4 var(--ok-font-body);
+  color: var(--ok-text-secondary);
+}
+body.single-post .the_content_wrapper > figure {
+  margin-inline: 0;
+}
+body.single-post .the_content_wrapper > figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--ok-radius-lg);
+}
+body.single-post .the_content_wrapper > figure figcaption {
+  margin-top: var(--ok-space-2);
+  font: 400 var(--ok-font-size-klein) / 1.4 var(--ok-font-body);
+  color: var(--ok-text-secondary);
+}
+/* Tabellen im Beitrag (Entscheidung 93): linksbündig, Zeilen mit feiner Linie, erste Spalte ohne Umbruch. */
+body.single-post .the_content_wrapper > table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--ok-font-size-fliesstext);
+  line-height: 1.5;
+}
+body.single-post .the_content_wrapper > table :is(th, td) {
+  padding: var(--ok-space-3) var(--ok-space-4) var(--ok-space-3) 0;
+  border: 0;
+  border-bottom: 1px solid var(--ok-border-subtle);
+  text-align: left;
+  vertical-align: top;
+  background: none;
+}
+body.single-post .the_content_wrapper > table thead th {
+  font-weight: 700;
+  border-bottom-width: 2px;
+}
+body.single-post .the_content_wrapper > table tbody th {
+  font-weight: 700;
+  white-space: nowrap;
+}
+@media (max-width: 767px) {
+  body.single-post .the_content_wrapper > blockquote {
+    padding: var(--ok-space-4);
+  }
+  body.single-post .the_content_wrapper > blockquote p {
+    font-size: var(--ok-font-size-fliesstext);
+  }
+  body.single-post .the_content_wrapper > table thead {
+    display: none;
+  }
+  body.single-post .the_content_wrapper > table :is(tr, th, td) {
+    display: block;
+    padding-right: 0;
+  }
+  body.single-post .the_content_wrapper > table tbody th {
+    padding-bottom: 0;
+    border-bottom: 0;
+    white-space: normal;
+  }
+}
+
 /* 4.4 Leere Bereiche von Betheme ausblenden; die Autorenzeile kommt aus inc/beitrag.php. */
 body.single-post .section-post-footer:not(:has(a)),
 body.single-post .section-post-related:not(:has(.post-related)),
