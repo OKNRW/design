@@ -1,0 +1,38 @@
+Refugee-Hackathon-Vorbereitung
+
+Praxisbezug?
+
+Minderjährige (unbegeleitete) Flüchtlinge
+
+Vier Hauptbereiche: Verlässliche Zahlen, Familienzusammenführung, Übersetzungen mit Sprachausgabe, Volunteerkoordination
+
+Bedarf an zentralen Datenbanken, aktuellen Zahlen (aus dem Bereich der Politik)
+
+Unperfekthaus: Kleinanzeigen mit Übersetzungen -> gutes Projekt
+
+Suchtdienste: verlorene Verwandte, Kontaktaufnahme
+DRK-Suchdienst langwierig, schwierig
+-> als geschlossenes Projekt (wegen Datenschutz)
+
+Übersetzungen: Mit aussprechen, Crowdsourcing für die Sounddatei (Analphabeten)
+Speech-to-Text, Text-to-Speech
+
+Sprachen und Dialekte, die in den üblichen Apps noch nicht vertreten sind
+
+Helferkoordination: Balkan, zwei Tools: Twitter / Refugees-Welcome-Map mit allen Punkten
+
+-> Appentwicklung
+
+Tools der UN verwenden? Sahana-Eden und Crisis Cleanup (beides OpenSource)
+Professionelle und freiwillige Strukturen zusammen
+
+Problem von Trolling / Falschinformationen, etc.
+
+Einerseits "Reputation-System" (wie bei eBay) bzw. Leute melden, andererseits im Extremfall Projekte/Orte mit Admins, die Leute erst freischalten müssen
+
+Tools, die man vielleicht verwenden kann:
+    http://www.bedarfsliste.de/
+    https://engelsystem.de/
+    https://github.com/coders4help/volunteer_planner (Django)
+
+http://unserpad.de/p/OKNRWrefugeehackathon2015

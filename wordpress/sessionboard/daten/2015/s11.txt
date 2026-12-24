@@ -1,0 +1,42 @@
+Verlauf / Inhalte der Session
+
+Ausgangslage (Um was geht es in der Session?): Diskussionsgegenstand war die Frage der konkreten Datenlage von Kommunen. Gefragt war nach Einwohnerzahl, Bundesland und AGS (Verteilschlüsselnummer für die Kommune)
+Gefragt war auch nach der neuen Kennung von UTC, Europäische Codierung, gekoppelt mit Geodaten.
+
+Fragen (Welche Fragen / Probleme gibt es)?
+Ausgangsfrage war, wie man Daten über Kommunen bekommen kann.
+Hinweis auf den Wegweiser-Kommune.de der Bertelsmann Stiftung. Das ist ein Datenportal für alle Kommunen mit mehr als 5.000 Einwohnern, es liefert rund 130 Indikatoren für die Steuerung von Kommunen bezüglich der Schwerpunkte Demographischer
+Wandel, Bildung, Finanzen, Integration, Soziale Lage. Sowie eine Clusterung nach 9 Demographietypen und auch konkrete Handlungsempfehlungen in den jeweiligen Themenfeldern. Außerdem gibt es eine Bevölkerungsvorausberechnung für 2030.
+Die Datengrundlage wird im Wegweiser genau erklärt, auch die MEthode, die Daten stammen aus den Stat. Landesämtern sowie aus dem Statistischen Bundesamt.
+http://www.wegweiser-kommune.de/
+
+Kritisch diskutiert wurde die Frage, wer die Daten liefert und ob die Stiftung nicht auch Interessen des Konzerns Bertelsmann vertritt.
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Lösungen ergaben sich daraus, dass jeder das Tool Wegweiser nutzen kann.
+Ideen waren noch Daten in Realtime hinzuzufügen, um kommunal auch quartiersscharf steuern zu können.
+Open Source war Thema
+Bürgerportale mit Karten versehen
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+Input gegeben hat Christopher Kraft.
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+Diskutiert wurde die Schulentwicklung und verschnitten mit echten Daten , welche Kinder wohnen in welchem Alter in welcher Straße.
+Problematisiert wurden die Standards in den Verwaltungen, es gibt zu viele davon.
+Auf der anderen Seite gibt es nur wenige Anbieter, die dann darauf aus sind, möglichst immer Anbieter zu bleiben.
+Ergebnis: wir brauchen einheitliche Standards, das ist aber gegen die Interessen von Anbietern
+ein Geschäftsmodell sei es, dass Kommunen viele Systeme bewältigen müssen "Lockinhalte"
+explizit diskutiert wurden die Lizenzen von SAP und die Umstellung von Kameralistik zu Doppik
+über Twitter kam ein Link zur Schulstatitstik von [Name entfernt] aus der Stadt Moers, die hier Daten zur Verfügung stellen
+
+https://www.offenesdatenportal.de/dataset/schulstatistik-fur-das-schuljahr-2013-14
+
+Bezogen auf Steuerung von Schulpolitik durch Daten wurde auch diskutiert, dass die Kommunen an zu viele Weisungen gebunden sind, etwa bei der
+Umwidmung von Schulen, da besondere Standards und Ausstattungen vorgehalten werden müssen
+
+Wir sind vom eigentlichen Thema "was braucht es für Daten für Städte/EInwohner" abgewichen, haben aber anhand einiger Beispiele deutlich gemacht, wie
+wichtig Daten zur Steuerung konkret vor Ort sind.
+
+Genannte Links:
+Politik bei uns
+OpenParl.

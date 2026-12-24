@@ -1,0 +1,79 @@
+12:00-13:00 Raum B-222
+
+Expertennetzwerk auf Landesebene
+
+Online-Konsultation, inzwischen geschlossen, um Eckpunkte und evtl. Teilnehmer zu finden. Auch: Was brauchen wir eigentlich? *WIE* vernetzt man die Menschen im Expertennetzwerk? Twitterhashtag? E-Mail-Liste? Irgendwie Anders-Digital? Wie bekommt man da "leben" rein?
+
+Idee (Teilnehmer): #openNRW auf Twitter, Wiki als gemeinsame Wissenbasis, Vor-Ort-Veranstaltung
+
+Frage (T): Welche Beteiligung ist überhaupt gewünscht?
+
+Wunsch (T): Menschen, die sich selbst nicht für Experten halten, im Expertennetzwerk integrieren.
+
+Anregung (T): Online-Beteiligung bringt wenig
+
+Anregung (T): Publikationen, die gedruckt werden, hat eine größere Aufmerksamkeit als "Auf Twitter". Das ist aber eine Generationsfrage.
+
+Anregung (T): Wir dürfen nicht auf diesen gedruckten Pfad einschwenken, der wird nach und nach verschwinden.
+
+Anregung (T): Vor-Ort-Veranstaltungen: Man spricht die Leute anders an, hat eine andere Verbindlichkeit.
+
+Wunsch (T): Da hin gehen, wo die Menschen sind.
+
+Anregung (T): Ein Netzwerk bilden, um OpenData-Treibern/Machern hilfe bieten.
+
+Frage (T): Wer soll die Zielgruppe dieses Expertennetzwerks sein? Die Haltung des "Hilfesuchenden" darf das Ergebnis nicht abmildern.
+
+Anregung (T): Es muss gute Beispiele liefern, dass es eine Sogwirkung erzeugt.
+
+Anregung (T): Ein Expertennetzwerk aus kommunalen OpenData-Machern? "Das ist mir zu wenig." - Kontaktbörse sein, Kontakt zur Community, Wissenschaft, Firmen, zur Landesverwaltung.
+
+Anregung (T): "Wir sind schon alle Experten, aber wir haben auch die Community - die ist auch Experte"
+
+Ein Netzwerk für OpenGov oder nur für OpenData?
+
+Fragen wie "Wie komme ich an ein CoderDojo" klären.
+
+Wann findet wo, was statt.
+
+"Die Leute da abholen, wo sie sind" - Vor dem Hintergrund, dass NRW **echt** groß ist.
+
+Das Land sollte in der Fläche die "kleinen Kommunen" helfen und mit der "Fahne" wehen. "Roadshow OpenNRW"
+
+Streamen, Paralleltreffen, nur Initialstärtung geben
+
+Ist OpenNRW überhaupt bekannt? Kennt "Die Bürgerschaft" das überhaupt?
+
+Welche Personen sollen Vor-Ort sein?
+  - Jemand, der sich auskennt!
+
+Nachhaltig sein, nicht nur "einmal" irgendwo hin, sondern langfristig was schaffen
+
+"Die kommunale Politik kennt sich mit oGov nicht aus." - Das Land arbeiten über verschiedene Wege beim Thema OpenNRW mit den Kommunen zusammen.
+
+Damit das OpenGov-Expertennetzwerk-Netzwerk funktioniert sollte die Geschäftsstelle dieses mit Werkzeugen und Service unterstützen, z.B.
+- Terminkalender für alle fachlich relevanten Events
+- OER-Tool á la http://www.enfolio.de/enfolio  der @EANRW >>> Intro-Film anschauen
+- Kurzprofile der Experten á la KressKöpfe http://kress.de/kresskoepfe/updates.html
+- Wiki
+- Videothek
+- Open Societal Innovation Toolbox http://www.tosit.org
+- Webinare, z.B. zu Open Data mit engem thematischem Fokus, um gezielt neue Akteure über einen fachlichen Ansatz (z.B. Bildung, Luftreinhaltung, öffentliche Beschaffung) anzusprechen und heranzuführen.
+- internationalen Austausch organisieren
+Data User Group Meetings http://www.wprdc.org/event/data-user-group-meeting-environmental-justice/
+- Community Manager, der das OpenGov-Ecosystem zusammen und in Bewegung hält sowie immer wieder Anstöße zur Weiterentwicklung gibt
+- eLearning http://www.europeandataportal.eu/en/content/training-library/elearning oder so > Check @schoolofdata's Data Fundamentals course to slowly start with data literacy: http://schoolofdata.org/courses/#DataFundamentals
+Super Übersicht und sehr hilfreich - Die #opendata Werkstatt mit Tipps/ Tricks von @OpenDataZurich: https://www.stadt-zuerich.ch/portal/de/index/ogd/werkstatt.html
+Open Data Governance-Wiki http://thegovlab.org/wiki/Open_Data_Governance:_Pushing_Data_Out (Open Data Governance Is Key to Building a Smart City https://www.gartner.com/doc/3124418/open-data-governance-key-building)
+Vorbild IoT Austria - The Austrian Internet of Things Network (@iotaustria, @iotdornbirn, @iotgraz, @iotleoben, @iotlinz, @iotinnsbruck, @iotklagenfurt, @iotsalzburg, @iotvienna)
+IoT Austria (www.iot-austria.at) ist ein sehr erfolgreiches Projekt des gemeinnützigen non-profit Vereines OSDOMOTICS (www.osdomotics.com). Wir betreiben mittlerweile an acht Standorten in Österreich eigene IoT Gruppen, die teilweise monatliche IoT Talks und IoT Workshops anbieten. Zudem haben wir in diesem Jahr mit dem #gide2015 GLOBAL IOT DAY EVENT im April und dem #taid2015 THE AUSTRIAN IOT DAY im November zwei der größten Events zum Thema Internet der Dinge und Industrie 4.0 auf die Beine gestellt. Die Resonanz ist gewaltig gewesen und wir sind auf über 3.000 Personen gewachsen.
+
+Das Expertennetzwerk könnte auch eine Hebammenfunktion zur Gründung einer OpenData-Kooperative/Genossenschaft á la http://opendataservices.coop/ übernehmen.
+Dutch cities collaborate on Open and Agile Smart Cities https://www.fiware.org/2015/11/30/dutch-cities-collaborate-on-open-and-agile-smart-cities/
+
+Was spricht für Twitter?
+Warum und wie als Lehrer twittern? http://bobblume.de/2014/10/04/warum-und-wie-als-lehrer-twittern/
+
+The importance of connecting with local communities http://www.geosmartcity.eu/wp-content/uploads/2015/08/10_Open_Data_in_Gent_Thimo_Thoeye_UDMS_GSC.pdf
+
+Build great partnerships: use our InnovationTool worksheet to plan how to with partners http://bit.ly/1Si84Wx

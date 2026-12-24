@@ -1,0 +1,33 @@
+Verlauf / Inhalte der Session
+
+Ausgangslage (Um was geht es in der Session?): Was ist Regional-Wiki?
+
+Fragen (Welche Fragen / Probleme gibt es)? Regionallokale Interessen werden bei Wikipedia selber nicht geduldet, da keine übergeordnete Relevanz für die Allgemeinheit gegeben sei.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)? Stadtwikis bilden.
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse Welche Plattformmodelle sind möglich? Privat (z.B. Einzelpersonen), Öffentlich (Vereine, Kommunen, Presse) Vernetzungen zwischen Medien (öffentliche Archive).
+
+- Je kleiner das Projekt (z. B. durch eine Einzelperson) desto höher die Wahrscheinlichkeit, dass das Projekt wieder eingeht.
+
+- Wichtig ist eine nachhaltige Gestaltung (z. B. Wissenerhalt) statt reine Themenprojekte.
+
+- Einfache Installation via USB-Stick, Festplatte, Webapplication.
+
+- Sehr viel Eigeninitiative gefragt – Wikis sind keine Selbstläufer aber ab einer bestimmten Größe kann sich eine gewisse Dynamik entwickeln.
+
+- Strukturpflege ist wichtig. Daten müssen kontinuierlich kategorisiert werden.
+
+- "Negative" Eingaben bisher ausgeblieben - keine Erfahrung. Offen bleibt daher die Frage, in wie fern der Ausschluss eines Autors oder eines Beitrages zu juristische Verfahren führen können.
+
+- Tools/Applications zur Umsetzung von Stadtwikis sind bei den gängigen Wikiplattformen verfügbar -  müssen aber selber abgerufen werden.
+
+- Kommunen selber führen Wikis nur selten ein, die Entstehungen kommen überwiegend durch Vereine und Einzelpersonen zu stande. In Österreich ist dies anders – die Stadt Wien als Beispiel gestaltet Wiki im großen Stil, da z.B. die Stadtarchive für Wiki geöffnet sind und entsprechende  Dokumente regelmäßig eingepflegt werden.
+
+- In Wuppertal gab es seit 2009 fünf Versuche Wikis einzuführen – Vier sind mittlerweile gestorben.
+
+Links
+
+Genannte Links: www.aw-wiki.de als Beispiel über eine Regionalwiki

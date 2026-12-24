@@ -1,0 +1,118 @@
+Ausgangslage (Um was geht es in der Session?):
+    2014/15 gab es in der Provinz Nord-Holland ein Program ("Noord-Holland Slimmer met open data") wo 9 Gemeinden mit der Provinz während 15 Monaten versucht haben open data als Verwaltungsinstrument ein zu setzen, und damit mehr/andere Beteiligten zu erreichen. Vortrag über wie es lief, was klappte, was nicht. Nachher Diskussion was davon in NRW wiederverwendbar ist.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Gemeinden zusammen mit der Region open data aufsetzen - Zu viel "Arbeit" für kleine Verwaltungen / Organisationen
+Daten über das was die Gemeinde tut sind interessant und nicht nur Daten darüber was die Gemeinde weiss
+Wer hat noch Daten über uns? Regionale oder Landesdaten können auch eingespeißt werden
+opendatamaker.nl
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+Lokale Verwaltungen sehen in Open Data keine Motivation wenn es nur um wirtschafliche Effekte oder Transparaenz  geht.  . Ändert das meine Handlungsperspektive? Kann ich irgendwas verändern, wenn ich die Daten habe?
+Transport of London hat ihre Daten veröffentlich und 5000 Leute haben diese Daten genutzt, so dass Transport of London keine eigene App mehr macht, da alle Bedürfnisse abgedeckt sind.
+Durch OpenData werden neue Stakeholder an den Tisch geholt. Dadurch
+Bei Open Data ist der Begriff Open wichtiger als der Begriff Data. Und wenn man serioese Fragen angehen will muss man auch serioese Daten oeffnen.
+"Eine Stadt wie Amsterdam kann sich nicht mit dem Veröffentlichen von Bäumen zufrueden geben."
+
+Man muss die richtigen Fragen stellen und dann klar machen, warum man dafür Daten braucht.
+Herrausfinden, was die "LowHangingFruits" sind.
+
+Auf Provinzebene in Nordholland liegen rd. 2.500 Datensätze vor, die im Grunde für eine Datenanaylse zur Verfügung stehen.
+3 Mio. Einwohner und 51 Gemeinden. Ein Fundus.
+
+Vorgehen Provinz Nord-Holland
+
+- Daten-Inventur (2200+ Datensaetze, davon 1800 publizierbar, rund 400 bereits Open, dient zur Identifizierung der Low-Hanging-Fruit und um Reihenfolge des Publizierens zu entscheiden.)
+- Interviews mit lokalen Stakeholdern. Finden wir 1-2 Leute innerhalb der Gemeine, die das mit uns angehen möcht
+- en
+- Dadurch 9 Gemeinden, die das mitmachen wollten
+- All diese Gemeinden haben gesagt: Für uns ist Open Data nichts, dazu sind wir zu klein, das ist doch nur fuer Amsterdam interessant, aber wenn die Provinz das macht wird das anders (Amsterdam liegt auch darin). Für die ganze Region machte das dann mehr Sinn.
+
+Resultate
+- Open Data wurde ein normales Instrument der Verwaltung
+- Neue Stakeholder wurden identifiziert.
+- Daten publiziert und benutzt
+- Rundum relevante Themen fuer die Verwaltung
+
+Workflow
+- Wer ist innerhalb der Gemeinde daran interessiert, welche Themen spielen.
+- Welche Daten publizieren wir denn?
+- Externe Beteiligten aufindig machen und zum Gespräch einladen
+
+Es gab regelmässige Meetings zur Planung. Iterativer Prozess
+
+Interne Phase:
+
+- Support finden: Wer hat die politische Rückendeckung, wer hat Interesse etc. Woran arbeitet ihr, was ist spann
+end, möchtet ihr mit Daten irgendwas machen.
+- Wichtig ist es, die Change Agents zu finden, sonst machen nur Leute mit, die mitmachen wollen, damit es scheit
+ert.
+- Jede Abteilung hat so einen Change Agent in sich, es gilt diese ausfindig zu machen. Finde das "blaue Hemd".
+
+Die meisten Daten, die die Gemeinden hatten, waren Daten, was die Gemeinde weiss (wo sind Strassen, Mülleimer etc.). Nicht vorhanden sind Daten darüber, was die Gemeinde tut. Das war versteckt in Planungsdokumenten etc.
+
+Es war sehr schwierig, zu einzelnen Datensätzen zu kommen. Teilweise kommen die aus verschiedenen Datenbeständen
+ usw. Excel auch unspannender als das eigentliche Thema.
+
+Sie haben dann Workshops gemacht über Data Awareness. Die meisten Beamten haben gar nicht mit den Daten gearbeit
+et, wussten tw. nicht mal, dass diese Daten innerhalb der Gemeinde überhaupt existieren. Haben Beamte dann mit V
+ermessungsgeräten auf die Strasse geschickt, um zu erkennen, woher die Daten kommen.
+
+Danach hat man darüber gesprochen, welche Daten es gibt und wie sie verknüpft sind. Mit wem redest Du schon usw.
+
+Man hat Instrumente geliefert, damit Beamte entscheiden können, ob die gelieferten Datensätze auch öffentlich ge
+macht werden könnten.
+
+Danach galt es, die ganzen Bedenken der Mitarbeiter zu zerstreuen. Sie haben eine Liste gemacht und wie man dies
+e bewältigen kann. Die Ängste sind dabei meist, dass mehr Arbeit durch die Publizierung hat. Diese Bedenken muss
+ man beachten und kanalisieren.
+Es gibt immer 50 Schattierung von "Nein".
+
+Tipp: Die Daten durften schon herausgegeben werden, wichtig ist, die folgenden Wege nicht nur über den Datenerheber zu organisieren,
+sondern auch die Kommunikation und den Rückfluss aus der Bürgerschaft dazu über richtige "Kommunikationswege" zu organisieren, damit
+die Datenerheber diese Aufgabe nicht auch noch leisten müssen, das meistens mit Ängsten/Eskalationssorgen verbunden ist.
+
+Publizierung
+
+Publiziert wurde in verschiedenen Formen, sei es über github oder das eigene CMS. Sie haben auch weitere Datensä
+tze über die Stadt gesucht und veröffentlicht, die nicht direkt von ihr selbst standen.
+
+Andere Städte haben CKAN genutzt und darüber einen Viewer gebaut mitsamt Feedback-Button.
+
+Die Datenhalter selbst waren nicht in der Lage, die richtigen Metadaten einzutragen. Das haben sie versucht zu unterstützen durch http://openmetadatamaker.nl
+
+Es gibt dadurch auch immer den Link zum zentralen nationalen Register.
+
+Nicht jeder der Teilnehmer hat schlussendlich Daten veröffentlicht.
+
+Es gab ein gemeinschaftliches Thema der Provinz: Finanzielle Transparenz via http://openspending.nl
+
+3. External
+Wie findet man externe Stakeholders? Events veranstaltet, auch die Lokalzeitung berichtete. Wichtig war es, dass jeder auf der gleichen Ebene war, kein Bürger/Behörde-Verhältnis.
+Bürger nach Datenwünschen gefragt. Bürger hatte konkrete ideen welche Daten er möchte und was er damit machen kann. Vorher gab es den Kontakt mit der Gemeinde nicht, erst duch die Veranstaltung kontakt hergestellt.
+Es wurden Bürger eingeladen - nicht nur IT-Spezialisten. Für die Gemeinden war diese Art der kommunikation besonders am anfang ungewohnt. Doch genau hieraus sind konkrete Bedarfe und Anwendungswünsche entstanden.
+Beispiele des Kutschenfahrers, der nach neuen Wegen für Touristenfahrten gesucht hat sowie die Kindergärtnerin, die nach Datenlage für Kinderbetreuung gefragt hat.
+
+5 Teilnehmer publizieren nun in normalen Prozessen Daten. Es wurden neue Stakeholders gefunden. Doch wurde die Datennutzer nicht wirklich gebildet. Es wurde in nationalen Apps angewendet.
+
+Alle Erfahrungen wurden auch geschrieben: http://www.noord-holland.nl/web/Projecten/NoordHolland-Slimmer/Toolbox-Open-Data.htm
+
+In der Provincie Groningen kommuniziert das Provinciebestuur mit Baufirmen (zB für Straßebbauprojekte) nur über OpenData. Dadurch gehört OpenData in den normalen Workflow
+
+In Amsterdam sind Außenflächen von Kneipen als OpenData vorhanden. Kontrolleure nutzen diese OpenData-Karte auf ihrem Mobiltelefon. Vorher hatten sie diese Daten nciht. Jetzt muss der Prozess des Datenpublizieren angepasst werden, da die Daten intern genutzt werden.
+
+Fazit: Für Ton ist der Erfolg nicht ganz eingetreten. (Vielleicht hohe Erwartungen). Dennoch: Es braucht Policy, Stakeholder und Open Data - und ganz wichtig: Zeit.
+Der Einstieg in Open Data gleicht einer Entdeckungsreise, es ist eine Fahrt durch den Dschungel.
+
+Alle wollen Open Data, aber es gab keine Prozesse, die das vom Wollen ins Reale übersetzt haben, die muss man schaffen: Prozesse, Entscheider und dann konkret in einen Projektantrag gießen.
+
+Der Schritt hin zu Offenheit ist Aufwand, danach nicht mehr so sehr.
+
+Politische Kultur beachten: Politiker sind eher daran interessiert, etwas Neues einzuführen und der Urheber für Innovation zu sein, sie ist nicht unbedingt an einer Messung des Erfolgs oder der Wirkung
+interessiert. Anschieben von Projekten finden sie gut, danach lässt Interesse und Engagement oft deutlich nach.
+
+Links zur Session (Präsentationen, etc):
+    Slides auf http://www.slideshare.net/TheGreenLand/geht-doch-opendata-as-local-and-regional-policy-instrument
+
+Siehe auch: "Building the City Data Market"  http://data.london.gov.uk/blog/building-the-city-data-market/

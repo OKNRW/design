@@ -1,0 +1,19 @@
+Verlauf / Inhalte der Session
+
+Wünsche:
+Open Government
+-          Verbindlichkeit von eigenen Beschlüssen im Bereich Open Government
+-          Langfristige Planung von Beteiligung/Open Data
+-          Vereinheitlichung von Beteiligung/Open Data-Prozessen (in einem Bundesland und Kommunen)
+-          Forderung nach einem Transparenzgesetz (siehe Verbindlichkeit)
+-          Ratsstreaming (Partizipation)
+-          Beteiligungsprozesse sollen mit angemessener Moderation aufbereitet werden (Standards)
+-          Erhebung wo gelten gleiche Gesetze in den Ländern bei der Erhebung bestimmter Daten
+-          Digitalisierung von analogen Daten (in einem offenen Format)
+
+eGovernment
+-          (offene) Standards bei Verwaltungssoftware (mit entsprechenden Schnittstellen)
+-          „Digitale Kommunikation“ – ePerso bietet Funktionalität zur sicheren Kommunikation, Thema digitale Signatur, digitale Unterschrift (Kosten zu hoch)
+
+Genannte Links:
+https://www.zu.de/institute/togi/assets/pdf/TICC-111024-OpenBudget-V1.pdf
