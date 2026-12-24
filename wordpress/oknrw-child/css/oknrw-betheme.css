@@ -1874,6 +1874,12 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   margin: 0;
   text-align: left;
 }
+/* Mobil stehen zwei Karten nebeneinander, Betheme setzt dort keinen Spaltenabstand (ab 0.23.10). */
+@media (max-width: 767px) {
+  .mcb-column.ok-bb-person .team {
+    padding-right: var(--ok-space-4);
+  }
+}
 .mcb-column.ok-bb-person .team > .image_frame {
   order: -1;
   position: relative;
