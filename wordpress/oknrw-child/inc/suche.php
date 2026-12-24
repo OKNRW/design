@@ -91,7 +91,7 @@ add_filter('posts_clauses_request', function ($teile, $query) {
 	}
 	global $wpdb;
 	// Interne Seiten und Passwortinhalte an der fertigen Abfrage ausschließen: Mit post__not_in allein
-	// erschienen Unterseiten von /intern/ auf oknrw.de in den Ergebnissen (0.23.2).
+	// erschienen Unterseiten von /intern/ auf oknrw.de in den Ergebnissen (0.23.3).
 	$teile['where'] .= " AND {$wpdb->posts}.post_password = ''";
 	$intern = implode(',', array_map('absint', oknrw_child_interne_seiten()));
 	if ($intern) {
