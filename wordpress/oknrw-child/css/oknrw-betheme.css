@@ -2706,6 +2706,13 @@ body #Content .cmplz-document .cmplz-dropdown .cookies-per-purpose :is(h4, h5) {
   font: var(--ok-font-weight-bold) var(--ok-font-size-klein) / var(--ok-line-height-klein) var(--ok-font-body);
 }
 
+/* 5.3a Leerer Mastodon-Nachweis (ab 0.23.2). Im Seitenkopf steht ein leerer Link mit rel="me"; Browser verschieben ihn
+   in den Inhalt, wo er als Link ohne Namen in der Tab-Reihenfolge liegt. Ausgeblendet bleibt er im Quelltext
+   erhalten, den Mastodon für den Nachweis liest. */
+a[rel~="me"]:empty {
+  display: none;
+}
+
 /* 5.4 Text nur für Screenreader (wie im WordPress-Kern). Complianz und WordPress nutzen die Klasse, Betheme blendet sie
    nicht aus; auf der Cookie-Richtlinie stand deshalb „Consent to service …“ sichtbar in jedem Aufklapper. */
 .screen-reader-text {

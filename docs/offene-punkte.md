@@ -174,6 +174,9 @@
 
 ## Zwischenspeicher und Kacheln (Version 0.23.1, Entscheidung 91)
 
+- [ ] Geprüft am 24.12.2026 an oknrw.de mit den Regeln aus 0.23.1: Bei 768 px bleibt der Text in den Dreier-Kacheln von Open Government, Themen und Startseite in der Kachel, bei 1.024 px auch auf Institut. Nach dem Theme-Update live gegenprüfen.
+- [ ] Ab 0.23.2 blendet das Theme den leeren Link `<a rel="me">` zum Mastodon-Konto aus (Link ohne Namen für Screenreader). Sauberer: in den Betheme-Optionen durch `<link rel="me" href="…">` ersetzen.
+
 - [ ] Nach dem Theme-Update an oknrw.de prüfen: Seiten antworten mit `Cache-Control: no-cache, must-revalidate, max-age=0`, auch wenn sie aus dem LiteSpeed-Cache kommen (vorher LiteSpeed-Cache leeren).
 - [ ] Die Frist von 30 Tagen für HTML stammt vermutlich aus der `.htaccess` oder vom Hoster; dort für `text/html` entfernen, dann kann `inc/zwischenspeicher.php` entfallen.
 - [ ] Institut, Bereich „Arbeitsfelder“: Bei 1.000 bis 1.239 px stehen vier Kacheln von je rund 210 px nebeneinander. Die Silbentrennung hält den Text in der Kachel; ruhiger wären dort zwei Spalten (Einstellung „Laptop“ im BeBuilder).
