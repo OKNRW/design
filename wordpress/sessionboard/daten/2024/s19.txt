@@ -1,0 +1,50 @@
+Unsere Demokratie ist dauerhaft immer neuen Gefahren ausgesetzt. Die Zahnräder der politischen Entscheidungsfabriken mahlen sehr langsam, während das reale Leben durch technologische Errungenschaften sich immer weiter beschleunigt. Einerseits führte das Voranschreiten der Digitalisierung der Gesellschaft zu starker Vernetzung, andererseits jedoch zu tiefer Spaltung.
+In meinem Kurzvortrag möchte ich mit Euch über Desinformationen und Falschbehauptungen in politischen Debatten als Gefahr für unsere moderne Gesellschaft sprechen. Auf dieser Grundlage möchte ich nach einer kleinen Einführung über KI-basierte Lösungsansätze sprechen.
+Das Ziel unserer Session wird es sein, in die Diskussion darüber zu gehen wie eine Onlineplattform mithilfe KI-basierte Tools helfen kann, Desinformationen und Falschbehauptungen auf Basis wissenschaftlicher Fakten und Studien zu entzaubern.
+Mein persönliches Ziel ist es einen Verein zum Zweck des Aufbaus einer Onlineplattform zu gründen, um Desinformationen und Falschbehauptungen mithilfe KI-basierter Werkzeuge entgegenzutreten. Diese Plattform soll von jedem Bürger leicht zugänglich und jedem Bildungsniveau nutzbar sein.
+Ich freue mich auf Eure konstruktiven Gedanken und kreativen Ideen zu diesem Thema. Außerdem freue ich mich über Tipps und Erfahrungen bei der Gründung und Finanzierung eines Vereins. Wer sich berufen fühlt, ist herzlich eingeladen sich bei mir zu melden!
+
+E-Mail: [E-Mail-Adresse entfernt]
+YouTube-Kanal: https://www.youtube.com/@Polityfy
+
+
+Eindämmung der Desinformation mit KI-Tools
+Vollständiges Video auf YouTube: youtube.com/@Politify
+Was bedeutet Desinformation:
+    - gezielte Verbreitung von Unwahrheiten zur Manipulation, politische + wirtschaftliche Interessen
+Erkennung
+- Grafik: Stiftung Neue Verantwortung
+-- keine Desinfo: Poor Politics, Poor Journalismus, Clickbaiting, Satire, Ente
+-- Desinfo: Misinterpreted Content, Manipulative Content, Fabricated Content
+- Kritisch hinterfragen
+- Faktenchecks
+- Absender
+- Quellen
+- Bilder prüfen
+Studie: Söder und Wagenknecht dominieren Desinfo-Liste
+	* Twitter Feature Community Notes. Meiste Korrekturen erhielten Söder, Merz, Aiwanger, Wagenknecht
+	* Beispiele: Merz: ukrainischer "Sozialtourismus", Söder "Mindestlohn macht Wirtschaft kaputt" Wagenknecht: "Selenskijs Amtszeit ist abgelaufen (eindeutige Falschaussagen)
+	* Desinformation ist reales Problem, (81% der deutschen Bevölkerung)
+	* Misinformation Platz 1 der globalen Risiken (in den nächsten 2 Jahren) (global Risk Report 2024)
+KI/LLMs als Tool gegen Desinformation
+- zur Information über Sachfragen
+Benötigt:
+	*     LLMs
+	* Analysemethoden
+	* Datenbank
+
+Fragen:
+	*     Hinweise: LLM kann erfolgreiches Tool sein, aber auch Angreifbar, sobald die Regierung wechselt. Agentne
+	* Ist es nicht eigentlich schon zu spät oder das falsche Werkzeug, mit Faktenchecks feste (falsche) Überzeugungen korrigieren zu können? Es macht nicht immer den Eindruck, dass eine Konfrontation mit Fakten überzeugten Anhängern z.B. von Trump ein Umdenken bewirken kann
+	* Das Konzept fußt auf mehreren Annahmen, die hinterfragenswert sind:
+		* s.o., reine Konfrontation mit Fakten ist wirksam → gibt es dazu wissenschaftliche Erkenntnisse, was wann Wirkung zeigt?
+		* Ein LLM ist geeignet, um diese Informationen verlässlich abzurufen. Sprachmodelle für Information Retrieval haben grundsätzliche Unschärfeprobleme, siehe z.B. https://buttondown.com/maiht3k/archive/information-literacy-and-chatbots-as-search/ – ein Sprachmodell birgt hier ggf. sogar Potenzial, noch mehr falsche oder verfälschte Informationen in den Diskurs zu bringen
+		* Die zugrundeliegende „Datenbank“ ist vorhanden, einfach aufzubauen und zu pflegen. Bei Reden und Aussagen würde man hier z.B. grundsätzlich mit Codierung als qualitativem Verfahren vorgehen müssen → Skalierungsproblem, das nicht einfach maschinell gelöst werden kann.
+	* Warum nicht einfach Artikelbestand in der Wikipedia anhand journalistischer Quellen pflegen?
+	* Eindruck: An vielen Stellen geht es um Gefühle, Überzeugungen und Emotionen, nicht um Fakten
+	* „Für die Massen wird das vielleicht nicht attraktiv sein“
+	* Wer soll das finanzieren? Idee ist, einen Verein zu gründen. Was bedeutet eine Finanzierung für das Vertrauen in die Neutralität des Systems?
+	* Die Vision „wir haben ein allwissendes Orakel“ wird vermutlich nicht funktionieren. Frage 1: Was akzeptiere ich als Wahrheit? Frage 2: Was kann ich mit dem LLM machen? Frage 3: Wie bekomme ich die Menschen überzeugt? Vielleicht geht es mehr darum, dass ich in einer Diskussion ein Werkzeug zur Recherche verwende, um anhand der gefundenen Quellen mit jemand anderem diskutieren kann
+	* Jemand wie Trump weiß relativ genau, dass er Mist redet. Der wirft erst einmal eine Aussage in den Ring, alle anderen haben dann den Aufwand, das zu korrigieren. Wir haben andererseits schon Faktenchecker.
+	* Reden wir eigentlich vielmehr über eine Suchmaschine und brauchen das Sprachmodell gar nicht?
+	* Bei Fehlinformationen geht es nicht unbedingt um Faktenaussagen, sondern auch um Aussagen wie „ich glaube, dass…“. Das und auch überspezifische Aussagen bekomme ich damit möglicherweise nicht eingefangen. Leute wollen auch sehr absurde Wortmeldungen glauben, wenn sie in ihr eigenes Bild passen und sie in ihrer Position bestärken.

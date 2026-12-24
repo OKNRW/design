@@ -1,0 +1,67 @@
+Coming soon:
+    https://politik-in-wuppertal.de
+
+Von bergischer VHS und Bürgerbeteiligung der Stadt Wuppertal
+
+So machst Du mit: selbst gestalten
+Call to action
+
+Menü: Ratsinformationssystem
+Lexikon Kommunalpolitik
+
+16 Kachelnstruktur Startseite:
+	1. stadtrat
+	2. bezirksvertretungen
+	3. jugendrat
+	4. integrationsausschuss
+	5. Oberbürgermeister
+	6. Stadtverwaltung
+	7. Bürger*innenbeteiliogung
+	8. Informationssetiten der Stadt
+	9. Wahlen
+	10. Anregungen & Beschwerden
+	11. Einwohnerantrag
+	12. Bürgerentscheid
+	13. Medien
+	14. Politische Bildung
+	15. Parteien
+	16. Protest
+W-Fragen: was wer wo wann wie: Call to action!
+Hinweise/Vertiefungsebene: Gesetze
+
+Betatester-Kommentare:
+	* Schön wäre ein How to für RIS (Ratsinformationssystem) und eine Geoportal-Anleitung
+	* Call to Actions
+		* auch in Kacheln verpacken
+		* Mitwirkungsfelder darstellen (Filtersystem)
+		* Auch mit Icons arbeiten
+	* First Steps auf der Mitmachseite herausstellen
+	* Seitenleiste mit gesammelten Menüpunkten
+	* On-Site-Navigation
+	* Gendern vereinheitlichen (Sternchen oder Doppelpunkt?)
+	* »Wie funktioniert Politik?« (als Einstieg und Organigramm)
+	* Viele finden Föderalismus als Gängelung — wie können wir ihn einfach erklären?
+	* Einfache/Leichte und andere Sprachen
+	* IFG/Frag den Staat-Anfrage
+	* E-Mail oder Email?
+	* Gefahr: Erschlagend, die Spanne ist zu groß (von geh Wählen bis zur OB-Kandidatur)
+	* Kommunale Politik ist etwas besonderes, weil es wahnsinnige Chancen gibt
+	* RIS (Ratsinformationssystem) oder BIS (Bürger*inneninfomartionssystem)?
+	* Wahl-o-mat als Engag-o-mat
+	* A/B-Test fürs Wording: »So machst Du mit?« oder »So funktioniert's?«
+	* Wohin gehen »Weiter« und »Zurück«?
+	* Ist ein Kalender machbar? (Ist eine riesige Herausforderung)
+	* Open Source Gedanke: Politik in {{Stadt}} — wäre super
+		* Texte unter offene Lizenz stellen
+		* Was ist mit den Icons
+	* »Politik in Wuppertal« als eine Art Wortmarke festlegen
+	* Öffentlichkeitsarbeit:
+		* PK mit dem OB
+		* Schulverteiler
+		* Social-Media-Kanäle der Stadt
+		* Flyer?
+		* Quartiersbüros und Stadtteilkonferenzen
+		* Sticker oder Bierdeckel mit QR-Code
+		* Plakate unter anderem an Schwebebahn-Stationen und direkt in Bussen/Schwebebahnen
+		* Provokant formulieren, »Politik in Wuppertal« vielleicht nicht immer direkt sichtbar
+		* Klokurier

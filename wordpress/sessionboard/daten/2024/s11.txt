@@ -1,0 +1,63 @@
+Lokaler Aktivismus 101 - wie gelingt die Organisation einer Gruppe vor Ort? Die Datenpunks aus Bielefeld berichten.Die Datenpunks in Bielefeld haben sich Anfang 2024 gegründet und wollen Netzaktivismus anfassbar machen. In lockerer Runde berichten wir gern von unseren Erfahrungen aus den ersten Monaten seit Gründung:
+Was hat gut funktioniert, was weniger gut? Welche Infrastruktur ist sinnvoll und wieviel Zeit nötig , um wirksam zu sein? Welche Möglichkeiten für Marketing und Funding gibt es, wenn man arm aber sexy ist? Im Idealfall ergänzen die Erfahrungen anderer Orgas oder Einzelkämpfer*innen die Session, um uns alle ein bisschen schlauer zu machen. https://Datenpunks.de
+
+
+Datenpunks.de
+
+Lokaler Aktivismus - Was führt euch her?
+Seid ihr schon aktiv, überlegt Uhr, aktiv zu werden?
+
+Session-Leitende: Datenpunks.de aus Bielefeld
+Ursprung DigitalCourage
+gemerkt: wir wollen näher an die Leute ran
+Lokal vor Ort Workshops
+WEN erreiche ich (nicht)?
+WAS erreiche ich (nicht)?
+Ziel: Gute-Laune-Thema
+Bsp geplant: Linux-install-Party
+
+Was heißt eigentlich lokal? Schnell ist mensch bei vielen Themen ja im Großen ganzen, muss das überregionale mitdenken
+Wie lokal ist lokal vs. Klicken & Teilen
+
+Anknüpfungspunkte:
+- was kann ich alleine machen?
+- muss das ne Gruppe sein?
+
+Empfehlung an die, die drüber nachdenken: einfach machen. Egal, welches Thema, auch in deinem Ort gibt es bestimmt mindestebs 5 Leute, die auch Interesse haben, denen nur die Initiative fehlt...
+
+Habt ihr schon eine Plattform?
+- was heißt Plattform? Wir haben eine Webseite, sind bei Mastodon/Fediverse
+
+Wie finde ich Gleichgesinnte? Geht ja auch passiv: Was muss ich tun, damit Menschis mich finden?
+Menschis, die nicht bei Facebook etc sind brauchen andere Wege: gibt es die?
+-> das Problem ist der Netzwerk-Effekt von Instagram: alle gehen dahin, weil alle da sind. Wie schaffen wir es, den Schwerpunkt zu verschieben?
+Social Media: generell diffiziles Thema; wenn ich nicht zu Insta etc möchte, dann schwarze Bretter etc, zu fuß los. Sind zwar evtl weniger Leute, aber die sind engagierter; ist trotzdem anstrengender, auf jeden Fall.
+Evtl überlegen:
+- internen Code of conduct für Nutzung von Instagram
+- nur als ersten Anschub nutzen und dann wechseln?
+- dazu schreiben: "noch besser bei Mastodon" plus Link
+
+Input mit Blick auf Lokales konkret (nicht zwingend digital)?
+- Digitalpolitik passiert auch lokal (bargeldloses Bezahlen an der Uni)
+- gerade viel Smart City, digitale Überwachung, ... Es gibt viele Themen, wo die Datenpunks ihre Expertise einbringen können
+
+Was funktioniert bei euch gut?
+DigiDings:
+- Vereine gründen ist hilfreich, darüber sind Gelder leichter zu bekommen & ist nicht so schwierig
+- lernt von den anderen Aktivisti: vor Ort sichtbar, auf die Straße (BUND, LG, ...), Bsp RepairCafes (zeigen, wie es geht)
+Sichtbarkeit an Orten schaffen, wo Menschen eh sind
+
+Finanzierungsgrenzen vorhanden, hindert im schlimmsten Fall daran, dass Menschis mitmachen können
+Verein sinnvoll, gemeinnützigkeit ist nochmal etwas anderes
+Dorfbeispiel: Ohne Verein geht es aber auch, solange sich jemensch engagiert (Frage: Was sagt das Finanzamt dazu, wenn Gelder über eine Person laufen statt Verein?)
+
+Thema Governance
+-> wenn es gut läuft, braucht es Vereinestrukturen vielleicht nicht, wenn es schlecht läuft aber doch, um das Engagement zu schützen
+-> Thema Haftung hier auch wichtig, sobald Geld im Spiel ist, Verein bietet Schutz
+
+Wichtig: Bündnis-/ Netzwerk-Arbeit
+(Teil-)Thematik identifizieren, über die mensch sich mit anderen Gruppierungen vernetzen und Synergien schaffen kann
+zB ggn AfD / Widersetzen (Stichwort Strategie-Konferenz in Leipzig: Gruppen von Gewerkschaft über Klima-Bubble bis hin zum schwarzen Block alle an einem Tisch)
+
+BestPractices: wäre da eine Plattform denkbar?
+Aktionen in andere Städte ausleihen, die bei uns erfolgreich waren

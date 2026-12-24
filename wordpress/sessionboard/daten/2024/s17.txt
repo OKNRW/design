@@ -1,0 +1,28 @@
+# KI in Smart Cities mit Open Innovation
+
+Vorstellung des Projekts Urban KI (im Rahmen der Modellprojekte Smart Cities), https://urban-ki.de/innovationsinitiative/
+
+Frage: Kann der Prozess auch als Citizen Science gedacht werden, so dass Zivilgesellschaft einbezogen wird? Universitäten könnten sich hier mehr einbringen: Was brauchen wir in der Zukunft?
+
+Zusammenfassungversuch: Es geht prinzipiell darum, die Stadt „smart“ zu machen mit dem Ziel, Nachhaltigkeitsziele zu erreichen. Der Vorschlag könnte sein, zum Einen die lokalen Universitäten einzubeziehen, zum anderen, die Stadtgesellschaft mitzunehmen
+Problembeschreibung: Als Bürgerin bekomme ich meist nicht einmal mit, wann direkt in meiner Nachbarschaft etwas gebaut wird – wie komme ich an diese Informationen?
+
+Betrachtung des Plans auf dem Flyer: Beginn war mit 10000 angeschriebenen Kommunen, daraufhin „nur“ 130 Interessensbekundungen, von denen 20 ausgewählt wurden. Der Eindruck entsteht, dass man hauptsächlich etwas mit „KI“ machen wolle – was sind aber die tatsächlichen Bedarfe? Steht das Ergebnis im Verhältnis zum Aufwand und dem eingesetzten Mittel? Warum die Technologiefixierung?
+
+Grundliegendes Problem:
+	* Der Staat möchte Digitalisierung (ggf. mit Fixierung auf eine bestimmte Technologie), wirft das dann aber den Ländern und Kommunen über Förderung hin, die dann häufig bereits bestehende Lösungen nicht einfach implementieren, sondern sie neu (mit der Hype-Technologie) aufbauen.
+	* Beispiel „wie komme ich an die Information, was gebaut wird“ → daraus sind vor rund 15 Jahren Projekte zum Zugang zu Ratsinformationen entstanden (z.B. https://jochenklar.de/projekte/buergerbautstadt/ https://oparl.org/ https://binary-butterfly.de/artikel/opendata-bisschen-prototyp-und-das-wars-dann/). Diese Projekte wurden aber quasi nie von den Kommunen übernommen und betrieben
+	* Beispiel Update Deutschland (https://updatedeutschland.org/): Kommunen sollten „Challenges“ einreichen, für die dann von zivilgesellschaftlichen EntwicklerInnen Vorschläge gemacht werden sollten. Für viele der „Challenges“ gab es bereits längst teils schlüsselfertige Lösungen aus der Zivilgesellschaft, die den Challenge-Geberkommunen jedoch gar nicht bekannt waren
+	* Smart City und KI-Datengetriebenheit generell: Häufig wird „Unformation Gathering“ betrieben (vgl. https://policyreview.info/articles/news/impossibility-sustainable-artificial-intelligence/1804). Beispielsweise sollen für die Identifizierung von Hitzeinseln jahrelang Messwerte über „smarte“ Sensorik erhoben werden – anstatt wenigstens begleitend sofort Maßnahmen zu ergreifen, die sich für die Reduktion von Hitzeinseln bereits bewährt haben.
+
+„Wie soll generative KI arbeiten, wenn alle Dokumente noch in Papier vorhanden sind“? Viele Informationen liegen auch schon vor, aber nicht zugänglich – warum hierfür „KI“?
+
+Verkaufsargument ist häufig „KI macht alles besser“ – die Aufwände in Geld und Zeit fallen dabei aber häufig unter den Teppich
+
+Anekdote: Wenn Dinge „datifiziert“ werden, Dashboards entstehen etc und EntscheiderInnen mit diesen Informationen konfrontiert werden, ist die große Frage häufig, welche Handlungen denn folgen. Dashboards geben im Idealfall einen Überblick über die Lage. Was fehlt ist die Erkenntnis: Wir haben jetzt x Ressourcen investiert, um die Erkenntnis zu gewinnen, müssen jetzt aber vielleicht zehn Mal so viel Ressourcen investieren, um die notwendigen Handlungen zu ergreifen. Oft wissen wir eigentlich schon, was wir machen müssten, auch wenn die Datenlage vielleicht feiner aufgelöst werden könnte.
+	* Bestätigung: Mehr Fakten heißt nicht immer, dass die notwendigen Entscheidungen auch getroffen werden. Kann ein generatives KI-System helfen, Priorisierungen vorzuschlagen?
+	* Einwurf: Generative Modelle werfen nicht selten plausibel klingende, aber falsche Schlussfolgerungen aus. Was heißt das, wenn einem Sprachmodell mehr vertraut wird, als DomänenexpertInnen, wenn es um die Wahl der besten Maßnahmen geht?
+
+Problem auch: Denken in Legislaturperioden, Horizont häufig dadurch beschränkt
+
+Opportunitätskostenproblem: In dem Projekt wird mit „KI“ vermutlich hauptsächlich generative KI gemeint sein. Gleichzeitig liegen viele behördliche Informationen kaum maschinell auswertbar vor. Wenn nun generative Systeme ausgerollt werden sollen, ohne wenigstens gleichzeitig diese Informationen als maschinell auswertbare Daten aufzubereiten (anstatt nur als Dokumente), verlieren wir wertvolle Zeit, um die Grundlagen für alternative Ansätze zu schaffen (die nicht die mannigfaltigen Nachteile generativer KI haben)
