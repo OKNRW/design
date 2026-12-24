@@ -1,0 +1,42 @@
+[Einführung]
+-Kinder und Jugendliche sollen nicht nur nutzen, sondern auch verstehen und machen können, nicht einfach Konsumenten sein
+-Arduino (Mikrokontroller), relativ einfach programmierbar, sehr bekannt
+-Aber: Lehrer/Schüler wollten was einfacheres -> micro:bit aus GB
+
+[Dann: Calliope mini]
+-Verschiedene Sensoren, angenehmer benutzbar
+-direkt mit Fachbüchern veröffentlicht
+-Lässt sich ab der dritten Jahrgangsstufe einsetzen
+-Man lernt die Grundlagen des Programmierens ohne an eine Sprache gebunden zu sein
+-Konzepte können bildlich erklärt werden (z.B. Variablen durch Schubladen)
+-Es soll weiter verbreitet werden für mehr digitale Bildung
+
+[Praxistest mit Teilnehmerin]
+-Graphische Benutzeroberfläche zum Programmieren
+-Platzierung von Elementen unter- und ineinander (Schleifen, Bedingungen, ...)
+
+Fragen:
+-Ist das Lernmaterial frei verfügbar?
+-> Ja, Link folgt
+
+-Wie sieht es mit Löten aus? (führt zu Erfolgserlebnissen)
+-> Weiterführend auch möglich, man hat viel Spaß daran
+-> Auch Breadboards, Kupferklebeband, ..
+-> Kinder bringen anderen Kindern etwas bei
+-> Teckids e.V.
+-> CMS Chaos macht Schule
+
+-Wie sieht es aus wenn man keinen Informatikunterricht o.ä. an der Schule hat?
+-> Als AG anbieten
+-> Ansonsten in der Physik ansiedelbar
+-> Benutzung in vielen verschiedenen Fächern wäre super
+->Sachunterricht, Deutsch, Mathe https://calliope.cc/content/7-schulmaterial/cornelsen_lehrerhandreichung.pdf
+
+-Kann man zu [Geschäft] gehen und einfach einen Calliope kaufen?
+-> Ja, haben die vorrätig; In anderen Onlineshops leicht billiger
+
+-Wie sieht es mit Internetverbindung usw. aus, insbesondere in Schulen?
+-> Situation oft unterschiedlich
+-> Mobilfunk geht wegen wärmedämmenden Fenstern nicht immer
+-> WLAN oder LAN nicht oft ausgebaut
+-> Es gibt ein Docker Image, mit dem man es Offline betreiben kann https://hub.docker.com/r/exmatrikulator/robertalab/

@@ -1,0 +1,101 @@
+*Handlungsnotwendigkeiten für Smart City / Smart Country
+
+Fokus Open Data
+
+Wie kann man das weiter nach vorne bringen
+Offenheit als Mittel, nicht als Zweck
+
+Es geht um die eigene Haltung der einzelnen Akteure
+
+In NRW sind wir auch ganz unterschiedlich gestartet
+
+Auch Kirchen beschäftigen sich mit dem Thema und diskutieren CC0
+
+Urteil von 1978: Öffentlichkeit ist tragender Grundsatz des Kommunalrechts.
+Aber: Was ist öffentlich?
+
+Aus eigener Erfahrung heraus: Wenn man Daten öffnen will, was bedeutet das?
+Ist die Verwaltung eigentlich noch ein neutraler Sachverwalter der Datenbestände. Ganz klares Nein. Teilweise werden Informationen unterdrückt (z.B. zu Kinderarmut in Deutschland)
+
+Wir haben viel Zeit verloren durch die Diskussion Datenlizenz Deutschland.
+
+Thema Datenschutz wird immer gerne genommen, selbst bei datenschutzunkritischen Daten wie Fahrplandaten.
+
+German Angst
+
+Meist gibt es als Antworten bei Öffnungsanfragen subjektive Antworten von Veranstaltungsangestellten bis hin zu "Daten sind zu schlecht".
+
+Auch gerne: "Dann verlieren wir die Deutungshoheit als Verwaltung". Ist aber bei Geodaten z.B. schon längst geschehen. Google, Tesla, autonomes Fahren usw. So genauer Informationen hat man als Stadt gar nicht.
+
+Auch Statistikdaten und Deutungshoheit: In der freien Wirtschaft gibt es viel bessere Datensätze z.B. bei Adresshändlern, Google,
+Facebook. Wer nutzt die kommunalen Datenbestände eigentlich noch.
+
+*Was hat Smart City mit Open Data zu tun?
+
+Bonn veröffentlicht Daten gemeinsam mit Partnern (VRS, Bonn.digital, SWB usw). Man kann Datenportal weiteren Institutionen zur Verfügung stellen
+
+*Open Government als Smart City Indikator
+
+Spielt eine Rolle auch jetzt schon beim Städterating (z.B. von PwC).
+
+Barcelona: beteiligt Bürger an Tech-Unternehmen
+Grund: Fördermittel sind ausgelaufen, wo kommt das Geld jetzt her?
+
+Verquickung Smart City - Open Government
+
+*Mehrwerte der Kommune
+
+Für SC bildet Open Data die Grundlage, ermöglichen Entscheidungsgrundlage aber auch App-Entwicklung.
+
+Akteure müssen aber miteinander arbeiten: Politik, Verwaltung, Öffentlichkeit (Community und Unternehmen)
+
+*Handlungsnotwendigkeiten für die Verwaltung
+
+Innovationen gehen nur sehr schleppend voran.
+Woran liegt das?
+
+- IT-Schnittstellen
+- Register
+
+Open Data ist nur ein Abfallprodukt. Wenn ich interoperable Systeme habe, kann ich daraus auch ganz schnell Open Data-Schnittstellen definieren
+
+Sie müssen mit eingekauft werden und vertragsbedingung sein. Nicht nur für Verwaltung, sondern auch ggü. Herstellern. Verwaltung muss Marktmacht nutzen, um das durchzusetzen ggü Fachverfahrensherstellern.
+
+Open Data muss in den Ausschreibungsbedinungen stehen. Wem gehören die Daten, die anfallen. Normalerweise einem Tech-Unternehmen. Das muss klar gemacht werden, dass Verwaltung und Öffentlichkeit diese Daten auch nutzen dürfen.
+
+Muss bis oben in die Verwaltungsspitze rein.
+
+*Handlungsnotwendigkeiten für die Politk
+
+- Muss Verwaltung unterstützen
+- sollte in den Aufsichtsräten tätig werden.
+- in den Haushaltsberatungen diese Themen mit einbringen
+- Wieso gibt es noch keine Förderung von digitalen Themen?
+- Wenn es Maßnahmen gibt, die vom Land als Förderung ausgeschrieben werden, sollte Förderbedingung auch Open Data enthalten
+
+Weitere Möglichkeit der FInanzierung:
+
+- Umverteilung z.B. von Kultur usw.
+
+Innovationen in der Verwaltung: Es gibt derzeit viele Veranstaltungen, aber dort wird nur geredet und nichts gemacht.
+
+einfach mal was machen, statt nur Zieldaten machen. Mindset ändern
+
+nicht: erst wenn ich 100% erreicht habe, können wir die Themen auch umsetzen.
+
+Thesen:
+
+- Verwaltung kann am meisten von Open Gov profitieren
+- kann als Instrument und Teilelemen im laufenden Tagesgeschäft eingebunden werden
+- ...
+- ...
+
+Wenn man das Thema Open Gov voranbringt, dann bringt man auch die Stadtgesellschaft voran.
+
+Frage Infrastruktur
+
+Beispiel: Es wurde ein Projekt entwickelt während eines Hackathons, aber das ist jetzt nirgendwo erreichbar, da es keinen Server dazu gab.
+
+Wie kann man das lösen? Wie kann Infrastruktur zur Verfügung gestellt werden? Kann das wer sponsorn? Die Stadt? Braucht es dafür Personal? Bei Amazon ist das recht einfach. Ähnliche Infrastruktur selbst aufsetzen? Aber eher komplex, wenn man nicht Amazon ist.
+
+Kein wirkliches Ergebnis in der Diskussion

@@ -1,0 +1,30 @@
+Breitbandbüro des Bundes
+-> Breitbandkoordinatoren der Länder -> Fürderprogramme
+
+Kompentenzzentrum des Bundesministeriums für Verkehr und digitale Infrastruktur.
+Wo stehen wir heute?
+offizielle Definition von Breitband auf EU-Ebene > 30 MBit/sec
+auf Bundesebene: 50 MBit/sec
+95% der Breitband-Anschlüsse (ohne Kabelanbieter) machen Vectoring
+11% aller Haushalte im ländlichen Raum -> nicht lukrativ für marktgetriebenen Ausbau.
+Breitbandausbau als Daseinsvorsorge.
+83,3% der Anschlüsse in NRW > 50 MBit/sec
+Glasfasernetz im Osten von Telekom in den 90ern aufgebaut, liegt jetzt weitgehend brach.
+Breitbandatlas
+Erster Call zu Bundesfördermittel in 2015 /erster Spatenstiche in 2017
+Bayern Landesförerung schon durch Stoiber.
+sinnvoller Netze in kommunaler Hand zu belassen.
+NRW verdoppelt bewillgte Bundesfördermittel.
+2,1 Mio Gebäude in Deutschland, die angeschlossen werden müssen.
+Glasfaser für symmetrische Kommunikation
+Versorgung von Schulen.
+Schulen sind seit August förderfähig.
+Leerrohrvermarktung
+Micro/Nano-Tenching als alternative Verlegungstechnologie.
+Breitbandbearf bis 2025 -> 1GBit downstream / 500-600 MBit upstream
+internetfähige Geräte in deutschland: 2016 ca. 450 Mio, 2021 760 Mio
+vermarkteter Bandbreitenbereich > 50 MBit nimmt zu.
+5G, extrem hohe Datenrate in kleinem Radius
+Glasfaserausbau auf 5G abstimmen.
+Smartmetering
+digitale Inseln im Haushalt

@@ -1,0 +1,92 @@
+Format der Sitzung: große Runde oder Arbeit in kleinen Gruppen? --> große Runde
+Fragestellungen: Was wird vom Verein erwartet und wo können Kooperationen entstehen?
+
+Vorab Kurzbericht zur Gründung und der Vorarbeit dazu:
+- informelle Arbeit in den letzten Jahren
+- wir wollten eine Verein haben, der eine Breite aus der Zivilgesellschaft abdeckt
+- wir möchten eine eigene Rechtsform einnehmen, um handlungsfähiger zu sein und noch besser sichtbar zu sein
+- Struktur war notwendig, da die Größe des Barcamps ausweitet
+- Satzung des Vereins = siehe Ziele des Vereins
+
+Fragen zur Satzung?
+- Wurde der Verein gegründet um die ehrenamtliche Arbeit zu unterstützen?
+  - kein Plan für Geschäftsstelle oder Personal, sondern bisherige Arbeit weiterführen, jedoch als Verein
+- Zweck der Gemeinnützigkeit gerechtfertigt?
+  - Geld wird reingeholt, muss aber auch ausgegeben werden! Mehr spezifizieren, damit Ziel der Gemeinnützigkeit nicht verloren geht,
+  - --> Beratung durch Juristen; Punkt "Beratung" in Zielen muss nicht entgeltlich sein und ist derzeit kein Plan, für die Zukunft jedoch nicht grundsätzlich nicht ausgeschlossen
+  - --> mit den vorhandenen Mitteln besser und effektiver handeln
+- wir werden damit zu einer "Marke in NRW"
+  - ja.
+- Das barcamp wird zur Zeit durch ein hohes Maß an Ehrenamt ausgerichtet. Sollte das weitere Ausmaßen annehmen können, wird das nicht allein mehr ehrenamtlich geleistet werden können. Daher die Form des Vereins, um möglicherweise Fördermittel zu bekommen.
+- Es fehlen "Best Practices" in den Zielen, Transfer in Kommunalpolitik
+  - findet sich in den letzten zwei Punkten inhaltlich (Beratung und Förderung sowie Schaffung eines Wissensarchivs)
+- Landesebene mitgedacht?
+  - findet sich in Paragraph 2, Punkt 3: "... auf Landes- und kommunaler Ebene"
+- Warum brauchen wir eigentlich den Verein?
+  - Branding, Auftritt nach außen, gegenüber Institutionen
+  - Keine Beschäftigung mit sich selbst oder der Vollständigkeit aller juristischen und organisatorischen Punkte, sondern Fokussierung auf eigentliche Arbeit und Aufgaben; konkrete Aufgaben ergeben sich im Alltagsgeschäft
+  - etwas Vagheit hilft bei der Ausgestaltung
+  - Reaktion auf Außenwelt (typische Frage: "Wer seid ihr überhaupt?!") - Vereinsgründung als Antwort auf Gesellschaft, die korporatistisch denkt
+  - Formierung als Verein verändert Sichtweise von außen, man wird ernst genommen
+  - Möglichkeit der Abschluss von Kooperationsvereinbarungen, keine Haftung etc. mehr als einzelne Privatpersonen
+- Besteht der Wunsch in andere Bereiche eingebunden zu werden? Beispiel: Wissenschafts-/Forschungsbereich
+  - Klares ja, aber der Verein versteht sich Plattform oder Generator, welcher das Netzwerk kennt
+  - Vermittlungsfunktion: Erstkontakt und Weiterleitung
+  - Interesse an der Mitwirkung bei Förderanträgen
+  - Anstatt "wir machen das" -> "wir kennen da jemanden, der das macht/machen könnte"
+
+Vereinsgründung: Gefühl der Formalität während Gründungssitzung, Bedeutung ist mitgeschwungen
+Trotz Verein: Arbeit weiter wie bisher, Netzwerkstruktur bleibt erhalten, keine Überformalisierung
+
+- Gibt es neben formalen Vorgaben etc. auch eine Art Credo zu offenen Daten / Kommunen / etc.?
+  - Präambel
+  - zusätzlich: Open Government Manifest
+  - damit: Geisteshaltung und Handlungsrahmen
+- Bezug zu Manifest in Satzung?
+  - Bekenntnis des Vereins dazu anstatt formale Aufnahme in Sitzung
+
+- Wie funktioniert der Kommunikationsprozesse mit Kommunalverwaltungen bzw. Landesverwaltung?
+  - bisher nicht formalisiert, eher informell und personengebunden
+  - Twitter-Follower
+
+- Gab es Gratulation zu Vereinsgründung?
+  - Nein
+  - 3 Mitarbeiter der open.NRW Geschäftsstelle waren gestern anwesend und in früheren Jahren waren ebenfalls open.NRW-Mitarbeiter dabei; Austausch mit open.NRW, der weiter intensiviert wird; gegenseitige Hilfe und Wertschätzung
+
+Öffentlichkeitsarbeit nicht vergessen!
+Dabei auch: erklären, um was es eigentlich geht; vor allem, da viele Leute mit dem Thema nicht vertraut sind
+Gap zu "Nicht-Digitalkümmerern"
+--> Verein zu einem Thema, das deutschlandweit nicht auf dem Schirm ist (derzeit nicht von hoher politischer Relevanz)
+--> Fragestellung: Wie treiben wir OpenGovernment voran, damit es in der Öffentlichkeit bekannt wird?
+--> Lösungsidee: "nachhaltige Mobilität" (konnte vor 20 Jahren niemand etwas mit anfangen), es braucht Zeit und man muss sich überlegen, welche Situationen man betrachten kann: Das wäre nicht passiert, wenn...
+--> Vergleich zu OER: auch klein angefangen, dann Wikimedia Foundation und Hochschulen eingestiegen; es geht dabei aber auch um viel Geld
+--> OpenGovernment zieht nicht in der Breite; die Frage ist: wer beschäftigt sich damit?!; Verwaltung ist hier vor Ort, in deren Bereich ist OpenGovernment/OpenData vorhanden; evtl. aus unserer Filterblase nicht ersichtlich
+--> Stadtverwaltungen stehen nicht als solche dabei, sondern als Individuen: noch längst kein Umbruch passiert, Thema kippt häufig an Köpfen (Bsp. frühere Stelle nach Stellenwechsel nicht wieder besetzt und Arbeit in alter Kommune derzeit tot)
+--> Nutzung von Individuen und Unterstützung, damit sich Ideen weitertragen in Verwaltungen als Ganzes
+--> OpenGovernment wird vielleicht nicht als Gesamtes durchdringen, aber einzelne Punkte stärken wie OER oder OpenData
+--> Haltung ist wichtig und daraus entstehende Konsequenzen
+--> Beitritt Deutschland zum OpenGovernmentPartnership kaum medial betrachtet
+--> Begriff OpenGovernment nicht geläufig, aber Implikation schon: alle Leute nutzen Smartphones und wollen digitale Dienste (Formulare etc.) sowie evtl. Kontakt über Social Media; klarmachen: es gibt einen Begriff für das, was man meint/möchte --> wir können diese Verknüpfung in den Köpfen schaffen
+--> Nachricht über Twitter: Staatssekretär konnte nicht an Barcamp teilnehmen, aber Angebot für nachgelagertes Gespräch --> Rückmeldung: wir gründen einen Verein und kommen dann als solcher
+--> Verein als ein weiterer Baustein, den gesamten Open-Gedanken weiter nach außen zu tragen
+
+Einblick in Arbeit, bevor Verein gegründet wurde
+--> Ziel: Katalysatorfunktion
+--> Diskussion: Wie geht's weiter mit open.NRW nach der Landtagswahl; Gespräche mit Vertretern von Fraktionen anhand von Fragenkatalog (kein Forderungskatalog)
+--> konstruktive, produktive Gespräche; Frau Kampmann war gestern hier
+--> Kontakte zu Stiftungen aufbauen zur Findung gemeinsamer Möglichkeiten um das Thema zu tragen
+
+Blog auf OKNRW-Webseite
+--> Wir suchen Beispiele für kurze Beiträge (jederzeit an oknrw melden)
+--> Fundgrube und Netzwerkplattform
+--> Vorschlag: Blogbeitrag z.B. der OpenData-Beauftragten
+--> Modellkommunen liefern bereits Input
+
+"Wer, wenn nicht wir mit solchen Veranstaltung, kann dafür sorgen, dass Lust auf Aktivität macht!"
+--> Spirit mitnehmen in Arbeitsalltag
+
+Kann ein Unternehmen auch etwas mitnehmen vom Barcamp?
+--> Aufstellung von Kommunen, der Gesellschaft, etc.
+--> Verständnis für Herausforderungen
+--> Twitter als Kanal um Opinion Leader zu identifizieren und in Kontakt zu treten
+--> Suche nach Ansprechpartner: einfach nach Verein zu suchen als nach Einzelpersonen

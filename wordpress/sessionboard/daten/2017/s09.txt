@@ -1,0 +1,77 @@
+Nach verschiedenen Tagungen zum Thema ländlicher Raum in GRÜNEM Zusammenhang (NRW und Bund) haben wir als Bundesarbeitsgemeinschaft Medien/Netz einen Reader rund um die Chancen für den ländlichen Raum durch die Digitalisierung zusammengestellt mit vielen weiterführenden Links. Wer den haben will, bitte Mail an [Kontaktangabe entfernt] // TWITTER: [Name entfernt]
+
+Twitterkanal OpenData Portal der kdvz: @OpenDataKDVZ
+Auflistung aller vorhanden Datensätze: http://offenedaten.kdvz-frechen.de/dataset/katalog
+Zur Zeit sind 19 Kommunen und ein Kreis auf dem Portal online.
+
+Opendata Portal von [Name entfernt] (Vortragender)
+http://offenedaten.kdvz-frechen.de/dataset/f9944f13-3aba-49a8-85cc-c3b723ba0f61/resource/dataset/kategorien
+Haben wir die #Killerdaten? Warum nur 1 MB Download?
+Also:
+
+Mehr Werbung machen für die Projekte, weil sie noch nicht so bekannt sind
+Projekte initiieren:
+ORAPRL für alle"!
+
+Früher auf die Leute zugehen: Nicht erst dann, wenn die Realisierung ansteht: Finanzierung und Vorlauf bedenken.
+Sagt Kalli Pick
+
+Verwaltung braucht Zeit, sich darauf einzustellen.
+
+Datenstruktur ist einheitlich? Alles aus einer Software: Ausgabeformat ist überall gleich (Kalli Pick)
+
+Sensibilisieren: im ländlichen Raum ist die Akzeptanz für Open Data eher spärlich - wir haben ganz andere Sorgen. Was ist das Steak, damit die Verwaltungen anspringen? Reader zusammen gestellt von Fraunhofer etc. und das als Anleitung angeboten.
+LINK (s.o.): [Kontaktangabe entfernt] // TWITTER: [Name entfernt]
+
+Das ist eine Chance für den ländlichen Raum - nicht nur für die Städte -so kann man den ländlichen Raum wieder lebenswert machen.
+
+Projekt: Bolzplatz: mit Open Data = wir hängen da einen "Kasten" hin, der misst, wie laut ist es denn wirklich? Dann sind die Daten öffentlich einsehbar und man kommt mit den Bürgern ins Gespräch über die Ergebnisse. Spannende Idee von der Verwaltung.
+Ähnliches Projekt: Geschwindigkeitsmessungen in den Ortsteilen. // Oder auch Verkehrszählungen mit Boxen machen.
+(Kalli Pick) dese Projekte werden in den nächsten Monaten angegangen.
+
+Manche Projekte laufen gut: Chance von den Verwaltungen bekommen, schnell zu arbeiten (agil). Wir kriegen Community nur punktuell in die Projekte rein (Idenifizierung mit einem Rechenzentrum.) Da kann ruhig mal jemand einen Hackathon gewinnen - reicht aber nicht zur Bildung einer Commmunity.
+Kalli Pick sagt: Wir klauen viele Ideen. :-)
+
+Ideen sind jedoch in der Weltgeschichte alle assoziativ weiterentwickelt worden.
+
+Es fehlen Programmierer in den Rechenzentren. !!!
+Als Rechenzentrum kann wenig ausrichten. Projekte sollen finanzierbar sein -
+
+Schwierig ist das Thema IOT. Wir suchen immer Menschen, die helfen können.
+Thema Schuleinbindung ist ganz gefragt (so wie Moers und [Name entfernt] & [Name entfernt])
+https://www.moers.de/de/rathaus/projekt-open-data-und-schule/
+
+Stadt Kerpen und das Archiv (Kommmentarfunktion, Anbindung an Facebook etc.)
+Interessantes Projekt für kommunale Archive, das "Gedäcjtnis der Verwaltung online stellen", Pilotporjekt OpenNRW mit der Idee es für die nächsten Verwaltungen in 2018 auszuweiten, [Name entfernt] Stadtarchiv Kerpen
+
+OpenData KDVZ ein Tag der Offenen Tür am 20.November
+Workshop-Tag für alle, die Lust haben mitzumachen.
+Hier der Link zur Anmeldung: https://umfrage.kdvz-frechen.de/onlineumfrage/index.php?sid=58134 und welche Themen besprochen werden http://kdvz-frechen.de/aktuelles/projekte/pilotprojekt.php.
+
+Ideen für nächstes Jahr
+ioT
+Offener Haushalt
+Oparl ausbauen, Version 2 mit neuen Features
+Mehr Stadtarchiv
+Geht was mit Wahldaten
+Ideen, Hilfe, Lust zum Mitmachen, mehr Infos bitte einfach melden bei [Name entfernt], [Kontaktangabe entfernt] oder @opendatakdvz
+
+[Name entfernt] : Köln und IOT The Things Network (LORAWAN-)
+Datenmengen in Größe eines Sensors.
+Jedes Rathaus bietet das an - Sensoren senden ca. 6 km; auf dem Land rd. 20 KM Radius = Geht nur ganz kleine Datenmengen wie
+Luftdaten oder Lautstärke (Powerbank ??) = Datenlieferung in Echtzeit.
+
+20 von 32 Kommunen machen mit (Open Data) im ländlichen Raum
+
+Einladung nach Bonn IOT-Treffen (Gateways selbst bauen etc.) LORANET
+Gründung eines FabLab in Hennef.
+
+problem: kritische Masse muss vorhanden sein, damit der Transfer von den "SmartCities" in den ländlichen Raum hinzubekommen.
+Transfer von der Smart City in den ländlichen Raum
+Anwendung: Imker nutzt Daten;
+
+Datenstrom: Was ist mit WLAN/ Mobilfunk? = Kostet Geld.
+TTN-Hotspot kostet Geld. Infrastruktur muss folgen, die tragfähig ist und aber auch bezahlbar.
+Warum gibt es keine digitale Infrastruktur? Pate sein für einen Sender!
+
+Danke!

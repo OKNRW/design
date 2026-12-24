@@ -1,0 +1,504 @@
+{
+  "id": "oksp17",
+  "jahr": 2017,
+  "tage": [
+    {
+      "titel": "Samstag",
+      "zusatz": "11. November",
+      "spalten": [
+        {
+          "titel": "Raum A201"
+        },
+        {
+          "titel": "Raum A206"
+        },
+        {
+          "titel": "Raum A310"
+        },
+        {
+          "titel": "Raum B127"
+        },
+        {
+          "titel": "Raum B131"
+        },
+        {
+          "titel": "Raum B220"
+        },
+        {
+          "titel": "Raum A011"
+        }
+      ]
+    },
+    {
+      "titel": "Sonntag",
+      "zusatz": "12. November",
+      "spalten": [
+        {
+          "titel": "Raum A201"
+        },
+        {
+          "titel": "Raum A206"
+        },
+        {
+          "titel": "Raum A310"
+        },
+        {
+          "titel": "Raum B127"
+        },
+        {
+          "titel": "Raum B131"
+        },
+        {
+          "titel": "Raum B220"
+        },
+        {
+          "titel": "Raum B227"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Satellitendaten für Smart Cities",
+      "gebende": "Wolfgang Ksoll",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_satellitendaten_fur_smart_cities"
+    },
+    {
+      "nr": 2,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Status: Open Data in NRW – Wissenschaft hilft Praxis",
+      "quelle": "https://barcamps.eu/_pads/p/fb3a27434c9f228dab9da7a99ffa0642e7c3024e",
+      "notizen": "2017/s02.txt"
+    },
+    {
+      "nr": 3,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Digital Menschen aktivieren",
+      "untertitel": "Crowdmoving",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_digital_menschen_aktivieren"
+    },
+    {
+      "nr": 4,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 4,
+      "titel": "Die netzpolitischen Herausforderungen der Zukunft",
+      "gebende": "Christina Kampmann",
+      "quelle": "https://barcamps.eu/_pads/p/9d39fe2f22e324673f43403cc2cf82646e0e9a98"
+    },
+    {
+      "nr": 5,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 6,
+      "titel": "Creative NRW",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_creative_nrw"
+    },
+    {
+      "nr": 6,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 7,
+      "titel": "Smart Government und Open Innovation",
+      "untertitel": "für eine lebenswerte Stadt Wien",
+      "gebende": "@BrigitteLutz",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_smart_government_und_open_innovation",
+      "notizen": "2017/s06.txt"
+    },
+    {
+      "nr": 7,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 1,
+      "titel": "Offene Internet-Infrastruktur / Freifunk",
+      "untertitel": "Einführung in Internetinfrastruktur; Warum und was macht Freifunk",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_offene_internet_infrastruktur_freifunk",
+      "notizen": "2017/s07.txt"
+    },
+    {
+      "nr": 8,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 2,
+      "titel": "Rückblick NRW-Netzpolitik",
+      "gebende": "Matthi Bolte",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_ruckblick_nrw_netzpolitik",
+      "notizen": "2017/s08.txt"
+    },
+    {
+      "nr": 9,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 3,
+      "titel": "Open Data im ländlichen Raum – geht das und wie?",
+      "gebende": "Kalli Pick",
+      "quelle": "https://barcamps.eu/_pads/p/195b56356bbca50cbed1c6cbaaf6de4be33b4d8c",
+      "notizen": "2017/s09.txt"
+    },
+    {
+      "nr": 10,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 4,
+      "titel": "Gemeinwohlökonomie und Partizipation",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_gemeinwohlokonomie_und_partizipation",
+      "notizen": "2017/s10.txt"
+    },
+    {
+      "nr": 11,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 5,
+      "titel": "Dialogisches eGovernment mit ChatBots für smarte Kommunen",
+      "quelle": "https://barcamps.eu/_pads/p/6422f66c342c1430029df37dc854231d6b2daece"
+    },
+    {
+      "nr": 12,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 6,
+      "titel": "Creative NRW",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_creative_nrw_1"
+    },
+    {
+      "nr": 13,
+      "tag": 1,
+      "zeit": "12:45",
+      "spalte": 7,
+      "titel": "Wird Wuppertal smart?",
+      "untertitel": "Gespräch mit OB Andreas Mucke und Sören Högel",
+      "gebende": "Andreas Helsper",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_wird_wuppertal_smart",
+      "notizen": "2017/s13.txt"
+    },
+    {
+      "nr": 14,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "SC → Auswirkungen für Mieter (Smart Home)",
+      "gebende": "Manfred Kreische",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_sc_auswirkungen_fur_mieter_smart_home",
+      "notizen": "2017/s14.txt"
+    },
+    {
+      "nr": 15,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Offene Ratsinformationssysteme",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_offene_ratsinformationssysteme",
+      "notizen": "2017/s15.txt"
+    },
+    {
+      "nr": 16,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 3,
+      "titel": "Benutzerfreundlichkeit von NRW-Open-Data-Portalen",
+      "quelle": "https://barcamps.eu/_pads/p/5d645ee7abd289d8af5a2dbe7ae280f9a603e84f",
+      "notizen": "2017/s16.txt"
+    },
+    {
+      "nr": 17,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 4,
+      "titel": "SmartCity-Sensoren",
+      "gebende": "Max",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_smartcity_sensoren",
+      "notizen": "2017/s17.txt"
+    },
+    {
+      "nr": 18,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 5,
+      "titel": "OpenData-Reise – Eindrücke aus 5 Open Data-Vorreiterkommunen",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_opendata_reise_eindrucke_aus_5_open_data"
+    },
+    {
+      "nr": 19,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 6,
+      "titel": "Ein OpenData-Gesetz für NRW",
+      "gebende": "OpenNRW",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_ein_opendata_gesetz_fur_nrw",
+      "notizen": "2017/s19.txt"
+    },
+    {
+      "nr": 20,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 2,
+      "titel": "Open Innovation / Crowd Sourcing",
+      "gebende": "Peter Flesch",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_open_innovation_crowd_sourcing"
+    },
+    {
+      "nr": 21,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 3,
+      "titel": "Einheitliche Formate und Standards",
+      "untertitel": "Linked Data",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_einheitliche_formate_und_standards",
+      "notizen": "2017/s21.txt"
+    },
+    {
+      "nr": 22,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 4,
+      "titel": "Warum der Konsum unsere Demokratie zerstört",
+      "quelle": "https://barcamps.eu/_pads/p/7b148c7eba0830d9bc188720fee72daeccb7f8f1",
+      "notizen": "2017/s22.txt"
+    },
+    {
+      "nr": 23,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 5,
+      "titel": "OffenerHaushalt.de",
+      "untertitel": "Haushaltsdaten visualisieren, Finanzielle Transparenz",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_offenerhaushalt_de",
+      "notizen": "2017/s23.txt"
+    },
+    {
+      "nr": 24,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 6,
+      "titel": "Be Open – be Smart",
+      "untertitel": "Impuls und Diskussion zu Handlungsnotwendigkeiten Smart City und Open Gov",
+      "gebende": "Sven Hense",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_be_open_be_smart",
+      "notizen": "2017/s24.txt"
+    },
+    {
+      "nr": 25,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 7,
+      "titel": "The Things Networked: Smart City / Smart Country",
+      "quelle": "https://barcamps.eu/_pads/p/168b580ec4c3caa038ac7a1fe51b056d37be4839",
+      "notizen": "2017/s25.txt"
+    },
+    {
+      "nr": 26,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 1,
+      "titel": "SC Charta / Normung / Standards",
+      "gebende": "Manfred Kreische",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_sc_charta_normung_standards"
+    },
+    {
+      "nr": 27,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 2,
+      "titel": "Kann ein solidarisches Bürgerticket die City smart machen",
+      "quelle": "https://barcamps.eu/_pads/p/9b81f6c79ed3f9115a4218828acc45a6188e7d1d",
+      "notizen": "2017/s27.txt"
+    },
+    {
+      "nr": 28,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 3,
+      "titel": "Wandel, auch digital",
+      "gebende": "Beate Petersen",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_wandel_auch_digital",
+      "notizen": "2017/s28.txt"
+    },
+    {
+      "nr": 29,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 4,
+      "titel": "Smart City 101 mit vielen Beispielen und Diskussion",
+      "gebende": "@LeonKaiser",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_smart_city_101_mit_vielen_beispielen_und",
+      "notizen": "2017/s29.txt"
+    },
+    {
+      "nr": 30,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 5,
+      "titel": "Portalverbund oder kommunale Einzellösungen?",
+      "gebende": "Frank G",
+      "quelle": "https://barcamps.eu/_pads/p/876f587999a21a3933dc7e0883246310dec9edb8"
+    },
+    {
+      "nr": 31,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 7,
+      "titel": "Datenschutz und Datensicherheit in der Smart City",
+      "gebende": "Ulrich Greveler",
+      "quelle": "https://barcamps.eu/_pads/p/27e681d1eed36ff3c56ce63bce639f631177b7cb",
+      "notizen": "2017/s31.txt"
+    },
+    {
+      "nr": 32,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Smart City Watch",
+      "gebende": "Stephan Tanneberger",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_smart_city_watch",
+      "notizen": "2017/s32.txt"
+    },
+    {
+      "nr": 33,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "buergerdashboard.de",
+      "untertitel": "Wie könnte ein Bürger-Dashboard aussehen? Daten aufbereitet für Bürger. Wie kann man das realisieren?",
+      "gebende": "@SZeini",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_buergerdashboard_de",
+      "notizen": "2017/s33.txt"
+    },
+    {
+      "nr": 34,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 6,
+      "titel": "OKNRW-Verein",
+      "untertitel": "Wer? Wozu? Wünsche?",
+      "gebende": "Dieter Hofmann",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_oknrw_verein",
+      "notizen": "2017/s34.txt"
+    },
+    {
+      "nr": 35,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Wie gelingt Beteiligung",
+      "untertitel": "2 Beispiele aus Aachen und Diskussion, was man machen kann wie aufwändig es sein muss",
+      "gebende": "Christian Scholz",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_wie_gelingt_beteiligung",
+      "notizen": "2017/s35.txt"
+    },
+    {
+      "nr": 36,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Antragstellungsworkshop",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_antragstellungsworkshop"
+    },
+    {
+      "nr": 37,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 4,
+      "titel": "Open Badges ... statt Schule?",
+      "gebende": "@schb",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_open_badges_statt_schule",
+      "notizen": "2017/s37.txt"
+    },
+    {
+      "nr": 38,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 6,
+      "titel": "Smart auf Französisch – Open Data & Smart City – Beispiele aus Frankreich",
+      "gebende": "Christina Schönfeld",
+      "quelle": "https://barcamps.eu/_pads/p/5ff88c54fd543c53c48f8da8f75b764793e0f3a5",
+      "notizen": "2017/s38.txt"
+    },
+    {
+      "nr": 39,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 7,
+      "titel": "Gutes Alles Netz (iot)",
+      "gebende": "Damian Paderta",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_gutes_alles_netz_iot",
+      "notizen": "2017/s39.txt"
+    },
+    {
+      "nr": 40,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Konfliktlösung mit dem Konfliktlösungsbaum",
+      "gebende": "@heinsson",
+      "quelle": "https://barcamps.eu/_pads/p/2388b9fa84548614c68cf9dc529f1a4a8a7f6d5a"
+    },
+    {
+      "nr": 41,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Berührungspunkte Europe und Kommunen",
+      "gebende": "Christopher Reinbothe",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_beruhrungspunkte_europe_und_kommunen",
+      "notizen": "2017/s41.txt"
+    },
+    {
+      "nr": 42,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "Calliope",
+      "gebende": "@caspararmster",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_calliope",
+      "notizen": "2017/s42.txt"
+    },
+    {
+      "nr": 43,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 6,
+      "titel": "OGP – Open Government Partnership",
+      "untertitel": "was konkret tun in 2018?",
+      "gebende": "Anke Knopp",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_ogp_open_government_partnership",
+      "notizen": "2017/s43.txt"
+    },
+    {
+      "nr": 44,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 7,
+      "titel": "Glasfaserausbau: Anforderungen, Wünsche, Kritik",
+      "gebende": "IFDITIM",
+      "quelle": "https://barcamps.eu/_pads/p/11428cacbdc8e692f2c9eb1971ff286cb1ee4b64",
+      "notizen": "2017/s44.txt"
+    },
+    {
+      "nr": 45,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 5,
+      "titel": "Mehr Bienen – mehr Insekten => mehr Vögel",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_mehr_bienen_mehr_insekten_mehr_vogel"
+    },
+    {
+      "nr": 46,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 6,
+      "titel": "OK Roundtable",
+      "gebende": "Wolfram",
+      "quelle": "https://barcamps.eu/_pads/p/oknrw2017_ok_roundtable",
+      "notizen": "2017/s46.txt"
+    }
+  ]
+}

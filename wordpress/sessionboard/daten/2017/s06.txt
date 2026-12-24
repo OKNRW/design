@@ -1,0 +1,46 @@
+Präsentation: https://www.slideshare.net/DigitalesWien/smart-city-wien-digitalisierung-innovation-fr-eine-lebenswerte-stadt
+Falls es in der Präsentation nicht zu finden ist: Innovationsfördernde Öffentliche Verwaltung, siehe http://www.ioeb.at/
+
+Smart City Wien hat eine eigene Digitalstrategie, findet sich in den Charts
+
+Verwaltung:
+IT- der 2 Geschwindigkeiten : schnelleres und proaktives Vorgehen erwünscht.
+Team bildet sich "anarchisch" und instrinsisch motiviert.
+Beschäftitgt sich mit VR/AR, 3-D-Druck, IOT, Blockchain.
+Wirkt wie ein Start-up in der Verwaltung.
+neues Denkmuster wird zugelasse
+Intern sichtbar: damit gezeigt wird, was und wie gearbeitet wird: Motivation nach innen, um mehr MA und Kollegen davon zu begeistern.
+Auch auch nach außen sichtbar machen: so werden ggf. Pilotrpojekte angestoßen mit Start-ups außen, mit Wirtschaft, Wissenschaft.
+
+Big Data Analytics: neue Methoden kennenlernen
+Die Erfahrung der schnellen Truppe fließen allerdings auch in die Gesamtorganisation mit ein und verändern Stück für Stück Haltung und Prozesse
+
+Gleichzeitig gilt das Prinzip des OmniChannels: keinen zurücklassen, alles Kanälen werden bedient.
+
+Das Team dazu ist "anarchisch" gegründet - ergänzt auch durch Jobrotation: Es skommen immer wieder MA hinzu, die schauen, wie es geht, dann gehen die wieder zurück in ihre eigenen Arbeitszusammenhänge - so setzt sich Veränderung fort.
+
+Projektportfoliomangement gibt es schon.
+
+Blockchain als Thema in der Verwaltung.
+1. Blockchain-Pilot: https://open.wien.gv.at/site/1-blockchain-pilot-ogd-aenderungsprotokoll-und-notarization/
+
+Es gab 2 Kollegen, die damit Erfahrung haben - diese konnten sie in den Piloten mit einbringen.
+2. Blockchain-Pilot: „Die digitale Essensmarke“ - Essensmarken und deren Erfassung und Abrechnung in der Stadt Wien. Dies soll auch BlockchainBasis ausprobiert ewrden _ Ziel : Vereinfachung des Prozesses
+
+Rückstrahlung auf die Organisationskultur an sich.
+
+Neue Formen der Arbeit werden etabliert: keine festen Zeiten mehr, Homeoffice / disloziertes Arbeiten möglich,
+
+CIO entscheidet schon noch, wer sich mit was beschäftigt, Arbeit aber freier organsiiert.
+Auch die Arbeitsplatzbeschreibungen ändern sich dadurch (steter Wandel und Anpassung)
+
+Open Source ist Thema in Wien
+Gerne Kooperationen, sowohl in Österreich als auch in Deutschland (HH, Koblenz, Berlin) = mehr gerne!!
+
+Vergabe und Open Source = das schafft auch Möglichkeiten für die kleinen Firmen auch dabei zu sein
+
+Grundverständnis der Bürger hat sich geändert: Partizipation wird mehr und mehr einfordert
+Wien hat zahlreiche Antworten darauf.
+Die aktuelle App ist Sag´s Wien.
+
+Entstanden durch zahreiche Rückkopplungen auch aus der Bürgerschaft
