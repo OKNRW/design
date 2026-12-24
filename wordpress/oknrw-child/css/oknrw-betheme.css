@@ -2590,26 +2590,44 @@ body.single-post .the_content_wrapper > figure figcaption {
   font: 400 var(--ok-font-size-klein) / 1.4 var(--ok-font-body);
   color: var(--ok-text-secondary);
 }
-/* Tabellen im Beitrag (Entscheidung 93): linksbündig, Zeilen mit feiner Linie, erste Spalte ohne Umbruch. */
-body.single-post .the_content_wrapper > table {
+/* Tabellen im Beitrag (ab 0.25.1, Entscheidung 98, ersetzt den Tabellenteil von 93): Karte mit Mint-Kopfzeile und
+   feinen Zeilenlinien, alles linksbündig und oben ausgerichtet, ohne Hover. Gilt für Tabellen aus dem klassischen
+   Editor (direkt im Text) und aus dem Block-Editor (figure.wp-block-table). Betheme zentriert Zellen, zieht
+   senkrechte Linien und färbt Zeilen beim Überfahren (body.table-hover); #Content im Selektor überstimmt das. „Feste Tabellenzellen“ im Block teilt die
+   Breite gleichmäßig; hier richtet sie sich nach dem Inhalt, die Zeilentitel (th) brechen nicht um. */
+body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table {
   width: 100%;
-  border-collapse: collapse;
+  margin: 0 0 var(--ok-space-6);
+  table-layout: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid var(--ok-border-subtle);
+  border-radius: var(--ok-radius-lg);
   font-size: var(--ok-font-size-fliesstext);
   line-height: 1.5;
 }
-body.single-post .the_content_wrapper > table :is(th, td) {
-  padding: var(--ok-space-3) var(--ok-space-4) var(--ok-space-3) 0;
+body.single-post #Content .the_content_wrapper > .wp-block-table > table {
+  margin-bottom: 0; /* Abstand kommt von der figure */
+}
+body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table > * > tr > :is(th, td) {
+  padding: var(--ok-space-3) var(--ok-space-4);
   border: 0;
-  border-bottom: 1px solid var(--ok-border-subtle);
+  border-top: 1px solid var(--ok-border-subtle);
   text-align: left;
   vertical-align: top;
+  color: var(--ok-text-primary);
   background: none;
+  box-shadow: none;
 }
-body.single-post .the_content_wrapper > table thead th {
+body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table > :first-child > tr:first-child > :is(th, td) {
+  border-top: 0;
+}
+body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table > thead > tr > th {
   font-weight: 700;
-  border-bottom-width: 2px;
+  background: var(--ok-bg-mint);
 }
-body.single-post .the_content_wrapper > table tbody th {
+body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table > tbody > tr > th {
   font-weight: 700;
   white-space: nowrap;
 }
@@ -2620,17 +2638,28 @@ body.single-post .the_content_wrapper > table tbody th {
   body.single-post .the_content_wrapper > blockquote p {
     font-size: var(--ok-font-size-fliesstext);
   }
-  body.single-post .the_content_wrapper > table thead {
+  /* Tabellen mit Zeilentiteln werden gestapelt; andere bleiben Tabellen und lassen sich im Block seitlich schieben. */
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > thead {
     display: none;
   }
-  body.single-post .the_content_wrapper > table :is(tr, th, td) {
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th),
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > tbody,
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > tbody > tr,
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > tbody > tr > :is(th, td) {
     display: block;
-    padding-right: 0;
+    box-sizing: border-box;
+    width: auto;
   }
-  body.single-post .the_content_wrapper > table tbody th {
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > tbody > tr:first-child > th {
+    border-top: 0;
+  }
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > tbody > tr > th {
     padding-bottom: 0;
-    border-bottom: 0;
     white-space: normal;
+  }
+  body.single-post #Content :is(.the_content_wrapper, .the_content_wrapper > .wp-block-table) > table:has(> tbody > tr > th) > tbody > tr > th + td {
+    padding-top: var(--ok-space-1);
+    border-top: 0;
   }
 }
 
