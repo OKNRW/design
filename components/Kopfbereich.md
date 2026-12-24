@@ -20,6 +20,7 @@ Modifikator `ok-header--karte`, auf oknrw.de als Kopf von Betheme umgesetzt (Br�
 - Menüpunkte als Pillen in Poppins 600, 16 px. Hover `bg-subtle` (Dunkelmint), aktive Seite `bg-mint` mit grünem Balken, damit sie nicht nur an der Farbe zu erkennen ist.
 - Nach dem Herunterscrollen (`is-schwebend`): kompakte Pille oben in der Mitte, 12 px vom Rand, Weiß 86 % (`bg-base` halbtransparent) mit Weichzeichner, Menüpunkte 15 px, kleiner Primärbutton. Einblenden mit `ok-kopf-ein` (320 ms), unter `prefers-reduced-motion` ohne Bewegung.
 - Unter 960 px: Karte mit 12 px Rand, Menü-Button rund mit Rahmen `border-control`; schwebend als Leiste über die Breite.
+- Suche (ab 0.23, Entscheidung 90): Lupe vor „Mitmachen“, unter 1008 px links neben dem Menü-Button. Sie öffnet die Suchleiste unter der Karte (Komponente [Suche](Suche.md)); geöffnet zeigt der Button ein Kreuz auf `bg-mint`.
 - Verhalten: `js/oknrw.js` setzt `is-schwebend` am Kopf und `ok-kopf-schwebt` an `html`, sobald die Unterkante der Karte 40 px aus dem Bild ist. Mit `data-ok-kopf="fest"` behält das Elternelement seine Höhe, der Inhalt springt nicht. Ohne Skript bleibt die Karte oben stehen.
 - Logo: Leitlogo (Rechteck) in allen Zuständen, mindestens 40 px hoch (mobil 28 px). Die alte Quadratmarke nicht verwenden.
 

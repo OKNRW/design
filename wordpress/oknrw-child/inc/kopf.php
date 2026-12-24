@@ -6,6 +6,7 @@
  *   („OPEN GOVERNMENT“ → „Open Government“). Besser ist es, die Menüpunkte in WordPress umzubenennen;
  *   dann greift dieser Filter nicht mehr.
  * - Menüpunkt „Mitmachen“ als Button am Ende des Hauptmenüs. Ziel über den Filter oknrw_mitmachen_url.
+ * - Menüpunkt „Suche“ davor, ab 1008 px als Lupe (Version 0.23); das Suchfeld gibt inc/suche.php aus.
  * - Schwebender Kopf: data-ok-kopf an #Top_bar; das Verhalten kommt aus assets/js/oknrw.js.
  *
  * Die Filter wirken unabhängig vom Walker von Betheme, weil sie an wp_nav_menu ansetzen.
@@ -61,7 +62,9 @@ add_filter('wp_nav_menu_items', function ($html, $args) {
 	$seite = get_page_by_path('mitmachen');
 	$ziel  = ($seite && 'publish' === $seite->post_status) ? get_permalink($seite) : home_url('/kontakt/');
 	$url   = apply_filters('oknrw_mitmachen_url', $ziel);
-	return $html . '<li class="menu-item ok-menu-cta"><a href="' . esc_url($url) . '"><span>' . esc_html('Mitmachen') . '</span></a></li>';
+	$suche = '<li class="menu-item ok-menu-suche"><a href="' . esc_url(home_url('/?s=')) . '" rel="nofollow" data-ok-suche><span>'
+		. oknrw_icon('search') . oknrw_icon('x') . '<span class="ok-menu-suche__text">Suche</span></span></a></li>';
+	return $html . $suche . '<li class="menu-item ok-menu-cta"><a href="' . esc_url($url) . '"><span>' . esc_html('Mitmachen') . '</span></a></li>';
 }, 10, 2);
 
 /**
@@ -73,11 +76,14 @@ add_action('wp_enqueue_scripts', function () {
 (function () {
 	function kopf() {
 		var leiste = document.getElementById('Top_bar');
-		if (!leiste || !window.OKNRW || !window.OKNRW.init) {
+		if (!leiste) {
 			return;
 		}
 		leiste.setAttribute('data-ok-kopf', 'fest');
-		window.OKNRW.init(leiste.parentNode);
+		// LiteSpeed führt dieses Skript vor oknrw.js aus; dann findet oknrw.js das Attribut beim eigenen Start.
+		if (window.OKNRW && window.OKNRW.init) {
+			window.OKNRW.init(leiste.parentNode);
+		}
 	}
 	if (document.readyState !== 'loading') {
 		kopf();
