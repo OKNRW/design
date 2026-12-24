@@ -1,12 +1,14 @@
 <?php
 /**
- * Abschluss unter jedem Blogbeitrag (Designsystem 0.11, Entscheidung 68).
+ * Kopf über (0.24, Entscheidung 96) und Abschluss unter jedem Blogbeitrag (0.11, Entscheidung 68).
  *
  * Betheme gibt Einzelbeiträge mit seiner eigenen Vorlage aus. Die Lesespalte stellt die Brücke
  * (css/oknrw-betheme.css, Teil 4) ein. Diese Datei ergänzt am Ende des Inhalts:
  *   1. eine Autorenzeile (statt des Autorenkastens von Betheme),
  *   2. drei weitere Beiträge als Karten wie components/Beitragskarte.html,
  *   3. den Hinweis auf Newsletter und Matrix wie der Seitenabschluss anderer Seiten.
+ * Vor dem Inhalt steht der Kopf mit Titel, Autor*in und Datum links und Beitragsbild rechts; die Brücke blendet
+ * dafür Titel, Datum und Bild von Betheme aus.
  * Außerdem bekommen Übersichten (Element Blog) Beitragsbilder ohne Beschnitt (am Ende der Datei).
  * Markup wie examples/beitrag.html. Die Ausgabe enthält keine Zeilenumbrüche, damit kein
  * wpautop dazwischenkommt.
@@ -114,6 +116,58 @@ function oknrw_beitrag_abschluss( $post ) {
 	$o .= '</div></section></div>';
 	return $o;
 }
+
+/** Kopf des Beitrags (.ok-beitragskopf): Titel, Name und Datum, daneben das Beitragsbild. */
+function oknrw_beitrag_kopf( $post ) {
+	$autor = (int) $post->post_author;
+	$name  = get_the_author_meta( 'display_name', $autor );
+	// data-no-lazy: Das Bild steht im sichtbaren Bereich, LiteSpeed soll es sofort laden.
+	$bild  = get_the_post_thumbnail(
+		$post,
+		'large',
+		array(
+			'loading'       => 'eager',
+			'fetchpriority' => 'high',
+			'data-no-lazy'  => '1',
+			'sizes'         => '(min-width: 1240px) 574px, (min-width: 960px) 434px, (min-width: 768px) 684px, calc(100vw - 48px)',
+		)
+	);
+	$o  = '<header class="ok-beitragskopf' . ( $bild ? '' : ' ok-beitragskopf--ohne-bild' ) . '"><div class="ok-punktfeld" aria-hidden="true"></div>';
+	$o .= '<div class="ok-beitragskopf__inner"><div><p class="ok-kicker">Blog</p>';
+	$o .= '<h1 class="ok-beitragskopf__titel">' . wp_kses_post( get_the_title( $post ) ) . '</h1><div class="ok-beitragskopf__meta">';
+	if ( '' !== $name ) {
+		$o .= get_avatar( $autor, 40, '', '', array( 'extra_attr' => 'data-no-lazy="1"' ) );
+	}
+	$o .= '<div>';
+	if ( '' !== $name ) {
+		$o .= '<span class="ok-beitragskopf__name">' . esc_html( $name ) . '</span>';
+	}
+	$o .= '<time datetime="' . esc_attr( get_the_date( 'Y-m-d', $post ) ) . '">' . esc_html( get_the_date( '', $post ) ) . '</time></div></div></div>';
+	if ( $bild ) {
+		$o .= '<figure class="ok-beitragskopf__bild">' . $bild . '</figure>';
+	}
+	return $o . '</div></header>';
+}
+
+/*
+ * Kopf zu Beginn der Hauptschleife ausgeben, also im Inhaltsbereich vor dem Beitrag. Schleifen im <head>
+ * (z. B. von Plugins) zählen nicht; der Kopf erscheint höchstens einmal.
+ */
+add_action(
+	'loop_start',
+	function ( $abfrage ) {
+		static $ausgegeben = false;
+		if ( $ausgegeben || ! $abfrage->is_main_query() || ! is_singular( 'post' ) || is_feed() || is_embed() || ! did_action( 'wp_head' ) || doing_action( 'wp_head' ) ) {
+			return;
+		}
+		$post = get_queried_object();
+		if ( ! $post instanceof WP_Post ) {
+			return;
+		}
+		$ausgegeben = true;
+		echo oknrw_beitrag_kopf( $post ); // phpcs:ignore WordPress.Security.EscapeOutput -- Teile oben maskiert.
+	}
+);
 
 /* Am Ende des Inhalts anhängen; nach wpautop (Priorität 10), damit das Markup unberührt bleibt. */
 add_filter(

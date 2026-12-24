@@ -13,7 +13,7 @@ Jede Komponente hat eine Vorschau (`.html`, im Browser öffnen nach `npm run bui
 | Grundelemente | [Meldung](Meldung.md) · [Vorschau](Meldung.html) | Hinweis-, Erfolgs- und Fehlermeldung |
 | Grundelemente | [Login](Login.md) · [Vorschau](Login.html) | Anmeldefeld für WordPress mit Fehlermeldung und angemeldetem Zustand |
 | Inhaltsbausteine | [Anteilsbalken](Anteilsbalken.md) · [Vorschau](Anteilsbalken.html) | Anteil an einer Gesamtzahl, z. B. in Themenkacheln |
-| Inhaltsbausteine | [Artikel](Artikel.md) · [Vorschau](Artikel.html) | Lesespalte für einen Blogbeitrag mit Autorenzeile |
+| Inhaltsbausteine | [Artikel](Artikel.md) · [Vorschau](Artikel.html) | Kopf und Lesespalte für einen Blogbeitrag mit Autorenzeile |
 | Inhaltsbausteine | [Beitragskarte](Beitragskarte.md) · [Vorschau](Beitragskarte.html) | Beitrag mit Bild, Kategorie, Datum und Anreißer; Querkarte für den neuesten Beitrag |
 | Inhaltsbausteine | [Beitragsliste](Beitragsliste.md) · [Vorschau](Beitragsliste.html) | Hauptbeitrag als Karte und drei weitere als Liste |
 | Inhaltsbausteine | [Checkliste](Checkliste.md) · [Vorschau](Checkliste.html) | Grundsätze mit Häkchen in zwei Spalten |

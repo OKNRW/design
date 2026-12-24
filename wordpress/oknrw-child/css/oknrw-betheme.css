@@ -919,6 +919,12 @@ body:not(.single-post) #Subheader ul.breadcrumbs {
     --ok-kopf-hoehe: 138px; /* 24 + Karte 90 + 24 */
   }
 }
+/* Genau 768 px (Tablet hochkant): Hier greifen zwei Betheme-Stufen zugleich, der Kopf ist 30 px höher (ab 0.24). */
+@media only screen and (width: 768px) {
+  :root {
+    --ok-kopf-hoehe: 168px;
+  }
+}
 @media only screen and (max-width: 767px) {
   :root {
     --ok-kopf-hoehe: 100px; /* 12 + Leiste 64 + 24 */
@@ -2403,26 +2409,65 @@ body.single-post .sections_group {
   width: 100%;
 }
 
-/* 4.2 Lesespalte (ab 0.15, Entscheidung 76): Titel, Datum und Bild bis 960 px breit (breite-weit) und
-   mittig, der Text bis 720 px (breite-text) auf derselben linken Kante. So enden Titel und Bild rechts auf
-   einer Linie, und lange Titel brauchen weniger Zeilen. Mit #Content, weil Betheme .with_aside #Content
-   .section_wrapper setzt; .content_wrapper begrenzt Betheme zwischen 960 und 1239 px auf 940 px. */
+/* 4.2 Kopf und Lesespalte (ab 0.24, Entscheidung 96, ersetzt für Beiträge 76): Der Kopf (.ok-beitragskopf, aus
+   inc/beitrag.php) ist so breit wie die Kopf-Karte; der Text bis 720 px (breite-text) beginnt auf derselben linken
+   Kante. --ok-beitrag-breite ist die Breite der Kopf-Karte je Fensterbreite, gemessen an oknrw.de (Stand 2026-12-24).
+   Mit #Content, weil Betheme .with_aside #Content .section_wrapper setzt; .content_wrapper begrenzt Betheme
+   zwischen 960 und 1239 px auf 940 px. */
+body.single-post {
+  --ok-beitrag-breite: 1196px;
+}
+@media (max-width: 1239px) {
+  body.single-post {
+    --ok-beitrag-breite: 916px;
+  }
+}
+@media (max-width: 959px) {
+  body.single-post {
+    --ok-beitrag-breite: 684px;
+  }
+}
+@media (max-width: 767px) {
+  body.single-post {
+    --ok-beitrag-breite: calc(100vw - 48px);
+  }
+}
 body.single-post #Content .content_wrapper {
   width: 100%;
   max-width: none;
   margin-inline: 0;
 }
+/* Der Kopf liegt wie ok-section--hero hinter der Kopf-Karte (2.13). */
+body.single-post .ok-beitragskopf {
+  margin: calc(-1 * var(--ok-kopf-hoehe)) 0 var(--ok-space-12);
+  padding: calc(var(--ok-kopf-hoehe) + var(--ok-space-16)) 0 var(--ok-space-16);
+}
+body.single-post .ok-beitragskopf__inner {
+  max-width: var(--ok-beitrag-breite);
+}
+@media (max-width: 767px) {
+  body.single-post .ok-beitragskopf {
+    margin-bottom: var(--ok-space-8);
+    padding: calc(var(--ok-kopf-hoehe) + var(--ok-space-6)) 0 var(--ok-space-8);
+  }
+}
+/* Titel, Datum und Bild von Betheme entfallen nur, wenn der neue Kopf auf der Seite steht. */
+body.single-post:has(.ok-beitragskopf) #Subheader,
+body.single-post:has(.ok-beitragskopf) #Content .section-post-header {
+  display: none;
+}
 body.single-post #Subheader .column,
-body.single-post #Content .section-post-header .section_wrapper,
-body.single-post #Content .the_content .section_wrapper {
+body.single-post #Content .section-post-header .section_wrapper {
   float: none;
   width: auto;
-  max-width: min(var(--ok-breite-weit), calc(100% - 48px));
+  max-width: var(--ok-beitrag-breite);
   margin-inline: auto;
 }
 body.single-post #Content .the_content .section_wrapper {
-  max-width: min(var(--ok-breite-text), calc(100% - 48px));
-  margin-left: max(24px, calc((100% - var(--ok-breite-weit)) / 2));
+  float: none;
+  width: auto;
+  max-width: min(var(--ok-breite-text), var(--ok-beitrag-breite));
+  margin-left: calc((100% - var(--ok-beitrag-breite)) / 2);
   margin-right: auto;
 }
 /* Der Seitenkopf hat links 15 px Innenabstand und einen eigenen Container; ohne beides
@@ -2607,11 +2652,11 @@ body.single-post.ok-mit-abschluss #Content .the_content_wrapper {
 }
 body.single-post .the_content_wrapper > .ok-beitrag-abschluss {
   width: 100vw;
-  margin: var(--ok-space-16) 0 0 calc(-1 * max(24px, (100vw - var(--ok-breite-weit)) / 2));
+  margin: var(--ok-space-16) 0 0 calc(-1 * (100vw - var(--ok-beitrag-breite)) / 2);
 }
 body.single-post .the_content_wrapper > .ok-beitrag-abschluss .ok-autor {
-  max-width: var(--ok-breite-text);
-  margin: 0 auto var(--ok-space-12) max(24px, calc((100% - var(--ok-breite-weit)) / 2));
+  max-width: min(var(--ok-breite-text), var(--ok-beitrag-breite));
+  margin: 0 auto var(--ok-space-12) calc((100% - var(--ok-beitrag-breite)) / 2);
   padding-inline: 0;
 }
 @media (max-width: 767px) {
