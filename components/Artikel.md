@@ -7,6 +7,7 @@ Kopf und Lesespalte für einen einzelnen Blogbeitrag: Titel, Name und Datum link
 - Gastbeiträge: Ist im Editor das Feld „Gastautor*in“ ausgefüllt, nennen Kopf und Autorenzeile diesen Namen, ohne Porträt und Link; die Autorenzeile ergänzt „Gastbeitrag“ (ab 0.25, Entscheidung 97).
 - Beitragsbild ungeschnitten (16:9) mit `radius-lg` und feinem Rahmen; Alternativtext aus der Mediathek. Ohne Bild nutzt der Titel die ganze Breite (`ok-beitragskopf--ohne-bild`).
 - Text: Absätze mit Zeilenabstand 1,7 und 24 px Abstand; Zwischenüberschriften `h2` (28 px) und `h3` (22 px) mit mehr Abstand oben als unten; Listen mit Punkten und Zahlen in `text-secondary`; Zitat mit grüner Linie links auf Mint.
+- Tabellen: Karte mit feinem Rahmen und Mint-Kopfzeile, linksbündig, ohne Hover (ab 0.25.1, Entscheidung 98); mobil werden Zeilen mit Zeilentitel gestapelt.
 - Links im Text unterstrichen in `text-link`; Hover macht die Linie kräftiger, Fokus zeigt 2 px `border-focus`.
 - Autorenzeile (`ok-autor`): rundes Bild (64 px), Name als Link zum Autorenarchiv, Kurzbeschreibung aus dem Profil. Getrennt durch eine feine Linie.
 - Keine Seitenleiste; was nach dem Text kommt (weitere Beiträge, Newsletter), steht in eigenen Sektionen über die volle Breite.
