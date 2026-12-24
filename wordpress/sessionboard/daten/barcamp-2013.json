@@ -1,0 +1,153 @@
+{
+  "id": "oksp13",
+  "jahr": 2013,
+  "spalten": [
+    {
+      "titel": "Raum A"
+    },
+    {
+      "titel": "Raum B"
+    },
+    {
+      "titel": "Raum C"
+    },
+    {
+      "titel": "Raum D"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Offener Haushalt",
+      "gebende": "Matthias Bock",
+      "quelle": "https://unserpad.de/p/BuergerhaushaltOKNRW2013",
+      "notizen": "2013/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Ein Jahr Anliegen.Bonn.de",
+      "quelle": "https://unserpad.de/p/Ein_Jahr_Anliegen.Bonn.de_OKNR",
+      "notizen": "2013/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "11:00",
+      "spalte": 3,
+      "titel": "Bürgerbegehren Bürgerentscheid",
+      "quelle": "https://unserpad.de/p/OKNRW_Bürgerbegehren_Bürgerentscheid",
+      "notizen": "2013/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "11:00",
+      "spalte": 4,
+      "titel": "OpenSourceSoftware zu Partizipation",
+      "quelle": "https://unserpad.de/p/OKNRW_OpenSourceSoftware_zu_Partizipation",
+      "notizen": "2013/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "OpenEducation Resource",
+      "gebende": "Matthias Bock",
+      "quelle": "https://unserpad.de/p/eBildung-WeiterbildungOKNRW2013",
+      "notizen": "2013/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Wieviel Offenheit / Transparenz wünscht / verträgt / nutzen die Bürger",
+      "quelle": "https://unserpad.de/p/oknrw2013_protokolle",
+      "notizen": "2013/s06.txt"
+    },
+    {
+      "nr": 7,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Handlungsformen der Verwaltung"
+    },
+    {
+      "nr": 8,
+      "zeit": "12:00",
+      "spalte": 4,
+      "titel": "Don’t Panic!"
+    },
+    {
+      "nr": 9,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Vorbild Münster?",
+      "untertitel": "Bürgerhaushalt",
+      "quelle": "https://unserpad.de/p/VorbildMuensterOKNRW2013",
+      "notizen": "2013/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "OpenGovernment Grenzüberschreitend"
+    },
+    {
+      "nr": 11,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "Bauvorhaben und Bürgerbeteiligung",
+      "gebende": "Peter Thüns",
+      "quelle": "https://unserpad.de/p/OKNRW_Bauvorhaben_und_Bürgerbeteiligung",
+      "notizen": "2013/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "OpenData und politische Prozesse",
+      "untertitel": "Wie kommunizieren Initiativen mit der Politik, wie vernetzt ist man?",
+      "quelle": "https://unserpad.de/p/OKNRW_OpenData_und_politische_Prozesse",
+      "notizen": "2013/s12.txt"
+    },
+    {
+      "nr": 13,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "Was können Kommunen von OpenStreetMap lernen?",
+      "quelle": "https://unserpad.de/p/OKNRW_Kommunen_und_OpenStreetMap",
+      "notizen": "2013/s13.txt"
+    },
+    {
+      "nr": 14,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "StadtWiki als Dialogplattform für BürgerInnen, Verwaltung, Politik und Wirtschaft",
+      "quelle": "https://unserpad.de/p/WuppertalWikiOKNRW2013",
+      "notizen": "2013/s14.txt"
+    },
+    {
+      "nr": 15,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Wie schafft man Vertrauen zwischen Verwaltung & Bürger"
+    },
+    {
+      "nr": 16,
+      "zeit": "15:00",
+      "spalte": 4,
+      "titel": "Gemeinschaftsgärten, Geschenkboxen"
+    },
+    {
+      "nr": 17,
+      "zeit": "16:00",
+      "plenum": true,
+      "titel": "Plenums- und Abschlussdiskussion",
+      "untertitel": "Was wünschen wir uns vom Land NRW, um Open Government in den Kommunen voranzubringen?",
+      "quelle": "https://oknrw.de/wunschliste-was-sollte-nrw-fuer-open-government-in-den-kommunen-tun/",
+      "quellentext": "Wunschliste auf oknrw.de öffnen",
+      "notizen": "2013/s17.txt"
+    }
+  ]
+}

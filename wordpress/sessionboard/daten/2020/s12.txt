@@ -1,0 +1,45 @@
+Coding da Vinci, der Kulturhackathon, kommt im Herbst 2021 ins Rheinland und an den  Niederrhein. Das Veranstalterteam aus NRW-Forum, Landeshauptstadt Düsseldorf  (Open Data und Kulturamt), dem Verbund der Museen Köln, der Stabsstelle  Digitalisierung Moers und den OK Labs Düsseldorf und Köln freuen sich auf die  Ausrichtung. In der Session wird das Projekt vorgestellt und erste Eckdaten  bekannt gegeben.
+https://opendata.duesseldorf.de/blog/coding-da-vinci-niederrheinland-im-herbst-2021
+
+Dokumentation der Session
+
+Tolle Idee!
+
+[Folien werden verwendet]
+
+- "Coding da Vinci Nieder.Rhein.Land 2021"
+- im Allgemeinen: https://codingdavinci.de/
+
+    - Der Kulturhackathon findet seit 2014 in unterschiedlichen Regionen statt, war auch bereits im Ruhrgebiet
+    - Kulturdaten öffnen: heikles Thema, aber sehr spannend
+    - Beispiele: Bild-, Ton-, Film-, Kartenmaterial
+    - Darunter unübliche Verwendungen, erhaltende Projekte, Zusammenstellung von Daten, Verschneidung, und Durchsuchbarkeit von Daten
+    - Beispiel Schmankerl Time Maschine:
+- https://dhvlab.gwi.uni-muenchen.de/schmankerltimemachine/
+
+- Kommunen waren oft involviert, aber nicht so sehr an zentraler Stelle. Können Sprachrohr sein für die Verbindung dieser Themenbereiche
+- Veranstalterteam: NRW-Forum Düsseldorf, Verbund der Museen der Stadt Köln, Landeshauptstadt D.dorf mit Kulturdezernat & OpenData-Team, Stabsstelle Digitalisierung d. Stadt Moers, und OK-Labs Köln & D.dorf
+
+    - Partner u. a. Pausanio-Akademie Köln, Lokal K Köln (Wikimedia), Goethe-Museum Düsseldorf, Stadtarchiv D.dorf, Stadtbibliotheken Köln & D.dorf
+
+- Zeitplan: Vorbereitungen, Informationsveranstaltungen ab März 2021, Daten ab September verfügbar, Kick-Off am 11./12. September (als Veranstaltung in Köln @MAKK), Sprintphase im Oktober (Meetups in 3 Städten) & Finale 6. November (Düsseldorf)
+
+Museum für Angewandte Kunst Köln:
+https://makk.de/
+
+Weitere Informationen zunächst bei Düsseldorf
+
+@cdvNiederRhein, @opendataddorf, csv@duesseldorf.de
+
+Hoffen, dass es bis dahin mit Vor-Ort-Veranstaltungen stattfinden kann, es hat eine andere Qualität, vor Ort gemeinsam zu sein[, Hybrid hat auch Vorteile]
+(weitere Anmerkung: bei Wahl digitaler Plattformen sicherstellen, dass sie nicht minderjährige Teilnehmende ausschließen)
+
+Fragen als Vorschläge zur Diskussion:
+Was können wir machen, um möglichst viele aktive Teilnehmer zu gewinnen?
+- Einbindung von Studierenden von Hochschulen in der Region, Informatik- und Designstudiengänge
+- Aus Leipzig: In verschiedenen Hackerspaces u. ä. in der Region vorgestellt
+- Überlegung, verschiedene Tageszeiten in Anspruch zu nehmen
+
+An welchen Stellen finden sich potenzielle spannende Datensätze?
+- Heimatvereine
+- "Aktuelle Kultur fände ich super: Vielleicht eine Landkarte in der sich derzeit tätige Künsterl*innen eintragen können"

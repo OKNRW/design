@@ -1,0 +1,106 @@
+Raum  Moers
+
+5. Session: Datenethikkonzept für die Stadt Ulm
+
+In seiner Sitzung am 8. Oktober 2020 hat der Ulmer Gemeinderat ein kommunales Datenethikkonzept beschlossen. Damit positioniert sich die Stadt Ulm im Kontext von Datenethik als Vorreiter in Deutschland. Zunehmende Digitalisierung und intelligente Vernetzung verändern Stadt und Gesellschaft. Insofern sind Regelungen zum ethischen Umgang mit den erfassten Daten ein wichtiger nächster Schritt.
+
+Die Stadt Ulm hat sich durch zahlreiche Projekte zu einer der Vorreiterstädte der digitalen Transformation entwickelt. Zahlreiche Sensoren in der Stadt und die künftige Datenplattform bieten nun eine erweiterte Grundlage, um Entscheidungen treffen und die Stadt effizienter und effektiver steuern zu können. Zwangsläufig stellt sich dabei die Frage, wie und zu welchen Zwecken die Daten genutzt werden sollten.
+
+Das Datenethikkonzept der Stadt Ulm ergänzt die bestehenden gesetzlichen Regelungen zum Datenschutz. Als Selbstverpflichtung der Stadt Ulm und aller kommunalen Beteiligungen definiert es Leitlinien und Grenzen, wie und zu welchen Zwecken Daten durch die Stadt Ulm genutzt werden dürfen. Hierbei werden bestimmte Bereiche, wie der Verkauf personenbezogener Daten, generell ausgeschlossen. Gleichzeitig soll aber eine zielgerichtete und datenschutzkonforme Nutzung der Daten ermöglicht werden.
+
+Grundsätzlich gilt, personenbezogene Daten nur dort zu erheben, wo sie tatsächlich benötigt werden. „Die Ulmer Bürgerinnen und Bürger sollen Vertrauen in die zunehmende Digitalisierung ihrer Stadt haben, daher entwickeln wir selbst Leitlinien zum Umgang mit städtischen Daten." betont Oberbürgermeister Gunter Czisch. Durch die transparente Festschreibung, zu welchen Zwecken Daten genutzt werden dürfen, können die Ulmer Bürgerinnen und Bürger die Nutzung ihrer Daten nachvollziehen. "Hiermit tritt die Stadt Ulm entschieden etwaigen Konzepten eines Überwachungsstaates entgegen. Letztlich kann die Digitalisierung der Stadt nur gelingen, wenn die Bürger diese unterstützen und auf ein rechtmäßiges wie ethisches Handeln vertrauen." erklärt Sabine Meigel, Leiterin der Geschäftsstelle Digitale Agenda. Hierfür wurde mit dem Beschluss ein wichtiger Grundstein gelegt.
+
+Das Datenethikkonzept wurde gemeinsam mit Prof. Jörn von Lucke von der Zeppelin Universität in Friedrichshafen und seinem Team im Rahmen der Zukunftsstadt Ulm 2030+ entwickelt. Er wird das Konzept und die Geschichte seiner Entstehung auf dem OKNRW-Camp vorstellen. „Ich freue mich, dass wir nach Monaten intensiver Diskussion nun ein vom Gemeinderat beschlossenes Datenethikkonzept vorliegen haben, das auch Signalwirkungen weit über Ulm hinaus entwickeln wird,“ so von Lucke. Das Konzept ist dank einer offenen Lizenz frei zugänglich und kann im Internet heruntergeladen werden.
+
+Datenethikkonzept der Stadt Ulm (08.10.2020)
+https://www.zukunftsstadt-ulm.de/sites/default/files/downloads/ulm-201008-txt-datenethikkonzept-stadt-ulm-final.pdf
+https://www.ulm.de/leben-in-ulm/digitale-stadt
+https://www.zukunftsstadt-ulm.de/
+http://togi.zu.de
+
+Dokumentation der Session
+
+Ursprung und Ziele:
+- Ulmer Gemeinderat ein kommunales Datenethikkonzept beschlossen.
+- Es sollte sich jemand Gedanken machen, wie ein ethischer Ansatz aussehen könnte
+- Datenschutz, IT-Sicherheit, ethische "Leitplanken" für den Einsatz von Anwendungen und Algorithmen
+- Überlappung mit Bereichen, die sonst von Jurist*innen besetzt werden
+- Das ist für Ulm wichtig, weil die Stadt schon länger Offene Daten zur Verfügung stellt und nun eine neue IoT-Plattform mit smarten Datenbeständen aufbaut.
+- Anregungen aus Eindhoven, Darmstadt und Barcelona
+- Digitalisierung der Stadt kann nur gelingen, wenn die Bürger diese unterstützen und auf ein rechtmäßiges wie ethisches Handeln vertrauen.
+- "Gebrauchstaugliche Digitalisierung" ist mithin das Ziel.
+
+Recht, Ethik, Datenschutz - wir brauchen Leitplanken für den Einsatz von KI . ethisch begutachtet.
+meistens von Juristen besetzes Feld, Schnittmengen
+
+IOT-Plattform, Internet der Dinge, smarten Datensatz nutzen.
+Urbane Datenräume erschließen
+da wartet viel Arbeit auf uns.
+
+Bürgergetriebener Ansatz war der Stadt wichtig.
+
+Datenethik des Bundes als ein Vorbild ?
+
+Open Innovation Lab ?
+Darmstadt als Smart City  Stadt _ Ethikrat und Leitlinien?
+Eindhoven auch als Anregung
+Barcelona (Francesca Bria)
+
+Ulm hatte mit Blick auf die laufenden Projekte andere Blickwinkel: Entwurf geschärft
+auf die Bürger zugegangen, über Verschwörhaus angesprochen, Einrichtung der Zivilgesellschaft
+Impulse wie etwa: Data Effect framework, Data science  (Links ?) wo geht die Reise hin im Zeitalter von
+Big Data?
+Beschlossen durch den Gemeinderat.  Frei zugänglich im Internet unter cc.
+https://www.zukunftsstadt-ulm.de/sites/default/files/downloads/ulm-201008-txt-datenethikkonzept-stadt-ulm-final.pdf
+
+Leitlinie aber in der ständigen Weiterentwicklung
+
+Datenschutz und Privatsphäre ist sicher gestellt
+
+kam von [Name entfernt] im Chat:
+https://www.ulm.de/aktuelle-meldungen/z%C3%B6a/oktober-2020/datenethikkonzept-2020_10
+
+Jörn von Lucke zitiert und erklärt die jeweiligen Inhalte der Datenethik mit den zentralen Aussagen.
+Lektüre der Quelle wird empfohlen.
+
+Datensouveränität . wird angestrebt
+Offene Standards, Dienste sind so weiter zu entwickeln.
+
+Demokratische Konrolle: oberste Instanz ist der Gemeinderat. Digitale Demokratie ist zentral
+
+Transparenter Umgang mit Daten, Algos, automatisierte Verfahren
+
+Gemeinwohlverpflichtung.
+
+Wie gesagt, alles nachlesbar, in der Quelle.
+
+am 8. Oktober 2020 im Rat verabschiedet.  Einstimmig verabschiedet!!
+
+Bevölkerung  von Beginn an mit einbeziehen  _ Empfehlung
+
+Zudem: diese Fragen kommen auf alle Kommunen zu, wenn es um weitere Digitalisierung geht, also Empfehlung, sich frühzeitig damit auseinanderzusetzen
+
+Können andere Kommunen das einfach kopieren oder sollten sie sich so ein Konzept selbst erarbeiten?
+Antwort: Sowohl als auch. Für Akzeptanz ist es besser, es zumindest in Teilen selbst zu erarbeiten.
+
+[Name entfernt]
+4:38 PM
+sowohl als auch, eben...
+
+[Name entfernt]
+4:39 PM
+einfaches Kopieren behindert ggf. die notwendige Auseinandersetzung mit dem Thema
+
+[Name entfernt]
+4:39 PM
+Möglicherweise ähnlich Vorgehensweise wie bei den kommunalen Leitlinien für Bürgerbeteiligung.
+
+[Name entfernt]
+4:40 PM
+Welcher Punkt/Thema wurde am kontroversesten diskutiert/bearbeitet?
+
+OZG und OZG : Cloud - verwoben mit der Datenethik-Frage.
+
+Welche Punkte wurden kontrovesr disktuiert?
+ Wie offen wollen wir gehen! (Jörn von Lucke)
+Herausforderung mit den unterschiedlichen Akteuren zu Konsens kommen. Kompromiss dabei heraus gekommen. Da steht die Stadt dahinter.

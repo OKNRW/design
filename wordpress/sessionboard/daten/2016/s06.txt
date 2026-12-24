@@ -1,0 +1,27 @@
+Rahmen der Session
+
+- OParl 1.0, die Schnittstelle für Ratsinformationssysteme: flächendeckende kommunale Transparenz (OParl: https://oparl.org/ + Politik bei Uns: https://politik-bei-uns.de/ )
+
+Ausgangslage (Um was geht es in der Session?):
+- Offene Ratsinformationssysteme
+- "Politik bei uns"
+- OPARL: https://oparl.org/
+
+Fragen (Welche Fragen / Probleme gibt es)?
+- Ratsinformationssysteme sind oftmals nur umständlich zu benutzen
+- Scraper, die Daten aus den Ratsinformationen ziehen, müssen stetig zeitintensiv angepasst werden
+- Wie können sich Transparenzplattformen wie "Politik bei uns" langfristig finanzieren?
+- Urheberechtsproblematiken bei gescrapten und wiederveröffentichen Dokumenten
+- Moers ist einzige Stadt, die Ratsinformationsdaten unter einer freien Lizenz bereit stellen.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+- EU Mittel/Förderungen wenn Kommunen/Städte (europaweit)  gemeinsam Projektmittel benatragen - Horizon 2020 (?)
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+- "Politik bei uns" braucht zusätzliche WoMan-Power
+- Das Projekt kann weder ehrenamtlich noch durch eine Person alleine  nachhaltig betreut werden
+- Politik/Verwaltung nutzt den Dienst selber häufig
+- Vor der Einführung einer OPARL-Schnittstelle muss zuerst Open Data "betrieben" werden
+- Offene RIS sind in der Community zur Zeit besser aufgehoben bzw. realistisch
+- Möglicherweise benötigt es noch viel Zeit bis Kommunen bereit sind ihre Daten aus den Ratsinformationssystemen unter einer offenen Lizen bereitzustellen, vermutet [Kontaktangabe entfernt]. Das gilt genauso für den Export im Oparl Format.
+- Es braucht eine politische Entscheidung

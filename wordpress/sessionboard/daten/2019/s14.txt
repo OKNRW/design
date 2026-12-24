@@ -1,0 +1,29 @@
+Beginn: 14:32
+
+Open Data Team der Stadt Duesseldorf
+Sabine Manz und Dirk Nagels
+Duesseldorfs Open Data Portal knapp 2 Jahre Online
+Mit 50 Datensaetzen gestartet, jetzt bei 200.
+
+https://opendata.duesseldorf.de
+
+2 Fragen an Teilnehmer:
+1. Welche Daten sind ueber die vorgestellten Daten hinaus noch wuenschenswert?
+  In Welchen Formaten? Livemessewerte?
+2. Date treffen Anwender, aber wie? Daten bewerben, nutzbar machen.
+
+Luftmesswerte fuer Stickoxide werden stuendlich aktualisiert
+
+Visualisierung: Prognose der Temparaturentwicklung innerhalb der Stadt auf Jahrzehnte.
+Laermkarten, derzeit ausschliesslich in Bezug auf Strassenverkehr, kein Fluglaerm o.Ae.
+Planungshinweiskarte als Werkzeug zur Stadtentwicklung
+Bei Ortsbezogenen Daten werden Personengruppen aus 1000 Personen betrachtet anstatt eine feste oertliche Eintelung zu nehmen, um bei niedriger Bevoelkerungsdicher rueckschluesse auf Einzelpersonen zu vermeiden.
+
+Einige Daten werden zurueckgehalten, weil sie dem eigenen Qualitaetsanspruch der jeweiligen Behoerde nicht genuegen.
+Einsicht muss wachsen, dass unvollstaendige Daten kein Schande sind.
+Probleme bei Veroeffneltichungen mit Daten in Papierform, Daten die so alt sind, dass sie beim anfassen beschaedigt werden koennen.
+
+Vorschlaege:
+Rueckkanal fuer Feedback zu genutzten Datensaetzen
+Email notifications bei updates zu bestehenden Datensaetzen
+IFG Anfragen ueber das OpenData Portal veroeffentlichen

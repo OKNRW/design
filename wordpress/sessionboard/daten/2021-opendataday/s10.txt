@@ -1,0 +1,142 @@
+Städte oder öffentliche Institutionen versuchen immer wieder (teils über
+
+Förderprogramme) zentrale Möglichkeiten der Datenbereitstellung zu schaffen.
+
+Sie nennen es Urban Data Hub, Datenmarktplatz, Data Warehouse oder ähnlich.
+
+Gut gemeint scheint aber nicht immer gut gemacht. Wir wollen diskutieren, wie
+
+solche Datenmarktplätze in die Open Data-Landschaft und kollektive Intelligenz
+
+passen:
+
+Wie müssen solche Marktplätze beschaffen sein und organisiert werden, damit sie
+
+erfolgreich sein können?
+
+Auf welche Erfahrungen kann man aufbauen?
+
+Mit wem müssen wann Standards definiert werden, was Formate, Schnittstellen etc.
+
+angeht?
+
+Wer sollte ins Boot geholt werden?
+
+Was gibt es an technischer Grundlagenarchitektur, die genutzt werden kann?"
+
+Wie verhalten sich Datenmarktplätze zu urbanen Datenräumen?
+Wie verhalten sich Datenmarktplätze zu den europäischen und nationalen Datenräumen?
+- Europäische Datenstrategie: https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age/european-data-strategy_de
+- Datenstrategie der Bundesregierung: https://www.bundesregierung.de/resource/blob/992814/1845634/f073096a398e59573c7526feaadd43c4/datenstrategie-der-bundesregierung-download-bpa-data.pdf?download=1
+Wie verhalten sich Datenmarktplätze zu offenen IoT-Datenplattformen?
+Wie verhalten sich Datenmarktplätze zu offenen SmartCity-Datenplattformen?
+Datenethikkonzept der Stadt Ulm
+Mit ihrem kommunalen Datenethikkonzept positioniert sich die Stadt Ulm als Vorreiter in Deutschland. Zunehmende Digitalisierung und intelligente Vernetzung verändern Stadt und Gesellschaft. Insofern sind Regelungen zum ethischen Umgang mit den erfassten Daten ein wichtiger nächster Schritt: https://www.ulm.de/-/media/ulm/zda/downloads/geschaeftsstelle/ulm-201008-txt-datenethikkonzept-stadt-ulm-final.pdf
+
+Dokumentation der Session
+
+Allgemein
+
+Portale sollten Zugänge darstellen, keinen Ziel oder Zweck.
+
+Oft vorgetragene Idee, über Datenmarktplätze neben einem Open Data Track in einem weiteren Track durch Monetarisierung einzelner Datensätze neue Erlösquellen zu erschließen entbehrt rechtlicher Grundlage und widerspricht Gemeinwohlorientierung
+
+Rückmeldekanal von Datennutzer*innen an Bereitstellende ist wichtiger als Aufbereitung in Portalen. Im Zweifel auch ohen Datenportal umsetzbar --> Issue-Tracking
+
+Möglichkeiten der Verpflichtung privater Anbieter von Dienstleister*innen zur Bereitstellung von Daten sollte weiter diskutiert werden
+
+Grundsätzlich zu klären:
+Wie schaffen wir es, ein Verständnis zu entwickeln: Wie gehe ich mit Daten um, wie nutze ich sensorgnerierte Daten?
+Wie verhalten sich Datenmarktplätze zu offenen IoT-Datenplattformen?
+Wie verhalten sich Datenmarktplätze zu offenen SmartCity-Datenplattformen?
+
+Thesen
+
+Als Betreiberin muss ich erst einmal wissen, was ich mit den Daten überhaupt machen will. Sobald ich das weiß, kann ich über ein zentrales Datenportal nachdenken. TENOR: Nicht zwangsläufig, automatisierte Einpflege von zuvor als Open Data verständigten Datensätzen durchaus auch vor Verschneidung/Generierung neuer Use Cases erstrebenswert
+
+Eine Stadt muss die Möglichkeit haben, Daten auf ihrem Datenmarktplatz differenziert anzubieten: Datensatz A als Open Data, Datensatz B gegen Entgelt. TENOR: Klares Nein (s. unten Blitzlicht)
+
+Die Softwarearchitektur für eine Datenplattform in einer Stadt sollten wir immer individuell neu aufsetzen. Dann können wir sie an den Gegebenheiten vor Ort ausrichten. (übersprungen)
+
+Hinweise
+
+Meinung zu Datenportalen --> https://stefan.bloggt.es/2020/07/anti-datenportal-ultras/
+
+Hinweis zur "Free Flow of Data"-Verordnung der EU zum Handel "nicht-personenbezogener" Daten in der EU. --> https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:32018R1807&from=EN
+
+Europäische Datenstrategie --> https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age/european-data-strategy_de
+
+Datenstrategie der Bundesregierung --> https://www.bundesregierung.de/resource/blob/992814/1845634/f073096a398e59573c7526feaadd43c4/datenstrategie-der-bundesregierung-download-bpa-data.pdf?download=1
+
+Datenethikkonzept der Stadt Ulm (Regelungen zum ethischen Umgang mit den erfassten Daten ) --> https://www.ulm.de/-/media/ulm/zda/downloads/geschaeftsstelle/ulm-201008-txt-datenethikkonzept-stadt-ulm-final.pdf
+
+Die wirtschaftliche Sicht zu FreeFlowofData hat die bitkom für das Wirtschaftsministerium zusammengefasst. --> https://www.bitkom.org/Bitkom/Publikationen/Positionspapier-zu-Free-Flow-of-Data.html
+
+Open Data Portal der Stadt St Gallen mit zahlreichen Werkzeugen --> https://stgallen.opendatasoft.com/pages/home0/?flg=de
+
+Zum Rechtsstreit mit Norwegen
+--> https://www.zeit.de/digital/internet/2009-10/wetter-norwegen-daten
+
+Wer die Lage europäischer Länder vergleichen möchte --> https://www.europeandataportal.eu/de
+
+Brauchen wir Datenmatktplätze? Blitzlicht von allen, die mögen: JA/NEIN mit kurzem Satz mit WENN oder WEIL:
+
+Ja, weil der Staat und die Zivilgesellschaft nicht alles alles hochwertig umsetzen werden,
+Unternehmen in einer (sozialen) Marktwirtschaft werden diese Lücke rascher schließen,
+aber Daten an sich sollten CC-By-O als Infrastrukturmaßnahme über Open-Data-Infrastruktur bereitgestellt werden.
+
+Jein: also ja, eine Übersicht der Daten ist super, aber es soll halt gerade eine Übersicht über Daten sein, KEINE PR-Plattform / Verkaufs-Plattform. Ein optimaler Datenmarktplatz kann also ein Git-Repository mit Issue Tracker als Rückmeldefunktion sein.
+
+Jein: Nicht unter diesem Namen, weil ein „Marktplatz“ unterstellt, dass man Daten als handelbare Ware austauschen oder gar verkaufen kann. Nein, nicht wenn die notwendige Infrastruktur da ist, um die zu veröffentlichenden Daten überhaupt in der ganzen Breite hinführen kann. Ja: Irgendeinen Ausspielort braucht es am Ende natürlich – aber dafür war ja eigentlich mal die Idee förderierender Systeme gedacht, so dass eine Kommune ein Portal betreiben _kann_, das nach oben hin förderiert – aber sie kann sich das auch sparen und zB auf Kreisebene einspeisen, wenn dort eines existiert. Im einfachsten Fall reicht ein Directory Listing eines FTP-Servers. Keinesfalls sollte ein Portal aber eine Barriere für die Nachnutzung aufbauen. Keine Registrierung, kein Abhaken von „Vereinbarungen“. Wenn ich nicht direkt auf den stabilen URL des Datensatzes (auch automatisiert) zugreifen kann, ist das Portal ohnehin wertlos.
+
+Aus dem Chat:
+[Name entfernt]: Passt gut Maxim. Das Barcamp ist voller Experten - aber keine Expertenbarcamp. :-)
+
+würd ja schon bei dem Ziel Bauchschmerzen haben: ein Portal zu haben ist kein Ziel, sondern nur ein Tool, um Ziele zu erreichen. :)
+
+Portale sind Zugänge, Werkzeuge
+
+[Name entfernt]: Persoenliche Meinung gegen fast alle Datenportale ;) https://stefan.bloggt.es/2020/07/anti-datenportal-ultras/
+
+[Name entfernt]: Lizenz heißt cc-0, weil ein weitergehender Schutz ist für Daten in der Regel gar nicht zulässig :
+
+[Name entfernt]: Wie verhindern wir das Privatisieren offener/öffentlicher Daten?
+
+[Name entfernt]: Hinweis von mir zur "Free Flow of Data"-Verordnung der EU zum Handel "nicht-personenbezogener" Daten in der EU. --> https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:32018R1807&from=EN
+
+[Name entfernt]:
+Wie verhalten sich Datenmarktplätze zu urbanen Datenräumen?
+Wie verhalten sich Datenmarktplätze zu den europäischen und nationalen Datenräumen?
+- Europäische Datenstrategie: https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age/european-data-strategy_de
+- Datenstrategie der Bundesregierung: https://www.bundesregierung.de/resource/blob/992814/1845634/f073096a398e59573c7526feaadd43c4/datenstrategie-der-bundesregierung-download-bpa-data.pdf?download=1
+Wie verhalten sich Datenmarktplätze zu offenen IoT-Datenplattformen?
+Wie verhalten sich Datenmarktplätze zu offenen SmartCity-Datenplattformen?
+
+Datenethikkonzept der Stadt Ulm
+Mit ihrem kommunalen Datenethikkonzept positioniert sich die Stadt Ulm als Vorreiter in Deutschland. Zunehmende Digitalisierung und intelligente Vernetzung verändern Stadt und Gesellschaft. Insofern sind Regelungen zum ethischen Umgang mit den erfassten Daten ein wichtiger nächster Schritt: https://www.ulm.de/-/media/ulm/zda/downloads/geschaeftsstelle/ulm-201008-txt-datenethikkonzept-stadt-ulm-final.pdf
+
+[Name entfernt]: Die wirtschaftliche Sicht zu FreeFlowofData hat die bitkom für das Wirtschaftsministerium zusammengefasst. --> https://www.bitkom.org/Bitkom/Publikationen/Positionspapier-zu-Free-Flow-of-Data.html
+
+[Name entfernt]: Es geht auch nicht um das Suchen und Öffnen von Daten, sondern um eine offene Verkehrs-, Gesundheits- und ...-politik auf Basis offener Daten
+[Name entfernt]: Open Data Portal der Stadt St Gallen mit zahlreichen Werkzeugen: https://stgallen.opendatasoft.com/pages/home0/?flg=de
+
+[Name entfernt]: Rückmeldung in Metadaten hinterlegen, zur zuständigen Stelle
+
+[Name entfernt]:  Oder halt nach Usability-Aspekten – bei jeder Quellseite eine "Feedback-Funktion" anbieten, die an das Team geht.
+
+[Name entfernt]: Issue-Tracker zu jeder datenherausgebender Stelle ! Cool!
+
+[Name entfernt]: Ich mag ja die Kommentar-Funktion meiner Stadt (Welche?) im Portal.
+
+*[Name entfernt]: Was * halt zB aus der Community heraus fuer die nvbw tatsaechlich entstanden ist und dort auch funktioniert
+
+*[Name entfernt]:* https://github.com/mfdz/GTFS-Issues/issues
+
+[Name entfernt]: Wer die Lage europäischer Länder vergleichen möchte – https://www.europeandataportal.eu/de
+
+*[Name entfernt]:* Zum Rechtsstreit mit Norwegen https://www.zeit.de/digital/internet/2009-10/wetter-norwegen-daten
+
+[Name entfernt]: Danke wetteronline darf, obwohl willens, der DWD auch einige Dienste/Daten nicht anbieten
+
+*[Name entfernt]: D*aher boykotiere ich tatsächlich alle Wetter-Apps. Außerdem mag ich die Schlichtheit von yr.no
+https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-2934246/Tyskland/Nordrhein-Westfalen/D%C3%BCsseldorf%20District/D%C3%BCsseldorf

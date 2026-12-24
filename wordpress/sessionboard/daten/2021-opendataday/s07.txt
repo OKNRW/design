@@ -1,0 +1,57 @@
+Beschreibung
+
+Vernetzung von Ehrenamtlichen aus der Open-Data-Community, Mitarbeitenden aus Politik und Verwaltung sowie Datenjournalist:innen.
+
+Grundgedanke: Unser Netzwerk ist unsere Stärke. Aber mit wem arbeiten wir gerade zusammen und wer kennt uns?
+
+Leitfragen:
+
+- Best Practice: Open Transport Meetup bringt Menschen zusammen, in welchen Themenfeldern brauchen wir das noch?
+    - https://hackmd.okfn.de/opentransportmeetup#
+    - https://github.com/transportkollektiv/meetup/wiki
+- Welche Kontakte funktionieren immer wieder gut?
+- Gibt es Kontakte, die in den letzten Jahren eingeschlafen sind und warum?
+- Wen müssten wir dann mit Informationen versorgen?
+
+Julia
+
+Dokumentation der Session
+
+Wer sind unsere starken Netzwerk-Partner?
+
+Gute Erfahrungen:
+
+- die öffentliche Verwaltung
+- Radentscheid
+- Abgeordnetenwatch
+- gieß den Kiez
+- Berliner City Lab
+- es gibt immer mehr lokale Datenjournalist*innen
+- In Karlsruhe organisiert das ZKM Beteiligung von Gruppen, was gut ist. Da kann man Führungen, Workshops etc. beitragen
+- das Open Transport Netzwerk: https://hackmd.okfn.de/opentransportmeetup#
+- Hackerspaces,
+- Uni-profs/ wissenschaftliche Netzwerke,
+- Verwaltung (Statistikamt und Digitalisierungsbüro)
+- Bielefeld: Wir haben bei uns außerdem noch die Wissenswerkstadt und die Open Innovation City
+- BW ist es so, dass man besser IT-Projekte außerhalb machen lässt, damit man nicht auf die eigene IT verwiesen wird (=Behörde, lange Wege).
+- offenewahldaten.de
+- lokale Heimatverereine
+- Freifunker*innen
+- Kinderschutzbund
+- alles, was sich über das private Netzwerk ergibt ^_^
+
+Schlechte Erfahrungen:
+
+- mit den Stadtwerken Bielefeld
+- "bloss nicht den lokalen IT-Dienstleister mitreinnehmen, weil die sehr langsam sind"
+- Behörde = lange Wege
+
+- Bzgl Verwaltung ist unsere Erfahrung, dass alle sehr offen und interessiert sind und alles mitmachen wollen, aber einfach keine Ahnung bzgl. datenschutz haben und in ihren bürokratischen Strukturen wenig Handlungsspielraum haben. Mit viel Geduld und gegenseitigem Verständnis funktioniert unsere Zusammenarbeit aber sehr gut
+Ein Ansatz ist also, die Menschen in den Verwaltungen stärker in eine offene, agile und wissensbasierte Kultur zu integrieren (Verwaltungsbeteiligung).
+
+Frage: Wie und wo kann man als Nicht-Regierungsorganisation Daten bereitstellen, dass sie möglichst viel verwendet werden?
+
+- was brauchen Datenjouranlist*innen von uns? Infos zu Lizenzen, ...
+- wieviel Ressourcen wirft man als NGO aufs Thema Open Data? schwer einschätzbar
+- wo sind passende Portale, um Daten zu veröffentlichen, die nciht direkt von Regierung sind, sondern von NGO bereitgestellt werden bzw. wie muss man Daten bereitstellen, dass sie möglichst viel verwendet werden?
+GovData würde gehen, gibt ne API, https://www.govdata.de/hilfe

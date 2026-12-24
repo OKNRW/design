@@ -1,0 +1,76 @@
+Ausgangslage (Um was geht es in der Session?):
+Habitat 3 Konferenz in Quito im Oktober 2016: New Urban Agenda https://habitat3.org/
+
+"Wir brauchen eine weltweite Verkehrswende" https://www.kfw-entwicklungsbank.de/Internationale-Finanzierung/KfW-Entwicklungsbank/News/News-Details_358528.html
+
+BMZ mit neuer Mobilitätsinitiative zur Stadtentwicklungskonferenz in Ecuador http://www.bmz.de/de/presse/aktuelleMeldungen/2016/oktober/161014_BMZ-mit-neuer-Mobilitaetsinitiative-zur-Stadtentwicklungskonferenz-in-Ecuador/index.jsp
+
+Lösungsansätze aus dem Mobilitätslabor Stuttgart
+
+Fragen (Welche Fragen / Probleme gibt es)?
+Wirtschaftswachstum verursacht Mobilitätswachstum
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+siehe Präsentation  http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_OKNRW_PR_Strategien_nachhaltige_Mobilitaetskultur_LoRes.pdf
+
+Video Do it yourself-Feinstaubmessung https://www.youtube.com/watch?v=8oLCTeCfabU&feature=youtu.be
+https://www.bleeptrack.de/feinstaub/ ?
+http://www.luftdaten.info
+http://opendata-stuttgart.github.io/feinstaub-map/
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+Auch im Mobilitätssektor muss das Wachstumsparadigma durch die Entwicklung von Strategien für suffiziente Mobilität überwunden werden.
+
+Links zur Session (Präsentationen, etc):
+PR-Strategien zur Nachhaltigen Mobilitätskultur vom "Büro für Gestalten" http://oknrw.de/wordpress/wp-content/uploads/2016/11/2016_1108_OKNRW_PR_Strategien_nachhaltige_Mobilitaetskultur_LoRes.pdf
+
+Genannte Links:
+Das Future City Lab -   Reallabor für nachhaltige Mobilität Stuttgart http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html
+
+18.03.2015 - Abenteuer Fahrradweg - KONTEXT:Wochenzeitung
+http://www.kontextwochenzeitung.de/schaubuehne/207/abenteuer-fahrradweg-2794.html
+
+    06.05.2015 - Dicke Luft im Kessel - KONTEXT:Wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/214/dicke-luft-im-kessel-2870.html
+
+    07.05.2015 - Präsentation von luftdaten.info - re:publica 2015
+https://www.youtube.com/watch?v=esJpPUaSZjA&feature=youtu.be&t=32m30s
+
+    07.05.2015 - Hacker wollen Schadstoffe sichtbar machen - Stuttgarter    Zeitung
+http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-stuttgart-hacker-wollen-schadstoffe-sichtbar-machen.70abd249-a2e7-469e-b627-e0c86a0fda93.html
+
+    13.05.2015 - Feine Dosen von Gift - KONTEXT:Wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/215/feine-dosen-von-gift-2891.html
+
+    01.12.2015 - Nicht jeder Weihnachtsbaum ist grün - Stuttgarter    Zeitung
+http://www.stuttgarter-nachrichten.de/inhalt.aktion-jugendinitiative-bawue-nicht-jeder-weihnachtsbaum-ist-gruen.85217ed4-4daf-494e-8cb2-d7160288ff87.html
+
+    30.12.2015 - Feinstaub selber messen - KONTEXT:Wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/248/feinstaub-selber-messen-3349.html
+
+    11.01.2016 - Feinstaub selber messen - Stuttgarter Zeitung
+http://www.stuttgarter-zeitung.de/inhalt.luftdaten-in-stuttgart-feinstaub-selber-messen.837ad3fd-d121-4cbe-9d1a-376c98fc1fba.html
+
+    24.02.2016 - Messgeräte für jedermann - Stuttgarter Zeitung
+http://www.stuttgarter-zeitung.de/inhalt.feinstaub-in-der-innenstadt-messgeraete-fuer-jedermann.3a60e3e2-7c39-43e3-a304-7e5705210c68.html
+
+    21.03.2016 - Dicke Luft in Stuttgart - SWR2
+http://www.swr.de/swr2/programm/sendungen/wissen/wenn-buerger-feinstaub-selber-messen-dicke-luft-in-stuttgart/-/id=660374/did=17135824/nid=660374/18uvbqv/index.html
+
+    23.03.2016 - Der Kessel soll surren - Stuttgarter Nachrichten
+http://www.stuttgarter-nachrichten.de/inhalt.film-ueber-radfahren-in-stuttgart-der-kessel-soll-surren.c33bad28-c4f1-46ca-a32a-d5ade6ed8781.html
+
+    30.03.2016 - Die Stadt als Labor - KONTEXT:Wochenzeitung
+http://www.kontextwochenzeitung.de/gesellschaft/261/die-stadt-als-labor-3535.html
+
+    01.04.2016 - Die Stadt der Zukunft - Stuttgarter Nachrichten
+http://www.stuttgarter-nachrichten.de/inhalt.neue-mobilitaet-die-stadt-der-zukunft.5f104004-4d29-467e-a960-ed1a7f709b92.html
+
+    24.10.2016 - Feinstaub messen selbst gemacht - Stuttgarter Zeitung
+http://www.stuttgarter-zeitung.de/inhalt.keine-offiziellen-messstationen-in-stuttgart-nord-feinstaub-messen-selbst-gemacht.6566661c-8fab-46a2-94d7-cc6ae45ececa.html
+
+    14.11.2016 - Landesschau (Stuttgarter Tüftler haben ein    kostengünstiges Feinstaub-Messgerät entwickelt):
+http://www.swr.de/landesschau-bw/gesamtsendung-landesschau-baden-wuerttemberg-vom-14/-/id=122182/did=18483230/nid=122182/9fostz/index.html
+
+    Teaser Kesselrollen:
+    https://vimeo.com/190195157

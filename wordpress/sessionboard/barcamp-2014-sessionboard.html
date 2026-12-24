@@ -1,0 +1,1723 @@
+<div class="oksp" id="oksp14" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp14{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp14 .oksp-grid{grid-template-columns:64px repeat(1,minmax(0,1fr))}
+#oksp14 .oksp-btn,#oksp14 .oksp-filter[aria-pressed="true"],#oksp14 .oksp-onlynotes[aria-pressed="true"],#oksp14 .oksp-tag.is-on,#oksp14 .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp14 .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp14 .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp14 .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp14 .oksp-btn,#oksp14 .oksp-search,#oksp14 .oksp-view,#oksp14 .oksp-d-nav{min-height:48px}
+#oksp14 .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp14 .oksp-filters .oksp-tag,#oksp14 .oksp-moretoggle,#oksp14 .oksp-reset{min-height:48px;font-size:14px}
+#oksp14 .oksp-count,#oksp14 .oksp-head-r,#oksp14 .oksp-slot-h small,#oksp14 .oksp-meta,#oksp14 .oksp-num,#oksp14 .oksp-sub,#oksp14 .oksp-host,#oksp14 .oksp-tags .oksp-tag,#oksp14 .oksp-flag,#oksp14 .oksp-d-pos{font-size:14px}
+#oksp14 .oksp-d-body .oksp-sub,#oksp14 .oksp-d-body .oksp-host{font-size:16px}
+#oksp14 .oksp-notes-body,#oksp14 .oksp-d-notes{tab-size:2}
+#oksp14 .oksp-sub,#oksp14 .oksp-host span{overflow-wrap:anywhere;hyphens:auto}
+#oksp14 .oksp-tags .oksp-tag{max-width:100%;overflow-wrap:anywhere;text-align:left}
+@media (prefers-reduced-motion:reduce){#oksp14 .oksp-btn:hover,#oksp14 .oksp-card:hover{transform:none}}
+#oksp14 .oksp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp14-q">Sessions durchsuchen</label>
+    <input id="oksp14-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<div class="oksp-grid">
+<article class="oksp-card" id="oksp14-s1" data-id="s1" data-lane="1" data-tags="" data-notes="1" data-search="session 1 demokratie im quartier wagen manfred kreische themengeber: manfred kreische, köln, http://www.quartiersforschung.de/index.php/forum/member/239/
+
+grundlage ist das buch wurzeln für die lebende stadt - wie wir die eigenverantwortung von stadtteilen stärken können und warum diese mehr wertschätzung verdienen von harris c. m. tiddens
+http://www.oekom.de/buecher/vorschau/buch/wurzeln-fuer-die-lebende-stadt.html
+
+- zitat aus dem klappentext:
+- &quot;bürger sind für ihre stadtteile natürliche, emotionale experten, doch politik und verwaltung haben sich immer mehr von ihnen entfernt, zurückgezogen auf höhere ebenen wie bezirke oder distrikte. diese trennung ist eine entscheidende ursache für entpolitisierung und wutbürgertum.
+
+- mehr als die hälfte der menschheit wohnt in städten. um lebenswert zu bleiben, müssen städte immer wieder ihre eigenen schwächen aufdecken und sich kreativ erneuern und verbessern. dabei können sie voneinander lernen: durch einen vergleich auf ebene ihrer basiseinheiten, der stadtteile. diese sind vital wichtig. hier kann kreative erneuerung wurzeln schlagen – mit eigenverantwortung, eigenen budgets, eigener verwaltung und politik vor ort.&quot;
+
+problem: die wahlbeteiligung ist am boden (15-20%), weil der bürger nicht mehr abgeholt wird. verwaltung, regierung ist zu weit weg vom einzelnen.
+
+vorschlag: -gesellschaft in quartiere aufteilen, kleine platformen schaffen
+*  -quartiersvorsteher -&gt; wissen was gebraucht wird, bekannt unter den leuten, ansprechpartner (je größer das gebiet, desto weiter ist die rebenegierung vom einzelnen entfernt -&gt; kein bezug, warum sollte ich was tun?)
+*  -start in den kleinen quartieren, bewegung von unten, nicht befehl von oben kommen lassen (verläuft sich sonst im sand)
+
+kritik: nicht verlangen, dass die stadt immer geben muss, selber anfangen, etwas tun und andere dazu motivieren es auch zu tun. nicht noch mehr verwaltung schaffen, die geld frisst und letztlich im weg steht
+
+was man tun muss: interessierte leute, die mitmachen wollen, gibt es überall, platform für diese schaffen, leute zusammen bringen (-&gt; werden meistens, sobald sie sichbar sind, von der stadt unterstützt), anstoß geben (leute finden, die man &quot;aktivieren&quot; kann).
+
+wie kann das in der praxis aussehen?
+
+beispiel quartier arrenberg, wuppertal:
+aufbruch am arrenberg e. v. http://www.aufbruch-am-arrenberg.de
+ der verein will verantwortug für den arrenberg übernehmen und im zeitalter der globalisierung ein zeichen für das regionale engagement kleiner und mittelständischer unternehmen setzen. er begreift sich als ein teil des arrenbergs und will den stadtteil greifbarer und wahrnehmbarer machen.
+der verein ist aber kein unternehmerverein, sondern als verein für jeden arrenberger bestimmt.
+bürger realisieren projekte selber. was wird gebraucht, was wird gewollt? -&gt; selber anpacken und verändern, hilfe der öffentlichen hand einfordern wo nötig. bewegung von unten! einfluss erarbeiten!
+
+instrument bürgerhaushalt::
+professor dr. roland roth plädiert in seinem interview dafür, dass aktuelle bürgerhaushalte auch durch eine &quot;regionalisierung&quot;, also durch eine ausweitung quartiersbezogener budgets &quot;von unten&quot; weiterentwickelt oder ergänzt werden sollten http://buergerhaushalt.org/de/article/interview-prof-dr-roland-roth-zu-buergerhaushalten-und-beteiligungskultur
+
+oliver märker, zebralog sieht roths ansatz kritisch http://buergerhaushalt.org/de/article/spielgeld-statt-relevanz
+
+instrument verfügungsfonds:
+seit jahren wird in nrw in gebieten der sozialen stadterneuerung mit dem instrument verfügungsfonds gearbeitet, bei dem öffentliche gelder für bürgerprojekte in quartieren zur verfügung gestellt werden. die vergabe dieser mittel erfolgt nicht durch räte, die aus allgemeinen, freien und geheimen wahlen hervorgegangen sind, sondern durch kooptierte oder nach dem zufallsprinzip ausgewählte bürgervertreter. die verwaltung überwacht lediglich, ob die vergabeverfahren den gesetzlichen anforderungen entsprechen.
+http://www.soziale-stadt.nrw.de/antrag_finanzierung/verfuegungsfonds.php
+
+bürgerhaushalt grün machen
+governments going circular – global scan best practices http://www.govsgocircular.com/
+
+ein integratives rahmenkonzept nachhaltigkeitsorientierter haushaltssteuerung http://www.leuphana.de/fileadmin/user_upload/forschungseinrichtungen/infu/files/nachhaltigeverwaltung/dokumente/oeffentlicher_bereich/publikationen/masterarbeit_tockel.pdf
+
+helsinki is opening up government data like few others. jaakko korhonen of open knowledge foundation finland explains http://bit.ly/1caxt5n" data-pad="https://unserpad.de/p/Demokratie_im_Quartier-wagen"><div class="oksp-meta"><span class="oksp-num">Session 1</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Demokratie im Quartier wagen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Demokratie im Quartier wagen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Manfred Kreische</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Themengeber: Manfred Kreische, Köln, <a href="http://www.quartiersforschung.de/index.php/forum/member/239/" target="_blank" rel="noopener">http://www.quartiersforschung.de/index.php/forum/member/239/</a>
+
+Grundlage ist das Buch Wurzeln für die lebende Stadt - Wie wir die Eigenverantwortung von Stadtteilen stärken können und warum diese mehr Wertschätzung verdienen von Harris C. M. Tiddens
+<a href="http://www.oekom.de/buecher/vorschau/buch/wurzeln-fuer-die-lebende-stadt.html" target="_blank" rel="noopener">http://www.oekom.de/buecher/vorschau/buch/wurzeln-fuer-die-lebende-stadt.html</a>
+
+- Zitat aus dem Klappentext:
+- &quot;Bürger sind für ihre Stadtteile natürliche, emotionale Experten, doch Politik und Verwaltung haben sich immer mehr von ihnen entfernt, zurückgezogen auf höhere Ebenen wie Bezirke oder Distrikte. Diese Trennung ist eine entscheidende Ursache für Entpolitisierung und Wutbürgertum.
+
+- Mehr als die Hälfte der Menschheit wohnt in Städten. Um lebenswert zu bleiben, müssen Städte immer wieder ihre eigenen Schwächen aufdecken und sich kreativ erneuern und verbessern. Dabei können sie voneinander lernen: Durch einen Vergleich auf Ebene ihrer Basiseinheiten, der Stadtteile. Diese sind vital wichtig. Hier kann kreative Erneuerung Wurzeln schlagen – mit Eigenverantwortung, eigenen Budgets, eigener Verwaltung und Politik vor Ort.&quot;
+
+Problem: Die Wahlbeteiligung ist am Boden (15-20%), weil der Bürger nicht mehr abgeholt wird. Verwaltung, Regierung ist zu weit weg vom Einzelnen.
+
+Vorschlag: -Gesellschaft in Quartiere aufteilen, kleine Platformen schaffen
+*  -Quartiersvorsteher -&gt; wissen was gebraucht wird, bekannt unter den Leuten, Ansprechpartner (Je größer das Gebiet, desto weiter ist die Rebenegierung vom Einzelnen entfernt -&gt; kein Bezug, warum sollte ich was tun?)
+*  -Start in den kleinen Quartieren, Bewegung von unten, nicht Befehl von oben kommen lassen (verläuft sich sonst im Sand)
+
+Kritik: Nicht verlangen, dass die Stadt immer geben muss, selber anfangen, etwas tun und andere dazu motivieren es auch zu tun. Nicht noch mehr Verwaltung schaffen, die Geld frisst und letztlich im Weg steht
+
+Was man tun muss: Interessierte Leute, die mitmachen wollen, gibt es überall, Platform für diese schaffen, Leute zusammen bringen (-&gt; werden meistens, sobald sie sichbar sind, von der Stadt unterstützt), Anstoß geben (Leute finden, die man &quot;aktivieren&quot; kann).
+
+Wie kann das in der Praxis aussehen?
+
+Beispiel Quartier Arrenberg, Wuppertal:
+Aufbruch am Arrenberg e. V. <a href="http://www.aufbruch-am-arrenberg.de" target="_blank" rel="noopener">http://www.aufbruch-am-arrenberg.de</a>
+ Der Verein will Verantwortug für den Arrenberg übernehmen und im Zeitalter der Globalisierung ein Zeichen für das regionale Engagement kleiner und mittelständischer Unternehmen setzen. Er begreift sich als ein Teil des Arrenbergs und will den Stadtteil greifbarer und wahrnehmbarer machen.
+Der Verein ist aber kein Unternehmerverein, sondern als Verein für jeden Arrenberger bestimmt.
+Bürger realisieren Projekte selber. Was wird gebraucht, was wird gewollt? -&gt; selber anpacken und verändern, Hilfe der öffentlichen Hand einfordern wo nötig. Bewegung von unten! Einfluss erarbeiten!
+
+Instrument Bürgerhaushalt::
+Professor Dr. Roland Roth plädiert in seinem Interview dafür, dass aktuelle Bürgerhaushalte auch durch eine &quot;Regionalisierung&quot;, also durch eine Ausweitung quartiersbezogener Budgets &quot;von unten&quot; weiterentwickelt oder ergänzt werden sollten <a href="http://buergerhaushalt.org/de/article/interview-prof-dr-roland-roth-zu-buergerhaushalten-und-beteiligungskultur" target="_blank" rel="noopener">http://buergerhaushalt.org/de/article/interview-prof-dr-roland-roth-zu-buergerhaushalten-und-beteiligungskultur</a>
+
+Oliver Märker, Zebralog sieht Roths Ansatz kritisch <a href="http://buergerhaushalt.org/de/article/spielgeld-statt-relevanz" target="_blank" rel="noopener">http://buergerhaushalt.org/de/article/spielgeld-statt-relevanz</a>
+
+Instrument Verfügungsfonds:
+Seit Jahren wird in NRW in Gebieten der sozialen Stadterneuerung mit dem Instrument Verfügungsfonds gearbeitet, bei dem öffentliche Gelder für Bürgerprojekte in Quartieren zur Verfügung gestellt werden. Die Vergabe dieser Mittel erfolgt nicht durch Räte, die aus allgemeinen, freien und geheimen Wahlen hervorgegangen sind, sondern durch kooptierte oder nach dem Zufallsprinzip ausgewählte Bürgervertreter. Die Verwaltung überwacht lediglich, ob die Vergabeverfahren den gesetzlichen Anforderungen entsprechen.
+<a href="http://www.soziale-stadt.nrw.de/antrag_finanzierung/verfuegungsfonds.php" target="_blank" rel="noopener">http://www.soziale-stadt.nrw.de/antrag_finanzierung/verfuegungsfonds.php</a>
+
+Bürgerhaushalt GRÜN machen
+Governments Going Circular – Global Scan Best Practices <a href="http://www.govsgocircular.com/" target="_blank" rel="noopener">http://www.govsgocircular.com/</a>
+
+Ein integratives Rahmenkonzept nachhaltigkeitsorientierter Haushaltssteuerung <a href="http://www.leuphana.de/fileadmin/user_upload/Forschungseinrichtungen/infu/files/NachhaltigeVerwaltung/Dokumente/OEffentlicher_Bereich/Publikationen/Masterarbeit_Tockel.pdf" target="_blank" rel="noopener">http://www.leuphana.de/fileadmin/user_upload/Forschungseinrichtungen/infu/files/NachhaltigeVerwaltung/Dokumente/OEffentlicher_Bereich/Publikationen/Masterarbeit_Tockel.pdf</a>
+
+Helsinki is opening up government data like few others. Jaakko Korhonen of Open Knowledge Foundation Finland explains <a href="http://bit.ly/1CAxt5n" target="_blank" rel="noopener">http://bit.ly/1CAxt5n</a></div></details></article>
+<article class="oksp-card" id="oksp14-s2" data-id="s2" data-lane="1" data-tags="" data-notes="1" data-search="session 2 divestment anne osenbrück &quot;divestment&quot; von anne osenbrück @anne_osen
+
+am beispiel von oikocredit erklärte anne ihr modell von divestment.
+oikocredit ist eine genossenschaft, die mit mikrofinanzpartnern in schwellen- und entwicklungsländern zusammen arbeitet.
+die anleger bekommen ihre genossenschaftsanteile mit 2% dividende verzinst.
+
+die idee des divestments ist es, spekulationen und den damit erzeugten finanzblasen den windaus den segeln zu nehmen und statt investment divestment zu betreiben.
+das modell sieht vor, aktienträchtige öffentliche einrichtungen wie schulen, unis, kirchenanzusprechen und zu bitten,
+ihre aktienvon  ags mit fragwürdigen profitmaximumme zu halten, in unternehmen zuinvestieren, die sich fair play verpflichtet haben.
+auch privatpersonenkönnen sich dem anschließen.
+
+anne selbst möchte an ihrer heimatuni bochum auf der einen seite öffentlichkeit unter denstudenten herstellen und zur mitarbeit einladen,. auf der anderen seite möchtesie den rektor ansprechen und bitten sie in ihrem vorhaben zu unterstützen.
+hier könnten durchaus vernetzungen entstehen mit schnittstellen wie fakultäten von wirtschaft und kommunikation. kann sie uni-proffessoren überzeugen, könnten diese projekte und facharbeiten zu diesem thema ins leben rufen.
+
+gewinnmaximierung, profitdenken, verdrängungswettbewerb, ellebogengesellschaft, konsumgesellschaft, wegwerfgesellschaft sind alles schlagwörter, die die brisanz des themas signalisieren.
+
+ziel =nachhaltiges investment
+
+ziel ist es nicht konzernen den krieg zu erklären, sondern sie in die schranken zu weisen und auf ein gesundes maß (global für alle) schrumpfen zu lassen.
+eigentumverpflichtet (gg art. 14, abs.). ab einer gewissen größe müssen unternehmengenauso öffentliche verantwortung übernehmen wie öffentliche körperschaften.
+es darf nicht sein, dass konzerne einem reinen selbstinteresse auf die ebene vonstaaten gehoben werden, was durch ihre machtkonzentration und den verflechtungenvon politik und wirtschaft global zu einer gefahr für die demokratie an sich geworden ist (siehe dazu auch ttip).
+
+möglichkeitenan die öffentlichkeit zu treten -&gt; bewegung erzeugen:
+- öffentliche briefe an  hochschulen, städte, kommunen, kirchen etc.
+- petitionen
+- info-stände
+- kommunikation auf der arbeitsstelle, im bekanntenkreis etc., dialoge fördern
+
+beispielefür eine herangehensweise
+
+- die rockefeller-erben habe ihre gelder komplett aus der erdölgewinnung abgezogen und stattdessen in  &quot;grüne&quot; energien investiert.
+
+- die bewegung commons, comnmon-ratinig  für öffentliche schulen, firmen, dass der kunde ein qualitätsgütesiegel  bekommt, an dem er sich orientieren kann (gemeinwohl).
+
+- eon, ikea u.a. haben für steuerschmälerungen in luxemburg getrickst. zwar dort legal, aber damit  hinterziehen sie den ländern, in denen die wertschöpfung entsteht, ihren wohlverdienten steueranteil zur aufrechterhaltung der sozialen ordnung. das ist moralisch verwerflich.
+
+- eon verklagt die bundesregierung für ihren anteil am atomausstieg. vorher fand aber keine entsprechende gewinnpartizipierung statt, die das rechtfertigen würde. unternehmerisches risiko ist von anfang an in der preiskalulation mit eingeplant und von ihren kunden lägest bezahlt. bzw. spekulationsgewinnen bergen an sich schon ein gewisses risiko. das ist alleine risiko der investoren (= aktieninhaber) und nicht vom steuerzahler auszugleichen.
+
+- rwe nutzt seine machtstellung, um den markt für erneuerbare energien zu behindern (senkung der einspeisevergütung für solaranlagenbetreiber). ebenso widersetzt es sich rekommunalisierungsplänen. rwe geht es um gewinnmaximierung statt um öffentliche verantwortung. das ist verwerflich.
+
+- thyssen krupp hat im brasilianischen regenwald eine produktionsstätte erreichtet, die mittlerweile im sumpf versinkt. das ist nicht nur sehr dumm, auch sehr verwerflich.
+
+links:
+    oikocredit: http://www.oikocredit.de/
+    divestment-bewegung in deutschland: http://gofossilfree.org/de/
+    münster – eine stadt geht voran beim ausstieg aus schmutzigen finanzanlagen http://reinhardbuetikofer.eu/2014/12/01/muenster-eine-stadt-geht-voran-beim-ausstieg-aus-schmutzigen-finanzanlagen/" data-pad="https://unserpad.de/p/Divestment"><div class="oksp-meta"><span class="oksp-num">Session 2</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Divestment öffnen</button><div class="oksp-part"><h4 class="oksp-title">Divestment</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Anne Osenbrück</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">&quot;Divestment&quot; von Anne Osenbrück @Anne_Osen
+
+Am Beispiel von Oikocredit erklärte Anne ihr Modell von Divestment.
+Oikocredit ist eine Genossenschaft, die mit Mikrofinanzpartnern in Schwellen- und Entwicklungsländern zusammen arbeitet.
+Die Anleger bekommen ihre Genossenschaftsanteile mit 2% Dividende verzinst.
+
+Die Idee des Divestments ist es, Spekulationen und den damit erzeugten Finanzblasen den Windaus den Segeln zu nehmen und statt Investment Divestment zu betreiben.
+Das Modell sieht vor, aktienträchtige öffentliche Einrichtungen wie Schulen, Unis, Kirchenanzusprechen und zu bitten,
+ihre Aktienvon  AGs mit fragwürdigen Profitmaximumme zu halten, in Unternehmen zuinvestieren, die sich Fair Play verpflichtet haben.
+Auch Privatpersonenkönnen sich dem Anschließen.
+
+Anne selbst möchte an ihrer Heimatuni Bochum auf der einen Seite Öffentlichkeit unter denStudenten Herstellen und zur Mitarbeit einladen,. Auf der anderen Seite möchtesie den Rektor ansprechen und bitten sie in ihrem Vorhaben zu unterstützen.
+Hier könnten durchaus Vernetzungen entstehen mit Schnittstellen wie Fakultäten von Wirtschaft und Kommunikation. Kann sie Uni-Proffessoren überzeugen, könnten diese Projekte und Facharbeiten zu diesem Thema ins Leben rufen.
+
+Gewinnmaximierung, Profitdenken, Verdrängungswettbewerb, Ellebogengesellschaft, Konsumgesellschaft, Wegwerfgesellschaft sind alles Schlagwörter, die die Brisanz des Themas signalisieren.
+
+Ziel =nachhaltiges Investment
+
+Ziel ist es nicht Konzernen den Krieg zu erklären, sondern sie in die Schranken zu weisen und auf ein gesundes Maß (global für alle) schrumpfen zu lassen.
+Eigentumverpflichtet (GG Art. 14, Abs.). Ab einer gewissen Größe müssen Unternehmengenauso öffentliche Verantwortung übernehmen wie öffentliche Körperschaften.
+Es darf nicht sein, dass Konzerne einem reinen Selbstinteresse auf die Ebene vonStaaten gehoben werden, was durch ihre Machtkonzentration und den Verflechtungenvon Politik und Wirtschaft global zu einer Gefahr für die Demokratie an sich geworden ist (siehe dazu auch TTIP).
+
+Möglichkeitenan die Öffentlichkeit zu treten -&gt; Bewegung erzeugen:
+- öffentliche Briefe an  Hochschulen, Städte, Kommunen, Kirchen etc.
+- Petitionen
+- Info-Stände
+- Kommunikation auf der Arbeitsstelle, im Bekanntenkreis etc., Dialoge fördern
+
+Beispielefür eine Herangehensweise
+
+- Die Rockefeller-Erben habe ihre Gelder komplett aus der Erdölgewinnung abgezogen und stattdessen in  &quot;grüne&quot; Energien investiert.
+
+- Die Bewegung Commons, Comnmon-Ratinig  für öffentliche Schulen, Firmen, dass der Kunde ein Qualitätsgütesiegel  bekommt, an dem er sich orientieren kann (Gemeinwohl).
+
+- Eon, Ikea u.a. haben für Steuerschmälerungen in Luxemburg getrickst. Zwar dort legal, aber damit  hinterziehen sie den Ländern, in denen die Wertschöpfung entsteht, ihren wohlverdienten Steueranteil zur Aufrechterhaltung der sozialen Ordnung. Das ist moralisch verwerflich.
+
+- Eon verklagt die Bundesregierung für ihren Anteil am Atomausstieg. Vorher fand aber keine entsprechende Gewinnpartizipierung statt, die das rechtfertigen würde. Unternehmerisches Risiko ist von Anfang an in der Preiskalulation mit eingeplant und von ihren Kunden lägest bezahlt. Bzw. Spekulationsgewinnen bergen an sich schon ein gewisses Risiko. Das ist alleine Risiko der Investoren (= Aktieninhaber) und nicht vom Steuerzahler auszugleichen.
+
+- RWE nutzt seine Machtstellung, um den Markt für erneuerbare Energien zu behindern (Senkung der Einspeisevergütung für Solaranlagenbetreiber). Ebenso widersetzt es sich Rekommunalisierungsplänen. RWE geht es um Gewinnmaximierung statt um öffentliche Verantwortung. Das ist verwerflich.
+
+- Thyssen Krupp hat im Brasilianischen Regenwald eine Produktionsstätte erreichtet, die mittlerweile im Sumpf versinkt. Das ist nicht nur sehr dumm, auch sehr verwerflich.
+
+Links:
+    Oikocredit: <a href="http://www.oikocredit.de/" target="_blank" rel="noopener">http://www.oikocredit.de/</a>
+    Divestment-Bewegung in Deutschland: <a href="http://gofossilfree.org/de/" target="_blank" rel="noopener">http://gofossilfree.org/de/</a>
+    Münster – Eine Stadt geht voran beim Ausstieg aus schmutzigen Finanzanlagen <a href="http://reinhardbuetikofer.eu/2014/12/01/muenster-eine-stadt-geht-voran-beim-ausstieg-aus-schmutzigen-finanzanlagen/" target="_blank" rel="noopener">http://reinhardbuetikofer.eu/2014/12/01/muenster-eine-stadt-geht-voran-beim-ausstieg-aus-schmutzigen-finanzanlagen/</a></div></details></article>
+<article class="oksp-card" id="oksp14-s3" data-id="s3" data-lane="1" data-tags="" data-notes="1" data-search="session 3 einführung open data sabine möwes, leiterin egovernment stadt köln leitung: sabine möwes, leiterin egovernment stadt köln
+
+was ist opendata?
+
+um ins detail gehen zu können muss erst einmal die bedeutung des begriffs  &quot;opendata&quot; und &quot;open government&quot; geklärt werden und die ziele besprochen werden. dabei entickelte sich eine lebhafte diskussion. dabei wurde u.a. besprochen:
+
+bürgermeister von ulm: open government ist  eine haltung
+
+ziel von open data: offenheit der nichtpersonenbezogenen daten der verwaltung
+die offenen daten sollen in maschinenlesbarer form für kommerzielle und nichtkommerzielle nutzungen kostenfrei zur verfügung stehen
+jeder bürger und auch jedes unternehmen kann die als open data veröffentlichten daten der öffentlichen verwaltung einsehen und weiterverwenden, z.b.
+- für datenvisualisierungen http://beteiligung.monheim.de/discuss/buergerhaushalt2014/openbudget14
+zur analyse öffentlicher serviceleistungen http://www.zukunft-mobilitaet.net/17750/analyse/open-data-oepnv-qualitaet/
+oder in apps, wie
+- einem müllabfuhrkalender http://www.sector27.de/muellkalender.html
+- vornamen-app http://www.tursics.de/nameyourbabe/de/
+
+    die grenzen von opendata und die frage nach gesetzlichen regelungen.
+    adressat: die ganze gesellschaft und nicht nur ein paar experten.
+    geklärt werden muss: welche daten sollen frei zugänglich sein und welche sind zu schützen?
+    die verwaltung von daten weitet sich mit open data auf die öffentlichkeit als 4. dimension aus.
+    das interesse am zugang zu daten entsteht aus konkreten anlässen.
+    wer erhält die deutungshoheit über die daten, die herausgegeben werden?
+    sollen rohdaten oder bereits aufbereitete daten veröffentlicht werden?
+    bürger benötigen kompetenzen, um mit den daten produktiv umghen zu können
+    die daten sollen als diskussionsgrundlage in der gesellschaft dienen.
+
+   in opendata steckt nicht nur ein politisch/gesellschaftiches, sondern auch ein großes wirtschaftliches potential
+
+   weitere infos unter:
+
+    open data-portal köln http://www.offenedaten-koeln.de/
+    open data leitlinien stadt bonn http://www.bonn.de/rat_verwaltung_buergerdienste/aktuelles/open_data/
+    open data-portal bonn http://opendata.bonn.de/
+    datenportal der open data community  https://offenedaten.de/
+    informationsseite zu open nrw http://www.nrw.de/opennrw/opennrw-1/
+    positionspapier open data in kommunen von vitako, dstgb und kgst http://www.vitako.de/publikationen/documents/vitako-pressemitteilung_opendata_positionspapier.pdf
+    video der open data-anhörung im bundestag am 5.11.2014 http://gruen-digital.de/2014/11/video-der-anhoerung-im-bundestag-zu-open-data-am-5-nov-2014/
+    open data aktionsplan der bundesregierung http://www.bmi.bund.de/shareddocs/downloads/de/broschueren/2014/aktionsplan-open-data.pdf?__blob=publicationfile
+    bmi: praktische beispiele für den nutzen offener verwaltungdaten http://de.slideshare.net/govdata/entdecken-sie-deutschlands-datenschatze-2014-03
+    bmi: chancen, nutzen und praktische umsetzung von open data http://de.slideshare.net/govdata/geben-sie-ihre-daten-frei?qid=3b397334-b3eb-496d-8c41-7ebeff1b4dd4&amp;v=qf1&amp;b=&amp;from_search=2
+    dachli-workshop im vorfeld der ogd-dachli-konferenz – ein rückblick  http://bit.ly/1190hwk
+    digitales gold - nutzen und wertschöpfung durch open data für berlin http://www.technologiestiftung-berlin.de/fileadmin/daten/media/publikationen/140201_studie_digitales_gold_open_data.pdf
+    open data around the world http://www.opendatasoft.com/2014/11/04/weekly-open-data-state-open-data-2014/
+    “datenanalyse für das gemeinwohl” https://medium.com/@danielkirsch/datenanalyse-f%c3%bcr-das-gemeinwohl-e964566cdd99?source=tw" data-pad="https://unserpad.de/p/EinführungOpenData"><div class="oksp-meta"><span class="oksp-num">Session 3</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: Einführung Open Data öffnen</button><div class="oksp-part"><h4 class="oksp-title">Einführung Open Data</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sabine Möwes, Leiterin eGovernment Stadt Köln</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Leitung: Sabine Möwes, Leiterin eGovernment Stadt Köln
+
+Was ist OpenData?
+
+Um ins Detail gehen zu können muss erst einmal die Bedeutung des Begriffs  &quot;OpenData&quot; und &quot;Open Government&quot; geklärt werden und die Ziele besprochen werden. Dabei entickelte sich eine lebhafte Diskussion. Dabei wurde u.a. besprochen:
+
+Bürgermeister von Ulm: Open Government ist  eine Haltung
+
+Ziel von Open Data: Offenheit der nichtpersonenbezogenen Daten der Verwaltung
+Die offenen Daten sollen in maschinenlesbarer Form für kommerzielle und nichtkommerzielle Nutzungen kostenfrei zur Verfügung stehen
+Jeder Bürger und auch jedes Unternehmen kann die als Open Data veröffentlichten Daten der öffentlichen Verwaltung einsehen und weiterverwenden, z.B.
+- für Datenvisualisierungen <a href="http://beteiligung.monheim.de/discuss/buergerhaushalt2014/openbudget14" target="_blank" rel="noopener">http://beteiligung.monheim.de/discuss/buergerhaushalt2014/openbudget14</a>
+zur Analyse öffentlicher Serviceleistungen <a href="http://www.zukunft-mobilitaet.net/17750/analyse/open-data-oepnv-qualitaet/" target="_blank" rel="noopener">http://www.zukunft-mobilitaet.net/17750/analyse/open-data-oepnv-qualitaet/</a>
+oder in Apps, wie
+- einem Müllabfuhrkalender <a href="http://www.sector27.de/muellkalender.html" target="_blank" rel="noopener">http://www.sector27.de/muellkalender.html</a>
+- Vornamen-App <a href="http://www.tursics.de/nameyourbabe/de/" target="_blank" rel="noopener">http://www.tursics.de/nameyourbabe/de/</a>
+
+    Die Grenzen von OpenData und die Frage nach gesetzlichen Regelungen.
+    Adressat: die ganze Gesellschaft und nicht nur ein paar Experten.
+    Geklärt werden muss: Welche Daten sollen frei zugänglich sein und welche sind zu schützen?
+    Die Verwaltung von Daten weitet sich mit Open Data auf die Öffentlichkeit als 4. Dimension aus.
+    Das Interesse am Zugang zu Daten entsteht aus konkreten Anlässen.
+    Wer erhält die Deutungshoheit über die Daten, die herausgegeben werden?
+    Sollen Rohdaten oder bereits aufbereitete Daten veröffentlicht werden?
+    Bürger benötigen Kompetenzen, um mit den Daten produktiv umghen zu können
+    Die Daten sollen als Diskussionsgrundlage in der Gesellschaft dienen.
+
+   In OpenData steckt nicht nur ein politisch/gesellschaftiches, sondern auch ein großes wirtschaftliches Potential
+
+   Weitere Infos unter:
+
+    Open Data-Portal Köln <a href="http://www.offenedaten-koeln.de/" target="_blank" rel="noopener">http://www.offenedaten-koeln.de/</a>
+    Open Data Leitlinien Stadt Bonn <a href="http://www.bonn.de/rat_verwaltung_buergerdienste/aktuelles/open_data/" target="_blank" rel="noopener">http://www.bonn.de/rat_verwaltung_buergerdienste/aktuelles/open_data/</a>
+    Open Data-Portal Bonn <a href="http://opendata.bonn.de/" target="_blank" rel="noopener">http://opendata.bonn.de/</a>
+    Datenportal der Open Data Community  <a href="https://offenedaten.de/" target="_blank" rel="noopener">https://offenedaten.de/</a>
+    Informationsseite zu Open NRW <a href="http://www.nrw.de/opennrw/opennrw-1/" target="_blank" rel="noopener">http://www.nrw.de/opennrw/opennrw-1/</a>
+    Positionspapier Open Data in Kommunen von Vitako, DStGB und KGSt <a href="http://www.vitako.de/Publikationen/Documents/Vitako-Pressemitteilung_OpenData_Positionspapier.pdf" target="_blank" rel="noopener">http://www.vitako.de/Publikationen/Documents/Vitako-Pressemitteilung_OpenData_Positionspapier.pdf</a>
+    Video der Open Data-Anhörung im Bundestag am 5.11.2014 <a href="http://gruen-digital.de/2014/11/video-der-anhoerung-im-bundestag-zu-open-data-am-5-nov-2014/" target="_blank" rel="noopener">http://gruen-digital.de/2014/11/video-der-anhoerung-im-bundestag-zu-open-data-am-5-nov-2014/</a>
+    Open Data Aktionsplan der Bundesregierung <a href="http://www.bmi.bund.de/SharedDocs/Downloads/DE/Broschueren/2014/aktionsplan-open-data.pdf?__blob=publicationFile" target="_blank" rel="noopener">http://www.bmi.bund.de/SharedDocs/Downloads/DE/Broschueren/2014/aktionsplan-open-data.pdf?__blob=publicationFile</a>
+    BMI: Praktische Beispiele für den Nutzen offener Verwaltungdaten <a href="http://de.slideshare.net/govdata/entdecken-sie-deutschlands-datenschatze-2014-03" target="_blank" rel="noopener">http://de.slideshare.net/govdata/entdecken-sie-deutschlands-datenschatze-2014-03</a>
+    BMI: Chancen, Nutzen und praktische Umsetzung von Open Data <a href="http://de.slideshare.net/govdata/geben-sie-ihre-daten-frei?qid=3b397334-b3eb-496d-8c41-7ebeff1b4dd4&amp;v=qf1&amp;b=&amp;from_search=2" target="_blank" rel="noopener">http://de.slideshare.net/govdata/geben-sie-ihre-daten-frei?qid=3b397334-b3eb-496d-8c41-7ebeff1b4dd4&amp;v=qf1&amp;b=&amp;from_search=2</a>
+    DACHLI-Workshop im Vorfeld der OGD-DACHLI-Konferenz – ein Rückblick  <a href="http://bit.ly/1190hWK" target="_blank" rel="noopener">http://bit.ly/1190hWK</a>
+    Digitales Gold - Nutzen und Wertschöpfung durch Open Data für Berlin <a href="http://www.technologiestiftung-berlin.de/fileadmin/daten/media/publikationen/140201_Studie_Digitales_Gold_Open_Data.pdf" target="_blank" rel="noopener">http://www.technologiestiftung-berlin.de/fileadmin/daten/media/publikationen/140201_Studie_Digitales_Gold_Open_Data.pdf</a>
+    Open Data around the World <a href="http://www.opendatasoft.com/2014/11/04/weekly-open-data-state-open-data-2014/" target="_blank" rel="noopener">http://www.opendatasoft.com/2014/11/04/weekly-open-data-state-open-data-2014/</a>
+    “Datenanalyse für das Gemeinwohl” <a href="https://medium.com/@danielkirsch/datenanalyse-f%C3%BCr-das-gemeinwohl-e964566cdd99?source=tw" target="_blank" rel="noopener">https://medium.com/@danielkirsch/datenanalyse-f%C3%BCr-das-gemeinwohl-e964566cdd99?source=tw</a></div></details></article>
+<article class="oksp-card" id="oksp14-s4" data-id="s4" data-lane="1" data-tags="" data-notes="1" data-search="session 4 gesamtgesellschaftliche lösungsfindung und legitimierung michael jochmann von: michael jochmann
+
+wer entscheidet über wichtige politische fragen und wie gelangen sie zu lösungen? diesen fragen ging michael jochmann nach und erarbeitete zugleich ein system, um über fragen und probleme zu entscheiden.
+
+wer über politische fragen entscheidet: meist die regierungspartein unter einfluss von lobbyisten.
+
+doch was sind überhaupt wichtige poltische fragen? laut michael jochmann sind das fragestellungen, die  in sich einen widerspruch haben.
+
+weitere informationen bei [kontaktangabe entfernt]" data-pad="https://unserpad.de/p/Gesamtgesellschaftliche_Lösungsfindung"><div class="oksp-meta"><span class="oksp-num">Session 4</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: Gesamtgesellschaftliche Lösungsfindung und Legitimierung öffnen</button><div class="oksp-part"><h4 class="oksp-title">Gesamtgesellschaftliche Lösungsfindung und Legitimierung</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Michael Jochmann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Von: Michael Jochmann
+
+Wer entscheidet über wichtige politische Fragen und wie gelangen sie zu Lösungen? Diesen fragen ging Michael Jochmann nach und erarbeitete zugleich ein System, um über Fragen und Probleme zu entscheiden.
+
+Wer über politische Fragen entscheidet: Meist die Regierungspartein unter Einfluss von Lobbyisten.
+
+Doch was sind überhaupt wichtige poltische Fragen? Laut Michael Jochmann sind das Fragestellungen, die  in sich einen Widerspruch haben.
+
+Weitere Informationen bei [Kontaktangabe entfernt]</div></details></article>
+<article class="oksp-card" id="oksp14-s5" data-id="s5" data-lane="1" data-tags="" data-notes="1" data-search="session 5 koalition gegen korruption transparenz in kommunalen gesellschaften dr. helmut brocke, transparency international - workshop: &quot;transparenz in kommunalen gesellschaften&quot; im rahmen der veranstaltung offene kommunen.nrw am 08.11.2014 in der vhs wuppertal
+
+koalition gegen korruption
+das 4-säulen-modell
+vortrag: dr. helmut brocke, leiter ag kommunen, transparency international
+
+korruption in kommunalen unternehmen ist ein weit verbreitetes problem. dr. brocke stellt einen weg vor, dieses problem in kommunalen unternehmen privaten recht einzudämmen.
+
+präsentation http://oknrw.de/wordpress/wp-content/uploads/2014/11/14-11-08-transparency_international_brocke_vortrag-kommunale-unternehmen-neues-design.pdf
+
+schäden, die bei vorteilsnahme enstehen können:
+- keine hinreichende information der kommunalpolitik
+- keine angemesse kontrolle und steuerung durch kommune
+- keine ausreichende qualifikation von entscheidungsträgern der unternehmen
+- interessenkonflikte
+- keine transparenz für bürgerinnen und bürger
+- kein sparsamer und zweckentsprechender mitteleinsatz
+
+um diese folgen zu verhindern, kann das 4-säulen-modell zur sicherung von integrität undtransparenz  verwendet werden
+
+1. säule: eine geeignete unternehmensform
+
+2. säule: public corporate governance kodex
+
+3. säule: richtlinien zum sponsoring
+
+4. säule: richtlinien zur corporate compliance
+
+weitere informationen:
+
+webseite transparency international
+http://www.transparency.de/
+
+thyssen projekt &quot;demokratische kontrolle kommunaler unternehmen&quot;
+das projekt basiert auf einem fallstudienansatz. auf dessen grundlage werden idealtypen entwickelt, die zur theoriebildung hinsichtlich von akteursinteressen und problembewältigungskompetenz herangezogen werden. als fallbeispiele wurden vor allem wasserunternehmen aus deutschland ausgewählt (berlin, potsdam, münster und norderstedt), die sich in rechtsform und besitzverhältnissen unterscheiden. beispiele aus frankreich und spanien (paris und cordoba) wurden hinzugewählt, da hier einige besonders weitreichende formen der demokratischen öffnung vorliegen.
+http://www.uni-potsdam.de/db/ls_regierungssystem_brd/index.php?article_id=542&amp;clang=0
+
+modell &quot;eau de paris&quot;
+im januar 2010 brachte die französische hauptstadt nach 25 jahren privater wasserwirtschaft die wasserversorgung in städtischen besitz zurück, die auslaufenden konzessionen der privaten partner suez und veolia wurden nicht erneuert. mit »eau de paris« wurde ein unternehmen in öffentlicher hand gegründet, die stadt paris nahm den betrieb wieder in eigene regie zurück und gab damit das klassische französische modell der vergabe von konzessionen an privatunternehmen auf. während die pariser wasserbetriebe mit den privaten konzessionären als &quot;sem“ (gmbh) geführt wurden, haben sie seit 2010 die rechtsform &quot;epic“ (anstalt öffentlichen rechts, aör). zwischen &quot;eau de paris&quot; und der stadt wurde 2010 ein vertrag geschlossen. leitung und kontrolle der pariser wasserbetriebe liegen nun bei präsident und verwaltungsrat. das &quot;observatoire&quot; ist kein gremium von &quot;eau de paris&quot;, sondern der stadt paris.
+
+an diesem gremium können sich alle bürger beteiligen, es gibt keine gewählten mitglieder, sondern es handelt sich um eine allen offen stehende einrichtung. nach einschätzung des referenten, der selbst an sitzungen des &quot;observatoire&quot; teilgenommen hat, liegt der status des gremiums zwischen kundenbeirat und kontrollrat, es hat lediglich eine beratende funktion. das gremium hat keine definierten mitbestimmungsrechte und verfügt über kein eigenes budget, es tagt in nicht regelmässigem turnus und ist konsensual eingestellt, thematische arbeit und diskussionen überwiegen. das &quot;observatoire&quot; mit seiner basisdemokratischen struktur ist staatlicherseits eingerichtet worden und verfügt zugleich über eine offene, lockere struktur.
+quelle: http://www.nrhz.de/flyer/beitrag.php?id=20211
+
+mehr licht in die &quot;dunkelkammern der demokratie&quot; - bereits sechs bayerische städte lassen bei aufsichtsratssitzungen kommunaler tochterunternehmen die öffentlichkeit zu
+in passau war letztendlich oberbürgermeister jürgen dupper (spd) das zünglein an der waage: mit sieben zu sechs stimmen haben die stadträte im finanzausschuss beschlossen, dass aufsichtsratssitzungen der städtischen töchter (stadtwerke, wgp, event) künftig öffentlich abgehalten werden.
+http://www.bayerische-staatszeitung.de/staatszeitung/kommunales/detailansicht-kommunales/artikel/mehr-licht-in-die-dunkelkammern-der-demokratie.html
+
+zukunft der nachhaltigkeitsberichterstattung öffentlicher unternehmen. bericht zur bvöd-jahresveranstaltung 2013  http://www.bvoed.de/nr.-1082013-bericht-bvoed-jahresveranstaltung-20131.html
+
+keine energie für transparenz http://www.nrw-blickt-durch.de/aktuelles/c/a/keine-energie-fuer-transparenz/ …
+
+reiner hoffmann bei böckler konferenz für aufsichtsräte zu »offensive #mitbestimmung«  https://www.youtube.com/watch?v=jhph2mblhcw&amp;feature=youtu.be&amp;t=3m22s
+u
+filzdecke ruhr - eine reportage von correct!v https://correctiv.org/recherchen/filzdecke-ruhr/
+
+commoning: ist wasser ein allmendegut? http://www.nrw-futurewater.de/index.php/projekt7.html
+
+will open data inspire uk water companies to the next level of engagement? http://wwtonline.co.uk/features/will-open-data-inspire-uk-water-companies-to-the-next-level-of-engagement-#.vcnlvxb2k66" data-pad="https://unserpad.de/p/Koalition_gegen_Korruption"><div class="oksp-meta"><span class="oksp-num">Session 5</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: Koalition gegen Korruption öffnen</button><div class="oksp-part"><h4 class="oksp-title">Koalition gegen Korruption</h4><p class="oksp-sub">Transparenz in kommunalen Gesellschaften</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Dr. Helmut Brocke, Transparency International</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- Workshop: &quot;Transparenz in kommunalen Gesellschaften&quot; im Rahmen der Veranstaltung Offene Kommunen.NRW am 08.11.2014 in der VHS Wuppertal
+
+Koalition gegen Korruption
+Das 4-Säulen-Modell
+Vortrag: Dr. Helmut Brocke, Leiter AG Kommunen, Transparency International
+
+Korruption in kommunalen Unternehmen ist ein weit verbreitetes Problem. Dr. Brocke stellt einen Weg vor, dieses Problem in kommunalen Unternehmen privaten Recht einzudämmen.
+
+Präsentation <a href="http://oknrw.de/wordpress/wp-content/uploads/2014/11/14-11-08-Transparency_International_Brocke_Vortrag-kommunale-Unternehmen-Neues-Design.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2014/11/14-11-08-Transparency_International_Brocke_Vortrag-kommunale-Unternehmen-Neues-Design.pdf</a>
+
+Schäden, die bei Vorteilsnahme enstehen können:
+- keine hinreichende Information der Kommunalpolitik
+- keine angemesse Kontrolle und Steuerung durch Kommune
+- keine ausreichende Qualifikation von Entscheidungsträgern der Unternehmen
+- Interessenkonflikte
+- keine Transparenz für Bürgerinnen und Bürger
+- kein sparsamer und zweckentsprechender Mitteleinsatz
+
+Um diese Folgen zu verhindern, kann das 4-Säulen-Modell zur Sicherung von Integrität undTransparenz  verwendet werden
+
+1. Säule: Eine geeignete Unternehmensform
+
+2. Säule: Public Corporate Governance Kodex
+
+3. Säule: Richtlinien zum Sponsoring
+
+4. Säule: Richtlinien zur Corporate Compliance
+
+Weitere Informationen:
+
+Webseite Transparency International
+<a href="http://www.transparency.de/" target="_blank" rel="noopener">http://www.transparency.de/</a>
+
+Thyssen Projekt &quot;Demokratische Kontrolle kommunaler Unternehmen&quot;
+Das Projekt basiert auf einem Fallstudienansatz. Auf dessen Grundlage werden Idealtypen entwickelt, die zur Theoriebildung hinsichtlich von Akteursinteressen und Problembewältigungskompetenz herangezogen werden. Als Fallbeispiele wurden vor allem Wasserunternehmen aus Deutschland ausgewählt (Berlin, Potsdam, Münster und Norderstedt), die sich in Rechtsform und Besitzverhältnissen unterscheiden. Beispiele aus Frankreich und Spanien (Paris und Cordoba) wurden hinzugewählt, da hier einige besonders weitreichende Formen der demokratischen Öffnung vorliegen.
+<a href="http://www.uni-potsdam.de/db/ls_regierungssystem_brd/index.php?article_id=542&amp;clang=0" target="_blank" rel="noopener">http://www.uni-potsdam.de/db/ls_regierungssystem_brd/index.php?article_id=542&amp;clang=0</a>
+
+Modell &quot;Eau de Paris&quot;
+Im Januar 2010 brachte die französische Hauptstadt nach 25 Jahren privater Wasserwirtschaft die Wasserversorgung in städtischen Besitz zurück, die auslaufenden Konzessionen der privaten Partner Suez und Veolia wurden nicht erneuert. Mit »Eau de Paris« wurde ein Unternehmen in öffentlicher Hand gegründet, die Stadt Paris nahm den Betrieb wieder in eigene Regie zurück und gab damit das klassische französische Modell der Vergabe von Konzessionen an Privatunternehmen auf. Während die Pariser Wasserbetriebe mit den privaten Konzessionären als &quot;SEM“ (GmbH) geführt wurden, haben sie seit 2010 die Rechtsform &quot;EPIC“ (Anstalt öffentlichen Rechts, AöR). Zwischen &quot;Eau de Paris&quot; und der Stadt wurde 2010 ein Vertrag geschlossen. Leitung und Kontrolle der Pariser Wasserbetriebe liegen nun bei Präsident und Verwaltungsrat. Das &quot;Observatoire&quot; ist kein Gremium von &quot;Eau de Paris&quot;, sondern der Stadt Paris.
+
+An diesem Gremium können sich alle Bürger beteiligen, es gibt keine gewählten Mitglieder, sondern es handelt sich um eine allen offen stehende Einrichtung. Nach Einschätzung des Referenten, der selbst an Sitzungen des &quot;Observatoire&quot; teilgenommen hat, liegt der Status des Gremiums zwischen Kundenbeirat und Kontrollrat, es hat lediglich eine beratende Funktion. Das Gremium hat keine definierten Mitbestimmungsrechte und verfügt über kein eigenes Budget, es tagt in nicht regelmässigem Turnus und ist konsensual eingestellt, thematische Arbeit und Diskussionen überwiegen. Das &quot;Observatoire&quot; mit seiner basisdemokratischen Struktur ist staatlicherseits eingerichtet worden und verfügt zugleich über eine offene, lockere Struktur.
+Quelle: <a href="http://www.nrhz.de/flyer/beitrag.php?id=20211" target="_blank" rel="noopener">http://www.nrhz.de/flyer/beitrag.php?id=20211</a>
+
+Mehr Licht in die &quot;Dunkelkammern der Demokratie&quot; - Bereits sechs bayerische Städte lassen bei Aufsichtsratssitzungen kommunaler Tochterunternehmen die Öffentlichkeit zu
+In Passau war letztendlich Oberbürgermeister Jürgen Dupper (SPD) das Zünglein an der Waage: Mit sieben zu sechs Stimmen haben die Stadträte im Finanzausschuss beschlossen, dass Aufsichtsratssitzungen der städtischen Töchter (Stadtwerke, WGP, Event) künftig öffentlich abgehalten werden.
+<a href="http://www.bayerische-staatszeitung.de/staatszeitung/kommunales/detailansicht-kommunales/artikel/mehr-licht-in-die-dunkelkammern-der-demokratie.html" target="_blank" rel="noopener">http://www.bayerische-staatszeitung.de/staatszeitung/kommunales/detailansicht-kommunales/artikel/mehr-licht-in-die-dunkelkammern-der-demokratie.html</a>
+
+Zukunft der Nachhaltigkeitsberichterstattung öffentlicher Unternehmen. Bericht zur bvöd-Jahresveranstaltung 2013  <a href="http://www.bvoed.de/nr.-1082013-bericht-bvoed-jahresveranstaltung-20131.html" target="_blank" rel="noopener">http://www.bvoed.de/nr.-1082013-bericht-bvoed-jahresveranstaltung-20131.html</a>
+
+Keine Energie für Transparenz <a href="http://www.nrw-blickt-durch.de/aktuelles/c/a/keine-energie-fuer-transparenz/" target="_blank" rel="noopener">http://www.nrw-blickt-durch.de/aktuelles/c/a/keine-energie-fuer-transparenz/</a> …
+
+Reiner Hoffmann bei Böckler Konferenz für Aufsichtsräte zu »Offensive #Mitbestimmung«  <a href="https://www.youtube.com/watch?v=JHPh2MBLHCw&amp;feature=youtu.be&amp;t=3m22s" target="_blank" rel="noopener">https://www.youtube.com/watch?v=JHPh2MBLHCw&amp;feature=youtu.be&amp;t=3m22s</a>
+U
+Filzdecke Ruhr - eine Reportage von CORRECT!V <a href="https://correctiv.org/recherchen/filzdecke-ruhr/" target="_blank" rel="noopener">https://correctiv.org/recherchen/filzdecke-ruhr/</a>
+
+Commoning: Ist Wasser ein Allmendegut? <a href="http://www.nrw-futurewater.de/index.php/Projekt7.html" target="_blank" rel="noopener">http://www.nrw-futurewater.de/index.php/Projekt7.html</a>
+
+Will open data inspire UK water companies to the next level of engagement? <a href="http://wwtonline.co.uk/features/will-open-data-inspire-uk-water-companies-to-the-next-level-of-engagement-#.VcnlvXb2K66" target="_blank" rel="noopener">http://wwtonline.co.uk/features/will-open-data-inspire-uk-water-companies-to-the-next-level-of-engagement-#.VcnlvXb2K66</a></div></details></article>
+<article class="oksp-card" id="oksp14-s6" data-id="s6" data-lane="1" data-tags="" data-notes="1" data-search="session 6 kommunale energiekonzepte joseph kossinis und gerhard wohlauf eine session angeleitet von joseph kossinis und gerhard wohlauf
+
+wie könnten neue energiekonzepte und einsparmaßnahmen in der zukunft aussehen und in welchen institutionen sind diese umzusetzen?
+aus erfahrener und kommunaler sicht berichtet zum einen gerhard wohlauf, ehemals mitarbeiter des wuppertal instituts, und zum anderen joseph kossinis von febis. beide schildern projekte und ansätze neuer konzepte und antworten auf fragen der mitdiskutierenden gäste.
+die teilnehmer diskutieren über mögliche sparmaßnahmen und ideen neuer energiekonzepte. anwendungsbeispiele bei schulen- und amtsgebäuden wurden dabei genannt und von den teilnehmerinnen hintergragt.
+
+gerhard wohlauf stellt in seinem beitrag die bundesweit schlummernden stromsparpotentiale exemplarisch am beispiel des vonseiten deswuppertal-instituts an der gesamtschule berger feld in gelsenkirchen durchgeführtenbürgercontracting-projekts vor. dabei geht er besonders auf die in diesemprojekt durchgeführte hydraulische und regeltechnische sanierung der heizung mit nachfolgender umwälzpumpenoptimierung und die beispielhafte lüftungssanierung ein, die jeweils zu stromeinsparungen im bereich von 60-80 % führten (näheres auch unter www.solarundspar.de).
+
+einsparkraftwerke auf erfolgskurs http://www.buergerhaushalt-wuppertal.de/wp/wp-content/uploads/2014/11/einsparkraftwerke-auf-erfolgskurs.pdf
+
+klimaschutzlinks von d. schüwer http://wupperinst.org/uploads/tx_wupperinst/wi-klimaschutz-links.pdf
+
+febis-anwendungsbeispiele
+www.fe-bis.de
+fördermittelkampagne &quot;förderdata&quot; http://oknrw.de/wordpress/wp-content/uploads/2014/11/den-febis-f%c3%b6rdermittelkampagne.pdf
+reichelsheim bürger-informationsportal kommunaler klimaschutz http://oknrw.de/wordpress/wp-content/uploads/2014/11/magistrat-der-stadt-reichelsheim-2012-09-05.pdf
+iserlohn förderdata und förderservice http://oknrw.de/wordpress/wp-content/uploads/2014/11/stadt-iserlohn-f%c3%b6rderdata-und-f%c3%b6rderservice.pdf
+
+weiterführende links
+energieagentur nrw - kommunen http://www.energieagentur.nrw.de/kommunen/themenseite-energie-in-kommunen-4118.asp
+kommunal erneuerbar http://www.kommunal-erneuerbar.de/
+klimakommune http://www.umwelt.nrw.de/klima/nrw_klimakommune/
+kompetenznetzwerk dezentrale energietechnologien http://www.deenet.org/
+100 prozent-kommunen http://www.energieverbraucher.de/de/100-prozent-kommunen__2306
+peter hennicke: es ist eine ideologische vorstellung, dass energiesparen eine belastung sei&quot; http://www.tagesspiegel.de/wirtschaft/energiewende-es-ist-eine-ideologische-vorstellung-dass-energiesparen-eine-belastung-sei/7973676.html
+
+it-anwendungen zur förderung der energieeffizienz in kommunen
+green dashboard in edmonton https://dashboard.edmonton.ca/green
+community energy manager http://www.communityenergymanager.org
+tool zur steigerung der gebäude- energieeffizienz http://www.eceee.org/all-news/news/news_2014/2014-06-05a
+offenlegung der energieeffizienz öffentlicher gebäude http://www.energysmartbirmingham.com/web/guest/open-data-landing
+realtime building energy data in cities https://gigaom.com/2013/08/01/washington-dc-launches-real-time-building-energy-data-project/
+energy-charts https://www.energy-charts.de/" data-pad="https://unserpad.de/p/KommunaleEnergiekonzepte"><div class="oksp-meta"><span class="oksp-num">Session 6</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Kommunale Energiekonzepte öffnen</button><div class="oksp-part"><h4 class="oksp-title">Kommunale Energiekonzepte</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Joseph Kossinis und Gerhard Wohlauf</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Eine Session angeleitet von Joseph Kossinis und Gerhard Wohlauf
+
+Wie könnten neue Energiekonzepte und Einsparmaßnahmen in der Zukunft aussehen und in welchen Institutionen sind diese umzusetzen?
+Aus erfahrener und kommunaler Sicht berichtet zum einen Gerhard Wohlauf, ehemals Mitarbeiter des Wuppertal Instituts, und zum anderen Joseph Kossinis von febis. Beide schildern Projekte und Ansätze neuer Konzepte und antworten auf Fragen der mitdiskutierenden Gäste.
+Die Teilnehmer diskutieren über mögliche Sparmaßnahmen und Ideen neuer Energiekonzepte. Anwendungsbeispiele bei Schulen- und Amtsgebäuden wurden dabei genannt und von den TeilnehmerInnen hintergragt.
+
+Gerhard Wohlauf stellt in seinem Beitrag die bundesweit schlummernden Stromsparpotentiale exemplarisch am Beispiel des vonseiten desWuppertal-Instituts an der Gesamtschule Berger Feld in Gelsenkirchen durchgeführtenBürgercontracting-Projekts vor. Dabei geht er besonders auf die in diesemProjekt durchgeführte hydraulische und regeltechnische Sanierung der Heizung mit nachfolgender Umwälzpumpenoptimierung und die beispielhafte Lüftungssanierung ein, die jeweils zu Stromeinsparungen im Bereich von 60-80 % führten (näheres auch unter www.solarundspar.de).
+
+Einsparkraftwerke auf Erfolgskurs <a href="http://www.buergerhaushalt-wuppertal.de/wp/wp-content/uploads/2014/11/Einsparkraftwerke-auf-Erfolgskurs.pdf" target="_blank" rel="noopener">http://www.buergerhaushalt-wuppertal.de/wp/wp-content/uploads/2014/11/Einsparkraftwerke-auf-Erfolgskurs.pdf</a>
+
+Klimaschutzlinks von D. Schüwer <a href="http://wupperinst.org/uploads/tx_wupperinst/WI-Klimaschutz-Links.pdf" target="_blank" rel="noopener">http://wupperinst.org/uploads/tx_wupperinst/WI-Klimaschutz-Links.pdf</a>
+
+Febis-Anwendungsbeispiele
+www.fe-bis.de
+Fördermittelkampagne &quot;Förderdata&quot; <a href="http://oknrw.de/wordpress/wp-content/uploads/2014/11/DEN-Febis-F%C3%B6rdermittelkampagne.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2014/11/DEN-Febis-F%C3%B6rdermittelkampagne.pdf</a>
+Reichelsheim Bürger-Informationsportal kommunaler Klimaschutz <a href="http://oknrw.de/wordpress/wp-content/uploads/2014/11/Magistrat-der-Stadt-Reichelsheim-2012-09-05.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2014/11/Magistrat-der-Stadt-Reichelsheim-2012-09-05.pdf</a>
+Iserlohn Förderdata und Förderservice <a href="http://oknrw.de/wordpress/wp-content/uploads/2014/11/Stadt-Iserlohn-F%C3%B6rderdata-und-F%C3%B6rderservice.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2014/11/Stadt-Iserlohn-F%C3%B6rderdata-und-F%C3%B6rderservice.pdf</a>
+
+Weiterführende Links
+Energieagentur NRW - Kommunen <a href="http://www.energieagentur.nrw.de/kommunen/themenseite-energie-in-kommunen-4118.asp" target="_blank" rel="noopener">http://www.energieagentur.nrw.de/kommunen/themenseite-energie-in-kommunen-4118.asp</a>
+Kommunal erneuerbar <a href="http://www.kommunal-erneuerbar.de/" target="_blank" rel="noopener">http://www.kommunal-erneuerbar.de/</a>
+Klimakommune <a href="http://www.umwelt.nrw.de/klima/nrw_klimakommune/" target="_blank" rel="noopener">http://www.umwelt.nrw.de/klima/nrw_klimakommune/</a>
+Kompetenznetzwerk dezentrale Energietechnologien <a href="http://www.deenet.org/" target="_blank" rel="noopener">http://www.deenet.org/</a>
+100 Prozent-Kommunen <a href="http://www.energieverbraucher.de/de/100-Prozent-Kommunen__2306" target="_blank" rel="noopener">http://www.energieverbraucher.de/de/100-Prozent-Kommunen__2306</a>
+Peter Hennicke: Es ist eine ideologische Vorstellung, dass Energiesparen eine Belastung sei&quot; <a href="http://www.tagesspiegel.de/wirtschaft/energiewende-es-ist-eine-ideologische-vorstellung-dass-energiesparen-eine-belastung-sei/7973676.html" target="_blank" rel="noopener">http://www.tagesspiegel.de/wirtschaft/energiewende-es-ist-eine-ideologische-vorstellung-dass-energiesparen-eine-belastung-sei/7973676.html</a>
+
+IT-Anwendungen zur Förderung der Energieeffizienz in Kommunen
+Green Dashboard in Edmonton <a href="https://dashboard.edmonton.ca/green" target="_blank" rel="noopener">https://dashboard.edmonton.ca/green</a>
+Community Energy Manager <a href="http://www.communityenergymanager.org" target="_blank" rel="noopener">http://www.communityenergymanager.org</a>
+Tool zur Steigerung der Gebäude- Energieeffizienz <a href="http://www.eceee.org/all-news/news/news_2014/2014-06-05a" target="_blank" rel="noopener">http://www.eceee.org/all-news/news/news_2014/2014-06-05a</a>
+Offenlegung der Energieeffizienz öffentlicher Gebäude <a href="http://www.energysmartbirmingham.com/web/guest/open-data-landing" target="_blank" rel="noopener">http://www.energysmartbirmingham.com/web/guest/open-data-landing</a>
+Realtime Building Energy Data in Cities <a href="https://gigaom.com/2013/08/01/washington-dc-launches-real-time-building-energy-data-project/" target="_blank" rel="noopener">https://gigaom.com/2013/08/01/washington-dc-launches-real-time-building-energy-data-project/</a>
+Energy-Charts <a href="https://www.energy-charts.de/" target="_blank" rel="noopener">https://www.energy-charts.de/</a></div></details></article>
+<article class="oksp-card" id="oksp14-s7" data-id="s7" data-lane="1" data-tags="" data-notes="1" data-search="session 7 konzepte zu gesellschaft und nachhaltigkeit eine auswahl noch nicht umgesetzter (innovativer) konzepte michael jochmann workshop auf oknrw 2014
+
+- konzepte zu gesellschaft undvnachhaltigkeit
+-eine auswahl noch nicht umgesetzter (innovativer) konzepte -
+von michael jochmann
+
+• zielstellung der konzepte ist es,
+- gesellschaftliche beteiligung,
+- energetisches management und sanierung so wie
+- aspekte der nachhaltigkeit zu ermöglichen und effizienter zu gestalten
+
+• sie entstanden im rahmen meiner arbeit im
+- kommunalen energiemanagement, der
+- energetischen beratung und planung so wie der
+- arbeit bei den piraten
+
+link auf präsentationsdokument  http://oknrw.de/wordpress/wp-content/uploads/2014/11/14-11-08-jochmann_gesellschaft-und-energie.pdf" data-pad="https://unserpad.de/p/Konzepte_Gesellschaft_Nachhaltigkeit"><div class="oksp-meta"><span class="oksp-num">Session 7</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: Konzepte zu Gesellschaft und Nachhaltigkeit öffnen</button><div class="oksp-part"><h4 class="oksp-title">Konzepte zu Gesellschaft und Nachhaltigkeit</h4><p class="oksp-sub">Eine Auswahl noch nicht umgesetzter (innovativer) Konzepte</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Michael Jochmann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Workshop auf OKNRW 2014
+
+- Konzepte zu Gesellschaft undvNachhaltigkeit
+-eine Auswahl noch nicht umgesetzter (innovativer) Konzepte -
+von Michael Jochmann
+
+• Zielstellung der Konzepte ist es,
+- gesellschaftliche Beteiligung,
+- Energetisches Management und Sanierung so wie
+- Aspekte der Nachhaltigkeit zu ermöglichen und effizienter zu gestalten
+
+• Sie entstanden im Rahmen meiner Arbeit im
+- kommunalen Energiemanagement, der
+- energetischen Beratung und Planung so wie der
+- Arbeit bei den PIRATEN
+
+Link auf Präsentationsdokument  <a href="http://oknrw.de/wordpress/wp-content/uploads/2014/11/14-11-08-Jochmann_Gesellschaft-und-Energie.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2014/11/14-11-08-Jochmann_Gesellschaft-und-Energie.pdf</a></div></details></article>
+<article class="oksp-card" id="oksp14-s8" data-id="s8" data-lane="1" data-tags="" data-notes="1" data-search="session 8 open government in kommunen vorantreiben claus arndt und dieter hofmann claus arndt und dieter hofmann thematiseren in einer offenen gesprächsrunde die technischen, organisatorischen und finanziellen herausforderungen bei der umsetzung von open government und open data in kommunen und mögliche lösungswege.
+
+dieter hofmann plädiert dafür, mit dem opengov- und opendata-werkzeugkasten gezielt wichtige gesellschaftliche aufgabenfelder wie z.b. die energiewende zu bearbeiten. er sieht insbesondere im bereich individueller, betrieblicher und kommunaler energieeffizienz eine hervorragende möglichkeit, den praktischen nutzen von open data sehr schnell und eindrücklich zu demonstrieren und damit eine schrittmacherrolle zu entwickeln.
+
+dr. anke knopp aus gütersloh hat in einem blogbeitrag über diesen workshop berichtet
+
+http://blickpunkt-gt.blogspot.de/2014/11/open-data-als-baustein-fur-innovation.html
+
+....
+
+nachhaltigkeit von opendata
+
+claus arndt berichtet von einigen herausragenden opendata projekte, die nach dem launch probleme mit dem betrieb haben. es gibt keine organisation, die nach erstellung der website ( meist durch eine aktive person ) ein projekt übernehmen kann.
+
+...
+
+das openstreetmap projekt existiert seit 10 jahren und hat es geschafft, die infrastruktur und den betrieb durch aktive projektbeteiligte sicherzustellen.
+eine neue opendatadatei &quot;hausnummernliste nrw&quot; kann von der osm-community zur qualitätssicherung benutzt werden, um die fehlenden hausnummern in der openstreetmap-datenbank zu finden. die liste könnte sofort mit dem tool hausnummernauswertung [1] importiert und ausgewertet werden. es wurde mehrfach versucht, diese liste zu bekommen. mit hinweis auf lizenzfragen wurde es bisher aber abgelehnt. eine klärung durch opennrw würde dem projekt helfen.
+
+....
+
+[1] http://regio-osm.de/hausnummerauswertung/
+
+categorizing the collaboration and community promotion spaces that make urban innovation ecosystems tick http://blogs.worldbank.org/ic4d/categorizing-collaboration-and-community-promotion-spaces-make-urban-innovation-ecosystems-tick
+
+http://govlabacademy.org/about.html#about-govlab
+
+status freifunk in nrw-kommunen https://nrw-presse.piratenpad.de/270196?
+
+open data und daseinsvorsorge
+die neue rolle des staates in einer post-digitalen gesellschaft
+der begriff des post-digitalen beschreibt eine gesellschaft, die von elektronischen und digitalen prozessen durchdrungen ist. in dieser gesellschaft ist das digitale allgegenwärtig und hat die produktion von gütern, unsere sozio-ökonomische lebenswelten und unser kommunikationsverhalten nachhaltig verändert. wie verhält sich daher eine gesellschaft, in der alle lebensaspekte digital abgebildet werden? welche rolle übernimmt der staat in dieser volldigitalisierten gesellschaft und wer sind die eigentlichen innovationstreiberinnen unter diesen veränderten sozio-ökonomischen rahmenbedingungen?
+mariana mazzucato, eine italienische ökonomin an der university of sussex, beschreibt in ihrem ende 2014 auf deutsch erschienen buch „das kapital des staates“ wie wichtig ein unternehmerisch gesinnter staat ist und hält fest: „... der unternehmerisch gesinnte staat nimmt dem privaten sektor nicht einfach nur risiken ab, sondern entwickelt eine vorstellung von einem risikoraum und agiert darin mutig und effizient, um neues voranzutreiben.“ so schreibt mazzucato der öffentliche hand einer aktive rolle zu, die nicht nur marktversagen korrigiert oder marktdefizite kompensiert, sondern gestaltend innovationen vorantreibt und für unternehmen neue marktchancen eröffnet.
+der einsatz von open source, open data und auch open design stellen daher einen wichtigen aspekt der öffentlichen beschaffung dar. in der entwicklung der öffentlichen wirtschaft und der entwicklung von neuen digitalen öffentlichen dienstleistungen stellen offene ansätze und methoden einen unschätzbaren vorteil gegenüber properitären und geschlossenen plattformen, methoden und werkzeugen dar.
+quelle
+http://opencommons.linz.at/cms/veranstaltungen/open-commons-kongress-2015/
+
+civic innovation labs
+viele städte stehen nicht nur den neuen anforderungen der digitalisierung, sondern auch der öffnung und bürgerinneninteraktion gegenüber. bevölkerung und unternehmen äußern zunehmend unverständnis, wenn »ihre« stadt sich nicht genug fortschrittlich zeigt und die möglichkeiten ausschöpft, um das zusammenleben in der städtischen gemeinschaft digital zu verbessern. häufig aber fehlt das interne know-how in den neuen bereichen und externe ausschreibungen für unterstützung führen nicht selten zu schweren, langsamen und riskanten großprojekten. das entsprechende risiko versucht man durch rigidität und kleinteiliges vorgeben von anforderungen und pedantischem
+
+kriterienabfragen im beschaffungsprozess zu »vermeiden«. die folgen davon sind ein noch langsameres voranschreiten der it und insgesamt wenig innovative impulse, da neuartige und risikobehaftete ideen den o.g. prozess meist nicht überstehen.
+eine antwort darauf könnte das konzept der “civic innovation labs” sein. erste erkenntnisse aus den fallstudien zu mexiko city, philadelphia, und boston werden präsentiert und erfolgsfaktoren identifiziert. außerdem wird die frage gestellt, wie die labs auch bei uns etabliert werden könnten und welche voraussetzungen dafür erfüllt sein müssen.
+http://opencommons.linz.at/cms/marcus-m-dapp/" data-pad="https://unserpad.de/p/OpenGovernment_in_Kommunen_vorantreiben"><div class="oksp-meta"><span class="oksp-num">Session 8</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: Open Government in Kommunen vorantreiben öffnen</button><div class="oksp-part"><h4 class="oksp-title">Open Government in Kommunen vorantreiben</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Claus Arndt und Dieter Hofmann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Claus Arndt und Dieter Hofmann thematiseren in einer offenen Gesprächsrunde die technischen, organisatorischen und finanziellen Herausforderungen bei der Umsetzung von Open Government und Open Data in Kommunen und mögliche Lösungswege.
+
+Dieter Hofmann plädiert dafür, mit dem OpenGov- und OpenData-Werkzeugkasten gezielt wichtige gesellschaftliche Aufgabenfelder wie z.B. die Energiewende zu bearbeiten. Er sieht insbesondere im Bereich individueller, betrieblicher und kommunaler Energieeffizienz eine hervorragende Möglichkeit, den praktischen Nutzen von Open Data sehr schnell und eindrücklich zu demonstrieren und damit eine Schrittmacherrolle zu entwickeln.
+
+Dr. Anke Knopp aus Gütersloh hat in einem Blogbeitrag über diesen Workshop berichtet
+
+<a href="http://blickpunkt-gt.blogspot.de/2014/11/open-data-als-baustein-fur-innovation.html" target="_blank" rel="noopener">http://blickpunkt-gt.blogspot.de/2014/11/open-data-als-baustein-fur-innovation.html</a>
+
+....
+
+Nachhaltigkeit von OpenData
+
+Claus Arndt berichtet von einigen herausragenden OpenData Projekte, die nach dem Launch Probleme mit dem Betrieb haben. Es gibt keine Organisation, die nach Erstellung der Website ( meist durch eine aktive Person ) ein Projekt übernehmen kann.
+
+...
+
+Das OpenStreetMap Projekt existiert seit 10 Jahren und hat es geschafft, die Infrastruktur und den Betrieb durch aktive Projektbeteiligte sicherzustellen.
+Eine neue OpenDataDatei &quot;Hausnummernliste NRW&quot; kann von der OSM-Community zur Qualitätssicherung benutzt werden, um die fehlenden Hausnummern in der OpenStreetMap-Datenbank zu finden. Die Liste könnte sofort mit dem Tool Hausnummernauswertung [1] importiert und ausgewertet werden. Es wurde mehrfach versucht, diese Liste zu bekommen. Mit Hinweis auf Lizenzfragen wurde es bisher aber abgelehnt. Eine Klärung durch OpenNRW würde dem Projekt helfen.
+
+....
+
+[1] <a href="http://regio-osm.de/hausnummerauswertung/" target="_blank" rel="noopener">http://regio-osm.de/hausnummerauswertung/</a>
+
+Categorizing the collaboration and community promotion spaces that make urban innovation ecosystems tick <a href="http://blogs.worldbank.org/ic4d/categorizing-collaboration-and-community-promotion-spaces-make-urban-innovation-ecosystems-tick" target="_blank" rel="noopener">http://blogs.worldbank.org/ic4d/categorizing-collaboration-and-community-promotion-spaces-make-urban-innovation-ecosystems-tick</a>
+
+<a href="http://govlabacademy.org/about.html#about-govlab" target="_blank" rel="noopener">http://govlabacademy.org/about.html#about-govlab</a>
+
+Status Freifunk in NRW-Kommunen <a href="https://nrw-presse.piratenpad.de/270196" target="_blank" rel="noopener">https://nrw-presse.piratenpad.de/270196</a>?
+
+Open Data und Daseinsvorsorge
+Die neue Rolle des Staates in einer post-digitalen Gesellschaft
+Der Begriff des Post-Digitalen beschreibt eine Gesellschaft, die von elektronischen und digitalen Prozessen durchdrungen ist. In dieser Gesellschaft ist das Digitale allgegenwärtig und hat die Produktion von Gütern, unsere sozio-ökonomische Lebenswelten und unser Kommunikationsverhalten nachhaltig verändert. Wie verhält sich daher eine Gesellschaft, in der alle Lebensaspekte digital abgebildet werden? Welche Rolle übernimmt der Staat in dieser volldigitalisierten Gesellschaft und wer sind die eigentlichen InnovationstreiberInnen unter diesen veränderten sozio-ökonomischen Rahmenbedingungen?
+Mariana Mazzucato, eine italienische Ökonomin an der University of Sussex, beschreibt in ihrem Ende 2014 auf Deutsch erschienen Buch „Das Kapital des Staates“ wie wichtig ein unternehmerisch gesinnter Staat ist und hält fest: „... der unternehmerisch gesinnte Staat nimmt dem privaten Sektor nicht einfach nur Risiken ab, sondern entwickelt eine Vorstellung von einem Risikoraum und agiert darin mutig und effizient, um Neues voranzutreiben.“ So schreibt Mazzucato der öffentliche Hand einer aktive Rolle zu, die nicht nur Marktversagen korrigiert oder Marktdefizite kompensiert, sondern gestaltend Innovationen vorantreibt und für Unternehmen neue Marktchancen eröffnet.
+Der Einsatz von Open Source, Open Data und auch Open Design stellen daher einen wichtigen Aspekt der öffentlichen Beschaffung dar. In der Entwicklung der öffentlichen Wirtschaft und der Entwicklung von neuen digitalen öffentlichen Dienstleistungen stellen offene Ansätze und Methoden einen unschätzbaren Vorteil gegenüber properitären und geschlossenen Plattformen, Methoden und Werkzeugen dar.
+Quelle
+<a href="http://opencommons.linz.at/cms/veranstaltungen/open-commons-kongress-2015/" target="_blank" rel="noopener">http://opencommons.linz.at/cms/veranstaltungen/open-commons-kongress-2015/</a>
+
+Civic Innovation Labs
+Viele Städte stehen nicht nur den neuen Anforderungen der Digitalisierung, sondern auch der Öffnung und BürgerInneninteraktion gegenüber. Bevölkerung und Unternehmen äußern zunehmend Unverständnis, wenn »ihre« Stadt sich nicht genug fortschrittlich zeigt und die Möglichkeiten ausschöpft, um das Zusammenleben in der städtischen Gemeinschaft digital zu verbessern. Häufig aber fehlt das interne Know-how in den neuen Bereichen und externe Ausschreibungen für Unterstützung führen nicht selten zu schweren, langsamen und riskanten Großprojekten. Das entsprechende Risiko versucht man durch Rigidität und kleinteiliges Vorgeben von Anforderungen und pedantischem
+
+Kriterienabfragen im Beschaffungsprozess zu »vermeiden«. Die Folgen davon sind ein noch langsameres Voranschreiten der IT und insgesamt wenig innovative Impulse, da neuartige und risikobehaftete Ideen den o.g. Prozess meist nicht überstehen.
+Eine Antwort darauf könnte das Konzept der “Civic Innovation Labs” sein. Erste Erkenntnisse aus den Fallstudien zu Mexiko City, Philadelphia, und Boston werden präsentiert und Erfolgsfaktoren identifiziert. Außerdem wird die Frage gestellt, wie die Labs auch bei uns etabliert werden könnten und welche Voraussetzungen dafür erfüllt sein müssen.
+<a href="http://opencommons.linz.at/cms/marcus-m-dapp/" target="_blank" rel="noopener">http://opencommons.linz.at/cms/marcus-m-dapp/</a></div></details></article>
+<article class="oksp-card" id="oksp14-s9" data-id="s9" data-lane="1" data-tags="" data-notes="1" data-search="session 9 vorstellung der open nrw-strategie christian dinnus, opennrw-geschäftsstelle von christian dinnus, opennrw-geschäftsstelle, innenministerium nrw, http://www.nrw.de/opennrw/opennrw-1/open-nrw-strategie.html
+
+am 27.mai.2014 wurde die open government-strategie opennrw verabschiedet.
+hauptziele sind
+- den dialog zwischen der landesregierung und der landesverwaltung einerseits und den bürgern des landes anderseits zu intensivieren und vertrauen aufbauen.
+- regierungs- und verwaltungshandeln transparenbter und kooperativer machen
+- wirtschaftliche und wissenschaftliche innovationspotentiale besser nutzbar machen
+
+die strategie basiert auf drei zentrale säulen: transparenz, partizipation und zusammenarbeit.
+
+opennrw visualisiert http://4.bp.blogspot.com/-o1myqk4o2ie/vgdu0p73_ki/aaaaaaaadmm/malxycc5_s8/s1600/oknrw%2b%2b5.jpg
+
+dr. anke knopp hat zu diesem workshop einen ausführlichen blogbeitrag veröffentlicht, den wir nachfolgend teilweise übernehmen. vielen dank dafür!
+
+#opennrw
+
+ich habe die session &quot;vorstellung open.nrw&quot; besucht, von #dinnus @opennrw. ein twitteraccount sagt ja manchmal mehr als der reale name.
+
+aber: bei der recherche im netz surft man vergeblich, um konkrete &quot;handelnde&quot; personen zu finden, die die geschäftsstelle openbnrw betreiben. auch auf dem twitter-account @opennrw herrscht weitestgehend anonymität, hier steht lediglich, hier twittern &quot;kollegen und kolleginnen&quot; von der geschäftsstelle.
+klar aber ist: chef und &quot;chief information officer&quot; ist hartmut beuß, it-beauftragter der landesregierung nrw. er ist mit der umsetzung der open.nrw-strategie beauftragt.
+
+die strategie
+
+die strategie &quot;opennrw&quot; wurde im mai 2014 im land nrw auf die schiene gesetzt:
+
+&quot;nordrhein-westfalen wird mehr transparenz durch die bereitstellung von daten (open data), mehr bürgerbeteiligung durch elektronische partizipationsverfahren und eine bessere zusammenarbeit durch die nutzung sozialer medien ermöglichen.&quot; so steht es auf der seite des innenministeriums nrw.
+
+die open-strategie verfolgt drei kernziele, die ich hier gerne formuliere, weil sie grundlegend sind für ein weiteres verständnis der arbeit um den sperrigen begriff &quot;opendata&quot; auch vor ort. ich bin mir nicht sicher, ob selbst die ratsleute wissen, das es eine open-strategie gibt  - und was drin steht. eine solche strategie könnte (!) grundsätzlich eine haltungsänderung ermöglichen. (wenn´s denn gut läuft):
+
+die drei open-punkte sind:
+
+- dialog auf &quot;augenhöhe&quot; zwischen staat und gesellschaft verbessern und so glaubwürdigkeit und vertrauen zwischen den dialogpartnern stärken.
+- sie will die regierungs- und verwaltungsarbeit – verfahren und abläufe – für eine rechtzeitige und intensivere information und beteiligung von bürgerinnen und bürgern, wirtschaft und wissenschaft öffnen und dem gemeinwohlorietierten und demokratischen miteinander neue impulse geben. die grundlagen ergebnisse und wirksamkeit der regierungs- und verwaltungsarbeit sollen dadurch verständlicher werden.
+- sie will die wirtschaftlichen und wissenschaftlichen innovationspotenziale des open government für den standort nordrhein-westfalen besser nutzbar machen.
+
+das setzt voraus, so die strategie: wille zu mehr transparenz die einstellung und verfahrensweise, möglichst alle für ein erfolgreiches open.nrw-angebot relevanten ver-
+waltungsdaten grundsätzlich als offene und kostenfreie verwaltungsdaten abieten zu wollen - in dem zusammenhang ist auch von verfahrensehrlichkeit, partizipation und teilhabe die rede.
+
+fortsetzung des blogbeitrags auf  http://blickpunkt-gt.blogspot.de/2014/11/offene-kommunennrw-opennrw-als.html" data-pad="https://unserpad.de/p/OpenNRW-Strategie"><div class="oksp-meta"><span class="oksp-num">Session 9</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: Vorstellung der Open NRW-Strategie öffnen</button><div class="oksp-part"><h4 class="oksp-title">Vorstellung der Open NRW-Strategie</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Christian Dinnus, OpenNRW-Geschäftsstelle</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Von Christian Dinnus, OpenNRW-Geschäftsstelle, Innenministerium NRW, <a href="http://www.nrw.de/opennrw/opennrw-1/open-nrw-strategie.html" target="_blank" rel="noopener">http://www.nrw.de/opennrw/opennrw-1/open-nrw-strategie.html</a>
+
+Am 27.Mai.2014 wurde die Open Government-Strategie OpenNRW verabschiedet.
+Hauptziele sind
+- den Dialog zwischen der Landesregierung und der Landesverwaltung einerseits und den Bürgern des Landes anderseits zu intensivieren und Vertrauen aufbauen.
+- Regierungs- und Verwaltungshandeln transparenbter und kooperativer machen
+- wirtschaftliche und wissenschaftliche Innovationspotentiale besser nutzbar machen
+
+Die Strategie basiert auf drei zentrale Säulen: Transparenz, Partizipation und Zusammenarbeit.
+
+OpenNRW visualisiert <a href="http://4.bp.blogspot.com/-O1myqk4O2iE/VGDU0P73_KI/AAAAAAAADMM/MaLXyCc5_S8/s1600/oknrw%2B%2B5.JPG" target="_blank" rel="noopener">http://4.bp.blogspot.com/-O1myqk4O2iE/VGDU0P73_KI/AAAAAAAADMM/MaLXyCc5_S8/s1600/oknrw%2B%2B5.JPG</a>
+
+Dr. Anke Knopp hat zu diesem Workshop einen ausführlichen Blogbeitrag veröffentlicht, den wir nachfolgend teilweise übernehmen. Vielen Dank dafür!
+
+#OpenNRW
+
+Ich habe die Session &quot;Vorstellung Open.NRW&quot; besucht, von #Dinnus @openNRW. Ein Twitteraccount sagt ja manchmal mehr als der reale Name.
+
+Aber: bei der Recherche im Netz surft man vergeblich, um konkrete &quot;handelnde&quot; Personen zu finden, die die Geschäftsstelle OpenbNRW betreiben. Auch auf dem Twitter-Account @OpenNRW herrscht weitestgehend Anonymität, hier steht lediglich, hier twittern &quot;Kollegen und Kolleginnen&quot; von der Geschäftsstelle.
+Klar aber ist: Chef und &quot;Chief Information Officer&quot; ist Hartmut Beuß, IT-Beauftragter der Landesregierung NRW. Er ist mit der Umsetzung der Open.NRW-Strategie beauftragt.
+
+Die Strategie
+
+Die Strategie &quot;OpenNRW&quot; wurde im Mai 2014 im Land NRW auf die Schiene gesetzt:
+
+&quot;Nordrhein-Westfalen wird mehr Transparenz durch die Bereitstellung von Daten (Open Data), mehr Bürgerbeteiligung durch elektronische Partizipationsverfahren und eine bessere Zusammenarbeit durch die Nutzung Sozialer Medien ermöglichen.&quot; So steht es auf der Seite des Innenministeriums NRW.
+
+Die Open-Strategie verfolgt drei Kernziele, die ich hier gerne formuliere, weil sie grundlegend sind für ein weiteres Verständnis der Arbeit um den sperrigen Begriff &quot;OpenData&quot; auch vor Ort. Ich bin mir nicht sicher, ob selbst die Ratsleute wissen, das es eine Open-Strategie gibt  - und was drin steht. Eine solche Strategie könnte (!) grundsätzlich eine Haltungsänderung ermöglichen. (Wenn´s denn gut läuft):
+
+Die drei Open-Punkte sind:
+
+- Dialog auf &quot;Augenhöhe&quot; zwischen Staat und Gesellschaft verbessern und so Glaubwürdigkeit und Vertrauen zwischen den Dialogpartnern stärken.
+- Sie will die Regierungs- und Verwaltungsarbeit – Verfahren und Abläufe – für eine rechtzeitige und intensivere Information und Beteiligung von Bürgerinnen und Bürgern, Wirtschaft und Wissenschaft öffnen und dem gemeinwohlorietierten und demokratischen Miteinander neue Impulse geben. Die Grundlagen Ergebnisse und Wirksamkeit der Regierungs- und Verwaltungsarbeit sollen dadurch verständlicher werden.
+- Sie will die wirtschaftlichen und wissenschaftlichen Innovationspotenziale des Open Government für den Standort Nordrhein-Westfalen besser nutzbar machen.
+
+Das setzt voraus, so die Strategie: Wille zu mehr Transparenz die Einstellung und Verfahrensweise, möglichst alle für ein erfolgreiches Open.NRW-Angebot relevanten Ver-
+waltungsdaten grundsätzlich als offene und kostenfreie Verwaltungsdaten abieten zu wollen - in dem Zusammenhang ist auch von Verfahrensehrlichkeit, Partizipation und Teilhabe die Rede.
+
+Fortsetzung des Blogbeitrags auf  <a href="http://blickpunkt-gt.blogspot.de/2014/11/offene-kommunennrw-opennrw-als.html" target="_blank" rel="noopener">http://blickpunkt-gt.blogspot.de/2014/11/offene-kommunennrw-opennrw-als.html</a></div></details></article>
+<article class="oksp-card" id="oksp14-s10" data-id="s10" data-lane="1" data-tags="" data-notes="1" data-search="session 10 soziale energiepolitik offene gesprächsrunde ohne leitung gebäude im allgemeinen:
+    renovieren: wenn dann billig, denn vollsanierungen rechnen sich 20-30% weniger als propagiert und verkauft aufgrund von falschen annahmen in hinsicht auf die nutzung der gebäude.
+    beispiel keller lieber außenverschalung statt abdichtung (feuchte bleibt)
+    generell gilt: haustüre, heizung (rohre, ventile, heizkörper) und gebäudeabschluss dämmen (wärme im haus halten)
+
+&quot;billig bringt schneller mehr!&quot;
+
+problem: preiswerter wohnraum. sozialwohnungen können auf einem niedrigen, wenig energieeffizienten stand sein und trotzdem bekommt der vermieter die volle miete von der stadt. eine sanierung lohnt sich für ihn nicht, da er normalerweise einen teil seiner kosten auf den mieter umlegen, da dieser daraus ebenfalls einen vorteil zieht, doch in diesem fall zahlt die stadt nur die gesetzte miete und nicht mehr. der vermieter säße nun also alleine auf den kosten -&gt; lohnt sich für ihn nicht.
+lösungsvorschlag: die stadt muss mitarbeiten! die vermieter brauchen die mögichkeit mit der stadt zusammenzuarbeiten (-&gt; mietpreisvariabilität)
+lösungsvorschlag: dem mieter mittel geben, um energiesparen möglich zu machen.
+-&gt; auf lokaler ebene veränderungen anregen (politik steht im weg)
+
+sozialleistungsempfänger sparen strom zwangsweise (stadt zahlt nur miete und heizung und nicht strom), einfach aus geldmangel.
+
+nicht sanktionieren sondern fördern! -&gt; finanzielle anreize schaffen
+-modell 1: belohnung von sparsamkeit (vergünstigungen wie zum beispiel geringere preise pro kwh, wenn der verbrauch unter einem bestimmtem wert liegt)
+-modell 2: alles was über einer bestimmten norm an kwh liegt kostet extra mehr (&quot;bestrafung&quot; bei verschwendung und zu großem verbrauch)
+
+das einkommen und der energieverbrauch einer person hängen unmittelbar zusammen. je mehr einkommen, desto mehr energieverbrauch (hervorgerufen durch breitere konsummöglichkeiten)
+
+problem: viele unternehmen die viel geld in energieeffizienz investiert haben, verbrauchen nun extra mehr strom, da sie sonst in eine andere verbraucherklasse rutschen und nicht mehr so viel sparen.
+lösung: dieses system abschaffen!" data-pad="https://unserpad.de/p/Soziale_Energiepolitik"><div class="oksp-meta"><span class="oksp-num">Session 10</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: Soziale Energiepolitik öffnen</button><div class="oksp-part"><h4 class="oksp-title">Soziale Energiepolitik</h4><p class="oksp-sub">Offene Gesprächsrunde ohne Leitung</p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Gebäude im allgemeinen:
+    Renovieren: Wenn dann billig, denn Vollsanierungen rechnen sich 20-30% weniger als propagiert und verkauft aufgrund von falschen Annahmen in Hinsicht auf die Nutzung der Gebäude.
+    Beispiel Keller lieber Außenverschalung statt Abdichtung (Feuchte bleibt)
+    Generell gilt: Haustüre, Heizung (Rohre, Ventile, Heizkörper) und Gebäudeabschluss dämmen (Wärme im Haus halten)
+
+&quot;Billig bringt schneller mehr!&quot;
+
+Problem: Preiswerter Wohnraum. Sozialwohnungen können auf einem niedrigen, wenig Energieeffizienten Stand sein und trotzdem bekommt der Vermieter die volle Miete von der Stadt. Eine Sanierung lohnt sich für ihn nicht, da er normalerweise einen Teil seiner Kosten auf den Mieter umlegen, da dieser daraus ebenfalls einen Vorteil zieht, doch in diesem Fall zahlt die Stadt nur die gesetzte Miete und nicht mehr. Der Vermieter säße nun also alleine auf den Kosten -&gt; lohnt sich für ihn nicht.
+Lösungsvorschlag: Die Stadt muss mitarbeiten! Die Vermieter brauchen die Mögichkeit mit der Stadt zusammenzuarbeiten (-&gt; Mietpreisvariabilität)
+Lösungsvorschlag: Dem Mieter Mittel geben, um Energiesparen möglich zu machen.
+-&gt; auf lokaler Ebene Veränderungen anregen (Politik steht im weg)
+
+Sozialleistungsempfänger sparen Strom zwangsweise (Stadt zahlt nur Miete und Heizung und nicht Strom), einfach aus Geldmangel.
+
+Nicht sanktionieren sondern fördern! -&gt; Finanzielle Anreize schaffen
+-Modell 1: Belohnung von Sparsamkeit (Vergünstigungen wie zum Beispiel geringere Preise pro kwh, wenn der Verbrauch unter einem bestimmtem Wert liegt)
+-Modell 2: Alles was über einer bestimmten Norm an kwh liegt kostet extra mehr (&quot;Bestrafung&quot; bei Verschwendung und zu großem Verbrauch)
+
+Das Einkommen und der Energieverbrauch einer Person hängen unmittelbar zusammen. Je mehr Einkommen, desto mehr Energieverbrauch (hervorgerufen durch breitere Konsummöglichkeiten)
+
+Problem: Viele Unternehmen die viel Geld in Energieeffizienz investiert haben, verbrauchen nun extra mehr Strom, da sie sonst in eine andere Verbraucherklasse rutschen und nicht mehr so viel sparen.
+Lösung: Dieses System abschaffen!</div></details></article>
+<article class="oksp-card" id="oksp14-s11" data-id="s11" data-lane="1" data-tags="" data-notes="1" data-search="session 11 zwei app-ideen zum urban gardening in wuppertal caroline groneberg und max exner, universität wuppertal präsentation:  caroline groneberg und max exner von der universität wuppertal
+
+der verein neue arbeit neue kultur bergische region e.v. www.arbeit-kultur-wtal.de (nank) wurde vor gut 4 jahren in wuppertal gegründet und befasst sich unter anderem mit der entwicklung von urban gardening-projekten in wuppertal. diese gartenprojekte entstehen bisher ausschließlich auf kommunalen brachflächen. die stadt wuppertal stellt die flächen dafür unentgeltlich zur verfügung. alle projekte sind low-oder no budget-projekte. der verein ist gemeinnützig und verfolgt keine gewinnerzielungsabsichten.
+
+die bisher vorhandene gartenkarte
+https://maps.google.com/maps/ms?msa=0&amp;msid=216792708481916105991.0004c39b8aa43f5010384&amp;hl=de&amp;ie=utf8&amp;ll=51.261744,7.141477&amp;spn=0.011051,0.009624&amp;t=m&amp;source=embed
+
+die gartenseite des vereins nank http://www.blog.arbeit-kultur-wtal.de/wandelgarten      wird vorrangig zur information und dokumentation genutzt und soll auch weiterhin so fortbestehen.
+
+im kommenden jahr will der verein nank e.v. zusätzlich selbsterntegärten in kooperation mit landwirten oder professionellen gärtnern entwickeln.
+einige vorbilder für dieses vorhaben findet man hier:
+
+http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=
+
+http://www.bauerngarten.net/
+
+http://www.meine-ernte.de/startseite.html
+
+http://www.dorftv.at/tags/urban-gardening-0
+
+die beiden studenten präsentieren ihre selbstentworfenen app’s „gesät, getan“ und „stadt paradies“
+
+- verwendung von open source software
+- webseite/app soll information, kommunikation und kollaboration rund um urban gardening ermöglichen
+- webseite/app soll orientierung über flächen/gärten in wuppertal bieten und potentielle nutzer zusammenführen
+- webseite/app soll informationen über das gärtnern im jahresverlauf bieten
+- es ist angedacht, die vergabe von flächen für das urban gardening mit einem zeitwährungssystem zu koppeln, so dass die nutzer der flächen ein bestimmtes stundenkontingent gemeinnützige arbeit als pacht leisten müssen.
+
+soll-konzept
+- information, kommunikation und kollaboration via webseite/app
+- ideengeneration
+- matchmaking
+- user-dokumentation der gartenaktivitäten
+- räumliche orientierung via kartenapplikation (gis)
+- knowledge-base gartenkunde
+- abbildung virtuelle zeitwährung
+
+sie erklären, dass es in wuppertal viel ungenutzte landflächen gibt, die man sinnvoll nutzen sollte. hierauf kann der bürger zum beispiel sein eigenes, selbst zu erntendes gemüse anbauen.
+
+-die app’s thematisieren das „urban garding“ und sollen dies auch dem einzelnen bürger näher bringen.
+-die app’s funktionieren mit integrierten kartenapplikationen zur landsuche, landbuchung und landangebot. hierbei hat jeder nutzer die möglichkeit neue landflächen zu registrieren oder zu buchen. somit tritt z.b. der bauer in kontakt mit der stadtbevölkerung und eine neue comunity entsteht.
+-basis der idee ist vor allem die nachhaltige stadtentwicklung. aber auch die nahrungsmittelproduktion und soziale aspekte, wie nachbarschaftskommunikation und gesellschaft, spielen dabei eine zentrale rolle.
+
+bisher sind die app’s konzipiert und designed, nicht jedoch programmiert.
+die herausforderung liegt jetzt darin einen weg zu finden wie die konzeption umgesetzt und dauerhaft stabil betrieben werden kann.
+jedoch sind bürger interessiert und freuen sich auf die aktivierung der app’s.
+
+weitere informationen:
+
+www.caro-gro.tumblr.com
+www.max-exner.de" data-pad="https://unserpad.de/p/UrbanGardening-App-Konzeption"><div class="oksp-meta"><span class="oksp-num">Session 11</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 11: Zwei App-Ideen zum Urban Gardening in Wuppertal öffnen</button><div class="oksp-part"><h4 class="oksp-title">Zwei App-Ideen zum Urban Gardening in Wuppertal</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Caroline Groneberg und Max Exner, Universität Wuppertal</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Präsentation:  Caroline Groneberg und Max Exner von der Universität Wuppertal
+
+Der Verein Neue Arbeit Neue Kultur bergische Region e.V. www.arbeit-kultur-wtal.de (NANK) wurde vor gut 4 Jahren in Wuppertal gegründet und befasst sich unter anderem mit der Entwicklung von Urban Gardening-Projekten in Wuppertal. Diese Gartenprojekte entstehen bisher ausschließlich auf kommunalen Brachflächen. Die Stadt Wuppertal stellt die Flächen dafür unentgeltlich zur Verfügung. Alle Projekte sind Low-oder No Budget-Projekte. Der Verein ist gemeinnützig und verfolgt keine Gewinnerzielungsabsichten.
+
+Die bisher vorhandene Gartenkarte
+<a href="https://maps.google.com/maps/ms?msa=0&amp;msid=216792708481916105991.0004c39b8aa43f5010384&amp;hl=de&amp;ie=UTF8&amp;ll=51.261744,7.141477&amp;spn=0.011051,0.009624&amp;t=m&amp;source=embed" target="_blank" rel="noopener">https://maps.google.com/maps/ms?msa=0&amp;msid=216792708481916105991.0004c39b8aa43f5010384&amp;hl=de&amp;ie=UTF8&amp;ll=51.261744,7.141477&amp;spn=0.011051,0.009624&amp;t=m&amp;source=embed</a>
+
+Die Gartenseite des Vereins NANK <a href="http://www.blog.arbeit-kultur-wtal.de/wandelgarten" target="_blank" rel="noopener">http://www.blog.arbeit-kultur-wtal.de/wandelgarten</a>      wird vorrangig zur Information und Dokumentation genutzt und soll auch weiterhin so fortbestehen.
+
+Im kommenden Jahr will der Verein NANK e.V. zusätzlich Selbsterntegärten in Kooperation mit Landwirten oder professionellen Gärtnern entwickeln.
+Einige Vorbilder für dieses Vorhaben findet man hier:
+
+<a href="http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=" target="_blank" rel="noopener">http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=</a>
+
+<a href="http://www.bauerngarten.net/" target="_blank" rel="noopener">http://www.bauerngarten.net/</a>
+
+<a href="http://www.meine-ernte.de/startseite.html" target="_blank" rel="noopener">http://www.meine-ernte.de/startseite.html</a>
+
+<a href="http://www.dorftv.at/tags/urban-gardening-0" target="_blank" rel="noopener">http://www.dorftv.at/tags/urban-gardening-0</a>
+
+Die beiden Studenten präsentieren ihre selbstentworfenen App’s „gesät, getan“ und „Stadt Paradies“
+
+- Verwendung von Open Source Software
+- Webseite/App soll Information, Kommunikation und Kollaboration rund um Urban Gardening ermöglichen
+- Webseite/App soll Orientierung über Flächen/Gärten in Wuppertal bieten und potentielle Nutzer zusammenführen
+- Webseite/App soll Informationen über das Gärtnern im Jahresverlauf bieten
+- Es ist angedacht, die Vergabe von Flächen für das Urban Gardening mit einem Zeitwährungssystem zu koppeln, so dass die Nutzer der Flächen ein bestimmtes Stundenkontingent gemeinnützige Arbeit als Pacht leisten müssen.
+
+Soll-Konzept
+- Information, Kommunikation und Kollaboration via Webseite/App
+- Ideengeneration
+- Matchmaking
+- User-Dokumentation der Gartenaktivitäten
+- räumliche Orientierung via Kartenapplikation (GIS)
+- Knowledge-Base Gartenkunde
+- Abbildung virtuelle Zeitwährung
+
+Sie erklären, dass es in Wuppertal viel ungenutzte Landflächen gibt, die man sinnvoll nutzen sollte. Hierauf kann der Bürger zum Beispiel sein eigenes, selbst zu erntendes Gemüse anbauen.
+
+-Die App’s thematisieren das „Urban Garding“ und sollen dies auch dem einzelnen Bürger näher bringen.
+-Die App’s funktionieren mit integrierten Kartenapplikationen zur Landsuche, Landbuchung und Landangebot. Hierbei hat jeder Nutzer die Möglichkeit neue Landflächen zu registrieren oder zu buchen. Somit tritt z.B. der Bauer in Kontakt mit der Stadtbevölkerung und eine neue Comunity entsteht.
+-Basis der Idee ist vor allem die nachhaltige Stadtentwicklung. Aber auch die Nahrungsmittelproduktion und soziale Aspekte, wie Nachbarschaftskommunikation und Gesellschaft, spielen dabei eine zentrale Rolle.
+
+Bisher sind die App’s konzipiert und designed, nicht jedoch programmiert.
+Die Herausforderung liegt jetzt darin einen Weg zu finden wie die Konzeption umgesetzt und dauerhaft stabil betrieben werden kann.
+Jedoch sind Bürger interessiert und freuen sich auf die Aktivierung der App’s.
+
+Weitere Informationen:
+
+www.caro-gro.tumblr.com
+www.max-exner.de</div></details></article>
+<article class="oksp-card" id="oksp14-s12" data-id="s12" data-lane="1" data-tags="" data-notes="1" data-search="session 12 marketingkonzept urban gardening neue arbeit neue kultur bergische region e.v. und bergische universität wuppertal @atospubsector     #opendata is an enabler for improving citizen's quality of life #beyonddata http://j.mp/1gzpphw  / @smartcitynl
+
+http://www.thechanger.org/blog/germany-named-1-country-social-innovation/
+
+http://unserpad.de/p/wuppertalergruenewochen2015
+
+- urbane oasen jetzt nrw-weit http://urbaneoasen.de/
+
+kooperationsprojekt zur entwicklung eines marken/marketingkonzepts urban gardening in wuppertal zwischen
+neue arbeit neue kultur bergische region e.v. www.arbeit-kultur-wtal.de (nank) und
+professor dr. brigitte wolf, bergische universität wuppertal http://www.uwid.uni-wuppertal.de/personen/professoreninnen.html?tx_mwuwidfeusersext_pi1[showuid]=5&amp;tx_mwuwidfeusersext_pi1[view]=list
+im rahmen eines blockseminars im ws 2014/2015 an der buw
+
+1. die ist-situation
+
+verein
+der verein neue arbeit neue kultur e.v. www.arbeit-kultur-wtal.de hat im september 2011 den wandelgarten in der luisenstraße  http://www.blog.arbeit-kultur-wtal.de/wandelgarten eröffnet. der wandelgarten war ein erster schritt in die praxis, um zu  inspirieren, zu initiieren, zu vernetzen und um mitstreiter  für weitere gartenprojekte zu gewinnen. anwohner  des luisenviertels waren und sind eingeladen, diesen garten gemeinsam zu nutzen und ihn zu betreuen. der wandelgarten  luisenstraße  soll zum mitmachen anregen und anschaulich  demonstrieren, wie ein kleiner mobiler stadtgarten  aussehen kann.
+
+ warum “wandelgarten”?
+ weil unsere aktivitäten im bereich des urban gardening dazu beitragen sollen, die stadt zu verändern. wir greifen den trend zur bürgerbeteiligung in der  stadtentwicklung auf und konzipieren praktische anwendungen.  das führt dazu, dass öffentlicher und halböffentlicher stadtraum  durch bürger gestaltet sowie brachflächen einer (zwischen)nutzung  zugeführt werden. die arbeit an gemeinsamen gartenprojekten  verbindet die bürger über soziale und kulturelle grenzen hinweg,  wirkt also im besten sinne integrativ indem sie den sozialen  zusammenhalt durch gemeinsames tun fördert. die akteure  entwickeln ihre persönlichen kompetenzen, sie eignen sich  gärtnerisches wissen an und geben dies weiter. die erzeugung von  lebensmitteln in der stadt ist ein wichtiger schritt hin zu mehr  selbstversorgung und damit zu mehr nachhaltigkeit.  gartenkulturelle aktivitäten stärken die verbindung von stadt  und land und sind nicht zuletzt eine  sinnvolle freizeitgestaltung.
+
+ in den letzten jahren sind durch die aktivitäten von nank nun eine reihe weiterer  nachbarschaftsgärten in  wuppertal-elberfeld entstanden (honiggarten,  garten lederstraße etc.)  alle gärten haben ein hohes maß an eigenständigkeit und werden jeweils von einer eigenen kleinen gruppe getragen. nank hat für den  wandelgarten das symbol des schmetterlings etabliert. es wird zukünftig  weitere gartenprojekte und vermutlich eine weiter zunehmende  heterogenität der gruppen, die diese betreiben, geben.
+
+2. die perspektive
+
+im frühjahr 2015 soll die nächste entwicklungsstufe mit der gründung von krautgärten (selbsterntegärten) folgen.
+einige vorbilder für unser vorhaben findet man hier:
+
+http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=
+
+http://www.bauerngarten.net/
+
+http://www.meine-ernte.de/startseite.html
+
+http://www.dorftv.at/tags/urban-gardening-0
+
+im frühjahr 2015 (märz/april) plant nank eine ausstellung zum thema &quot;produktive stadt&quot;  (arbeitstitel) mit begleitenden veranstaltungen (vorträge, filme, workshops etc.). damit soll die möglichkeit der reintensivierung der städtischen nahrungsmittelversorgung durch gärtnerische aktivitäten in das blickfeld der öffentlichkeit gerückt, sowie konkret für die beteiligung an den selbsterntegärten geworben werden. bei der ausstellung werden wir voraussichtlich eine vorhandene wanderausstellung der stiftungsgemeinschaft anstiftung &amp; ertomis  http://anstiftung-ertomis.de/ausstellungen/carrot-city-die-produktive-stadt nutzen und diese durch eigenes material ergänzen.
+
+vielleicht kann man aus der im kommenden frühjahr geplanten veranstaltungsreihe zukünftig die wuppertaler &quot;grünen wochen&quot; machen, um für eine reorientierung hin zu einer nachhaltigeren lebensweise in unserer stadt zu werben?
+
+3. die aufgabe
+
+trotz der wahrscheinlich zunehmenden heterogeniät der gärtnernden gruppen und der organisationsmodelle der gärten möchte der verein nank nach außen kommunizieren, dass es einen gewissen organisatorischen zusammenhang oder zumindest eine gemeinsame  idee dieser gärten gibt, wie sie ursprünglich einmal in der konzeption des wandelgartens formuliert wurde. es soll deutlich werden, dass der verein neue arbeit neue kultur bergische region e.v. der initiator und motor dieser aktivitäten im bereich des urban gardening in wuppertal ist und dass sich damit ein emanzipatorischer bürgerschaftlicher anspruch zur nachhaltigen umgestaltung der urbanen lebenswelt verbindet. die kommunikation dieser anliegen soll in den einzelnen gärten, auf der webseite, auf flyern und bei veranstaltungen sichtbar werden. nank möchte damit seine eigene identität stärken um bei verwaltung, politk und bürgern noch stärker als attraktiver und relevanter partner für nachhaltige bürgerschaftliche stadtentwicklung wahrgenommen zu werden. gleichzeitig ist es wichtig, dass es unterhalb der gemeinsamen identität freiraum für die individuelle entwicklung der identitäten der einzelnen gärten gibt, die - um gedeihen zu können - jeweils ja eine eigenen gruppe mit eigener gruppendynamik brauchen, um überhaupt existieren zu können.
+
+ansprechpartner bei nank:
+[name entfernt], vereinsvorsitzende, email  info@arbeit-kultur-wtal.de
+[name entfernt], [kontaktangabe entfernt]
+
+ergänzende hintergrundinformationen:
+
+informationsseite urbane gärten http://anstiftung-ertomis.de/urbane-gaerten
+
+urban gardening manifest 2014    https://www.youtube.com/watch?v=jbudjctxgeg&amp;feature=youtu.be
+
+urban allotment gardens www.urbanallotments.eu
+
+gartenpolylog http://www.gartenpolylog.org/de/home
+
+re-briefing von gruppe 1
+
+am montag durften wir uns ein bild des derzeitigen ist-zustandes ihrer projekte machen.
+daraufhin haben wir begonnen eben diesen zustand im detail zu erfassen und dann im hinblick auf ihre ziele konzepte zu ihrer unterstützung zu entwickeln.
+soweit wie wir es verstanden haben liegen ihre ziele darin, zunächst die darstellung des vereins nank als initiator des urban gardening in wuppertal zu ermöglichen.
+zudem soll die eigene identität gestärkt und die verbindung der einzelnen gemeinschaften geschaffen, beziehungsweise verdeutlicht – wobei gleichzeitig der freiraum für die individuelle entwicklung der projekte berücksichtigt werden muss.
+
+aus unseren weiteren recherchen ergab sich folgende erweiterung ihrer ziele.
+diese bestehen zunächst in der strukturierung der organisation zu einer gemeinschaftlichen urban gardening plattform, welche die vier wichtigsten werte : spaß, gemeinschaft, wissensaustausch und begrünung beinhaltet und nach außen trägt.
+
+dazu gilt es unserer meinung nach als erstes die community selbst, sowie auch die gartengestaltung klar zu strukturieren, um ein solides auftreten zu gewährleisten. zu der gartengestaltung gehört dabei auch dessen aufbaustruktur, also beispielsweise equipmentorganisation und – bereitstellung, sowie unterstützung und know-how von außerhalb.
+des weiteren möchten wir die öffentlichkeitswirkung, vor allem des wandelgartens in der luisenstraße gezielt repräsentativer gestalten um weitere mitwirkende zu gewinnen.
+einen leichten und sichtbaren zugang zu den gärten und damit den projekten möchten wir durch mehr transparenz, bezogen auf ihr konzept, ihre botschaft und ihre werte, und einen geschützten raum für die bepflanzung und ernte in den gärten schaffen.
+
+re-briefing gruppe 2
+
+markennutzen
+angeboten von dem zusammenschluss städtischer gärten in der elberfelder innenstadt wird in erster linie raum zur gartengestaltung. dieser beinhaltet neben dem direkten umgang mit saaten und pflanzen, sowie dem bewirtschaften der gartenflächen, auch den umgang mit den übrigen mitgliedern. beratung, der austausch von erfahrungen, die gemeinschaft und ihre nähe zueinander, sowie die einteilungen von zuständigkeiten, spielen ebenfalls eine wichtige rolle.
+
+markentonalität
+über alle dem soll eine art organisierte integration stehen. jeder kann und darf mitmachen, unabhängig von herkunft &amp; persönlichem hintergrund. grundvoraussetzung ist lediglich die lust an der gemeinsamen arbeit mit der natur. das gemeinschaftliche arbeiten erfordert besonders die kommunikation untereinander. neue strukturen können nur gemeinsam entstehen und benötigen die mitarbeit mehrerer mitglieder. diese zusammenarbeit stellt neben der arbeit in und mit den gärten eine weitere essenzielle säule in dem verein dar. nur so kann neues entstehen.
+
+wege zum markenbild
+durch kommunikation und die wirkung nach außen sollen die markenattribute geschärft und gestärkt werden. vor allem sind klare und einfache wege zu ermitteln, durch die die organisation innerhalb des vereins erheblich verbessert und vereinfacht werden kann, sowie neue, interessierte mitglieder ‚geworben‘ werden können. mögliche wege sind neben digitalen und printmedien auch kanäle wie kooperationen mit dritten, wie z.b. ortsansässigen firmen und unternehmern.
+
+aufgabenstellung
+innerhalb des vereins sollten klare ziele für die einzelnen gärten/gruppen gefunden werden, auch um nach außen hin eine klar verfolgte linie zu zeigen. (soll es ein „grünes bürgerzentrum“ oder ein nutzgarten werden?)
+finde sinnvolle wege, um interessierte mitbürger über die arbeit des vereins nank zu informieren und gleichzeitig zu mobilisieren selber tätig zu werden.
+
+[namen entfernt]
+
+re-briefing gruppe 3
+es soll deutlich werden, dass der verein nank bergische region e.v. der intiator und motor im bereich des urban gardening in wuppertal ist, mit dem anspruch zur nachhaltigen umgestaltung der urbanen lebenswelt.
+
+basierend auf den kernwerten begrünung, gemeinschaft, spass und wissensaustausch wird ein spezifisches markenkonzept erarbeitet.
+
+für die umsetztung dieses markenkonzeptes ist die ausarbeitung der folgenden punkte essenziell:
+
+-markennutzen
+-markentonalität
+-markenbild
+-markenattribute
+
+aufgabe ist es, für den verein nank ein konzept für den bereich urban gardening zu entwickeln, durch das organisation, planung, umsetzung und auftritt in der öffentlichkeit definiert werden.
+
+zu dem bereich organisation sollen anregungen vermittelt werden, welche personen als experten und fachliche kompetenzen zu rate gezogen werden sollen. desweiteren sollen möglichkeiten zur neugewinnung von mitgliedern und ehrenamtlichen helfern aufgezeigt werden.
+
+im bereich planung soll mithilfe von experten eine strukturierung der gärten erfolgen. wie sollen pflanzen angepflanzt werden, um den mitgliedern einen erfolg ihrer arbeit im garten zu ermöglichen.
+
+im bereich umsetzung sollen mithilfe von uns als imaginäre beratende designagentur möglichkeiten aufgezeigt werden, was zu tun ist, um die vorher festgelegten pläne bezuglich der mitglieder und gartenarbeiten umzusetzen.
+
+in der öffentlichkeit soll die neu entstande marke eine dauerhafte und konstante wirkung nach außen haben. erzielt wird dies durch gestaltung von auftritten in printmedien und internet. desweiteren sind flyer und zugehörige aktionen und events geplant. auch die vernetzung zur stadt wuppertal und tourismus soll zu einem höheren bekanntheitsgrad führen." data-pad="https://unserpad.de/p/UrbanGardening-Marketingkonzept"><div class="oksp-meta"><span class="oksp-num">Session 12</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 12: Marketingkonzept Urban Gardening öffnen</button><div class="oksp-part"><h4 class="oksp-title">Marketingkonzept Urban Gardening</h4><p class="oksp-sub">Neue Arbeit Neue Kultur Bergische Region e.V. und Bergische Universität Wuppertal</p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">@AtosPubSector     #OpenData is an enabler for improving citizen's quality of life #BeyondData <a href="http://j.mp/1GzpPhw" target="_blank" rel="noopener">http://j.mp/1GzpPhw</a>  / @smartcityNL
+
+<a href="http://www.thechanger.org/blog/germany-named-1-country-social-innovation/" target="_blank" rel="noopener">http://www.thechanger.org/blog/germany-named-1-country-social-innovation/</a>
+
+<a href="http://unserpad.de/p/WuppertalerGrueneWochen2015" target="_blank" rel="noopener">http://unserpad.de/p/WuppertalerGrueneWochen2015</a>
+
+- Urbane Oasen jetzt NRW-weit <a href="http://urbaneoasen.de/" target="_blank" rel="noopener">http://urbaneoasen.de/</a>
+
+Kooperationsprojekt zur Entwicklung eines Marken/Marketingkonzepts Urban Gardening in Wuppertal zwischen
+Neue Arbeit Neue Kultur Bergische Region e.V. www.arbeit-kultur-wtal.de (NANK) und
+Professor Dr. Brigitte Wolf, Bergische Universität Wuppertal <a href="http://www.uwid.uni-wuppertal.de/personen/professoreninnen.html?tx_mwuwidfeusersext_pi1[showUid]=5&amp;tx_mwuwidfeusersext_pi1[view]=list" target="_blank" rel="noopener">http://www.uwid.uni-wuppertal.de/personen/professoreninnen.html?tx_mwuwidfeusersext_pi1[showUid]=5&amp;tx_mwuwidfeusersext_pi1[view]=list</a>
+im Rahmen eines Blockseminars im WS 2014/2015 an der BUW
+
+1. Die Ist-Situation
+
+Verein
+Der Verein Neue Arbeit Neue Kultur e.V. www.arbeit-kultur-wtal.de hat im September 2011 den Wandelgarten in der Luisenstraße  <a href="http://www.blog.arbeit-kultur-wtal.de/wandelgarten" target="_blank" rel="noopener">http://www.blog.arbeit-kultur-wtal.de/wandelgarten</a> eröffnet. Der Wandelgarten war ein erster Schritt in die Praxis, um zu  inspirieren, zu initiieren, zu vernetzen und um Mitstreiter  für weitere Gartenprojekte zu gewinnen. Anwohner  des Luisenviertels waren und sind eingeladen, diesen Garten gemeinsam zu nutzen und ihn zu betreuen. Der Wandelgarten  Luisenstraße  soll zum Mitmachen anregen und anschaulich  demonstrieren, wie ein kleiner mobiler Stadtgarten  aussehen kann.
+
+ Warum “Wandelgarten”?
+ Weil unsere Aktivitäten im Bereich des Urban Gardening dazu beitragen sollen, die Stadt zu verändern. Wir greifen den Trend zur Bürgerbeteiligung in der  Stadtentwicklung auf und konzipieren praktische Anwendungen.  Das führt dazu, dass öffentlicher und halböffentlicher Stadtraum  durch Bürger gestaltet sowie Brachflächen einer (Zwischen)Nutzung  zugeführt werden. Die Arbeit an gemeinsamen Gartenprojekten  verbindet die Bürger über soziale und kulturelle Grenzen hinweg,  wirkt also im besten Sinne integrativ indem sie den sozialen  Zusammenhalt durch gemeinsames Tun fördert. Die Akteure  entwickeln ihre persönlichen Kompetenzen, sie eignen sich  gärtnerisches Wissen an und geben dies weiter. Die Erzeugung von  Lebensmitteln in der Stadt ist ein wichtiger Schritt hin zu mehr  Selbstversorgung und damit zu mehr Nachhaltigkeit.  Gartenkulturelle Aktivitäten stärken die Verbindung von Stadt  und Land und sind nicht zuletzt eine  sinnvolle Freizeitgestaltung.
+
+ In den letzten Jahren sind durch die Aktivitäten von NANK nun eine Reihe weiterer  Nachbarschaftsgärten in  Wuppertal-Elberfeld entstanden (Honiggarten,  Garten Lederstraße etc.)  Alle Gärten haben ein hohes Maß an Eigenständigkeit und werden jeweils von einer eigenen kleinen Gruppe getragen. NANK hat für den  Wandelgarten das Symbol des Schmetterlings etabliert. Es wird zukünftig  weitere Gartenprojekte und vermutlich eine weiter zunehmende  Heterogenität der Gruppen, die diese betreiben, geben.
+
+2. Die Perspektive
+
+Im Frühjahr 2015 soll die nächste Entwicklungsstufe mit der Gründung von Krautgärten (Selbsterntegärten) folgen.
+Einige Vorbilder für unser Vorhaben findet man hier:
+
+<a href="http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=" target="_blank" rel="noopener">http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=</a>
+
+<a href="http://www.bauerngarten.net/" target="_blank" rel="noopener">http://www.bauerngarten.net/</a>
+
+<a href="http://www.meine-ernte.de/startseite.html" target="_blank" rel="noopener">http://www.meine-ernte.de/startseite.html</a>
+
+<a href="http://www.dorftv.at/tags/urban-gardening-0" target="_blank" rel="noopener">http://www.dorftv.at/tags/urban-gardening-0</a>
+
+Im Frühjahr 2015 (März/April) plant NANK eine Ausstellung zum Thema &quot;Produktive Stadt&quot;  (Arbeitstitel) mit begleitenden Veranstaltungen (Vorträge, Filme, Workshops etc.). Damit soll die Möglichkeit der Reintensivierung der städtischen Nahrungsmittelversorgung durch gärtnerische Aktivitäten in das Blickfeld der Öffentlichkeit gerückt, sowie konkret für die Beteiligung an den Selbsterntegärten geworben werden. Bei der Ausstellung werden wir voraussichtlich eine vorhandene Wanderausstellung der Stiftungsgemeinschaft anstiftung &amp; ertomis  <a href="http://anstiftung-ertomis.de/ausstellungen/carrot-city-die-produktive-stadt" target="_blank" rel="noopener">http://anstiftung-ertomis.de/ausstellungen/carrot-city-die-produktive-stadt</a> nutzen und diese durch eigenes Material ergänzen.
+
+Vielleicht kann man aus der im kommenden Frühjahr geplanten Veranstaltungsreihe zukünftig die Wuppertaler &quot;Grünen Wochen&quot; machen, um für eine Reorientierung hin zu einer nachhaltigeren Lebensweise in unserer Stadt zu werben?
+
+3. Die Aufgabe
+
+Trotz der wahrscheinlich zunehmenden Heterogeniät der gärtnernden Gruppen und der Organisationsmodelle der Gärten möchte der Verein NANK nach Außen kommunizieren, dass es einen gewissen organisatorischen Zusammenhang oder zumindest eine gemeinsame  Idee dieser Gärten gibt, wie sie ursprünglich einmal in der Konzeption des Wandelgartens formuliert wurde. Es soll deutlich werden, dass der Verein Neue Arbeit Neue Kultur Bergische Region e.V. der Initiator und Motor dieser Aktivitäten im Bereich des Urban Gardening in Wuppertal ist und dass sich damit ein emanzipatorischer bürgerschaftlicher Anspruch zur nachhaltigen Umgestaltung der urbanen Lebenswelt verbindet. Die Kommunikation dieser Anliegen soll in den einzelnen Gärten, auf der Webseite, auf Flyern und bei Veranstaltungen sichtbar werden. NANK möchte damit seine eigene Identität stärken um bei Verwaltung, Politk und Bürgern noch stärker als attraktiver und relevanter Partner für nachhaltige bürgerschaftliche Stadtentwicklung wahrgenommen zu werden. Gleichzeitig ist es wichtig, dass es unterhalb der gemeinsamen Identität Freiraum für die individuelle Entwicklung der Identitäten der einzelnen Gärten gibt, die - um gedeihen zu können - jeweils ja eine eigenen Gruppe mit eigener Gruppendynamik brauchen, um überhaupt existieren zu können.
+
+Ansprechpartner bei NANK:
+[Name entfernt], Vereinsvorsitzende, Email  info@arbeit-kultur-wtal.de
+[Name entfernt], [Kontaktangabe entfernt]
+
+Ergänzende Hintergrundinformationen:
+
+Informationsseite Urbane Gärten <a href="http://anstiftung-ertomis.de/urbane-gaerten" target="_blank" rel="noopener">http://anstiftung-ertomis.de/urbane-gaerten</a>
+
+Urban Gardening Manifest 2014    <a href="https://www.youtube.com/watch?v=JbUDJcTxgeg&amp;feature=youtu.be" target="_blank" rel="noopener">https://www.youtube.com/watch?v=JbUDJcTxgeg&amp;feature=youtu.be</a>
+
+Urban Allotment Gardens www.urbanallotments.eu
+
+Gartenpolylog <a href="http://www.gartenpolylog.org/de/home" target="_blank" rel="noopener">http://www.gartenpolylog.org/de/home</a>
+
+Re-Briefing von Gruppe 1
+
+Am Montag durften wir uns ein Bild des derzeitigen Ist-Zustandes Ihrer Projekte machen.
+Daraufhin haben wir begonnen eben diesen Zustand im Detail zu erfassen und dann im Hinblick auf Ihre Ziele Konzepte zu Ihrer Unterstützung zu entwickeln.
+Soweit wie wir es verstanden haben liegen Ihre Ziele darin, zunächst die Darstellung des Vereins NANK als Initiator des Urban Gardening in Wuppertal zu ermöglichen.
+Zudem soll die eigene Identität gestärkt und die Verbindung der einzelnen Gemeinschaften geschaffen, beziehungsweise verdeutlicht – wobei gleichzeitig der Freiraum für die individuelle Entwicklung der Projekte berücksichtigt werden muss.
+
+Aus unseren weiteren Recherchen ergab sich folgende Erweiterung Ihrer Ziele.
+Diese bestehen zunächst in der Strukturierung der Organisation zu einer gemeinschaftlichen Urban Gardening Plattform, welche die vier wichtigsten Werte : Spaß, Gemeinschaft, Wissensaustausch und Begrünung beinhaltet und nach außen trägt.
+
+Dazu gilt es unserer Meinung nach als erstes die Community selbst, sowie auch die Gartengestaltung klar zu strukturieren, um ein solides Auftreten zu gewährleisten. Zu der Gartengestaltung gehört dabei auch dessen Aufbaustruktur, also beispielsweise Equipmentorganisation und – bereitstellung, sowie Unterstützung und know-how von außerhalb.
+Des Weiteren möchten wir die Öffentlichkeitswirkung, vor allem des Wandelgartens in der Luisenstraße gezielt repräsentativer gestalten um weitere Mitwirkende zu gewinnen.
+Einen leichten und sichtbaren Zugang zu den Gärten und damit den Projekten möchten wir durch mehr Transparenz, bezogen auf Ihr Konzept, Ihre Botschaft und Ihre Werte, und einen geschützten Raum für die Bepflanzung und Ernte in den Gärten schaffen.
+
+Re-Briefing Gruppe 2
+
+Markennutzen
+Angeboten von dem Zusammenschluss städtischer Gärten in der Elberfelder Innenstadt wird in erster Linie Raum zur Gartengestaltung. Dieser beinhaltet neben dem direkten Umgang mit Saaten und Pflanzen, sowie dem Bewirtschaften der Gartenflächen, auch den Umgang mit den übrigen Mitgliedern. Beratung, der Austausch von Erfahrungen, die Gemeinschaft und ihre Nähe zueinander, sowie die Einteilungen von Zuständigkeiten, spielen ebenfalls eine wichtige Rolle.
+
+Markentonalität
+Über alle dem soll eine Art organisierte Integration stehen. Jeder kann und darf mitmachen, unabhängig von Herkunft &amp; persönlichem Hintergrund. Grundvoraussetzung ist lediglich die Lust an der gemeinsamen Arbeit mit der Natur. Das gemeinschaftliche Arbeiten erfordert besonders die Kommunikation untereinander. Neue Strukturen können nur gemeinsam entstehen und benötigen die Mitarbeit mehrerer Mitglieder. Diese Zusammenarbeit stellt neben der Arbeit in und mit den Gärten eine weitere essenzielle Säule in dem Verein dar. Nur so kann neues entstehen.
+
+Wege zum Markenbild
+Durch Kommunikation und die Wirkung nach Außen sollen die Markenattribute geschärft und gestärkt werden. Vor allem sind klare und einfache Wege zu ermitteln, durch die die Organisation innerhalb des Vereins erheblich verbessert und vereinfacht werden kann, sowie neue, interessierte Mitglieder ‚geworben‘ werden können. Mögliche Wege sind neben Digitalen und Printmedien auch Kanäle wie Kooperationen mit Dritten, wie z.B. Ortsansässigen Firmen und Unternehmern.
+
+Aufgabenstellung
+Innerhalb des Vereins sollten klare Ziele für die einzelnen Gärten/Gruppen gefunden werden, auch um nach Außen hin eine klar verfolgte Linie zu zeigen. (Soll es ein „grünes Bürgerzentrum“ oder ein Nutzgarten werden?)
+Finde sinnvolle Wege, um interessierte Mitbürger über die Arbeit des Vereins NANK zu informieren und gleichzeitig zu mobilisieren selber tätig zu werden.
+
+[Namen entfernt]
+
+Re-briefing Gruppe 3
+Es soll deutlich werden, dass der Verein NANK Bergische Region e.V. der Intiator und Motor im Bereich des Urban Gardening in Wuppertal ist, mit dem Anspruch zur nachhaltigen Umgestaltung der urbanen Lebenswelt.
+
+Basierend auf den Kernwerten Begrünung, Gemeinschaft, Spass und Wissensaustausch wird ein spezifisches Markenkonzept erarbeitet.
+
+Für die Umsetztung dieses Markenkonzeptes ist die Ausarbeitung der folgenden Punkte essenziell:
+
+-Markennutzen
+-Markentonalität
+-Markenbild
+-Markenattribute
+
+Aufgabe ist es, für den Verein NANK ein Konzept für den Bereich Urban Gardening zu entwickeln, durch das Organisation, Planung, Umsetzung und Auftritt in der Öffentlichkeit definiert werden.
+
+Zu dem Bereich Organisation sollen Anregungen vermittelt werden, welche Personen als Experten und fachliche Kompetenzen zu Rate gezogen werden sollen. Desweiteren sollen Möglichkeiten zur Neugewinnung von Mitgliedern und Ehrenamtlichen Helfern aufgezeigt werden.
+
+Im Bereich Planung soll mithilfe von Experten eine Strukturierung der Gärten erfolgen. Wie sollen Pflanzen angepflanzt werden, um den Mitgliedern einen Erfolg ihrer Arbeit im Garten zu ermöglichen.
+
+Im Bereich Umsetzung sollen mithilfe von uns als imaginäre beratende Designagentur Möglichkeiten aufgezeigt werden, was zu tun ist, um die vorher Festgelegten Pläne bezuglich der Mitglieder und Gartenarbeiten umzusetzen.
+
+In der Öffentlichkeit soll die neu entstande Marke eine dauerhafte und konstante Wirkung nach außen haben. Erzielt wird dies durch Gestaltung von Auftritten in Printmedien und Internet. Desweiteren sind Flyer und zugehörige Aktionen und Events geplant. Auch die Vernetzung zur Stadt Wuppertal und Tourismus soll zu einem höheren Bekanntheitsgrad führen.</div></details></article>
+<article class="oksp-card" id="oksp14-s13" data-id="s13" data-lane="1" data-tags="" data-notes="1" data-search="session 13 vision „energie – stadt wuppertal“ beate petersen &quot;input/moderation&quot;: beate petersen
+
+handout http://oknrw.de/wordpress/wp-content/uploads/2014/11/vision-energie-stadt-w-handout-oknrw2014.pdf
+
+zum einstieg:
+    grafik-1 zum bruttoinlandsprodukt (bip), welches rein wachstumsorientiert ist.
+    aussage
+       1. mehr wachstum bedingt eine immer höhere bezugsgrße (1970: 100), 2000: &gt; 2.000),
+            d.h. 2% vom wert 2000 sind deutlich mehr als 2% vom wert 1974 und  (ver)braucht immer mehr ressourcen, die aber endlich sind,
+      grafik-2 zum bruttoinlandsprodukt (bip) (exponetialkurve) und lebenszufriedenheitsindex (lineare kurve)
+      aussage:
+        2. wirtschafts-wachstum nicht gleich zufriedenheits-wachstum,
+        ressourcen schwinden -&gt; wachstums politik so nicht mehr haltbar
+        - der rahmen muss das gemeinwohl sein, das nachhaltigkeit und gerechtigkeit einschließt und die menschlichen grundbedürfnisse achtet
+
+wir sorgen uns  - um unsere natur, umwelt, unser klima sowie unsere stadt!
+wir wollen stadtplanung für die menschen, die in der stadt leben
+•bsp.döppersberg: mobilität statt konsum
+stadtplatz mit freier sicht vom balkon auf unsere stadt
+•bsp.w-nord: wir sind energie,nicht möbel!
+bauenergiekompetenz/virtuelles kraftwerk in w-nord
+•das und viel mehr  bietet die vision energie-stadt wuppertal (arbeitstitel), an deren umsetzung alle beitragen und teilhaben können
+
+tn-hinweis
+zum ressourcen-verbrauch und zur großen transformation: studie des wuppertal instituts &quot;zukunftsfähiges deutschland&quot;
+anm.:
+
+energiewende in der stadt:
+    -vohwinkel-&gt;potentialstudi von vohwinkler dachflächen für solarstrom dazu gibt es eine fertige (dissertation im wuppertal institut)
+    -engagierte menschen wollen im sonnborner kreuz abgeschaltete lichtmasten nutzen für windenergie (wird leider kontrovers diskutiert - bzw. ruht aktuell - leider!)
+    -engagierte menschen wollen die energiewende am arrenberg zum co2-freien klimaquartier
+    -fernwärmenetzwerk vielleicht ausbauen wie schon vorhanden an der müllverbrennungsanlage
+    -innovationen: &quot;solarblume&quot; smartflower (projekt aus österreich, muster an der villamedia),
+    - windflügel an der uni am campus grifflenberg -&gt; stromversorgung für die beleuchtung des campus
+    -solaranlage an der uni am campus freudenberg -&gt; komplett-ausarbeitung für &quot;solaren freudenberg&quot; wurde zum 2. zukunftskongress 100% ee-region erstellt und vorgestellt
+    -nutzung des mirker bahnhof (utopiastadt) und auch loher bahnhof (tacheles: versorgung der nordbahntrasse? energietankstellen?
+    -alte industriegebiete (zb nächstebreck, dieselstraße...) -&gt; zu co² freien gebieten entwickeln? (konzepte bietet fa. zero emission)
+    -engagierte menschen wollen am döppersberg einen co2-freien umweltbahnhof mit kurzen wegen: mobilität statt konsum! (kontrovers diskutiertes großprojekt - leider!)
+      bau-alternative s. bsp.1
+    -engagierte menschen wollen in w-nord erneuerbare energieerzeugung zum erleben und erforschen der energiewende mit solarpark, speicher, steuerung -
+      ein virtuelles kraftwerk mit kurzen wegen: energie statt konsum! (kontrovers diskutiertes großprojekt - leider!)
+      bau-alternative s. bsp.2
+
+- bsp.1: döppersberg-umgestaltung
+
+- nachteil der aktuellen planung:
+- die höherlegung des busbahnhofs neben gleis 1bedeutet lange wege - zur schwebebahn und zu den s-bahn-gleisen - und mehr (umwelt)belastungen,
+- die planung läuft seit über 20 jahren und ist weit fortgeschritten. die umsetzung der vorbereitenden abrissarbeiten hat begonnen.
+- ratsbeschluss und vertragsabschlüsse zum verkauf des filtgrundstücks an den investor stehen unmittelbar bevor.
+
+- das großprojekt war und ist höchst umstritten.
+
+- primark als tor zur stadt war thema beim letzten taldisput in der villamedia.
+- befürworter sind  politik und verwaltung, dagegen sind drei experten
+- - allein das wuppertal-institut müßte aus gründen von ökologie und gerechtigkeit auch dagegen sein, sieht es aber dennoch positiv und will auch dies dort erforschen.
+
+- die bürger/innen haben längst erkannt, dass jeder euro mehrkosten am döpps zu ihren lasten gehen wird - d.h, wir alle zahlen das!
+- über die zulässigkeit der klage gegen die ablehnung des döpps105-bürgerbegehrens ist noch nicht entschieden,
+- die zu teuer und wenig vorausschauende planung wurde im schwarzbuch der steuerzahler kritisiert
+- und ist thema der rtl-sendung mario barth deckt auf am mi, 12.11.2014 um 20.15 uhr
+
+- bau-alternative  aus der bi döpps105
+- wir sorgen uns um einen döppersberg-umbau, der zu teuer wird, den öpnv - das eigentliche &quot;kerngeschäft&quot; des döppersberg an den rand drängt
+- und stattdessen dem (billig)konsum vorrang einräumt - heute schon in kauf nehmend, dass dies zukünftig leerstände sein könnten!
+
+- die baualternative lautet:
+- 1. tausch busbahnhof und konsum (wenn denn erforderlich)
+- busbahnhof allerdings nicht auf ebene des bahnhofs sondern tiefer - bus-platz auf der anderen seite der b7an/ in den döppersberg,
+- vorteile:
+- -&gt; busse fahren ohne rampe direkt auf den busbahnhof =&gt; weniger betriebskosten, co2...abgase, lärm und zeit)
+- + wichtig für fußgänger:
+*    kurze, in etwa gleichlange wege - zur schwebebahn, zu den s-bahnen und zum fernbahngleis 1
+*    niveaugleicher übergang zur fußgängerachse mit schwebebahn und innenstadt (s. tunnel)
+- + b7-tieferlegung entfällt, d.h. keine buddeleien,abbrucharbeiten, rohrverlegungen, absperrungen
+*   und auch keine (zeit, kosten)unwägbarkeiten wegen felsigem untergrund,
+- + b7-sperrung kann baldmöglich aufgehoben werden
+
+- tunnel renovieren
+* mit innovativer beleuchtung, laufbändern und ggf. zt auch öffnen bzw. mit tageslichtelementen (bsp. s. u. internet: essen, detroit...),
+- vorteil
+- -&gt; barrierefrei (s.oben)
+- schmuckstück,
+- keine aufwendige felsarbeit
+- - erinnerung an bau der unterführung: unvorhergesehene felsarbeiten kotsteten sehr viel zeit und geld, dies könnte auch bei  b7-tieferlegung passieren)
+     internet: tunnel beispiel tunnel/unterführung in essen &amp; detroit-airport-tunnel (youtube)
+
+- bahnhofsvorplatz bleibt frei
+- -&gt; blick vom &quot;stadtbalkon&quot; auf die stadt
+- bahnhofvorplatz mit natur - grün, wasser..., &quot;mitten drin&quot;, gibt gutes gefühl für die stadt,
+- historische gebäude-trilogie (bahnhofsgebäude, ehemalige db-direktion, wuppertal-institut) kommt positiv zur geltung
+
+- zusatz-idee
+- co2 freier umwelt-bahnhof (db-pilotprojekt gibt es schon)
+- solar-carport, d.h. busse blieben nicht nur auf einer ebene, so dass ebenerdig schwebebahn und innenstadt erreichbar sind, sondern der busplatz ist wettergeschützt und es wird zusätzlich saubere energie erzeugt, die lokal gebraucht wird ;-)
+* frischluftschneise, natürliches wasserregime)
+- vermutlich erhebliche kostensparung
+
+- -wuppertal standort nutzung: stadt liegt auf dem berg, viel wind (-&gt; nutzung?)
+- -flächenfraß zum beispiel durch ikea, besser nutzbar für energiemanagement (solarpark, grasstutzen durch schafe, stadt mit energie selber versorgen)
+- -wichtig: gute arbeitsplätze in wuppertal schaffen
+
+- bsp.2: w-nord virttuelles kraftwerk statt ikea
+
+- nachteil der aktuellen planung:
+- die ansiedlung des möblers (und verkehrsbringer!) ikea am ehemaligen standort der ausstellung eigenheim und garten
+- bedeutet dauer-verkehrsinfarkt, (umwelt)belastungen am/über limit und weiteren naturverbrauch!
+- dies wäre vermeidbar, würde auch ikea und die wuppertaler entscheidungsträger in rat und verwaltung die landesplanerischen leitprinzipien achten, nämlich
+- -innen- vor außenentwicklung
+- -und  brachennutzung vor flächenverbrauch.
+
+- die bereits heute regelmäßig zu stoßzeiten entstehenden rückstaus bis runter zur jet-tankstelle und weiter (dort zuletzt von nachbarn dokumentiert beim tanken  letzten mtitwoch am späten nachmittag) und nach oben bis weit über die stadtgrenze wuppertal/haßlinghausen hinaus waren schon 2008/2009 gut bekannt  und wurden bis heute nicht entschärft sondern zb durch den neuen nachbarn asphaltmischwerk mit ca. 440 schwerlast-lkw - täglich! - deutich verschärft!
+- es fehlt eine vielfältige öpnv-anbindung, die andere brachen haben.
+- ikea will in w-nord keine bereits großflächig versiegelte gewerbefläche in anspruch nahmen sondern ein über 40 jahre bis ende 2013 entwickeltes parkähnliches gelände, das seit rückbau der ausstellung eigenheim und garten naturbrache ist - mit historischen gewässern (teich, tümpel, meine und deren quellen) sowie historischer wegeführung (hohlweg.
+- die planung läuft seit 2008, wurde anfang 2009 öffentlich und ist weit fortgeschritten. die umsetzung der vorbereitenden (abriss)arbeiten hat begonnen.
+- ratsbeschluss und vertragsabschlüsse zum verkauf des filetgrundstücks an den investor stehen unmittelbar bevor.
+
+- das großprojekt war und ist höchst umstritten.
+
+- zunächst sprach sich der gesamte ennepe-ruhr-kreis durch den landrat, alle 9 bürgermeister/innen, landtagsabgeordnete und auch die s-ihk hagen strikt gegen das projekt am stadtrand aus, da die damit verbundenen gefahren erkannt wurden. auch sprach das land nrw ende 2012 und ende 2013 untersagungsverfügungen an die stadt wuppertal aus, die dagegen klage eingereicht hatte. zurückgenommen wurde die klage bis heute nicht. mitte 2013 sprach der nrw-petitionsausschuss sich gegen das projekt an diesem standort aus, nachdem die delegation aus nrw-petitionsausschuss, staatskanzlei, bauministerium und bezirksregierung in einem vierstündigen ortstermin und gespräch mit petenten und verwaltung einen eigenen eindruck gewonnen hatte. die beschlüsse in wuppertal erfolgten vor der - ablehnenden - empfehlung des petitionsausschusses!
+- kurz vor der kommunalwahl wurde überraschend verkündet, dass ikea nun ohne homepark nach w-nord komme. u.e. ist das problem damit aber nicht gelöst!
+- weiterhin beansprucht ikea für nunmehr ca. 25.000 qm verkaufsfläche die für denhomepark – mit ca. 45.000 qm vk-fläche - avisierten 110.000 qm gelände
+- ohne dass die von anfang an bestehenden und weiterhin offenen fragen um die machbarkeit des projektes unter verkehrs- und umweltgesichtspunkten
+- auch nur ansatzweise geklärt wären.
+- weiterhin gäbe es für den möbler in wuppertal (zb ikea) gute (großflächig versiegelte)alternativstandorte mit guter autobahn- und öpnv-anbindung) und für w-nord eine innovative alternativ-folgenutzung (s.u.).
+- beides würden mensch und umwelt deutlich geringer belasten und hätten zudem erhebliches zukunftspotential für interkommunale projekte – mit dem en-kreis.
+
+- die bürger/innen haben längst erkannt, dass auch dieses großprojekt allein auf investoren-prognosen fußt und weder gute arbeitsplätze schafft noch finanzielle entlastung bringen wird. nicht mehrwert für die region steht im investorenfokus sondern ausgaben minimieren, gewinne maximieren, steuern optimieren - am liebsten eliminieren.
+
+- aufstockungsbeträge für arbeitsplätze im niedriglohnbereich, infrastruktur- und umweltfolgekosten wird nicht der investor zahlen sondern wir alle!
+
+- bau-alternative  aus der bi energie zum leben - auch in w-nord
+
+- wir sorgen uns - um unsere natur, umwelt, unser klima sowie unseren stadtteil!
+- wir wollen
+- •naturerhalt statt flächenfraß/großflächige versiegelung
+- •(rest)lebensqualität statt betonwüste/dauer-verkehrsinfarkt
+- •frischluftschneise/natürliches wasserregime statt (mehr)umweltbelastungen
+- •regionale wertschöpfung statt steuervermeidungsstrategien
+- •gute arbeitsplätze statt geringverdiener/aufstocker
+
+- das alles bietet die alternative
+- •bauenergie-kompetenz und virtuelles kraftwerk in w-nord
+
+- die baualternative lautet:
+- tradition hat in w-nord das thema bauen, garten und energie, nicht möbel!
+- ideal für die energieerzeugung aus erneuerbaren quellen (wie zb sonne, wind...) ist die höhenlage, unverschattet und selten windstill.
+- ideal für das thema ist auch, dass pioniere hier längst erneuerbar aktiv sind - der innovative unternehmer,, der mit sonnenstrom traditionelle produktionsmaschinen antreibt, die innovativen hausbesitzer, die ihre zt mehrere 100 jahre alten gebäude energetisch sanierten und sonnenstrom, sonnenwärme, bhkw etc. nutzen
+- - auch nach dem rückbau des langjährigen nachbarn ausstellung eigenheim und garten, der energieeffiziente niedrigenergie-, passiv- und plusenergiehäuser mit
+*  entsprechend innovativer haustechnik in natürlich entspannter umgebung angeboten hatte.
+- - zwar bietet die deutlich kleinere fertighauswelt weder natürliche umgebung noch gärten aber sie zeigt moderne plus-energiehäuser und speichert überschüssige energie - angebunden an prototypsteuerung der bergischen universität und die stadtnahe neue effizienz gmbh,
+- ideal für ein virtuelles kraftwerk sind die kurzen wege - die schmiede/obere wittener straße könnte als &quot;energie-allee&quot; / energie-transport-trasse fungieren und angrenzende wohngebiete wie auch angrenzendes kleingewerbes/dienstleister aber auch großverbraucher wie asphaltmischwerk und produktionsbetrieb mit sauberer energie versorgen, ,
+- ideal für das zusammenwirken von wissenschaft und forschung  ideal für ein virtuelles kraftwerk sind die kurzen wege,
+
+- davon kann auch die lokale/regionale wirtschaft profitieren, weitere nischenprodukte zb für die  energie-wende entwickeln und gute arbeitsplätze schaffen,
+- bei denen das einkommen den beschäftigten wieder zum auskommen und zur teilnahme am gesellschaftlichen leben - zb auch öpnv-nutzung - reicht.
+
+- für den möbler als verkehrsbringer an diesem nicht integrierten standort weit draußen am äußersten stadtrand ist die nicht hinreichende &quot;rückstaustrecke&quot; und angesichts der örtlichen gegebenheiten der nicht gewährleistete abfließende innerstädtische verkehr von anfang an das haupt-argument gegen  die nicht-machbarkeit an diesem standort:
+- fünf ampelanlagen sind auf einer strecke von max. ca. 600 m geplant - der ist-zustand auf dieser strecke:
+*        2 autobahnrampen,
+*        2 straßeneinmündungen,
+*        diverse hauseinfahrten sowie parkplatzzufahrten von der fertighauswelt und - direkt mit einzelstellplätzen parallell zur  straße
+*        - von 2 restaurants und fischräucherei - allesamt hochfrequentiert am samstag
+- vier  nadelöhre - straßen zt ohne gehweg nur mit trampelpfad entlang einer autobahn-ausweichstrecke! und bereits heute unsichere verkehrswege,
+- drei  weitere engpässe - autobahnbrücken -
+- zwei  zebrastreifen, die nach unfällen mit todesfolge durch anwohnerpetition erstritten wurden, nun aber der verkehrsverflüssigung weichen sollen,
+- ein     kreisverkehr, der für den investor zum turbokreisel ausbebaut und direkte angestammte wege zerschneiden soll.
+*           erinnert sei an die ampelabschaltung am robert-daum-platz am samstag auf veranlassung aus dem rathaus, fußgänger waren aber nicht bereit, lange
+*           - zeitaufwändige und abgasbelastete - umwege izur verkehrsverflüssigung in kauf zu nehmen, sondern mit kinderwagen
+*           auch durch den dicksten verkehr die straße querten, bis die polizei die ampel wieder einschalten ließ.
+
+- im von den teilnehmer/innen der - planmäßigen - ersten session angeregten zweiten - zusätzlichen - workshop zum thema ging es um brainstorming/ideensammlung, was wie zu tun wäre, um die aktuellen planungen dieser beiden großprojekte doch noch aufzuhalten und ggf. nachzusteuern, um die für unsere stadt beste lösung zu finden und umzusetzen.
+
+- es wurde dafür plädiert,
+- beide alternativ-vorschläge den entscheidungsträgern aus politik und verwaltung vorzustellen und -  ergebnisoffen und fachkundig - zu prüfen.
+- dann solle der stadtrat darüber beschließen.
+
+- anm.:
+- möglicherweise wäre in beiden fällen geheime abstimmung ohne fraktionszwang hilfreich.
+
+- die gegenargumente – gegen die bau-alternativen zum döpps-umbau und w-nord-ikea – lauteten wie gewohnt:
+- alternative komme zu spät,
+- planungen seien zu weit fortgeschritten,
+- änderungen seien nicht mehr möglich …
+
+- all dies lässt sich aber entkräften:
+- zu spät ist es nie - auch in großprojekten wird regelmäßig nachgesteuert.
+- die bisherigen arbeiten sind allesamt vorbereitende maßnahmen und wären auch für die alternativplanungen nutzbar.
+- bodenplattensind noch nicht gegossen und verträge wurden noch nicht oder unter vorbehalt geschlossen.
+- ob/welche änderungen tatsächlich möglich wären - insbesondere um bereits fest zugesagte fördermittel nicht zu gefährden,
+- ließe sich im gespräch mit der nrw-landesregierung klären. den bisherigen - durch den investor gewünschten - änderungen verweigerte sich düsseldorf ja auch nicht.
+
+- wie haben die freiburger nachhaltigkeit in ihrer kommunalen politik installiert? broschüre als pdf http://www.freiburg.de/pb/site/freiburg/get/533235/a4folder_nachhaltigkeit.pdf … #nachhaltigkeit
+
+- how will governments manage budgets to address climate change? and, how can #civilsociety help? http://bit.ly/1wsrhad
+
+- through urban acupuncture´s pages we dive into concepts such as eco-clock were the author invites us to reflect how committed we are with the environment in terms of the proportion of what we spend compared to what we save. http://sustainablecitiescollective.com/node/1040341?utm_source=feedburner&amp;utm_medium=twitter&amp;utm_campaign=feed%3a+sustainablecitiescollective-twitterhandlefeed+%28sustainable+cities+collective+-+twitter+handle+feed%29
+
+- naturhaushaltsplan
+- &quot;vom bund könnten auch naturhaushaltspläne gefordert werden. damit werden natürliche ressourcen bilanziert und umweltziele festgelegt. solche pläne gibt es z. b. in nordhausen, heidelberg, kaiserlautern und bielefeld https://www.bielefeld.de/de/un/kli/kls/wirt/. hier könnte die zur nachhaltigkeit leitende frage gestellt werden: wie wollen wir leben in fünf oder zehn jahren? anstatt: wie werden wir leben, wenn alles so weitergeht wie bisher? dies sollte öffentlich diskutiert werden.&quot;
+
+- quelle: http://www.bund.net/fileadmin/bundnet/publikationen/buergerbeteiligung/130606_bund_buergerbeteiligung_1x1_broschuere.pdf
+
+- siehe auch http://www.ecobudget.org" data-pad="https://unserpad.de/p/Vision_EnergiE"><div class="oksp-meta"><span class="oksp-num">Session 13</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 13: Vision „EnergiE – Stadt Wuppertal“ öffnen</button><div class="oksp-part"><h4 class="oksp-title">Vision „EnergiE – Stadt Wuppertal“</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Beate Petersen</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">&quot;Input/Moderation&quot;: Beate Petersen
+
+Handout <a href="http://oknrw.de/wordpress/wp-content/uploads/2014/11/Vision-EnergiE-Stadt-W-Handout-OKNRW2014.pdf" target="_blank" rel="noopener">http://oknrw.de/wordpress/wp-content/uploads/2014/11/Vision-EnergiE-Stadt-W-Handout-OKNRW2014.pdf</a>
+
+zum Einstieg:
+    Grafik-1 zum Bruttoinlandsprodukt (BIP), welches rein wachstumsorientiert ist.
+    Aussage
+       1. Mehr Wachstum bedingt eine immer höhere Bezugsgrße (1970: 100), 2000: &gt; 2.000),
+            d.h. 2% vom Wert 2000 sind deutlich mehr als 2% vom Wert 1974 und  (ver)braucht immer mehr Ressourcen, die aber endlich sind,
+      Grafik-2 zum Bruttoinlandsprodukt (BIP) (Exponetialkurve) und Lebenszufriedenheitsindex (lineare Kurve)
+      Aussage:
+        2. Wirtschafts-Wachstum nicht gleich Zufriedenheits-Wachstum,
+        Ressourcen schwinden -&gt; Wachstums Politik so nicht mehr haltbar
+        - der Rahmen muss das Gemeinwohl sein, das Nachhaltigkeit und Gerechtigkeit einschließt und die menschlichen Grundbedürfnisse achtet
+
+Wir sorgen uns  - um unsere Natur, Umwelt, unser Klima sowie unsere Stadt!
+Wir wollen Stadtplanung für die Menschen, die in der Stadt leben
+•Bsp.Döppersberg: Mobilität statt Konsum
+Stadtplatz mit freier Sicht vom Balkon auf unsere Stadt
+•Bsp.W-Nord: Wir sind EnergiE,nicht Möbel!
+BauEnergiEKompetenz/virtuelles Kraftwerk in W-Nord
+•DAS und viel mehr  bietet die Vision EnergiE-Stadt Wuppertal (Arbeitstitel), an deren Umsetzung ALLE beitragen und teilhaben können
+
+TN-Hinweis
+zum Ressourcen-Verbrauch und zur Großen Transformation: Studie des Wuppertal Instituts &quot;Zukunftsfähiges Deutschland&quot;
+Anm.:
+
+Energiewende in der Stadt:
+    -Vohwinkel-&gt;Potentialstudi von Vohwinkler dachflächen für Solarstrom dazu gibt es eine fertige (Dissertation im Wuppertal Institut)
+    -Engagierte Menschen wollen im Sonnborner Kreuz abgeschaltete Lichtmasten nutzen für Windenergie (wird leider kontrovers diskutiert - bzw. ruht aktuell - leider!)
+    -Engagierte Menschen wollen die Energiewende am Arrenberg zum CO2-freien Klimaquartier
+    -Fernwärmenetzwerk vielleicht ausbauen wie schon vorhanden an der Müllverbrennungsanlage
+    -Innovationen: &quot;Solarblume&quot; smartflower (Projekt aus Österreich, Muster an der VillaMedia),
+    - Windflügel an der Uni am Campus Grifflenberg -&gt; Stromversorgung für die Beleuchtung des Campus
+    -Solaranlage an der Uni am Campus Freudenberg -&gt; komplett-Ausarbeitung für &quot;solaren Freudenberg&quot; wurde zum 2. Zukunftskongress 100% EE-Region erstellt und vorgestellt
+    -Nutzung des Mirker Bahnhof (Utopiastadt) und auch Loher Bahnhof (Tacheles: Versorgung der Nordbahntrasse? Energietankstellen?
+    -Alte Industriegebiete (zB Nächstebreck, Dieselstraße...) -&gt; zu CO² freien Gebieten entwickeln? (Konzepte bietet Fa. zero emission)
+    -Engagierte Menschen wollen am Döppersberg einen CO2-freien Umweltbahnhof mit kurzen Wegen: Mobilität statt Konsum! (kontrovers diskutiertes Großprojekt - leider!)
+      Bau-Alternative s. Bsp.1
+    -Engagierte Menschen wollen in W-Nord erneuerbare Energieerzeugung zum Erleben und Erforschen der Energiewende mit Solarpark, Speicher, Steuerung -
+      ein virtuelles Kraftwerk mit kurzen Wegen: EnergiE statt Konsum! (kontrovers diskutiertes Großprojekt - leider!)
+      Bau-Alternative s. Bsp.2
+
+- Bsp.1: Döppersberg-Umgestaltung
+
+- Nachteil der aktuellen Planung:
+- Die Höherlegung des Busbahnhofs neben Gleis 1bedeutet lange Wege - zur Schwebebahn und zu den S-Bahn-Gleisen - und mehr (Umwelt)Belastungen,
+- Die Planung läuft seit über 20 Jahren und ist weit fortgeschritten. Die Umsetzung der vorbereitenden Abrissarbeiten hat begonnen.
+- Ratsbeschluss und Vertragsabschlüsse zum Verkauf des Filtgrundstücks an den Investor stehen unmittelbar bevor.
+
+- Das Großprojekt war und ist höchst umstritten.
+
+- Primark als Tor zur Stadt war Thema beim letzten TalDisput in der VillaMedia.
+- Befürworter sind  Politik und Verwaltung, dagegen sind drei Experten
+- - allein das Wuppertal-Institut müßte aus Gründen von Ökologie und Gerechtigkeit auch dagegen sein, sieht es aber dennoch positiv und will auch dies dort erforschen.
+
+- Die Bürger/innen haben längst erkannt, dass jeder Euro Mehrkosten am döpps zu Ihren Lasten gehen wird - d.h, WIR ALLE zahlen das!
+- Über die Zulässigkeit der Klage gegen die Ablehnung des döpps105-Bürgerbegehrens ist noch nicht entschieden,
+- Die zu teuer und wenig vorausschauende Planung wurde im Schwarzbuch der Steuerzahler kritisiert
+- und ist Thema der RTL-Sendung Mario Barth deckt auf am Mi, 12.11.2014 um 20.15 Uhr
+
+- BAU-ALTERNATIVE  aus der BI döpps105
+- Wir sorgen uns um einen Döppersberg-Umbau, der zu teuer wird, den ÖPNV - das eigentliche &quot;Kerngeschäft&quot; des Döppersberg an den Rand drängt
+- und stattdessen dem (Billig)Konsum Vorrang einräumt - heute schon in Kauf nehmend, dass dies zukünftig Leerstände sein könnten!
+
+- Die Baualternative lautet:
+- 1. Tausch Busbahnhof und Konsum (wenn denn erforderlich)
+- Busbahnhof allerdings nicht auf Ebene des Bahnhofs sondern tiefer - Bus-Platz auf der anderen Seite der B7an/ in den Döppersberg,
+- Vorteile:
+- -&gt; Busse fahren ohne Rampe direkt auf den Busbahnhof =&gt; weniger Betriebskosten, CO2...Abgase, Lärm und Zeit)
+- + wichtig für Fußgänger:
+*    kurze, in etwa gleichlange Wege - zur Schwebebahn, zu den S-Bahnen und zum Fernbahngleis 1
+*    niveaugleicher Übergang zur Fußgängerachse mit Schwebebahn und Innenstadt (s. Tunnel)
+- + B7-Tieferlegung entfällt, d.h. keine Buddeleien,Abbrucharbeiten, Rohrverlegungen, Absperrungen
+*   und auch keine (Zeit, Kosten)Unwägbarkeiten wegen felsigem Untergrund,
+- + B7-Sperrung kann baldmöglich aufgehoben werden
+
+- Tunnel renovieren
+* mit innovativer Beleuchtung, Laufbändern und ggf. zT auch öffnen bzw. mit Tageslichtelementen (Bsp. s. u. Internet: Essen, Detroit...),
+- Vorteil
+- -&gt; Barrierefrei (s.oben)
+- Schmuckstück,
+- keine aufwendige Felsarbeit
+- - Erinnerung an Bau der Unterführung: unvorhergesehene Felsarbeiten kotsteten sehr viel Zeit und Geld, dies könnte auch bei  B7-Tieferlegung passieren)
+     Internet: Tunnel Beispiel Tunnel/Unterführung in Essen &amp; Detroit-airport-Tunnel (Youtube)
+
+- Bahnhofsvorplatz bleibt frei
+- -&gt; Blick vom &quot;Stadtbalkon&quot; auf die Stadt
+- Bahnhofvorplatz mit Natur - grün, Wasser..., &quot;Mitten drin&quot;, gibt gutes Gefühl für die Stadt,
+- historische Gebäude-Trilogie (Bahnhofsgebäude, ehemalige DB-Direktion, Wuppertal-Institut) kommt positiv zur Geltung
+
+- Zusatz-Idee
+- CO2 freier Umwelt-Bahnhof (DB-Pilotprojekt gibt es schon)
+- Solar-Carport, d.h. Busse blieben nicht nur auf einer Ebene, so dass ebenerdig Schwebebahn und Innenstadt erreichbar sind, sondern der Busplatz ist wettergeschützt und es wird zusätzlich saubere EnergiE erzeugt, die lokal gebraucht wird ;-)
+* Frischluftschneise, natürliches Wasserregime)
+- vermutlich erhebliche Kostensparung
+
+- -Wuppertal Standort Nutzung: Stadt liegt auf dem Berg, viel Wind (-&gt; Nutzung?)
+- -Flächenfraß zum Beispiel durch Ikea, besser nutzbar für Energiemanagement (Solarpark, Grasstutzen durch Schafe, Stadt mit Energie selber versorgen)
+- -wichtig: gute Arbeitsplätze in Wuppertal schaffen
+
+- Bsp.2: W-Nord virttuelles Kraftwerk statt Ikea
+
+- Nachteil der aktuellen Planung:
+- Die Ansiedlung des Möblers (und Verkehrsbringer!) IKEA am ehemaligen Standort der Ausstellung Eigenheim und Garten
+- bedeutet Dauer-Verkehrsinfarkt, (Umwelt)Belastungen am/über Limit und weiteren Naturverbrauch!
+- Dies wäre vermeidbar, würde auch IKEA und die Wuppertaler Entscheidungsträger in Rat und Verwaltung die landesplanerischen Leitprinzipien achten, nämlich
+- -Innen- vor Außenentwicklung
+- -und  Brachennutzung vor Flächenverbrauch.
+
+- Die bereits heute regelmäßig zu Stoßzeiten entstehenden Rückstaus bis runter zur Jet-Tankstelle und weiter (dort zuletzt von Nachbarn dokumentiert beim Tanken  letzten Mtitwoch am späten Nachmittag) und nach oben bis weit über die Stadtgrenze Wuppertal/Haßlinghausen hinaus waren schon 2008/2009 gut bekannt  und wurden bis heute nicht entschärft sondern zB durch den neuen Nachbarn Asphaltmischwerk mit ca. 440 Schwerlast-LKW - täglich! - deutich verschärft!
+- Es fehlt eine vielfältige ÖPNV-Anbindung, die andere Brachen haben.
+- Ikea will in W-Nord keine bereits großflächig versiegelte Gewerbefläche in Anspruch nahmen sondern ein über 40 Jahre bis Ende 2013 entwickeltes parkähnliches Gelände, das seit Rückbau der Ausstellung Eigenheim und Garten Naturbrache ist - mit historischen Gewässern (Teich, Tümpel, Meine und deren Quellen) sowie historischer Wegeführung (Hohlweg.
+- Die Planung läuft seit 2008, wurde Anfang 2009 öffentlich und ist weit fortgeschritten. Die Umsetzung der vorbereitenden (Abriss)Arbeiten hat begonnen.
+- Ratsbeschluss und Vertragsabschlüsse zum Verkauf des Filetgrundstücks an den Investor stehen unmittelbar bevor.
+
+- Das Großprojekt war und ist höchst umstritten.
+
+- Zunächst sprach sich der gesamte Ennepe-Ruhr-Kreis durch den Landrat, alle 9 Bürgermeister/innen, Landtagsabgeordnete und auch die S-IHK Hagen strikt gegen das Projekt am Stadtrand aus, da die damit verbundenen Gefahren erkannt wurden. Auch sprach das Land NRW Ende 2012 und Ende 2013 Untersagungsverfügungen an die Stadt Wuppertal aus, die dagegen Klage eingereicht hatte. Zurückgenommen wurde die Klage bis heute nicht. Mitte 2013 sprach der NRW-Petitionsausschuss sich gegen das Projekt an diesem Standort aus, nachdem die Delegation aus NRW-Petitionsausschuss, Staatskanzlei, Bauministerium und Bezirksregierung in einem vierstündigen Ortstermin und Gespräch mit Petenten und Verwaltung einen eigenen Eindruck gewonnen hatte. Die Beschlüsse in Wuppertal erfolgten VOR der - ablehnenden - Empfehlung des Petitionsausschusses!
+- Kurz vor der Kommunalwahl wurde überraschend verkündet, dass IKEA nun ohne Homepark nach W-Nord komme. U.E. ist das Problem damit aber nicht gelöst!
+- Weiterhin beansprucht IKEA für nunmehr ca. 25.000 qm Verkaufsfläche die für denHomepark – mit ca. 45.000 qm VK-Fläche - avisierten 110.000 qm Gelände
+- ohne dass die von Anfang an bestehenden und weiterhin offenen Fragen um die Machbarkeit des Projektes unter Verkehrs- und Umweltgesichtspunkten
+- auch nur ansatzweise geklärt wären.
+- Weiterhin gäbe es für den Möbler in Wuppertal (zB IKEA) gute (großflächig versiegelte)Alternativstandorte mit guter Autobahn- und ÖPNV-Anbindung) und für W-Nord eine innovative Alternativ-Folgenutzung (s.u.).
+- Beides würden Mensch und Umwelt deutlich geringer belasten und hätten zudem erhebliches Zukunftspotential für interkommunale Projekte – mit dem EN-Kreis.
+
+- Die Bürger/innen haben längst erkannt, dass auch dieses Großprojekt allein auf investoren-Prognosen fußt und weder gute Arbeitsplätze schafft noch finanzielle Entlastung bringen wird. Nicht Mehrwert für die Region steht im Investorenfokus sondern Ausgaben minimieren, Gewinne maximieren, Steuern optimieren - am liebsten eliminieren.
+
+- Aufstockungsbeträge für Arbeitsplätze im Niedriglohnbereich, Infrastruktur- und Umweltfolgekosten wird nicht der Investor zahlen sondern WIR ALLE!
+
+- BAU-ALTERNATIVE  aus der BI EnergiE zum Leben - auch in W-Nord
+
+- Wir sorgen uns - um unsere Natur, Umwelt, unser Klima sowie unseren Stadtteil!
+- Wir wollen
+- •Naturerhalt statt Flächenfraß/großflächige Versiegelung
+- •(Rest)Lebensqualität statt Betonwüste/Dauer-Verkehrsinfarkt
+- •Frischluftschneise/natürliches Wasserregime statt (Mehr)Umweltbelastungen
+- •regionale Wertschöpfung statt Steuervermeidungsstrategien
+- •gute Arbeitsplätze statt Geringverdiener/Aufstocker
+
+- DAS alles bietet die Alternative
+- •BauEnergiE-Kompetenz und virtuelles Kraftwerk in W-Nord
+
+- Die Baualternative lautet:
+- Tradition hat in W-Nord das Thema Bauen, Garten und EnergiE, nicht Möbel!
+- Ideal für die Energieerzeugung aus erneuerbaren Quellen (wie zB Sonne, Wind...) ist die Höhenlage, unverschattet und selten windstill.
+- Ideal für das Thema ist auch, dass Pioniere hier längst erneuerbar aktiv sind - der innovative Unternehmer,, der mit Sonnenstrom traditionelle Produktionsmaschinen antreibt, die innovativen Hausbesitzer, die ihre zT mehrere 100 Jahre alten Gebäude energetisch sanierten und Sonnenstrom, Sonnenwärme, BHKW etc. nutzen
+- - auch nach dem Rückbau des langjährigen Nachbarn Ausstellung Eigenheim und Garten, der energieeffiziente Niedrigenergie-, Passiv- und Plusenergiehäuser mit
+*  entsprechend innovativer Haustechnik in natürlich entspannter Umgebung angeboten hatte.
+- - zwar bietet die deutlich kleinere Fertighauswelt weder natürliche Umgebung noch Gärten aber sie zeigt moderne Plus-Energiehäuser und speichert überschüssige EnergiE - angebunden an Prototypsteuerung der Bergischen Universität und die stadtnahe Neue Effizienz GmbH,
+- Ideal für ein virtuelles Kraftwerk sind die kurzen Wege - die Schmiede/obere Wittener Straße könnte als &quot;EnergiE-Allee&quot; / Energie-Transport-Trasse fungieren und angrenzende Wohngebiete wie auch angrenzendes Kleingewerbes/Dienstleister aber auch Großverbraucher wie Asphaltmischwerk und Produktionsbetrieb mit sauberer EnergiE versorgen, ,
+- Ideal für das Zusammenwirken von Wissenschaft und Forschung  Ideal für ein virtuelles Kraftwerk sind die kurzen Wege,
+
+- Davon kann auch die lokale/regionale Wirtschaft profitieren, weitere Nischenprodukte zB für die  EnergiE-Wende entwickeln und gute Arbeitsplätze schaffen,
+- bei denen das Einkommen den Beschäftigten wieder zum Auskommen und zur Teilnahme am gesellschaftlichen Leben - zB auch ÖPNV-Nutzung - reicht.
+
+- Für den Möbler als Verkehrsbringer an diesem nicht integrierten Standort weit draußen am äußersten Stadtrand ist die nicht hinreichende &quot;Rückstaustrecke&quot; und angesichts der örtlichen Gegebenheiten der nicht gewährleistete abfließende innerstädtische Verkehr von Anfang an das Haupt-Argument gegen  die Nicht-Machbarkeit an diesem Standort:
+- FÜNF Ampelanlagen sind auf einer Strecke von max. ca. 600 m geplant - Der Ist-Zustand auf dieser Strecke:
+*        2 Autobahnrampen,
+*        2 Straßeneinmündungen,
+*        diverse Hauseinfahrten sowie Parkplatzzufahrten von der Fertighauswelt und - direkt mit Einzelstellplätzen parallell zur  Straße
+*        - von 2 Restaurants und Fischräucherei - allesamt hochfrequentiert am Samstag
+- VIER  Nadelöhre - Straßen zT ohne Gehweg nur mit Trampelpfad entlang einer Autobahn-ausweichstrecke! und bereits heute unsichere Verkehrswege,
+- DREI  weitere Engpässe - Autobahnbrücken -
+- ZWEI  Zebrastreifen, die nach Unfällen mit Todesfolge durch Anwohnerpetition erstritten wurden, nun aber der Verkehrsverflüssigung weichen sollen,
+- EIN     Kreisverkehr, der für den Investor zum Turbokreisel ausbebaut und direkte angestammte Wege zerschneiden soll.
+*           Erinnert sei an die Ampelabschaltung am Robert-Daum-Platz am Samstag auf Veranlassung aus dem Rathaus, Fußgänger waren aber nicht bereit, lange
+*           - zeitaufwändige und abgasbelastete - Umwege izur Verkehrsverflüssigung in Kauf zu nehmen, sondern mit Kinderwagen
+*           auch durch den dicksten Verkehr die Straße querten, bis die Polizei die Ampel wieder einschalten ließ.
+
+- Im von den Teilnehmer/innen der - planmäßigen - ersten session angeregten zweiten - zusätzlichen - workshop zum Thema ging es um brainstorming/Ideensammlung, was wie zu tun wäre, um die aktuellen Planungen dieser beiden Großprojekte doch noch aufzuhalten und ggf. nachzusteuern, um die für UNSERE Stadt beste Lösung zu finden und umzusetzen.
+
+- Es wurde dafür plädiert,
+- beide Alternativ-Vorschläge den Entscheidungsträgern aus Politik und Verwaltung vorzustellen und -  ergebnisoffen und fachkundig - zu prüfen.
+- Dann solle der Stadtrat darüber beschließen.
+
+- Anm.:
+- Möglicherweise wäre in beiden Fällen geheime Abstimmung ohne Fraktionszwang hilfreich.
+
+- Die Gegenargumente – gegen die Bau-Alternativen zum döpps-Umbau und W-Nord-IKEA – lauteten wie gewohnt:
+- Alternative komme zu spät,
+- Planungen seien zu weit fortgeschritten,
+- Änderungen seien nicht mehr möglich …
+
+- All dies lässt sich aber entkräften:
+- Zu spät ist es nie - auch in Großprojekten wird regelmäßig nachgesteuert.
+- Die bisherigen Arbeiten sind allesamt vorbereitende Maßnahmen und wären auch für die Alternativplanungen nutzbar.
+- Bodenplattensind noch nicht gegossen und Verträge wurden noch nicht oder unter Vorbehalt geschlossen.
+- Ob/welche Änderungen tatsächlich möglich wären - insbesondere um bereits fest zugesagte Fördermittel nicht zu gefährden,
+- ließe sich im Gespräch mit der NRW-Landesregierung klären. Den bisherigen - durch den Investor gewünschten - Änderungen verweigerte sich Düsseldorf ja auch nicht.
+
+- Wie haben die Freiburger Nachhaltigkeit in ihrer kommunalen Politik installiert? Broschüre als pdf <a href="http://www.freiburg.de/pb/site/Freiburg/get/533235/A4Folder_Nachhaltigkeit.pdf" target="_blank" rel="noopener">http://www.freiburg.de/pb/site/Freiburg/get/533235/A4Folder_Nachhaltigkeit.pdf</a> … #Nachhaltigkeit
+
+- How will governments manage budgets to address climate change? And, how can #civilsociety help? <a href="http://bit.ly/1wSrhad" target="_blank" rel="noopener">http://bit.ly/1wSrhad</a>
+
+- Through Urban Acupuncture´s pages we dive into concepts such as eco-clock were the author invites us to reflect how committed we are with the environment in terms of the proportion of what we spend compared to what we save. <a href="http://sustainablecitiescollective.com/node/1040341?utm_source=feedburner&amp;utm_medium=twitter&amp;utm_campaign=Feed%3A+SustainableCitiesCollective-TwitterHandleFeed+%28Sustainable+Cities+Collective+-+Twitter+Handle+Feed%29" target="_blank" rel="noopener">http://sustainablecitiescollective.com/node/1040341?utm_source=feedburner&amp;utm_medium=twitter&amp;utm_campaign=Feed%3A+SustainableCitiesCollective-TwitterHandleFeed+%28Sustainable+Cities+Collective+-+Twitter+Handle+Feed%29</a>
+
+- Naturhaushaltsplan
+- &quot;Vom BUND könnten auch Naturhaushaltspläne gefordert werden. Damit werden natürliche Ressourcen bilanziert und Umweltziele festgelegt. Solche Pläne gibt es z. B. in Nordhausen, Heidelberg, Kaiserlautern und Bielefeld <a href="https://www.bielefeld.de/de/un/kli/kls/wirt/" target="_blank" rel="noopener">https://www.bielefeld.de/de/un/kli/kls/wirt/</a>. Hier könnte die zur Nachhaltigkeit leitende Frage gestellt werden: Wie wollen wir leben in fünf oder zehn Jahren? Anstatt: Wie werden wir leben, wenn alles so weitergeht wie bisher? Dies sollte öffentlich diskutiert werden.&quot;
+
+- Quelle: <a href="http://www.bund.net/fileadmin/bundnet/publikationen/buergerbeteiligung/130606_bund_buergerbeteiligung_1x1_broschuere.pdf" target="_blank" rel="noopener">http://www.bund.net/fileadmin/bundnet/publikationen/buergerbeteiligung/130606_bund_buergerbeteiligung_1x1_broschuere.pdf</a>
+
+- Siehe auch <a href="http://www.ecobudget.org" target="_blank" rel="noopener">http://www.ecobudget.org</a></div></details></article>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp14-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp14');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp14-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp14-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    if(mt)mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp14-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp14-s5 */
+    if(/^#oksp14-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

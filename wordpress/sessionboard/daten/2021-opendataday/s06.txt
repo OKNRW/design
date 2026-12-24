@@ -1,0 +1,18 @@
+Beschreibung
+
+„Kultur ist, was Du daraus machst!“. Unter diesem Motto findet im Herbst 2021 der Kulturhackathon Coding da Vinci im Rheinland und am Niederrhein statt. Kulturinstitutionen sind aufgerufen, ihre Kulturschätze digital zur freien Nutzung zur Verfügung zu stellen. Technikaffine und Kulturbegeisterte sind aufgerufen, aus den Daten „was zu machen“. Die Auftaktveranstaltung findet am 11. und 12. September 2021 im MAKK in Köln statt, die Preisverleihung nach der achtwöchigen Sprintphase, am 6. November im Kunstpalast (NRW.Forum).
+Was genau passier, wie der Hackathon abläuft und wie man sich beteiligen kann, darüber informieren die Projektkoordinatorin Sophia Grazdanow, Wolfram Eberius (OK Lab Köln) und Sabine Manz (Open Data Düsseldorf) in ihrer Session.
+
+Dokumentation der Session
+
+1. 162 Ways to Die: http://kelvyn.net/work/162waystodie/
+2. Comedy of 404: https://comedyof404.wordpress.com/
+3. Nachgeradelt.de: https://www.youtube.com/watch?v=PXxpIzGcK9M
+
+Videos am besten selber einfach mal anschauen.
+
+- Stichworte
+- "162 Ways to Die" – aus dem Stadtmuseum Landsberg am Lech 162 kleinformatige Kuperstiche der  damaligen Zeit (auch sehr brutal teilweise) als interaktive Installation
+- Vorbild war die Idee "Toonieboxen"
+- 2 Preise "Funniest Hack" & "Everybodys Darling"
+- "Comedy of 404" – ist ein Point-and-Click-Adventure bei dem an

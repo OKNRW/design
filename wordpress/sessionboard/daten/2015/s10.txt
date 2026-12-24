@@ -1,0 +1,21 @@
+Ausgangslage (Um was geht es in der Session?):
+
+    Was ist ein Wiki? Wie funktioniert es?
+    Rollen für Veränderungen: unangemeldeter Nutzer (Identifikation über IP-Adresse), angemeldeter Nutzer, Admin, ???
+
+    Wiki Voyage Projekte, relevant v.a. für Tourismus
+    http://www.wikivoyage.org
+
+    Wiki loves Monuments, jährlich ausgerufener Fotowettbewerb
+    Bildmaterial steht in Folge unter CC-Lizenz zur Verfügung
+    http://wikilovesmonuments.de/
+
+    Wiki loves Parliaments
+    http://wikilovesparliaments.org/index.php/Hauptseite
+
+    Wikipedia Autorenportal: Infos für Autoren, auch Termine für "Wikipedianer"
+
+    Wikimedia Deutschland: in 2016 ca. 65 Tsd. EUR zur Verfügung zur Förderung lokaler und regionaler Wiki-Projekte
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+Kommunen, beteiligt euch bzw. kooperiert mit Wiki-Projekten!

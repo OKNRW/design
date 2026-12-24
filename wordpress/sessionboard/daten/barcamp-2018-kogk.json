@@ -1,0 +1,188 @@
+{
+  "id": "oksp18kogk",
+  "jahr": 2018,
+  "spalten": [
+    {
+      "titel": "Großer Saal"
+    },
+    {
+      "titel": "VHS006"
+    },
+    {
+      "titel": "VHS007"
+    },
+    {
+      "titel": "BeSprRaum 1"
+    },
+    {
+      "titel": "UMS ECK"
+    },
+    {
+      "titel": "Garderobe"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Zusammenarbeit Land – Kommunen",
+      "gebende": "Hartmut Beuß",
+      "quelle": "https://barcamps.eu/_pads/p/63ea29f924651d96770a8d9975b2a6d2d24a664e"
+    },
+    {
+      "nr": 2,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Neue Technologien, neue Raumwahrnehmung",
+      "gebende": "Axel Häusler",
+      "quelle": "https://barcamps.eu/_pads/p/d1bcb5cec0168c8ca4724384be1089eaa143dd25",
+      "notizen": "2018-kogk/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "12:00",
+      "spalte": 4,
+      "titel": "Meine Projekte und meine Geschichte",
+      "gebende": "Lennart Fischer",
+      "quelle": "https://barcamps.eu/_pads/p/95ebc7c62a17c5fd862fbd75025a220f6969edd8"
+    },
+    {
+      "nr": 4,
+      "zeit": "12:00",
+      "spalte": 5,
+      "titel": "Open Government in Mittelstädten",
+      "gebende": "Jens Peter Saik",
+      "quelle": "https://barcamps.eu/_pads/p/a4eca6ad3a31487dbfeddf191b3726d270ec1259"
+    },
+    {
+      "nr": 5,
+      "zeit": "12:00",
+      "spalte": 6,
+      "titel": "Politik bei uns",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://barcamps.eu/_pads/p/c609cf6f8a21f9d3765f296ba9b038cbbab922cc",
+      "notizen": "2018-kogk/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "13:30",
+      "spalte": 1,
+      "titel": "Demografischer Wandel und Digitalisierung",
+      "untertitel": "Wie bekommen wir die notwendigen Veränderungen in der Verwaltung hin?",
+      "gebende": "Ingrid Schöll, Andre Schwartzau",
+      "quelle": "https://barcamps.eu/_pads/p/e408430e3375e521eb4f4be350695bd19c1ccbf2"
+    },
+    {
+      "nr": 7,
+      "zeit": "13:30",
+      "spalte": 2,
+      "titel": "Was kann man mit offenen Daten tun? plus OK Labs",
+      "gebende": "Michael Peters",
+      "quelle": "https://barcamps.eu/_pads/p/6514d7942b54273691738336b52525502c047018"
+    },
+    {
+      "nr": 8,
+      "zeit": "13:30",
+      "spalte": 3,
+      "titel": "Offener Haushalt OKFN",
+      "gebende": "Anna Anders",
+      "quelle": "https://barcamps.eu/_pads/p/2950312b57ebeebfe1110f05e9cb2059a9bded7c"
+    },
+    {
+      "nr": 9,
+      "zeit": "13:30",
+      "spalte": 4,
+      "titel": "Open Data, Wikipedia, Wikidata",
+      "gebende": "Raimond Spekking",
+      "quelle": "https://barcamps.eu/_pads/p/8bd02ba8f0a87773ae3d4b6c71fdfeacbe4a220e"
+    },
+    {
+      "nr": 10,
+      "zeit": "13:30",
+      "spalte": 6,
+      "titel": "Was passiert in den Kommunen zum Thema Digitalisierung?",
+      "quelle": "https://barcamps.eu/_pads/p/ff8b2041609a5ab9e1bb738d0d9bee97bf725f09"
+    },
+    {
+      "nr": 11,
+      "zeit": "14:15",
+      "spalte": 1,
+      "titel": "Umgang mit Karten",
+      "gebende": "Stefan Sander",
+      "quelle": "https://barcamps.eu/_pads/p/1e1a277710d7a4c46820e14c43e40a47fb94f809",
+      "notizen": "2018-kogk/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "14:15",
+      "spalte": 2,
+      "titel": "Internet der Dinge auf kommunaler Ebene",
+      "gebende": "Casper Armster",
+      "quelle": "https://barcamps.eu/_pads/p/606a23a0a75d2858cbbeda8353fea0f699feec74"
+    },
+    {
+      "nr": 13,
+      "zeit": "14:15",
+      "spalte": 3,
+      "titel": "Daten visualisieren im Dashboard",
+      "quelle": "https://barcamps.eu/_pads/p/40506e328cf12f7aef68756decc2d505a056d5e7"
+    },
+    {
+      "nr": 14,
+      "zeit": "14:15",
+      "spalte": 4,
+      "titel": "Beteiligung nach innen, Menschen für den Wandel fit machen",
+      "gebende": "Bettina Jäkel-Schmidt",
+      "quelle": "https://barcamps.eu/_pads/p/458546d5908f88573921b7d67701199a81ed0eb2"
+    },
+    {
+      "nr": 15,
+      "zeit": "14:15",
+      "spalte": 5,
+      "titel": "Archivierung von Daten und Dokumenten",
+      "quelle": "https://barcamps.eu/_pads/p/89cb9ea1abfa3d371cf650c8d9e68b5ba18aed3c"
+    },
+    {
+      "nr": 16,
+      "zeit": "15:30",
+      "spalte": 2,
+      "titel": "Offene Daten und Kollaboration (Merzenich)",
+      "gebende": "Herr Fehlhausen",
+      "quelle": "https://barcamps.eu/_pads/p/54acfbcef84f83f198862b2c3564cb53f5f9caed"
+    },
+    {
+      "nr": 17,
+      "zeit": "15:30",
+      "spalte": 3,
+      "titel": "Jugend Hackt / Hello, World Praxis-Workshop",
+      "untertitel": "mit Löten",
+      "quelle": "https://barcamps.eu/_pads/p/9d005b1a08583b541cb1a18780c17279b517f601"
+    },
+    {
+      "nr": 18,
+      "zeit": "15:30",
+      "spalte": 4,
+      "titel": "herstellerunabhängige Software im Primat der Politik",
+      "untertitel": "Bericht aus Dortmund",
+      "gebende": "Christian Nähle",
+      "quelle": "https://barcamps.eu/_pads/p/e0b5859a20667a74b44e88b5b51f5c60b061db5a",
+      "notizen": "2018-kogk/s18.txt"
+    },
+    {
+      "nr": 19,
+      "zeit": "15:30",
+      "spalte": 5,
+      "titel": "Sprachassistenten auf Basis von offenen Daten",
+      "quelle": "https://barcamps.eu/_pads/p/8ed05773bb0cfc71f4014a0a3d46e6ae685bd7f2"
+    },
+    {
+      "nr": 20,
+      "zeit": "15:30",
+      "spalte": 6,
+      "titel": "DSGVO und offene Daten",
+      "quelle": "https://barcamps.eu/_pads/p/750a1730b62d0c9071a1041cb74e6ec65c776894",
+      "notizen": "2018-kogk/s20.txt"
+    }
+  ]
+}

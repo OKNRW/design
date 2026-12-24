@@ -1,0 +1,45 @@
+Doku after the day:
+
+Die Methode ist sehr individual an die Gruppe anzupassen. Sei es vor Ort mit Karten, mit eine online Whiteboard oder via Umfrage. Gerade letzteres bietet eine Anonymität. Die Anzahl, das Alter, etc. der Teilnehmenden sowie der zeitliche Rahmen sind ebenfalls entscheident. Am Ende gilt die Verhältnismäßigkeit zur Gruppendynamik und vorhandener Kultur.
+
+Empfehle für Umfragen: https://cryptpad.fr/
+
+Grober Ablauf:
+
+- Einarbeitsphase zur Beantwortung der Reflektionsfragen. Teilnehmer auf die Regel einer Antwort pro Karte verwenden. Gerne pro Frage bliebig viele Antworten.
+- Gruppieren der Teilnehmerkarte pro Frage. Ggf. Auch Zusammenhänge zwischen Antworten fragenübergreifend betrachten.
+- Bewertung der Antworten. Bspw. Jeder darf fragenüvergreifend nur 5 Punkte vergeben.
+- Nun Maßnahmen ableiten. Gewichtung und Umsetzbarkeit (low hanging fruits) beachten. SMART Goals definieren...
+
+In der Session wurde die Methode exemplarisch syncron mit Karten durchgeführt anhand des Tages. Dabei wurden die ersten zwei Schritte vollzogen, da es sonst den zeitlichen Rahmen oder die Zugänglichkeit gefährden könnte. Mit der Routine im Team kann ein Zeitfenster unter 30 min eingehalten werden.
+
+Reflektionsfragen sind individuell für das Thema zu gestalten. Für das Feedback zum Tag haben wir die folgenden Fragen verwendet:
+
+- Was war gut?
+- Was war schlecht?
+- Was nehme ich mit?
+
+Vielen Dank an dieser Stelle nochmals an alle Teilnehmenden.
+
+#Retrospective #Metaplantechnik #Whiteboard
+
+Bei der individualen Gestaltung kann ich gerne unterstützen.  Markus Sobotta
+
+Doku sending in the idea:
+
+Meine eingereichte Idee: Partizipation – Die Retro-Methode Anonymes Feedback für echtes Engagement und eine verbesserte Kommunikation Die "Retrospektive" (Retro) ist eine einfache, aber effektive Methode aus dem agilen Projektmanagement, um in Teams (oder in diesem Fall bei Vereinstreffen/Veranstaltungen) gemeinsam anonymes und ehrliches Feedback einzuholen und zu verarbeiten. Sie ersetzt lange, oft von wenigen dominierten Meldeketten durch eine strukturierte Kartenabfrage (auch Metaplan-Technik genannt), die auch introvertierten Teilnehmenden eine Stimme gibt. Der Ablauf: Ehrlich, Strukturiert, Anonym
+
+- Vorbereitung: Jeder erhält Post-its/Karten. Eine Pinnwand (oder ein digitales Miro-Board) wird in drei Bereiche (für die Reflexionsfragen) unterteilt.
+- Ideensammlung: Die Teilnehmenden notieren ihre Antworten anonym (eine Idee pro Karte) zu den drei Reflexionsfragen und kleben sie in den entsprechenden Bereich.
+- Strukturierung: Gemeinsam werden die Karten gruppiert, um Muster und Schwerpunkte zu erkennen.
+- Aktionsplanung: Die Gruppe diskutiert die wichtigsten Punkte und leitet konkrete Maßnahmen (Was ändern wir als Nächstes?) ab.
+
+Drei Fragen – Fokus auf die Zukunft Die Reflexionsfragen können flexibel angepasst werden, um zum Beispiel Feedback nach einem Jahrestreffen zu sammeln:
+
+- Was ist gut gelaufen? (Vergangenheit)
+- Was könnte besser laufen? (Zukunft)
+- Was nehme ich mit? (Lessons Learned)
+
+Mit der Retro-Methode wird die Verantwortung für die Verbesserung von der Führungsebene auf die gesamte Gruppe verteilt – ein echtes Stück partizipative Demokratie.
+
+Dinge ändern sich mit der Zeit.

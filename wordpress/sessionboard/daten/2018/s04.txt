@@ -1,0 +1,65 @@
+*Open Government Award Werkstatt
+
+Sessiongeber
+
+Intro:
+- Open Government Award wurde im Open Government Pakt definiert
+- Soll nicht unbedingt an Institutionen gehen; soll z.B. an Einzelpersonen oder Teams gehen, die OpenGov in NRW vorangebracht haben.
+- Soll NRW-Bezug haben.
+
+*Was ist auszeichnungswürdig?
+
+- Was ist überhaupt auszeichnungswürdig?
+- Definition/Begriffsverständnis: Was fällt eigentlich aus NRW-Sicht unter OpenGov?
+  - Transparenz, offene Daten
+  - Partizipation
+  - Öffnung der Verwaltung
+  - Zusammenarbeit mit Zivilgesellschaft
+- Was steckt hinter dem Award? Was bekommt man?
+  - ist noch offen. Angedacht ist Trophäe
+  - es gibt leider kein Förderprogramm, das wir damit aufsetzen
+  - es sollte ein Award mit Symbolcharakter sein
+- Ideen
+  - Transparenzsatzung in einer Kommune (ist dann aber doch eine Institution)
+    - erstmal wurde an die Community gedacht, individuelle Auszeichungen (d.h. die Teams oder auch Einzelpersonen hinter Open Gov-Projekten, nicht Städte)
+    - es kann aber jemand sein, der für die Stadt arbeitet (theoretisch auch ein OB)
+  - Es sollte unterschiedliche Kategorien geben
+    - Leute, die schon länger etwas machen
+    - Leute, die gerade beginnen, sozusagen als Newcomer. Damit es nicht immer dieselben sein
+    - Unterschied Land und Stadt? Städte sind da ggf. etwas aufmerksamer, aber wie sieht es im ländlichen Bereich aus
+  - Preis für eine Beteiligungsplattform, die über ein Projekt hinaus wirksam ist
+    - sind derzeit oft singuläre Projekte
+  - Digitalisierung von Archivdaten
+  - Einsatz von Social Media, Einbindung der Bürger
+  - Schülerprojekte sollte man auszeichnen
+  - Sollte man auch mit der bestehenden Ehrenamstszene verknüpft werden.
+
+*Welche Kriterien?
+
+- Generationsübergreifend umgesetzt
+- "disziplinübergreifend" (nicht nur aus der engeren Community)
+- Innovationsgrad
+- Verankerung in der Gesellschaft/ gesellschaftliche Wirkung
+- Open Source; Nutzung oder Weiterentwicklung von Standards
+- Community-Building: Wichtig ist ja, Bürger und Verwaltung/Politik zusammenzubringen.
+- Zukunftsrelevanz (welche Prozesse oder Abläufe werden dadurch verbessert - Bsp. Verwendung von Planungsdaten)
+
+Anmerkungen zur Ausgestaltung
+- Nur Award bekommen, sollte nicht das Ziel sein, sondern sich dadurch vernetzen zu können.
+- Kriterien sind ggf. je nach Projekt anders. Man sollte sie daher eher als Mindset sehen
+- Findet man eigentlich alle Leute, für die das in Frage kommt, aber nichts von dem Preis wissen? --> Notwendigkeit von guten Marketing
+- Wenn man Gewinner kürt, erzeugt man auch Verlierer. Wie kann man das umgehen?
+
+*Nutzerfreundlichkeit - wie soll das Einreichungs- / Nomierungsverfahren organisiert sein?
+
+- Soll man Beispiele zeigen, die nicht aus NRW sind, damit man weiß, worum es geht
+- keine zu komplexen Bewerbungsformulare, die mit viel Zeitaufwand ausgefüllt werden müssen:
+- besser: mehrstufiger Prozess: erster Schritt sollte einfach und kurz sein (Formular mit knapper Projektbeschreibung und Verweis auf weiterführende Informationen, Ansprechpersonen etc.)
+- zweiter Schritt ausführlicher, z.B. per Interview
+- Möglichkeit Projekte/Personen vorzuschlagen?
+- Transparentmachung der Schritte
+- breite Zielguppenerreichung z.B. durch Multiplikatoren, Marketingkampagne
+- Wording beachten: z.B. von"FinIalisten" sprechen (keine Verlierer) --> Wertschätzung, Sichtbarkeit
+
+Foto der Arbeits- und Ideensammelpapiere:
+https://ifokgmbh-my.sharepoint.com/:i:/g/personal/yasmin_hameed_ifok_de/EctHDWdVHUVKj4n4EB0vFcMBdwEywRqUitSC76WWBSIpwQ?e=o7WPiG

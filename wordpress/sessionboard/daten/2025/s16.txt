@@ -1,0 +1,73 @@
+Notizen:
+
+- Vorstellung Marc
+- KI -> "digitalisierte Papageien"
+- ein Schmerzpunkt weltweit: Urheberrecht
+- mißbräuchliche Verwendung
+- nur geschlossene, nicht transparente Verwendung
+- Daten bereitgestellt, die aber nicht frei sind
+- Mangel an freien, veröffentlichten Texte
+- Hintergrund: Textsetzer, Arbeit mit Sprache
+- Artikel KI und (offene) Daten: https://colab-digital.de/initiativen/koki/offene-daten/
+- Generative KI: ChatGPT von OpenAI als das bekannte System, bei dem (nicht ganz) unklar ist, womit es trainiert wurde
+- Basis: LEIKA (Leistungskatalog)
+- https://de.wikipedia.org/wiki/LeiKa
+- https://docs.fitko.de/fim-xoev/docs/terms/leika/
+- https://www.digitale-verwaltung.de/Webs/DV/DE/onlinezugangsgesetz/ozg-bund/wissen-aus-dem-digitalisierungsprogramm-bund/leistungserklaerung/leistungserklaerung.html
+- damit eigentlich alle Leistungen/Leistungsbeschreibungen gut dokumentiert, die angeboten werden
+- Verschiedene sprachliche Welten: unterschiedliche Bezeichnungen
+- Beispiel aus FIM-Portal: Ausnahmegenehmigung Parken Erteilung Gewerbetreibende, Freiberufler
+- Es geht nicht direkt um KI, sondern darum eine asymmetische Suche aufzubauen
+- Statt "Ich suche den Weg zur Genehmigung..." wird nur geschrieben "Parkausweis"; gefunden werden soll z.B. "Bewohnerparkausweis" -> kein direkter Match
+- Beschreibung des Bundes -> "Goldstandard"; verschiedene Beschreibungen der einzelnen Bundesländer
+- Wenn man ein generatives Modell nach solchen Informationen fragt, kommen teils recht kurze und unterschiedliche Ergebnisse heraus
+- Modell von IBM auf Basis freier Daten; Randnotiz zu deutschen Daten: es wird eigentlich nur Wikipedia verwendet, da keine anderen freien Daten zum Training verfügbar sind
+- Zweites Modell (neben ChatGPT 4o-mini): Andere Aussage, anderes Ergebnis. Diese beiden können zusammengefügt werden.
+- Software, die hinter FIM-Portal steckt, ist auf OpenCode verfügbar, Lizenz GPLv3
+- Aber: Impressum -> Inhalte unterliegen dem Urheberrecht, keine freie Verwendung möglich; genau da liegt die Krux drin!
+- Aber: auch mal ein Positivbeispiel
+- es gibt ein Benchmark für die Suche von Verwaltungsleistungen: die Stadt München
+- Teile des ehemaligen LiMux-Teams in neuem Team vereint: it@M (auch auf Hugging Face vertreten)
+- dieses Team hat zu jedem der "langweiligen" Themen die Rohtexte veröffentlicht und - der eigentliche Hammer - unter eine freie Lizenz (MIT) gestellt
+- Sichtweise: jede (natürliche) Sprache ist auch eine Programmiersprache, sie kann syntaktisch und semantisch mathematisch verarbeitet werden
+- Sprache spiegelt auch das Denken der jeweiligen Zeit wieder
+- Daten aus München auch so aufbereitet, dass sie für Embedding-Benchmarks zur Verfügung stehen
+- was München hier gemacht hat, ist Pionierarbeit; sie sind die ersten und die einzigen: Texte unter einer freien Lizenz global veröffentlicht
+- Wenn man eine Alpaka-Farm beantragen möchte, muss man auch eine Lama-Farm beantragen (kann aus Wikipedia erschlossen werden); bei Kältehotlines nicht einfach möglich
+- Rückblick zum Urheberrecht: als CiviTech kann ich die Daten nicht zum Training oder für andere Zwecke verwenden
+- Möglicherweise Hebel: mit den Leuten sprechen! München als Beispiel nennen. Wenn es dort geht, dann kann es auch woanders gehen.
+- Generative Modelle können dazu verwendet werden, derartige Fragen zu beantworten oder FAQ für städtische/kommunale Webseite zu erzeugen
+- Menschen, die mit generativer KI umgehen können, können vermutlich auc schnellere und bessere spezialisierte Modelle für diese Aufgabe erzeugen
+- Kostenvergleich: OpenAI ca. 10 USD, IBM ca. 10 Cent (auf Basis einer gewissen Menge)
+- Zentrale Frage: Welche Texte es im groben gibt, ist nun in etwa klar.
+- Wie bekommt man das nun in die Kommunen getragen, hier etwas zu tun (Texte freizugeben)?
+- Vorteile, das zu tun:
+- Erzeugung verständlicherer Texte (z.B. in einfacher Sprache)
+- bessere Updatefähigkeit von Texten, damit auch schnellere Update
+- Anpassung von Texten in bestimmte inhaltliche oder sprachliche Richtungen
+- vor ein paar Jahren in Bonn erstellt: Bonn Wiki -> Lizenz CC0: https://bonn.wiki/wiki/Startseite
+- Open Data: hauptsächlich Tabellendaten; es fehlen Grunddaten, damit Texte und damit semantische Bedeutungen und Unterschiede zwischen verschiedenen Benennungen von "Dingen"
+- Inhalte aus Ratsinformationssystemen sind nicht einfach direkt verwendbar, z.B. wegen der Möglichkeit des Vorhandenseins personenbezogener Daten; auch z.B. Urheberrechtsprobleme bei Landkarten
+- Am coolsten als Lizenz: EUPL Version 1.2; es darf nur nicht CC-BY-ND sein, sonst auch egal ob MIT, CC-BY-SA, etc.
+- Argumentationsidee: Firmen aus dem Ausland ist das egal, deswegen finden alle ChatGPT so toll, weil die Daten dort verarbeitet wurden und man darin gut damit umgehen kann
+- Vorurteile lassen sich nur durch Transparenz analysieren und vermeiden; das können wir nur nachhalten, wenn es von Anfang an direkt nicht im Quelltext haben; dafür brauchen wir Rohtext
+- Beispiel erwähnt: KoKI -> https://koki.nrw/
+- Verwaltung sind oft langsam, weil sie Angst haben, etwas falsch zu machen (Urheberrecht, Datenschutz, etc. und deren Folgen -> schlechte Presse etc.)
+- Was kann man dagegen tun? Gegen Angst hilft das Gefühl der Sicherheit.
+- Man muss klarmachen, was/wie mit solchen Texten möglich ist bzw. damit umgegangen werden kann
+- API von Open Data Bonn sagt CC0: ggf. damit ein Beispiel aus NRW
+- Beispiel aus Oberhausen: Semantische Suche -> hat CIO der Stadt mitgetragen; Gegenstand des KI-Prototyps war der offene Teil des Ratsinformationssystems
+- Beispiel zur Aufbereitung auf HuggingFace: GermanDefinitionGeneration-Distillation
+- auch etwas von Google: das GOAK (oder GOAG?) Datenset
+- Offene Frage: Was spräche dagegen, die FAQs freizugeben?
+- Auch schwierig: Gesetze -> Gesetze im Internet --> Am Ende landet man bei Verlagshäusern.
+- Öffentlich zugängig, aber keine freie Lizenz
+- Uni Köln seit vier Jahren mit Justiz-KI zu Gange, es tut sich aber scheinbar nichts
+- Die offene Bibel als Beispiel
+- Urversion längst verfügbar
+- Wenn wir selbst für KI-Projekte Bias möglichst minimieren wollen, sollten wir uns die Zeit dafür nehmen.
+- Beispiel München: Wie ist es entstanden?
+- Wird es einfach toleriert? War es ein Auftrag von höherer Stelle? War es eine Dienstanweisung?
+- Schwierig, da keine schlafenden Hunde geweckt werden sollen
+- MTEB (deu, v1): deutsche Benchmark-Suite (Hugging Face)
+- daneben noch: German Government Benchmark

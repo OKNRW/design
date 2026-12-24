@@ -1,0 +1,165 @@
+{
+  "id": "oksp21odd",
+  "jahr": 2021,
+  "ende": {
+    "13:45": "14:30",
+    "14:30": "15:15",
+    "15:15": "16:00",
+    "16:00": "16:45"
+  },
+  "spalten": [
+    {
+      "titel": "Track 1"
+    },
+    {
+      "titel": "Track 2"
+    },
+    {
+      "titel": "Track 3"
+    },
+    {
+      "titel": "Track 4"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "13:45",
+      "spalte": 1,
+      "titel": "Die „Open“-Szene wird gentrifiziert – und jetzt?",
+      "untertitel": "Wie können wir Gegenerzählung zu neoliberalen Konzepten finden?",
+      "gebende": "Stefan Kaufmann (OK Lab Ulm – Verschwörhaus)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-1-1",
+      "notizen": "2021-opendataday/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "13:45",
+      "spalte": 2,
+      "titel": "OGP & NAP",
+      "untertitel": "Was ist die Open Government Partnership (OGP) und wie steuert die Bundesregierung den Prozess zur Erarbeitung des 3. Nationalen Aktionsplans (NAP)?",
+      "gebende": "Sebastian Haselbeck (Bundeskanzleramt) und Sandra Schlesiger (MWIDE NRW)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-1",
+      "notizen": "2021-opendataday/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "13:45",
+      "spalte": 3,
+      "titel": "Civic Tech-Projekte in Münster 2020",
+      "untertitel": "Was lief gut und was lief schlecht?",
+      "gebende": "Thomas Werner & @codeformuenster @SmartCityMS @citeq_ms",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-3-1",
+      "notizen": "2021-opendataday/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "Kommunikation is key",
+      "untertitel": "Wie gehen unsere Erfahrungen und Ideen nicht verloren – und wie erfährt die Welt davon?",
+      "gebende": "Julia (Code for Osnabrück)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-1-2",
+      "notizen": "2021-opendataday/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Beteiligung im 3. NAP und was ist die OGP Local?",
+      "untertitel": "Wie kann sich die Zivilgesellschaft an der Erarbeitung des 3. NAP beteiligen und was ist OGP Local?",
+      "gebende": "Oliver Rack (Open Government Netzwerk Deutschland)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-2",
+      "notizen": "2021-opendataday/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "14:30",
+      "spalte": 3,
+      "titel": "Coding da Vinci Nieder.Rhein.Land – Herbst 2021",
+      "untertitel": "Kulturinstitutionen stellen Daten zur freien Nutzung bereit, Technikaffine und Kulturbegeisterte machen etwas daraus",
+      "gebende": "Sabine Manz (Stadt Düsseldorf), Sophia Grazdanow und Wolfram Eberius (OK Lab Köln)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-3-2",
+      "notizen": "2021-opendataday/s06.txt"
+    },
+    {
+      "nr": 7,
+      "zeit": "15:15",
+      "spalte": 1,
+      "titel": "Auf der Suche nach Freund:innen",
+      "untertitel": "Mit wem können wir zusammenarbeiten?",
+      "gebende": "Julia (Code for Osnabrück)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-1-3",
+      "notizen": "2021-opendataday/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "15:15",
+      "spalte": 2,
+      "titel": "Open Government Labore & Community",
+      "untertitel": "Frag, was dein Open Government Labor für die Community tun kann!",
+      "gebende": "Nastia Gilz, Stephan Bernoth und Jörg Boltersdorf (Regionales Open Government-Labor Niederrhein)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-3",
+      "notizen": "2021-opendataday/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "15:15",
+      "spalte": 3,
+      "titel": "Haushaltsplanung und Ehrenamt – Teil I",
+      "untertitel": "Eine Einführung",
+      "gebende": "Andreas Kugel, Josef Attmann und Michael Riedmüller (OK Lab Karlsruhe)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-3-3",
+      "notizen": "2021-opendataday/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "15:15",
+      "spalte": 4,
+      "titel": "Brauchen wir Datenmarktplätze?",
+      "untertitel": "Wie passen Datenmarktplätze in die Open-Data-Landschaft und kollektive Intelligenz?",
+      "gebende": "Maxim Jonelat (Neue Effizienz GmbH)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-4-3",
+      "notizen": "2021-opendataday/s10.txt"
+    },
+    {
+      "nr": 11,
+      "zeit": "16:00",
+      "spalte": 1,
+      "titel": "Leuchtturmprojekte versus Nachhaltigkeit!",
+      "untertitel": "Open Data, Open Government, Ehrenamt, Förderprogramme, tolle Projekte und Nachhaltigkeit: Das geht oft nicht zusammen",
+      "gebende": "Kalli Pick & Ernesto Ruge",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-1-4",
+      "notizen": "2021-opendataday/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "16:00",
+      "spalte": 2,
+      "titel": "Bürger-Dashboard",
+      "untertitel": "Was soll es leisten und wie kriegt man es zustande?",
+      "gebende": "Sam Zeini (Opendatal)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-2-4",
+      "notizen": "2021-opendataday/s12.txt"
+    },
+    {
+      "nr": 13,
+      "zeit": "16:00",
+      "spalte": 3,
+      "titel": "Haushaltsplanung und Ehrenamt – Teil II",
+      "untertitel": "Hands-On",
+      "gebende": "Andreas Kugel, Josef Attmann und Michael Riedmüller (OK Lab Karlsruhe)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-3-4",
+      "notizen": "2021-opendataday/s13.txt"
+    },
+    {
+      "nr": 14,
+      "zeit": "16:00",
+      "spalte": 4,
+      "titel": "Freie Software ist von jetzt an Standard in Dortmund!",
+      "gebende": "Christian Nähle (Do-FOSS)",
+      "quelle": "https://unserpad.de/p/OKNRW-OpenDataDay-2021-4-4",
+      "notizen": "2021-opendataday/s14.txt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Offene Kommune NRW - Barcamp 2013 - Ein Jahr Anliegen.Bonn.de
+
+* 1500 Anliegen gemeldet
+* Anliegen können nur in vorgegebenen Kategorien eingereicht werden
+** So ist sichergestellt, dass Zustädnigkeiten richtig getroffen werden und Anligen, direkt an das entsprechende Amt weitergeleitet werden können
+** Eine Ausweitung der Kategorien ist angedacht
+* Fotos erleichtern die Arbeit enorm, da so die Lage vor Ort direkt abgeschätzt werden kann
+* Begehungen der Stadt nehmen durch das Melden der Anliegen durch Burger ab
+* Es muss durch die Stadt weiterhin gesichert sein, dass verpflichtende / gefährendende Situation in angemessener Zeit behoben werden
+* Es ist eine garantierte Zeit für die Bearbeitung der Anliegen festgesetzt (in Ausnahmen (z.B.bei Grünflächen im Frühling) kann es vorkommen, dass diese Zeiten überschritten werden)
+
+Die Bonner Plattform Anliegen.Bonn basiert auf der Open-Source-Software  Mark-a-Spot. Im Gegensatz zu anderen Angeboten in Deutschland bietet das  Bonner Verfahren aber eine Besonderheit: Über eine mitgelieferte Open  Data-Schnittstelle können alle eingestellten Beiträge mit allen  verfügbaren Prozessdaten zum Bearbeitungsstand in anonymisierter Form  heruntergeladen werden.
+Weiterlesen hier http://www.geobusiness-region.de/2013/07/anliegenmanagement-in-bonn-open-government-nicht-nur-technische-herausforderung/

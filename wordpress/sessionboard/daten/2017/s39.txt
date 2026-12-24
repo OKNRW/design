@@ -1,0 +1,117 @@
+Sessiongeber ist Damian Paderta:
+
+Die Welt um uns herum vernetzt sich, auch die Dinge.
+
+Als Bürger, Entwickler, als Kreativer = Mechanismen wirken in den Welten der digitalen Vernetzung.
+Wo spielt das für eine Rolle im Alltag.
+Die Prinzipien dahinter sind nicht klar= wie funktioniert das
+Jetzt gilt es, die Welt von IOT mitzugestalten.
+
+Umfrage:
+https://allesnetz.org/
+
+Wo sind Themen für IOT in den Kommunen?
+
+BSP:
+Lautstärkemessung
+Hier kam eine Kommune, weil sich Anwohner beschwert haben, dass es am Spielplatz so laut war.
+
+Neue Dimension der Zentralität
+neue Wege der Entscheidungsfindung
+Verkettung der Entscheidungen liegt außerhalb der Wahrnehmung, denn die Abläufe laufen nebenbei
+Komplexität, die unabhängig von uns läuft = Ziel: Perspektive des Menschen zentriert wahrnehmen
+
+3 Faktoren:
+Menschenzentriert - ein gutes Allesnetz macht unser Leben besser
+Zukunftsweisend: - Allesnetze bestehen aus vielen einzelnen Teilen. Verbrauch von Ressourcen - Zukunft erhalten.
+Ethisch: Allesnetz vernetzen uns mit dem Raum uum uns herum. Sie bilden neue gesellschaftliche Institutionen, ein Geflecht
+ist ihr Handeln gut für uns? Wenn ja, dann vertraut man ihnen.
+
+Gibt es ein gutes Beispiel, an dem wir das einmal durchspielen können?
+
+3 Prinzipien, nach denen man das bewerten kann:
+Offenheit, Open Source ist besser
+Nachhaltigkeit
+Manifesto zu IOT (vor 2 Jahren erschienen)
+https://jaxenter.de/ein-manifest-fuer-das-internet-der-dinge-iot-design-manifesto-1-0-veroeffentlicht-25232 (deutsche Zusammenfassung)
+Original: https://www.iotmanifesto.com/
+
+Problematisch: Sicht der Dinge
+Wer bin ich: eine Firma? Bin ich privat?
+Es gibt nicht nur Schwarz/weiß = wir brauchen die digitale Transformation =
+Internet of Things. Es gibt schon Parallelwelten etwa im Börsenbereich; Journalismus im Börsenbereich; Logistik
+Hohes Abstraktionsniveau als Menschen das fassen können.
+
+Die Parallelwelt gibt es bereits.
+
+LORA-WAN-Netz nicht aus der Hand geben.
+In Wuppertal sind es die Bürger, die das in der Hand behalten.
+Bürger versuchen die Netze schneller aufzubauen als Tech-Firmen.
+
+In anderen Ländern hast du die Netzneutralität (Frankreich) schon nicht mehr.
+
+Openess: was heißt das für die Bürgerschaft?
+
+in Kooperaton mit Blockchain könnte das funktionieren.
+
+Wie kann man das der Bevölkerung kommunizieren? Das ist ein schwerer Prozess.
+
+Kommunikationsleistung dazu muss man schaffen.
+
+SmartHomeDevices: Lebensrealität ist erfahrbar - danach kann man den Menschen die Infrastruktur draußen deutlich machen.
+
+Vernetzung der Dinge: einzelne Devices sind vernetzt, aber die Komplexität der Dinge dahinter ist nicht sichtbar und verstehbar.
+
+Motor für die Verbreitung ist oft marktgetrieben (SmartCity ist sehr technikgetrieben)
+
+Wir suchen nach Beispielen, die IOT erlebbar und verstehbar macht.
+
+Beispiel der Stadt Bristol, die mit IOT im öffentlichen Raum und den Bürgern spielerisch "Liftreflexe" umgeht.
+
+Sicht der Europäer
+Sicht der Amerikaner (IOT) Luftqualität = Service für Bürger (Feinstaub) Wegevorschläge mit weniger Feinstaub.
+Iran: Wenn man Wege vorschlägt, die sauberere Luft garantieren, könnte man damit Geld verdienen.
+
+Thema Sensorik: GEsundheitsdaten ( Gewerbe)
+Thema Sensorik: Spaltung der Gesellschaft - gute Gesundheitsversorgung muss leistbar sein
+Problem: Technikgetriebene Sicht aus Sicht der europäischen "Verwöhnten"
+Feinstaubsensoren: Die Kommen aus China, weil die dort in Masse installiert werden (Marketingvorteil, etwa Hotels werben damit, saubere Luft.
+
+Genau aus dem Grund heraus: Verplfichtung für Deutschland , an dieser Entwicklung teilnzunehmen. Devices zusammenpacken, damit die Preise dafür sinken.
+
+Frage: Neue Bedürfnisse erst kreieren? ODer die Dinge nutzen, um sie besser zu machen (Profit/ Gemeinwohl)
+Kommunen: Zweck erfüllen, Service an die Bürgerschaft.
+Sinnfrage: Sensoren in der Stadt ausrollen? Teuer oder Benefit mitbringen? Auf der anderen Seite der Welt werden die Dinge unter schlechten Bedingungen produziert und hier kommen die zum Einsatz, um das Leben angenehmer zu machen.
+
+Folgekosten? Sozialkosten / Umweltkosten / Kosten für Daten?
+
+(...)
+
+Laternen sind cooler Standort für Devices: Stromanbindung, die sind kartografiert. Technisch ganz richtig, aber was sind die Folgekosten? Wenn Kommnen die Laternen exklusiv vergeben?
+Sollten sich die Städte darauf vorbereiten? Zugang für Marktteilnehmer?
+Auf Bundesebene gibt es bereits Gedanken, wie man Laternen "vermarkten" würde.
+Zugang zu 5 G - ist zentrale Frage
+City-WLAN mit Laternen anbieten
+
+Brauchen Kommunen Satzungen, wie künftig mit Straßenlaternen vefahren wird?
+
+Straßenlaternen: Konzessionen der Stadtwerke
+Vertragsfrage der Konsessionsverträge
+
+Bei 5 G- Netze brauchen wir alle 5 Laternen einen Sensor,
+Mikrozellen können das ggf. leisten (Fraunhofer)
+Die Frage auf kommunaler Ebene: Marktgetriebener Ausbau = Macht der volkswirtschaftlich Sinn?
+Kommunikationsgesetz/ Telekom verlegt (TKG) mit (Breitband) als Modell dafür, wie man auch daraus lerenen kann.
+
+Open Government auf IOT bezogen: dazu gibt es in Deutschland (fast) nichts
+Auch der Aspekt der Nachhaltigkeit ist nicht abgedeckt.
+
+Das Narrativ fehlt in den Kommunen: Was passiert mit IOT im Backend, wie kommt man daraus zu politschen oder verwaltungstechnische Entscheidungen kommt
+
+Digitalpolitische Entscheider ausbilden. Notwendig.
+Eine Art Technikfolgeabschätzung
+Einschätzung des Potenzials der Veränderung.
+Leitfaden fehlt.
+Das Thema muss kommual aufgenommen werden
+
+KDN - wäre ein Landeplatz.

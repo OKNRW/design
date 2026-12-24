@@ -1,0 +1,45 @@
+Für Gastro, Events, Veranstaltungen:
+https://www.recoverapp.de/
+
+Für Pflegeheime: https://www.recovercare.de/
+Für Krankenhäuser: https://www.recover-health.de/
+
+3. Session: How to use Open Source Apps as a Government
+
+Wir haben auf Grund der Corona Pandemie eine Gastro-Pflegeheim-Krankenhaus-Checkin-App gebaut, datenschutz-konform und open Source. Es ist ein Teil-Kommerzielles Projekt (wie die Corona-Warn-App) und ich
+wuerde gerne ein paar Einblicke geben wie das funktioniert, was man beachten sollte und warum Städte, Kommen und schlussendlich BuergerInnen davon profitieren. Auch auf meine Erfahrung die ich in Gesprächen mit Behörden als Gründer möchte ich hier Teilen und Thematisieren. Themen die hier in diesem Kontext relevant sein können:
+  - Konkret auf die Pandemie bezogen: vom QR-Code Checkin über das GHA bis zur Kontaktperson: ein Vorschlag zur Vollautomatisierung des Kontaktnachverfolgungs-Prozesses
+  - Open Source kann auch ein Business-Model haben (ggf. auch für Städte die Open Data machen interessant)
+  - Open Source bedeutet Transparenz und damit ist...
+  - ...der Datenschutz und Sicherheit kein Problem - Thema Datenschutz, Sicherheit, AVV (ich bin kein Experte)
+  - Digital First, analog Later - die Bedenkenträger bei Städten und Kommunen (ohne Argumente) - klärt mich auf
+
+Ich möchte in der Session natürlich auf meine konkrete Open Source Lösung eingehen, meine Sicht auf das Thema "Zusammenarbeit mit einer öffentlichen Einrichtung" als Startup geben und von Euch Eure Seite erfahren.
+
+Es gibt jetzt keine extra Slides - ich habe paar Folien und würde die einzelnen Punkte mal durchgehen und im Anschluss dazu einen lösungsorientierten Diskurs anstossen wollen.
+
+Dokumentation der Session
+
+[Präsentation wird geteilt]
+- Produkt von railslove für Kontaktdatenerfassung (offen & kommerziell)
+-> Anwendung ist ein Ersatz für analoge Kontaktdatenerfassung.
+- Entwicklung bereits in Zusammenarbeit mit Gastronom*innen
+- Kernaussagen:
+
+    - Datenschutz als wichtiges Thema, privacy by design
+    - Grundprinzip mit dem Ziel einer Datenübertragung ans Gesundheitsamt, automatisierter
+    - Selbst betreiben auch ok
+    - So wie auch kommerziell in Anspruch nehmen
+    - Frustrierend: An die Stadt herangetreten mit hilfreicher Lösung, die bisherigen Austauschmethoden scheitern
+
+Obwohl es (datenschutz-)rechtlich ok ist, wird es nicht genommen, es wird darauf verwiesen, dass analog möglich sein muss, Frustration kommt auf.
+[Verweis auf typische Gegenargumente vgl. vorheriger Session]
+
+Diskussion: Warum ist das so, was kann man besser machen, gerade bei einer Software die eine so recht einfache Sache löst.
+- In Verwaltung muss alles Prozessen folgen
+- Erfahrungen unterscheiden sich je nach Kommune
+
+    - Dortmund arbeitet mit DO-FOSS zusammen, sind dabei, eine Satzung zu entwickeln: Prinzipiell sollte Software, die durch die Stadt genutzt wird, auch Open Source sein
+
+- Als Alternative auch Umsetzung über Verein o. ä. und nicht mit der Kommune
+- Lösung aus Wuppertal im Zusammenhang mit Freifunk: Kommune wollte selber kein freies WLAN machen, wollte auch nicht Platz in Gebäuden bereitstellen, aber durchaus auf Gebäuden und mit Strom von der Stadt

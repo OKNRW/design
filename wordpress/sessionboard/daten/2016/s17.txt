@@ -1,0 +1,35 @@
+Ausgangslage (Um was geht es in der Session?):
+Vorstellung der Open Knowledge Foundation
+
+Links zur Session (Präsentationen, etc):
+## Frag den Bundesstag
+Gutachten des Bundestags sind auf dieser Website auffindbar.
+https://fragdenstaat.de/fragdenbundestag/
+DB: https://fragdenstaat.de/kampagne/wissenschaftlicher-dienst/
+
+## Sehrgutachten
+Aufbereitung von Gutachen, um diese Öffentlichkeit nutzbar zu machen.
+https://sehrgutachten.de
+
+## CodeFor
+Hackathons waren nicht nachhaltig, daher wurde OK Lab gegründet um sich regelmäßig an langristigen Projekten zu ermöglichen.
+http://codefor.de
+
+## Jugend hackt
+Herzensprojekt der OKFN. Nach 4 Jahren sind es schon 150 Jungendliche bei den Hackathons.
+https://jugendhackt.org
+
+## Protoype Fund
+10 Open Source Projekte sollen durch dieses Projekt gefördert werden. Der Bewerbungsprozess wurde vereinfacht und ist mit 5 Fragen beantwortbar. 550 Einreichungen gab es.
+Am 1. Dezember sollen die ersten geforderten Projekte vorgestellt werden.
+
+## Andere Projekte
+### OpenBudgets OpenBudgets ist ein von der EU finanziertes Projekt, mit dem Ziel, Journalisten, Organisationen, NGOs, Bürger
+und öffentliche Verwaltungen zu unterstützen, indem sie einen Überblick über die öffentlichen Ausgaben zur Förderung und Bekämpfung der Finanztransparenz bietet.
+http://openbudgets.eu
+
+### Abgasskandal
+Die Antwort des Bundeswirtschaftsministeriums auf eine Anfrage im Zusammenhang mit Volkswagen und anderen Autokonzernen.
+http://000000.limited
+
+ Weihnachtsgeschenke:   http://000000.limited/ (Die Vorlage der Edition ist eine Antwort des Bundeswirtschaftsministeriums auf eine Anfrage im Zusammenhang mit Volkswagen und anderen Autokonzernen.)

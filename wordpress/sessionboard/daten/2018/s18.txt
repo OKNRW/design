@@ -1,0 +1,39 @@
+*Geoportal des guten Lebens, ODatal
+
+Diskussion / Inhalte / Notizen
+
+Grundlagen:
+- Zusammenführung von Wissenschaft, Verwaltung und Bürger
+- Lokales Wissen soll sichtbar gemacht werden
+- Beispiel Projekt der OECD zum Better Live Index, Ranking wurde veröffentlicht, dieses Projekt sollte auf kommunale Ebene runtergebrachten werden und auf einer Plattform Ergebnisse darstellbar machen
+- Hierher Kamm die Idee eine Oberfläche zu erstellen, die viele lokal Projekte (von URban Garding bis ) zu erfassen. Initiativen darstellen und vernetzen —> Visualisierung, Nachhaltig, keine doppelte Pflege
+- OpenStreetMAp als Grundlage, alles was für OpenStreetMap interessant ist, wird in OpenStreetMap abgelegt, Erfassung aber im System möglich
+- Alles anderen DAten laden im Geoportal (z.B. Wissenschaftlich erhobene Daten)
+- Plattform muss OpenSourceund Daten OpenAccess sein
+
+Stand und Diskussion:
+- Erste Testdaten sind erfasst, Basis steht
+- im ersten Schritt für Wuppertal
+- Später Ausweitung geplant
+- Verlinkung an OSM geht, mögliche ERweiterungen auch über Wikimedia, etc.
+- Gearbeitet wird mit BMI Dimensionen
+- Woher kommen die DATEN!
+- Aufruf an Wirtschaft, Bürgerschaft, Kommunen —> liefert EUCH die Daten
+- Importschnittstellen werden mitgedacht, sicher ist dies ein Prozess wo sich noch vieles ergibt
+- Projekt ist unter Github abgelegt
+- Lizenz soll ganz frei sein! Non Commercial
+- Gefragt wird, ob auch die Wirtschaft ist eingebunden ist. Dies wird so gesehen, dass Bürgerschaft auch die Unternehmen mit einbezieht, die Wirtschaft besteht aus den Bürgern
+- Projekt ist in 5 Arbeitspakete aufgeteilt
+  - Design
+  - Entwicklung
+  - Verstetigung
+  - Koreflektion
+  - Koordination, Kommunikation
+- Gerade das Thema der Schnittstellen muss sich nach und nach noch entwicklen, hier ist Unterstützung notwendig, soll. Mit Hackathon befeuert werden
+- es sollen nicht nur positive Daten dargestellt werden, wichtig für Verbesserung ist auch die Darstellung aktueller Mißstände
+- Betracht bei der Aufnahme von Daten ist auch das Thema „Ethik“, näheres ist auf der Webseite nachzulesen.
+- Später soll auf die Community gesetzt werden um sich ein Regelwerk zu Themen wie „FakeNews“, „Ethik“ zu geben
+
+Projektlaufzeit bis Herbst 2019
+bis dahin soll Prototyp in Wirkbetrieb umgestellt sein. Erste Freischaltung für Frühjahr 19 geplant
+Workshops für interessierte sind geplant

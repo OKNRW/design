@@ -1,0 +1,45 @@
+wissenschaftliche Analyse vom Stand der Dinge zu Open Gov in NRW
+- Bürgermeisterbefragung
+- Bestandsanalyse von Open Data Portalen (welche, wie viele Datensätze?, CKAN/DKAN?
+
+Was verstehen die Kommunen unter Open Government?
+- Transparenz
+- Digitalisierung
+- Modernisierung der Verwaltung
+- Open Data
+
+Themen wie
+- Bürgerbeteiligung
+- Open Innovation
+- Partizipation
+
+Open Government Pakt für NRW
+- neue standards? (DKAT-AP-D???)
+- Open Data oder Open Government Nachhilfe - Verwaltungen wünschen sich mehr Unterstützung
+- Pilotprojekte gibt es und kommt gut an (weiter gewünscht)
+
+Kategorien von Offenen Daten
+Themen
+- Geodaten (recht viel) - GIS - direkt umsetzbar
+- Bevölkerungsdaten sehr viel
+- Government (deutlich weniger als die top 2)
+- Gesundheit, Recht und Verbraucherschutz (sehr sehr wenig Daten)
+Formate
+- CSV (mit Abstand am meisten)
+- ZIP
+- Geodata
+- JSON
+Lizenzen
+- CC By 3.0
+
+Open Gov Data Model for NRW
+- aufgebaut
+- nur kurz diskutiert
+
+Wie kann die Forschung die Praxis unterstützen?
+- gibts ne Schnittstelle / API ? - wichtig dass das mitgedacht wird
+- Studien zu Best Practices
+- welche Mehrwerte schafft Open Data?
+- Wie ist das mit Partizipation?
+- Bürger interessieren vor allem die Apps (fixmystreet etc) - die Apps sind nicht sooo beliebt
+- Interesse: wie komme ich von a nach b?

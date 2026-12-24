@@ -1,0 +1,35 @@
+Rahmen der Session
+
+Autor Protokoll (Name / Twitter):
+
+Verlauf / Inhalte der Session
+
+Ausgangslage (Um was geht es in der Session?) / Ziele
+- Übersicht, auch zu Möglichkeiten der Mitwirkung
+- Alternativen zur Facebook-Koordination
+- Wie sehen die Ergebnisse im Internet aus?
+- Karten
+- Austausch zwischen Entwicklern und Nutzern, besonders menschlich
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+- Integreat-App --> Lässt sich einfach für jede Stadt umsetzten, da ein Account für die eigene Stadt einfach beantragt werden kann.
+- volunteer-planner.org
+- Ticketsysteme lohnen sich ab einer gewissen Größe.  Das erleichtert grade die Bearbeitung von eingehenden Anfragen (z.B. Bedarfsanfragen)
+
+Genannte Links:
+http://germany-says-welcome.de/
+https://github.com/socialc0de
+https://twitter.com/GerSaysWelcome
+https://volunteer-planner.org
+http://www.abigee.com
+http://arriving-in-berlin.de
+
+Links zur Session (Präsentationen, etc):
+Nachtrag: Kommentierte Liste ausgewählter Online-Tools:
+    http://unserpad.de/p/Online-Tools_Refugees
+
+http://www.proasyl.de/de/service/beratung/angebote-fuer-fluechtlinge/
+
+http://wie-kann-ich-helfen.info/hilfen-fuer-ehrenamtliche
+
+Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):

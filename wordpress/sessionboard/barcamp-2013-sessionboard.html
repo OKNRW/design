@@ -1,0 +1,743 @@
+<div class="oksp" id="oksp13" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp13{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp13 .oksp-grid{grid-template-columns:64px repeat(4,minmax(0,1fr))}
+#oksp13 .oksp-btn,#oksp13 .oksp-filter[aria-pressed="true"],#oksp13 .oksp-onlynotes[aria-pressed="true"],#oksp13 .oksp-tag.is-on,#oksp13 .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp13 .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp13 .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp13 .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp13 .oksp-btn,#oksp13 .oksp-search,#oksp13 .oksp-view,#oksp13 .oksp-d-nav{min-height:48px}
+#oksp13 .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp13 .oksp-filters .oksp-tag,#oksp13 .oksp-moretoggle,#oksp13 .oksp-reset{min-height:48px;font-size:14px}
+#oksp13 .oksp-count,#oksp13 .oksp-head-r,#oksp13 .oksp-slot-h small,#oksp13 .oksp-meta,#oksp13 .oksp-num,#oksp13 .oksp-sub,#oksp13 .oksp-host,#oksp13 .oksp-tags .oksp-tag,#oksp13 .oksp-flag,#oksp13 .oksp-d-pos{font-size:14px}
+#oksp13 .oksp-d-body .oksp-sub,#oksp13 .oksp-d-body .oksp-host{font-size:16px}
+#oksp13 .oksp-notes-body,#oksp13 .oksp-d-notes{tab-size:2}
+#oksp13 .oksp-sub,#oksp13 .oksp-host span{overflow-wrap:anywhere;hyphens:auto}
+#oksp13 .oksp-tags .oksp-tag{max-width:100%;overflow-wrap:anywhere;text-align:left}
+@media (prefers-reduced-motion:reduce){#oksp13 .oksp-btn:hover,#oksp13 .oksp-card:hover{transform:none}}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp13-q">Sessions durchsuchen</label>
+    <input id="oksp13-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <div class="oksp-views" role="group" aria-label="Ansicht">
+    <button type="button" class="oksp-view" data-view="grid" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Raster</button>
+    <button type="button" class="oksp-view" data-view="list" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>Liste</button>
+  </div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<div class="oksp-grid">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Raum A</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">Raum B</span></div><div class="oksp-head" style="grid-row:1;grid-column:4" aria-hidden="true"><span class="oksp-head-t">Raum C</span></div><div class="oksp-head" style="grid-row:1;grid-column:5" aria-hidden="true"><span class="oksp-head-t">Raum D</span></div>
+<section class="oksp-slot" aria-labelledby="oksp13-slot-1100"><h3 class="oksp-slot-h" id="oksp13-slot-1100" style="grid-row:2;grid-column:1"><span>11:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp13-s1" data-id="s1" data-lane="1" data-tags="" data-notes="1" data-search="session 1 offener haushalt matthias bock offene kommunen nrw 2013 - barcamp workshop protokoll
+
+workshop bürgerhaushalt (referent mathias bock) erstellt von [name entfernt] (dies sind nur stichpunkte, die keinen anspruch auf vollständigkeit erheben)
+
+bürgerhaushalt wird zwar in allen vorlagen und zielpapieren empfohlen, ist aber normativ nach unterschiedlichen verordnungen am wenigsten umsetzbar.
+die transparenz der kommunalen haushalte ist dadurch beschränkt, dass die ausarbeitung und präsentation der haushaltsposten schlecht verständlich ist.
+die haushaltsaufbereitung kann bürgerfreundlich erfolgen, ist aber eine frage des willens der stadtverwaltungen.
+
+alle kommunen müssen ihre haushaltsdaten an das land nrw in elektrischer form melden (mik), dort reduziert sich die präsentation von 1660 seiten auf wenige exel tabellen.
+diese maschinell lesbaren daten, sind nach informationsfreiheits gesetz nrw vom kämmerer abrufbar. billanzstatistik (jährlich), finanzstatistik (1/4 jährlich), ergebnisrechnungsstatistik(jährlich).
+
+durch die umstellung auf die buchungsform doppik, sind nicht alle haushalte in nrw vergleichbar, da recht kreativ werte eingebucht werden können.
+
+was kann ich mit diesen daten tun?
+
+- projekt www.offenerhaushalt.de arbeitet haushaltsdaten verständlich um (fast kostenlos) (opensource projekt), visualisierung der daten.
+
+- personalkosten und personalquote ist in jedem haushalt der größte einzelposten, an dem wenig verändert werden kann. personalkosten sind in der haushaltssystematik fast immer unter ziffer 4 zu finden.
+
+- landkreistag hat für doppische haushalte neue kennziffern bestimmt (beispielbericht http://www.wegweiser-kommune.de/themenkonzepte/finanzen/download/pdf/gemeindefinanzbericht.pdf) , diese kennziffern ermöglichen in ca. 40 punkten einen schnelleren überblick über die finanzielle entwicklung einer kommune.
+
+- gebäude und deren erhaltung sind ein weiterer großer posten. gebäude verlieren in der doppik jedes jahr an wert, so dass im haushalt ein verlauf des wertverlust zu erkennen ist. in alten haushalten sind die posten so nicht aufgetaucht.   dazu gibt es eine tabelle, wie straßen, gebäude, verkehrsanlagen, kanäle etc. eine eigene tabelle, die den wertverlust pro jahr fest legt. leerstände der gebäude finden sich im haushalt nicht wieder. durch die doppik lohnt sich der verkauf von gebäuden nicht mehr immer, da sie einen wertverlust in der finanzrechnung des haushaltes darstellen können. nach abschreibung eines gebäudes oder bei stärkungspaktgemeinden, kann sich ein verkauf unter umständen immer lohnen.
+
+- datenabfrage mit erläuterung der systematik des haushaltes anfragen, kämmerer oft auch offen für vorstellung der haushalte bei parteien und verbänden. haushaltserstellung ab september über 3-4 monate.
+
+- abfrage der zahlen macht nur dann sinn, wenn ich auch ein anliegen habe z.b. schulreform, skatepark
+
+- aufnahme von euen projekten nicht an die verwaltung richten, sondern an die politischen parteien im rat
+
+- bürger und vereine haben an sich kein antragsrecht zum haushalt (hier muss aber noch nachgeforscht werden), wenn ein projekt vorgestellt wird, sollte auch eine kostenabgrenzung mit erstellt werden." data-pad="https://unserpad.de/p/BuergerhaushaltOKNRW2013" style="grid-row:2;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 1</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Offener Haushalt öffnen</button><div class="oksp-part"><h4 class="oksp-title">Offener Haushalt</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Matthias Bock</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Offene Kommunen NRW 2013 - Barcamp Workshop Protokoll
+
+Workshop Bürgerhaushalt (Referent Mathias Bock) erstellt von [Name entfernt] (Dies sind nur Stichpunkte, die keinen Anspruch auf Vollständigkeit erheben)
+
+Bürgerhaushalt wird zwar in allen Vorlagen und Zielpapieren empfohlen, ist aber normativ nach unterschiedlichen Verordnungen am wenigsten umsetzbar.
+Die Transparenz der kommunalen Haushalte ist dadurch beschränkt, dass die Ausarbeitung und Präsentation der Haushaltsposten schlecht verständlich ist.
+Die Haushaltsaufbereitung kann bürgerfreundlich erfolgen, ist aber eine Frage des Willens der Stadtverwaltungen.
+
+Alle Kommunen müssen ihre Haushaltsdaten an das Land NRW in elektrischer Form melden (MIK), dort reduziert sich die Präsentation von 1660 Seiten auf wenige Exel Tabellen.
+Diese maschinell lesbaren Daten, sind nach Informationsfreiheits Gesetz NRW vom Kämmerer abrufbar. Billanzstatistik (jährlich), Finanzstatistik (1/4 jährlich), Ergebnisrechnungsstatistik(jährlich).
+
+Durch die Umstellung auf die Buchungsform Doppik, sind nicht alle Haushalte in NRW vergleichbar, da recht kreativ Werte eingebucht werden können.
+
+Was kann ich mit diesen Daten tun?
+
+- Projekt www.OffenerHaushalt.de arbeitet Haushaltsdaten verständlich um (fast kostenlos) (Opensource Projekt), Visualisierung der Daten.
+
+- Personalkosten und Personalquote ist in jedem Haushalt der größte Einzelposten, an dem wenig verändert werden kann. Personalkosten sind in der Haushaltssystematik fast immer unter Ziffer 4 zu finden.
+
+- Landkreistag hat für Doppische Haushalte neue Kennziffern bestimmt (Beispielbericht <a href="http://www.wegweiser-kommune.de/themenkonzepte/finanzen/download/pdf/Gemeindefinanzbericht.pdf" target="_blank" rel="noopener">http://www.wegweiser-kommune.de/themenkonzepte/finanzen/download/pdf/Gemeindefinanzbericht.pdf</a>) , diese Kennziffern ermöglichen in ca. 40 Punkten einen schnelleren Überblick über die finanzielle Entwicklung einer Kommune.
+
+- Gebäude und deren Erhaltung sind ein weiterer großer Posten. Gebäude verlieren in der Doppik jedes Jahr an Wert, so dass im Haushalt ein Verlauf des Wertverlust zu erkennen ist. In alten Haushalten sind die Posten so nicht aufgetaucht.   Dazu gibt es eine Tabelle, wie Straßen, Gebäude, Verkehrsanlagen, Kanäle etc. eine eigene Tabelle, die den Wertverlust pro Jahr fest legt. Leerstände der Gebäude finden sich im Haushalt nicht wieder. Durch die Doppik lohnt sich der Verkauf von Gebäuden nicht mehr immer, da sie einen Wertverlust in der Finanzrechnung des Haushaltes darstellen können. Nach Abschreibung eines Gebäudes oder bei Stärkungspaktgemeinden, kann sich ein Verkauf unter Umständen immer lohnen.
+
+- Datenabfrage mit Erläuterung der Systematik des Haushaltes anfragen, Kämmerer oft auch offen für Vorstellung der Haushalte bei Parteien und Verbänden. Haushaltserstellung ab September über 3-4 Monate.
+
+- Abfrage der Zahlen macht nur dann Sinn, wenn ich auch ein Anliegen habe z.B. Schulreform, Skatepark
+
+- Aufnahme von euen Projekten nicht an die Verwaltung richten, sondern an die politischen Parteien im Rat
+
+- Bürger und Vereine haben an sich kein Antragsrecht zum Haushalt (Hier muss aber noch nachgeforscht werden), wenn ein Projekt vorgestellt wird, sollte auch eine Kostenabgrenzung mit erstellt werden.</div></details></article><article class="oksp-card" id="oksp13-s2" data-id="s2" data-lane="2" data-tags="" data-notes="1" data-search="session 2 ein jahr anliegen.bonn.de offene kommune nrw - barcamp 2013 - ein jahr anliegen.bonn.de
+
+* 1500 anliegen gemeldet
+* anliegen können nur in vorgegebenen kategorien eingereicht werden
+** so ist sichergestellt, dass zustädnigkeiten richtig getroffen werden und anligen, direkt an das entsprechende amt weitergeleitet werden können
+** eine ausweitung der kategorien ist angedacht
+* fotos erleichtern die arbeit enorm, da so die lage vor ort direkt abgeschätzt werden kann
+* begehungen der stadt nehmen durch das melden der anliegen durch burger ab
+* es muss durch die stadt weiterhin gesichert sein, dass verpflichtende / gefährendende situation in angemessener zeit behoben werden
+* es ist eine garantierte zeit für die bearbeitung der anliegen festgesetzt (in ausnahmen (z.b.bei grünflächen im frühling) kann es vorkommen, dass diese zeiten überschritten werden)
+
+die bonner plattform anliegen.bonn basiert auf der open-source-software  mark-a-spot. im gegensatz zu anderen angeboten in deutschland bietet das  bonner verfahren aber eine besonderheit: über eine mitgelieferte open  data-schnittstelle können alle eingestellten beiträge mit allen  verfügbaren prozessdaten zum bearbeitungsstand in anonymisierter form  heruntergeladen werden.
+weiterlesen hier http://www.geobusiness-region.de/2013/07/anliegenmanagement-in-bonn-open-government-nicht-nur-technische-herausforderung/" data-pad="https://unserpad.de/p/Ein_Jahr_Anliegen.Bonn.de_OKNR" style="grid-row:2;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 2</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Ein Jahr Anliegen.Bonn.de öffnen</button><div class="oksp-part"><h4 class="oksp-title">Ein Jahr Anliegen.Bonn.de</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Offene Kommune NRW - Barcamp 2013 - Ein Jahr Anliegen.Bonn.de
+
+* 1500 Anliegen gemeldet
+* Anliegen können nur in vorgegebenen Kategorien eingereicht werden
+** So ist sichergestellt, dass Zustädnigkeiten richtig getroffen werden und Anligen, direkt an das entsprechende Amt weitergeleitet werden können
+** Eine Ausweitung der Kategorien ist angedacht
+* Fotos erleichtern die Arbeit enorm, da so die Lage vor Ort direkt abgeschätzt werden kann
+* Begehungen der Stadt nehmen durch das Melden der Anliegen durch Burger ab
+* Es muss durch die Stadt weiterhin gesichert sein, dass verpflichtende / gefährendende Situation in angemessener Zeit behoben werden
+* Es ist eine garantierte Zeit für die Bearbeitung der Anliegen festgesetzt (in Ausnahmen (z.B.bei Grünflächen im Frühling) kann es vorkommen, dass diese Zeiten überschritten werden)
+
+Die Bonner Plattform Anliegen.Bonn basiert auf der Open-Source-Software  Mark-a-Spot. Im Gegensatz zu anderen Angeboten in Deutschland bietet das  Bonner Verfahren aber eine Besonderheit: Über eine mitgelieferte Open  Data-Schnittstelle können alle eingestellten Beiträge mit allen  verfügbaren Prozessdaten zum Bearbeitungsstand in anonymisierter Form  heruntergeladen werden.
+Weiterlesen hier <a href="http://www.geobusiness-region.de/2013/07/anliegenmanagement-in-bonn-open-government-nicht-nur-technische-herausforderung/" target="_blank" rel="noopener">http://www.geobusiness-region.de/2013/07/anliegenmanagement-in-bonn-open-government-nicht-nur-technische-herausforderung/</a></div></details></article><article class="oksp-card" id="oksp13-s3" data-id="s3" data-lane="3" data-tags="" data-notes="1" data-search="session 3 bürgerbegehren bürgerentscheid bürgerentscheid
+
+per  bürgerbegehren und bürgerentscheid können die bürger entweder gegen  eine entscheidung des stadt- oder gemeinderates bzw. kreistages vorgehen  oder selber ein dort noch nicht behandeltes thema auf die politische  tagesordnung setzen. auch die räte selber können abstimmungen auf den  weg bringen.
+
+ein  bürgerbegehren ist ein antrag auf durchführung eines bürgerentscheids.  die unterschriftenliste muss eine fragestellung, eine begründung und  eine schätzung der kosten enthalten, die einer kommune bei einem erfolg  des bürgerbegehrens entstehen. außerdem ist die nennung von  vertretungsberechtigten erforderlich. zur einreichung muss ein  bürgerbegehren die unterschriften eines bestimmten anteils aller  stimmberechtigten enthalten.
+
+weiterlesen bei http://nrw.mehr-demokratie.de/buergerentscheid-spielregeln.html" data-pad="https://unserpad.de/p/OKNRW_Bürgerbegehren_Bürgerentscheid" style="grid-row:2;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 3</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum C</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: Bürgerbegehren Bürgerentscheid öffnen</button><div class="oksp-part"><h4 class="oksp-title">Bürgerbegehren Bürgerentscheid</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Bürgerentscheid
+
+Per  Bürgerbegehren und Bürgerentscheid können die Bürger entweder gegen  eine Entscheidung des Stadt- oder Gemeinderates bzw. Kreistages vorgehen  oder selber ein dort noch nicht behandeltes Thema auf die politische  Tagesordnung setzen. Auch die Räte selber können Abstimmungen auf den  Weg bringen.
+
+Ein  Bürgerbegehren ist ein Antrag auf Durchführung eines Bürgerentscheids.  Die Unterschriftenliste muss eine Fragestellung, eine Begründung und  eine Schätzung der Kosten enthalten, die einer Kommune bei einem Erfolg  des Bürgerbegehrens entstehen. Außerdem ist die Nennung von  Vertretungsberechtigten erforderlich. Zur Einreichung muss ein  Bürgerbegehren die Unterschriften eines bestimmten Anteils aller  Stimmberechtigten enthalten.
+
+Weiterlesen bei <a href="http://nrw.mehr-demokratie.de/buergerentscheid-spielregeln.html" target="_blank" rel="noopener">http://nrw.mehr-demokratie.de/buergerentscheid-spielregeln.html</a></div></details></article><article class="oksp-card" id="oksp13-s4" data-id="s4" data-lane="4" data-tags="" data-notes="1" data-search="session 4 opensourcesoftware zu partizipation in diesem workshop habe ich begonnen mit einer diskussion zum thema wiki in organisationen
+
+im weiteren verlauf habe ich software kurz vorgestellt, zu der ich im rahmen eines vortragstracks &quot;opensource für vereine&quot; für den linuxtag 2014 referenten suche:
+http://wiki.linuxtag.org/w/vp:open-source_f%c3%bcr_vereine_2014" data-pad="https://unserpad.de/p/OKNRW_OpenSourceSoftware_zu_Partizipation" style="grid-row:2;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 4</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum D</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: OpenSourceSoftware zu Partizipation öffnen</button><div class="oksp-part"><h4 class="oksp-title">OpenSourceSoftware zu Partizipation</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">In diesem Workshop habe ich begonnen mit einer Diskussion zum Thema Wiki in Organisationen
+
+Im weiteren Verlauf habe ich Software kurz vorgestellt, zu der ich im Rahmen eines Vortragstracks &quot;OpenSource für Vereine&quot; für den LinuxTag 2014 Referenten suche:
+<a href="http://wiki.linuxtag.org/w/vp:Open-Source_f%C3%BCr_Vereine_2014" target="_blank" rel="noopener">http://wiki.linuxtag.org/w/vp:Open-Source_f%C3%BCr_Vereine_2014</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp13-slot-1200"><h3 class="oksp-slot-h" id="oksp13-slot-1200" style="grid-row:3;grid-column:1"><span>12:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp13-s5" data-id="s5" data-lane="1" data-tags="" data-notes="1" data-search="session 5 openeducation resource matthias bock open education  / offene bildung seminar 1 slot 2 oknrw 2013
+
+referent mathias bock @matthiasbock1  | protokoll [name entfernt]
+
+oer open education resources http://de.wikipedia.org/wiki/open_educational_resources
+
+die einzelnen fachkonferenzen der schulen entscheiden über die verwendeten fachbücher und der damit verbundene einsatzder landesmittel an den schulen.
+
+problem an bestehenden büchern ist, dass daraus nicht kopiert werden darf und aufgaben vermischt werden können. es gibt auch keine unbegrenzte möglichkeit zur duplizierung (kopie, neue auflage), da dies alles durch lizenzen und urheberrecht geschützt ist und so die kosten für die schulen steigert. sprachbücher müssen fast jährlich neu gekauft werden.
+
+wie kann man diese gelder effizienter gestalten? wie können auch andere personen daran partizipieren, ausserhalb der schule?
+
+projekt: www.schulbuchomat.de über spenden finanziert mit 10.000 € für den bereich biologie mit dem einsatz freier nicht lizenzgebundener wissenszugänge aus den usa. solche selbst erstellten schukbücher müssen über das wissenschaftsministerium genehmigt werden. dieses projekt des biobuches zeigt aber, dass die bücher kostenarmer und freier angeschafft werden können und finanzmittel für andere bereich eingestzt werden könnten z.b. inklusion
+
+- lehrmitteleinsatz pro jahr 36€ pro grundschüler pro jahr in nrw ( gerade hier ein hohes maß an standardisierung wegen wenig abweichender lehrinhalte)
+
+- habe ich die lehrmittel unter einer freien lizenz kann ich sie frei duplizieren, verändern, verbessern und regionalisieren. auch eine aufgabenergänzung in einem buch ist möglich.
+
+- oer bücher bieten im bereich informatik, technik etc. eine höhere aktualität und geringe neuanschaffungskosten.
+
+- oer bücher sind auch in reiner online form möglich, womit keine druckkosten anfallen
+
+- überprüfung durch zulassung bei den ministerien bereits gesichert, in der erstellung der bücher peergroup review effekt nutzen.
+
+beispiel http://www.learnline.schulministerium.nrw.de/app/suche_learnline/ durch das ministerium für schule/wissenschaft/ etc. nach antrag der piratenfraktion nrw mit 100.000 € bezuschusst
+
+bundesprogramm zur finanzierung von peer group reviews für open access präsentationen, pm uni mainz zu diesem thema http://www.uni-mainz.de/presse/51176.php
+
+open access bundesministerium für bildung und forschung http://www.bmbf.de/de/22905.php
+
+niederschwelliger zugang zu basiswissen, damit zurückhaltende menschen die möglichkeiten haben sich zu bilden, ohne ihre schwächen offen zu legen.
+open access projekt eines investment bankers https://www.khanacademy.org/
+
+www.ichbins-nrw.de" data-pad="https://unserpad.de/p/eBildung-WeiterbildungOKNRW2013" style="grid-row:3;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 5</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: OpenEducation Resource öffnen</button><div class="oksp-part"><h4 class="oksp-title">OpenEducation Resource</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Matthias Bock</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Open Education  / Offene Bildung Seminar 1 Slot 2 OKNRW 2013
+
+Referent Mathias Bock @MatthiasBock1  | Protokoll [Name entfernt]
+
+OER Open Education Resources <a href="http://de.wikipedia.org/wiki/Open_Educational_Resources" target="_blank" rel="noopener">http://de.wikipedia.org/wiki/Open_Educational_Resources</a>
+
+Die einzelnen Fachkonferenzen der Schulen entscheiden über die verwendeten Fachbücher und der damit verbundene Einsatzder Landesmittel an den Schulen.
+
+Problem an bestehenden Büchern ist, dass daraus nicht kopiert werden darf und Aufgaben vermischt werden können. Es gibt auch keine unbegrenzte Möglichkeit zur Duplizierung (kopie, neue Auflage), da dies alles durch Lizenzen und Urheberrecht geschützt ist und so die Kosten für die Schulen steigert. Sprachbücher müssen fast jährlich neu gekauft werden.
+
+Wie kann man diese Gelder effizienter gestalten? Wie können auch andere Personen daran partizipieren, ausserhalb der Schule?
+
+Projekt: www.schulbuchomat.de über Spenden finanziert mit 10.000 € für den Bereich Biologie mit dem EInsatz freier nicht lizenzgebundener Wissenszugänge aus den USA. Solche selbst erstellten Schukbücher müssen über das Wissenschaftsministerium genehmigt werden. Dieses Projekt des Biobuches zeigt aber, dass die Bücher kostenarmer und freier angeschafft werden können und Finanzmittel für andere Bereich eingestzt werden könnten z.B. Inklusion
+
+- Lehrmitteleinsatz pro Jahr 36€ pro Grundschüler pro Jahr in NRW ( Gerade hier ein hohes Maß an Standardisierung wegen wenig abweichender Lehrinhalte)
+
+- Habe ich die Lehrmittel unter einer freien Lizenz kann ich sie frei duplizieren, verändern, verbessern und regionalisieren. Auch eine Aufgabenergänzung in einem Buch ist möglich.
+
+- OER Bücher bieten im Bereich Informatik, Technik etc. eine höhere Aktualität und geringe Neuanschaffungskosten.
+
+- OER Bücher sind auch in reiner online Form möglich, womit keine Druckkosten anfallen
+
+- Überprüfung durch Zulassung bei den Ministerien bereits gesichert, in der Erstellung der Bücher Peergroup Review Effekt nutzen.
+
+Beispiel <a href="http://www.learnline.schulministerium.nrw.de/app/suche_learnline/" target="_blank" rel="noopener">http://www.learnline.schulministerium.nrw.de/app/suche_learnline/</a> Durch das Ministerium für Schule/Wissenschaft/ etc. nach Antrag der Piratenfraktion NRW mit 100.000 € bezuschusst
+
+Bundesprogramm zur Finanzierung von Peer Group Reviews für Open Access Präsentationen, PM UNi Mainz zu diesem Thema <a href="http://www.uni-mainz.de/presse/51176.php" target="_blank" rel="noopener">http://www.uni-mainz.de/presse/51176.php</a>
+
+Open Access Bundesministerium für Bildung und Forschung <a href="http://www.bmbf.de/de/22905.php" target="_blank" rel="noopener">http://www.bmbf.de/de/22905.php</a>
+
+Niederschwelliger Zugang zu Basiswissen, damit zurückhaltende Menschen die Möglichkeiten haben sich zu bilden, ohne ihre Schwächen offen zu legen.
+Open Access Projekt eines Investment Bankers <a href="https://www.khanacademy.org/" target="_blank" rel="noopener">https://www.khanacademy.org/</a>
+
+www.ichbins-nrw.de</div></details></article><article class="oksp-card" id="oksp13-s6" data-id="s6" data-lane="2" data-tags="" data-notes="1" data-search="session 6 wieviel offenheit / transparenz wünscht / verträgt / nutzen die bürger - in der kürze der zeit hier (nur) 2 snapshots vom tafelinhalt am ende der session:
+- https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-frc3/1465235_535218313227039_1590926258_n.jpg und
+- https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-ash4/1380391_535218346560369_681032089_n.jpg
+
+- bei gelegenheit werde ich versuchen, das was hängen geblieben ist, auch in textform zu bringen.
+- zugleich möchte ich jede(n) zur mithilfe-  vorerst hier in diesem pad - aufrufen.
+- [kontaktangabe entfernt]" data-pad="https://unserpad.de/p/oknrw2013_protokolle" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 6</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Wieviel Offenheit / Transparenz wünscht / verträgt / nutzen die Bürger öffnen</button><div class="oksp-part"><h4 class="oksp-title">Wieviel Offenheit / Transparenz wünscht / verträgt / nutzen die Bürger</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- In der Kürze der Zeit hier (nur) 2 Snapshots vom Tafelinhalt am Ende der Session:
+- <a href="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-frc3/1465235_535218313227039_1590926258_n.jpg" target="_blank" rel="noopener">https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-frc3/1465235_535218313227039_1590926258_n.jpg</a> und
+- <a href="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-ash4/1380391_535218346560369_681032089_n.jpg" target="_blank" rel="noopener">https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-ash4/1380391_535218346560369_681032089_n.jpg</a>
+
+- Bei Gelegenheit werde ich versuchen, das was hängen geblieben ist, auch in Textform zu bringen.
+- Zugleich möchte ich jede(n) zur Mithilfe-  vorerst hier in diesem Pad - aufrufen.
+- [Kontaktangabe entfernt]</div></details></article><article class="oksp-card oksp-card--empty" id="oksp13-s7" data-id="s7" data-lane="3" data-tags="" data-notes="0" data-search="session 7 handlungsformen der verwaltung" data-pad="" style="grid-row:3;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 7</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum C</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: Handlungsformen der Verwaltung öffnen</button><div class="oksp-part"><h4 class="oksp-title">Handlungsformen der Verwaltung</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp13-s8" data-id="s8" data-lane="4" data-tags="" data-notes="0" data-search="session 8 don’t panic!" data-pad="" style="grid-row:3;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 8</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum D</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: Don’t Panic! öffnen</button><div class="oksp-part"><h4 class="oksp-title">Don’t Panic!</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article></section>
+<section class="oksp-slot" aria-labelledby="oksp13-slot-1400"><h3 class="oksp-slot-h" id="oksp13-slot-1400" style="grid-row:4;grid-column:1"><span>14:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp13-s9" data-id="s9" data-lane="1" data-tags="" data-notes="1" data-search="session 9 vorbild münster? bürgerhaushalt bürgerhaushalt: vorbild münster ? oknrw2013
+
+in kommunen mit leeren kassen, macht es nur gemindert spaß bürger in haushaltsdiskussionen ein zu binden.
+http://www.buergerhaushalt-wuppertal.de/
+
+bei einer der vorläuferveranstaltungen zu diesem barcamp kam die diskussion erst mals auf den bürgerhaushalt münster, mit einem eigen beirat zu stande.
+
+ausgangspunkt lokale agenda, aus der sich das bürgerforum bürgerhaushalt entwickelte. im rahmen des letzten kommunalwahlkampfes dann bürgerbeteiligung als thema, dass von großen parteien dann auch implementiert wurde. im rahmen der implementiertung gab es dann zahlreiche treffen, in denen die gestaltung der mitbeteiligung mit bürgern geplant wurde. aus dieser kernarbeitsgruppe wurde dann ein beirat gebildet
+
+alle zwei jahre (aktuell 2014) wird ein bürgerhaushalt aufgestellt. die vorschläge des beirates werden durch bürgerbefragungen der stadtverwaltungen in der bürgerschaft evaluiert.
+
+der rat der stadt münster hat einen beirat zum bürgerhaushalt eingerichtet. dem beirat gehören etwa 40 vertreterinnen und vertreter aus der bürgerschaft, aus den politischen parteien und aus verschiedenen organisationen an. der beirat tagt regelmäßig und kann bei bedarf änderungs- oder ergänzungsvorschläge zum verfahren des bürgerhaushalts erarbeiten.
+der beirat ist offen für weitere interessierte mitglieder. bei interesse wenden sie sich bitte an das redaktionsteam bürgerhaushalt. die kontaktdaten finden sie rechts. wenn sie als verband oder organisation interesse an der mitarbeit haben, wird um eine geschlechterparitätische entsendung gebeten.
+
+http://buergerhaushalt.stadt-muenster.de/beirat.html geschäftsordnung http://buergerhaushalt.stadt-muenster.de/fileadmin/user_upload/buergerhaushalt/dokumente/beirat_geschaeftsordnung.pdf
+
+kritik münster
+
+der beirat ist anders als man es sich vorstelle, nichts anderes als ein abgewandeltes vorschlagswesen. mitbestimmung an sich am haushalt, ist so nicht möglich. in den haushalt fließen im grunde nur die durch die bürgerbefragung am höchsten bewerteten vorschläge des beirates ein.
+
+bürgerbeteiligung eher gering, wenig teilhabe an der ideenentwicklung und einreichung.
+
+ideen zur gerellen weiterenwicklung von bürgerhaushalten
+
+bürgerhaushalt berlin lichtenberg - bürger haben ein eigens budget mit einnem tag der entscheidung, bei dem bürger über projekte abstimmen können (größenordnung 100.000 - 200.000 €) http://www.buergerhaushalt-lichtenberg.de/
+ingoldstadt - ähnliches modell zu berlin mit projektbestimmung
+mittelverteilung im rahmen &quot;soziale stadt&quot;http://www.soziale-stadt.nrw.de/antrag_finanzierung/verfuegungsfonds.php" data-pad="https://unserpad.de/p/VorbildMuensterOKNRW2013" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 9</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: Vorbild Münster? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Vorbild Münster?</h4><p class="oksp-sub">Bürgerhaushalt</p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Bürgerhaushalt: Vorbild Münster ? OKNRW2013
+
+In Kommunen mit leeren Kassen, macht es nur gemindert Spaß Bürger in Haushaltsdiskussionen ein zu binden.
+<a href="http://www.buergerhaushalt-wuppertal.de/" target="_blank" rel="noopener">http://www.buergerhaushalt-wuppertal.de/</a>
+
+Bei einer der Vorläuferveranstaltungen zu diesem Barcamp kam die Diskussion erst mals auf den Bürgerhaushalt Münster, mit einem eigen Beirat zu stande.
+
+Ausgangspunkt lokale Agenda, aus der sich das Bürgerforum Bürgerhaushalt entwickelte. Im Rahmen des letzten Kommunalwahlkampfes dann Bürgerbeteiligung als Thema, dass von großen Parteien dann auch implementiert wurde. Im Rahmen der Implementiertung gab es dann zahlreiche Treffen, in denen die Gestaltung der Mitbeteiligung mit Bürgern geplant wurde. Aus dieser Kernarbeitsgruppe wurde dann ein Beirat gebildet
+
+Alle zwei Jahre (aktuell 2014) wird ein Bürgerhaushalt aufgestellt. Die Vorschläge des Beirates werden durch Bürgerbefragungen der Stadtverwaltungen in der Bürgerschaft evaluiert.
+
+Der Rat der Stadt Münster hat einen Beirat zum Bürgerhaushalt eingerichtet. Dem Beirat gehören etwa 40 Vertreterinnen und Vertreter aus der Bürgerschaft, aus den politischen Parteien und aus verschiedenen Organisationen an. Der Beirat tagt regelmäßig und kann bei Bedarf Änderungs- oder Ergänzungsvorschläge zum Verfahren des Bürgerhaushalts erarbeiten.
+Der Beirat ist offen für weitere interessierte Mitglieder. Bei Interesse wenden Sie sich bitte an das Redaktionsteam Bürgerhaushalt. Die Kontaktdaten finden Sie rechts. Wenn Sie als Verband oder Organisation Interesse an der Mitarbeit haben, wird um eine geschlechterparitätische Entsendung gebeten.
+
+<a href="http://buergerhaushalt.stadt-muenster.de/beirat.html" target="_blank" rel="noopener">http://buergerhaushalt.stadt-muenster.de/beirat.html</a> Geschäftsordnung <a href="http://buergerhaushalt.stadt-muenster.de/fileadmin/user_upload/buergerhaushalt/dokumente/beirat_geschaeftsordnung.pdf" target="_blank" rel="noopener">http://buergerhaushalt.stadt-muenster.de/fileadmin/user_upload/buergerhaushalt/dokumente/beirat_geschaeftsordnung.pdf</a>
+
+Kritik Münster
+
+Der Beirat ist anders als man es sich vorstelle, nichts anderes als ein abgewandeltes Vorschlagswesen. Mitbestimmung an sich am Haushalt, ist so nicht möglich. In den Haushalt fließen im Grunde nur die durch die Bürgerbefragung am höchsten bewerteten Vorschläge des Beirates ein.
+
+Bürgerbeteiligung eher gering, wenig teilhabe an der Ideenentwicklung und Einreichung.
+
+Ideen zur gerellen Weiterenwicklung von Bürgerhaushalten
+
+Bürgerhaushalt Berlin Lichtenberg - Bürger haben ein eigens Budget mit einnem Tag der Entscheidung, bei dem Bürger über Projekte abstimmen können (Größenordnung 100.000 - 200.000 €) <a href="http://www.buergerhaushalt-lichtenberg.de/" target="_blank" rel="noopener">http://www.buergerhaushalt-lichtenberg.de/</a>
+Ingoldstadt - ähnliches Modell zu Berlin mit Projektbestimmung
+Mittelverteilung im Rahmen &quot;Soziale Stadt&quot;<a href="http://www.soziale-stadt.nrw.de/antrag_finanzierung/verfuegungsfonds.php" target="_blank" rel="noopener">http://www.soziale-stadt.nrw.de/antrag_finanzierung/verfuegungsfonds.php</a></div></details></article><article class="oksp-card oksp-card--empty" id="oksp13-s10" data-id="s10" data-lane="2" data-tags="" data-notes="0" data-search="session 10 opengovernment grenzüberschreitend" data-pad="" style="grid-row:4;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 10</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: OpenGovernment Grenzüberschreitend öffnen</button><div class="oksp-part"><h4 class="oksp-title">OpenGovernment Grenzüberschreitend</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp13-s11" data-id="s11" data-lane="3" data-tags="" data-notes="1" data-search="session 11 bauvorhaben und bürgerbeteiligung peter thüns barcamp in wuppertal, 9.11.2013, session 3, protokoll peter thüns 14.12.2013
+
+bauvorhaben zur stadtentwicklung und bürgerbeteiligung
+
+1.     bauen in stadt und land
+-       formal und rechtlich alles richtig, aber ...
+
+private und öffentliche bauvorhaben unterliegen einem streng formalisierten abwicklungs- und genehmigungsverfahren. so müssen z.b. bauvorhaben den von den rechtsträgern erlassenen flächennutzungs- und bebauungsplänen genügen. die dort festgelegten rahmenbedingungen sind einzuhalten (z.b. naturschutz, immissionen/emissionen usw.). bei planungsverfahren mit öffentlichem interesse ist eine offenlegung der baumaßnahme ab einer bestimmten entwicklungsstufe zwingend vorgeschrieben (à planfeststellungsverfahren).
+die pläne (à genehmigungsplanung) zum bauvorhaben müssen öffentlich bekannt gemacht und für den bürger zugänglich ausgelegt werden. bürger und interessensvertreter haben dann die möglichkeit, während einer bestimmten zeitspanne einwendungen gegen das vorhaben bei der zuständigen genehmigungsbehörde einzureichen. die einwendungen müssen vom bauträger schlüssig beantwortet werden. es wird dann behördlich geprüft, ob änderungen im geplanten vorhaben vorgenommen werden müssen. die betreuung und organisation des verfahrens zur baugenehmigung obliegt einer zentralen öffentlichen verwaltungsstelle (z.b. stadt/ abt. nn).
+
+bekannte bauverfahren aus neuerer zeit, bei denen das vorgeschriebene rechtliche verfahren zwar formal von den aktiven akteuren eingehalten wurde, dann jedoch zu großen widerständen in der zivilgesellschaft führten, sind z.b.: co-pipeline der fa. bayer, neues kohlekraftwerk in datteln, umbaumaßnahmen döppersberg in wuppertal, kaisermeile wupp-vohwinkel, erweiterung des kalkabbaus in wupp-vohwinkel,  umbau bahnhof stuttgart 21, umbau der city arkaden in wuppertal.
+in den darauf folgenden zivilgesellschaftlichen komplex-dynamischen konfliktsituationen wird die dialogfähigkeit aller akteure auf eine harte probe gestellt. vielfach ist zu beobachten, dass im dialogprozess viele akteure - aus den verschiedensten gründen-  überfordert sind und im konfliktlösungsprozess z.t. gravierende fehler machen, die dann oft  hohe zusätzliche kosten verursachen (à z.b. gutachterstreit, baustopp, rechtsstreit, plan b ). oft wird dabei das vertrauensverhältnis  zwischen den akteuren langfristig und nachhaltig gestört, was die konfliktlösung weiter erschwert (àkostenintensiver teufelskreis).
+
+... was läuft hier also nicht richtig ?
+
+2. komplexität und dynamik, die neue herausforderung
+-       kollektive intelligenz, verteilte verantwortlichkeiten, kollektives lernen
+
+die komplexität und dynamik gesellschaftlicher aufgaben nimmt rapide zu. diese wachsenden komplexen herausforderungen brauchen neue dialogkonzepte für den zivilgesellschaftlichen diskurs in einer stadt. das festhalten an tradierten lösungsverfahren ist systemisch betrachtet zwar verständlich, aber sie sind vielfach nicht mehr zielführend, zunehmend ungeeigneter und sogar kontraproduktiv. in diesem kontext sind zukünftige und nachhaltige gesellschaftliche lösungen zur stadtentwicklung nicht mehr von einzelnen experten oder speziellen interessensgruppen zu erwarten (diese sind damit schlichtweg überfordert), sondern vermehrt von zivilgesellschaftlich vernetzten akteuren, die den fachlich- gesellschaftlichen diskurs im kooperativen miteinander partnerschaftlich führen. zur lösung komplexer städtischer aufgaben geht es also vermehrt darum, die kollektive intelligenz einer stadt mit ihrer vielfalt und potenzialität, zu entwickeln  und zur lösung zu nutzen. die kollektive intelligenz  einer stadt wird von den kompetenzen aller akteure der stadtgesellschaft  gebildet. sie ist die grundlage innovativer gesellschaftlicher ideen und bildet das stadt–zukunftspotential in einer globalisierten welt.
+
+um das zu erreichen, ist es wichtig, städtisch-gesellschaftliche entwicklungsprozesse transparent und im partnerschaftlichen miteinander zu gestalten, zu führen und zu kultivieren. hierbei geht es auch um die bildung eines auf nachhaltigkeit ausgerichteten gesellschafts- und menschenbildes und einer neu angepassten verantwortungskultur. in diesen lernprozess sind alle akteure der stadtgesellschaft einzubeziehen (bürger, politik, unternehmen, verwaltung, interessensvertreter etc.). sie sind im besonderen maße gefordert, ihre dialogfähigkeit im rahmen verteilter verantwortlichkeiten zu entwickeln und aufeinander abzustimmen.
+
+3. komplexität und dynamik in der bauprojektabwicklung
+-       handlungsrahmen und handlungsfelder (kl. einführung)
+
+in der regel erfolgt das projektmanagement von bauvorhaben im rahmen eines phasenmodells. dieses bei bauvorhaben in anwendung kommende modell ist das hoai*-phasenmodell. es gliedert bauvorhaben in 9 aufeinander aufbauende leistungsphasen (lph 1-9). fasst man es in gröbere module zusammen, sind dies: lph 0-1 gundlagenermittlung (projektvorbereitung), lph 2-4 planung zur genehmigung (genehmigungsplanung), lph 5-7 planung für die auftragsvergabe (vergabeplanung), lph 8  bauausführung, lph 9 bauabschluss.
+
+wird eine der 9 phasen nicht sorgfältig geplant und abgeschlossen, kann es zu schwerwiegenden störungen in der darauf folgenden phase kommen. jede leistungsphase benötigt daher ihre eigene risikobetrachtung, –prävention und planung. ist man in der phasenbezogenen risikobetrachtung / planung nicht sorgfältig, so potenzieren sich die stör- und risikofolgewirkungen in die nachfolgenden phasen.
+es ist also sehr wichtig, störungen und die damit verbundenen risiken rechtzeitig zu erkennen und präventive lösungs- sowie handlungsstrategien zu entwickeln (à phasenbezogenes risikomanagement). planänderungen und störungen im laufenden bauverfahren sind jedoch gängige praxis und müssen daher über ein stringentes zielorientiertes projektmanagement geführt und minimiert werden.
+
+so führt z.b. ein unzureichend realisierter bürgerbeteiligungsprozess in der grundlagenermittlung (lph 0-1) zu gravierenden kostensteigerungen in späteren phasen durch die wachsenden bürgerproteste. auch spätere planänderungen z.b. in der phase der konkreten bauumsetzung (lph8)  durch z.b. veränderte politische willensentscheidungen, können zu gravierenden kostenauswirkungen führen, die die veranschlagte bausumme bei weitem übersteigen kann.
+
+die beeinflussbarkeit der baukosten sinkt mit fortschreiten der einzelnen leistungsphasen gravierend, während die tatsächliche baukostenentwicklung ab der leistungsphase 7, durch die vergabe von bauausführungsaufträgen, deutlich wächst. aus diesem „natürlichen“ ablauf wird deutlich, dass planungsfehler und unbeachtete risiken am anfang zu hohen korrekturkosten in den nachfolgenden phasen und damit zur erhöhung der tatsächlichen baugesamtsumme führen. hier schließt sich der kreis zum vorhergehenden thema „komplexität und dynamik, die neue herausforderung“.
+
+ * hoai = honorarordnung für architekten und ingenieure
+
+4. kollaboration in vernetzten systemen (diskussion)
+-       eine herausforderung für alle akteure und betroffene
+
+das lösen komplexer gesellschaftlicher aufgaben in einer vernetzten städtischen zivilgesellschaft stellt alle akteure einer stadtgesellschaft vor persönliche und kollektive herausforderungen. historisch eingeübte dialog- und lösungsprozesse stoßen hier vielfach an ihre grenzen, weil sie auf früheren grundlagen, rahmenbedingungen und annahmen entwickelt wurden.
+
+heute jedoch haben wir globale zusammenhänge und vernetzte städtische betroffenheiten im rahmen gesellschaftlicher zukunftsaufgaben kollektiv zu lösen. hierfür sind tragfähige grundlagen im rahmen individueller und kollektiver lernprozesse in einer vernetzten stadtgesellschaft zu entwickeln, einzuüben und zu kultivieren.
+dazu gehören auch zukunftsweisende zielvorgaben zur stadtentwicklung und welches gesellschaftliche selbstverständnis, welches menschenbild und welche wertevorstellung zukünftig in der stadt kultivieren werden sollen ?
+
+für alle akteure können daher bauprojekte zur stadtentwicklung als prüfung und trainingsfeld zugleich genutzt werden. im gesellschaftlichen verbund, mit verteilten verantwortlichkeiten und nutzung der vielfalt gesellschaftlicher kompetenzen, können hier die notwendigen individuellen und kollektiven lernprozesse auf der grundlage gemeinsamer wertevorstellungen kultiviert werden und die gesellschaftliche dialogfähigkeit erprobt und entwickelt werden.
+
+also: bauprojekte als eine große gesellschaftliche chance für eine nachhaltige stadtentwicklung.
+
+für fragen stehe ich gerne zur verfügung
+peter thüns, 14.12.2013
+[kontaktangabe entfernt]" data-pad="https://unserpad.de/p/OKNRW_Bauvorhaben_und_Bürgerbeteiligung" style="grid-row:4;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 11</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum C</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 11: Bauvorhaben und Bürgerbeteiligung öffnen</button><div class="oksp-part"><h4 class="oksp-title">Bauvorhaben und Bürgerbeteiligung</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Peter Thüns</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">BarCamp in Wuppertal, 9.11.2013, Session 3, Protokoll Peter Thüns 14.12.2013
+
+Bauvorhaben zur Stadtentwicklung und Bürgerbeteiligung
+
+1.     Bauen in Stadt und Land
+-       Formal und rechtlich alles richtig, aber ...
+
+Private und öffentliche Bauvorhaben unterliegen einem streng formalisierten Abwicklungs- und Genehmigungsverfahren. So müssen z.B. Bauvorhaben den von den Rechtsträgern erlassenen Flächennutzungs- und Bebauungsplänen genügen. Die dort festgelegten Rahmenbedingungen sind einzuhalten (z.B. Naturschutz, Immissionen/Emissionen usw.). Bei Planungsverfahren mit öffentlichem Interesse ist eine Offenlegung der Baumaßnahme ab einer bestimmten Entwicklungsstufe zwingend vorgeschrieben (à Planfeststellungsverfahren).
+Die Pläne (à Genehmigungsplanung) zum Bauvorhaben müssen öffentlich bekannt gemacht und für den Bürger zugänglich ausgelegt werden. Bürger und Interessensvertreter haben dann die Möglichkeit, während einer bestimmten Zeitspanne Einwendungen gegen das Vorhaben bei der zuständigen Genehmigungsbehörde einzureichen. Die Einwendungen müssen vom Bauträger schlüssig beantwortet werden. Es wird dann behördlich geprüft, ob Änderungen im geplanten Vorhaben vorgenommen werden müssen. Die Betreuung und Organisation des Verfahrens zur Baugenehmigung obliegt einer zentralen öffentlichen Verwaltungsstelle (z.B. Stadt/ Abt. NN).
+
+Bekannte Bauverfahren aus neuerer Zeit, bei denen das vorgeschriebene rechtliche Verfahren zwar formal von den aktiven Akteuren eingehalten wurde, dann jedoch zu großen Widerständen in der Zivilgesellschaft führten, sind z.B.: CO-Pipeline der Fa. Bayer, Neues Kohlekraftwerk in Datteln, Umbaumaßnahmen Döppersberg in Wuppertal, Kaisermeile Wupp-Vohwinkel, Erweiterung des Kalkabbaus in Wupp-Vohwinkel,  Umbau Bahnhof Stuttgart 21, Umbau der City Arkaden in Wuppertal.
+In den darauf folgenden zivilgesellschaftlichen komplex-dynamischen Konfliktsituationen wird die Dialogfähigkeit aller Akteure auf eine harte Probe gestellt. Vielfach ist zu beobachten, dass im Dialogprozess viele Akteure - aus den verschiedensten Gründen-  überfordert sind und im Konfliktlösungsprozess z.T. gravierende Fehler machen, die dann oft  hohe zusätzliche Kosten verursachen (à z.B. Gutachterstreit, Baustopp, Rechtsstreit, Plan B ). Oft wird dabei das Vertrauensverhältnis  zwischen den Akteuren langfristig und nachhaltig gestört, was die Konfliktlösung weiter erschwert (àkostenintensiver Teufelskreis).
+
+... Was läuft hier also nicht richtig ?
+
+2. Komplexität und Dynamik, die neue Herausforderung
+-       Kollektive Intelligenz, verteilte Verantwortlichkeiten, kollektives Lernen
+
+Die Komplexität und Dynamik gesellschaftlicher Aufgaben nimmt rapide zu. Diese wachsenden komplexen Herausforderungen brauchen neue Dialogkonzepte für den zivilgesellschaftlichen Diskurs in einer Stadt. Das Festhalten an tradierten Lösungsverfahren ist systemisch betrachtet zwar verständlich, aber sie sind vielfach nicht mehr zielführend, zunehmend ungeeigneter und sogar kontraproduktiv. In diesem Kontext sind zukünftige und nachhaltige gesellschaftliche Lösungen zur Stadtentwicklung nicht mehr von einzelnen Experten oder speziellen Interessensgruppen zu erwarten (diese sind damit schlichtweg überfordert), sondern vermehrt von zivilgesellschaftlich vernetzten Akteuren, die den fachlich- gesellschaftlichen Diskurs im kooperativen Miteinander partnerschaftlich führen. Zur Lösung komplexer städtischer Aufgaben geht es also vermehrt darum, die kollektive Intelligenz einer Stadt mit ihrer Vielfalt und Potenzialität, zu entwickeln  und zur Lösung zu nutzen. Die kollektive Intelligenz  einer Stadt wird von den Kompetenzen aller Akteure der Stadtgesellschaft  gebildet. Sie ist die Grundlage innovativer gesellschaftlicher Ideen und bildet das Stadt–Zukunftspotential in einer globalisierten Welt.
+
+Um das zu erreichen, ist es wichtig, städtisch-gesellschaftliche Entwicklungsprozesse transparent und im partnerschaftlichen Miteinander zu gestalten, zu führen und zu kultivieren. Hierbei geht es auch um die Bildung eines auf Nachhaltigkeit ausgerichteten Gesellschafts- und Menschenbildes und einer neu angepassten Verantwortungskultur. In diesen Lernprozess sind alle Akteure der Stadtgesellschaft einzubeziehen (Bürger, Politik, Unternehmen, Verwaltung, Interessensvertreter etc.). Sie sind im besonderen Maße gefordert, ihre Dialogfähigkeit im Rahmen verteilter Verantwortlichkeiten zu entwickeln und aufeinander abzustimmen.
+
+3. Komplexität und Dynamik in der Bauprojektabwicklung
+-       Handlungsrahmen und Handlungsfelder (kl. Einführung)
+
+In der Regel erfolgt das Projektmanagement von Bauvorhaben im Rahmen eines Phasenmodells. Dieses bei Bauvorhaben in Anwendung kommende Modell ist das HOAI*-Phasenmodell. Es gliedert Bauvorhaben in 9 aufeinander aufbauende Leistungsphasen (Lph 1-9). Fasst man es in gröbere Module zusammen, sind dies: Lph 0-1 Gundlagenermittlung (Projektvorbereitung), Lph 2-4 Planung zur Genehmigung (Genehmigungsplanung), Lph 5-7 Planung für die Auftragsvergabe (Vergabeplanung), Lph 8  Bauausführung, Lph 9 Bauabschluss.
+
+Wird eine der 9 Phasen nicht sorgfältig geplant und abgeschlossen, kann es zu schwerwiegenden Störungen in der darauf folgenden Phase kommen. Jede Leistungsphase benötigt daher ihre eigene Risikobetrachtung, –prävention und Planung. Ist man in der phasenbezogenen Risikobetrachtung / Planung nicht sorgfältig, so potenzieren sich die Stör- und Risikofolgewirkungen in die nachfolgenden Phasen.
+Es ist also sehr wichtig, Störungen und die damit verbundenen Risiken rechtzeitig zu erkennen und präventive Lösungs- sowie Handlungsstrategien zu entwickeln (à phasenbezogenes Risikomanagement). Planänderungen und Störungen im laufenden Bauverfahren sind jedoch gängige Praxis und müssen daher über ein stringentes zielorientiertes Projektmanagement geführt und minimiert werden.
+
+So führt z.B. ein unzureichend realisierter Bürgerbeteiligungsprozess in der Grundlagenermittlung (LPh 0-1) zu gravierenden Kostensteigerungen in späteren Phasen durch die wachsenden Bürgerproteste. Auch spätere Planänderungen z.B. in der Phase der konkreten Bauumsetzung (Lph8)  durch z.B. veränderte politische Willensentscheidungen, können zu gravierenden Kostenauswirkungen führen, die die veranschlagte Bausumme bei Weitem übersteigen kann.
+
+Die Beeinflussbarkeit der Baukosten sinkt mit Fortschreiten der einzelnen Leistungsphasen gravierend, während die tatsächliche Baukostenentwicklung ab der Leistungsphase 7, durch die Vergabe von Bauausführungsaufträgen, deutlich wächst. Aus diesem „natürlichen“ Ablauf wird deutlich, dass Planungsfehler und unbeachtete Risiken am Anfang zu hohen Korrekturkosten in den nachfolgenden Phasen und damit zur Erhöhung der tatsächlichen Baugesamtsumme führen. Hier schließt sich der Kreis zum vorhergehenden Thema „Komplexität und Dynamik, die neue Herausforderung“.
+
+ * HOAI = Honorarordnung für Architekten und Ingenieure
+
+4. Kollaboration in vernetzten Systemen (Diskussion)
+-       eine Herausforderung für alle Akteure und Betroffene
+
+Das Lösen komplexer gesellschaftlicher Aufgaben in einer vernetzten städtischen Zivilgesellschaft stellt alle Akteure einer Stadtgesellschaft vor persönliche und kollektive Herausforderungen. Historisch eingeübte Dialog- und Lösungsprozesse stoßen hier vielfach an ihre Grenzen, weil sie auf früheren Grundlagen, Rahmenbedingungen und Annahmen entwickelt wurden.
+
+Heute jedoch haben wir globale Zusammenhänge und vernetzte städtische Betroffenheiten im Rahmen gesellschaftlicher Zukunftsaufgaben kollektiv zu lösen. Hierfür sind tragfähige Grundlagen im Rahmen individueller und kollektiver Lernprozesse in einer vernetzten Stadtgesellschaft zu entwickeln, einzuüben und zu kultivieren.
+Dazu gehören auch zukunftsweisende Zielvorgaben zur Stadtentwicklung und welches gesellschaftliche Selbstverständnis, welches Menschenbild und welche Wertevorstellung zukünftig in der Stadt kultivieren werden sollen ?
+
+Für alle Akteure können daher Bauprojekte zur Stadtentwicklung als Prüfung und Trainingsfeld zugleich genutzt werden. Im gesellschaftlichen Verbund, mit verteilten Verantwortlichkeiten und Nutzung der Vielfalt gesellschaftlicher Kompetenzen, können hier die notwendigen individuellen und kollektiven Lernprozesse auf der Grundlage gemeinsamer Wertevorstellungen kultiviert werden und die gesellschaftliche Dialogfähigkeit erprobt und entwickelt werden.
+
+Also: Bauprojekte als eine große gesellschaftliche Chance für eine nachhaltige Stadtentwicklung.
+
+Für Fragen stehe ich gerne zur Verfügung
+Peter Thüns, 14.12.2013
+[Kontaktangabe entfernt]</div></details></article><article class="oksp-card" id="oksp13-s12" data-id="s12" data-lane="4" data-tags="" data-notes="1" data-search="session 12 opendata und politische prozesse wie kommunizieren initiativen mit der politik, wie vernetzt ist man? sessiontitel: &quot;open data und politische prozesse -wie kommunizieren initiativen mit der politik, wie vernetzt ist man?&quot;
+
+worum ging es?
+die grundidee der session war ein erfahrungsaustausch und die möglichkeit sich gegenseitig anregungen zu geben.
+es waren viele initiativen vertreten, u.a. das stadtwiki wuppertal, und &quot;demokratie wagen&quot; aus gütersloh
+
+[name entfernt] hat in ihrem blog auch über die session berichtet:
+http://blickpunkt-gt.blogspot.de/2013/11/iii-offene-kommunennrw-barcamp-3teil.html" data-pad="https://unserpad.de/p/OKNRW_OpenData_und_politische_Prozesse" style="grid-row:4;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 12</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum D</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 12: OpenData und politische Prozesse öffnen</button><div class="oksp-part"><h4 class="oksp-title">OpenData und politische Prozesse</h4><p class="oksp-sub">Wie kommunizieren Initiativen mit der Politik, wie vernetzt ist man?</p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Sessiontitel: &quot;Open Data und politische Prozesse -wie kommunizieren Initiativen mit der Politik, wie vernetzt ist man?&quot;
+
+Worum ging es?
+Die Grundidee der Session war ein Erfahrungsaustausch und die Möglichkeit sich gegenseitig Anregungen zu geben.
+Es waren viele Initiativen vertreten, u.a. das StadtWiki Wuppertal, und &quot;Demokratie wagen&quot; aus Gütersloh
+
+[Name entfernt] hat in ihrem Blog auch über die Session berichtet:
+<a href="http://blickpunkt-gt.blogspot.de/2013/11/iii-offene-kommunennrw-barcamp-3teil.html" target="_blank" rel="noopener">http://blickpunkt-gt.blogspot.de/2013/11/iii-offene-kommunennrw-barcamp-3teil.html</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp13-slot-1500"><h3 class="oksp-slot-h" id="oksp13-slot-1500" style="grid-row:5;grid-column:1"><span>15:00</span><small>Uhr</small></h3><article class="oksp-card" id="oksp13-s13" data-id="s13" data-lane="1" data-tags="" data-notes="1" data-search="session 13 was können kommunen von openstreetmap lernen? schon mal der link zu den folien
+https://www.dropbox.com/s/utrx57qggtr7e9l/was_können_komunen_lernen.pdf
+
+http://blog.openstreetmap.org/" data-pad="https://unserpad.de/p/OKNRW_Kommunen_und_OpenStreetMap" style="grid-row:5;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 13</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 13: Was können Kommunen von OpenStreetMap lernen? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Was können Kommunen von OpenStreetMap lernen?</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">schon mal der Link zu den Folien
+<a href="https://www.dropbox.com/s/utrx57qggtr7e9l/was_können_komunen_lernen.pdf" target="_blank" rel="noopener">https://www.dropbox.com/s/utrx57qggtr7e9l/was_können_komunen_lernen.pdf</a>
+
+<a href="http://blog.openstreetmap.org/" target="_blank" rel="noopener">http://blog.openstreetmap.org/</a></div></details></article><article class="oksp-card" id="oksp13-s14" data-id="s14" data-lane="2" data-tags="" data-notes="1" data-search="session 14 stadtwiki als dialogplattform für bürgerinnen, verwaltung, politik und wirtschaft stadtwiki wuppertal - oknrw2013
+
+bestehende projekte
+
+    gesellschaft zur förerung von stadtwikis http://www.stadtwiki.info/
+
+ - köln www.koelnwiki.de
+- stadtwiki karlsruhe http://ka.stadtwiki.net/hauptseite
+- bergisches wiki http://www.bergisches-wiki.de/index.php/wuppertal
+http://www.hueckipedia.de/index.php?title=hauptseite
+
+stadtwikis werden notwendig, da wikipedia an sich nur relevante große themen aufnimmt. regionale interessen und wissensbestände, können dann nur in regionalwikis untergebracht werden. wikis können rein dokumentierend oder auch jounrnalistisch tätig sein.
+
+wuppertal
+
+- märz 2013 arbeitskreis zur vorbereitung eines stadtwikis
+- derzeit drei parallele stadtwiki wuppertal sotwares
+- stadtwiki soll informationen und themen im stadtgebiet sammeln und einen dialog schaffen. austausch von ressourcen.
+- idee in wuppertal weit über den normalen gebrauch hinaus gedacht. diskussionen sollen sich auch im wiki widerspiegeln.
+- stadtwiki crew moderiert objektive übersichtsseiten, unter den sich dann die möglicherweise subjektiven gruppen seiten untergliedern." data-pad="https://unserpad.de/p/WuppertalWikiOKNRW2013" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 14</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum B</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 14: StadtWiki als Dialogplattform für BürgerInnen, Verwaltung, Politik und Wirtschaft öffnen</button><div class="oksp-part"><h4 class="oksp-title">StadtWiki als Dialogplattform für BürgerInnen, Verwaltung, Politik und Wirtschaft</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Stadtwiki Wuppertal - OKNRW2013
+
+Bestehende Projekte
+
+    Gesellschaft zur Förerung von Stadtwikis <a href="http://www.stadtwiki.info/" target="_blank" rel="noopener">http://www.stadtwiki.info/</a>
+
+ - Köln www.koelnwiki.de
+- Stadtwiki Karlsruhe <a href="http://ka.stadtwiki.net/Hauptseite" target="_blank" rel="noopener">http://ka.stadtwiki.net/Hauptseite</a>
+- Bergisches Wiki <a href="http://www.bergisches-wiki.de/index.php/Wuppertal" target="_blank" rel="noopener">http://www.bergisches-wiki.de/index.php/Wuppertal</a>
+<a href="http://www.hueckipedia.de/index.php?title=Hauptseite" target="_blank" rel="noopener">http://www.hueckipedia.de/index.php?title=Hauptseite</a>
+
+Stadtwikis werden notwendig, da Wikipedia an sich nur relevante große Themen aufnimmt. Regionale Interessen und Wissensbestände, können dann nur in Regionalwikis untergebracht werden. Wikis können rein dokumentierend oder auch jounrnalistisch tätig sein.
+
+Wuppertal
+
+- März 2013 Arbeitskreis zur Vorbereitung eines Stadtwikis
+- derzeit drei parallele Stadtwiki WUppertal Sotwares
+- Stadtwiki soll Informationen und Themen im Stadtgebiet sammeln und einen Dialog schaffen. Austausch von Ressourcen.
+- Idee in Wuppertal weit über den normalen Gebrauch hinaus gedacht. Diskussionen sollen sich auch im Wiki widerspiegeln.
+- Stadtwiki Crew moderiert objektive Übersichtsseiten, unter den sich dann die möglicherweise subjektiven Gruppen Seiten untergliedern.</div></details></article><article class="oksp-card oksp-card--empty" id="oksp13-s15" data-id="s15" data-lane="3" data-tags="" data-notes="0" data-search="session 15 wie schafft man vertrauen zwischen verwaltung &amp; bürger" data-pad="" style="grid-row:5;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 15</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum C</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 15: Wie schafft man Vertrauen zwischen Verwaltung &amp; Bürger öffnen</button><div class="oksp-part"><h4 class="oksp-title">Wie schafft man Vertrauen zwischen Verwaltung &amp; Bürger</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card oksp-card--empty" id="oksp13-s16" data-id="s16" data-lane="4" data-tags="" data-notes="0" data-search="session 16 gemeinschaftsgärten, geschenkboxen" data-pad="" style="grid-row:5;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 16</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum D</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 16: Gemeinschaftsgärten, Geschenkboxen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Gemeinschaftsgärten, Geschenkboxen</h4></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article></section>
+<section class="oksp-slot" aria-labelledby="oksp13-slot-1600"><h3 class="oksp-slot-h" id="oksp13-slot-1600" style="grid-row:6;grid-column:1"><span>16:00</span><small>Uhr</small></h3><article class="oksp-card oksp-card--plenum" id="oksp13-s17" data-id="s17" data-lane="0" data-tags="" data-notes="1" data-search="session 17 plenums- und abschlussdiskussion was wünschen wir uns vom land nrw, um open government in den kommunen voranzubringen? in der gemeinsamen schlussrunde von offene kommunen.nrw 2013 haben wir zusammengetragen, was wir uns von der landesregierung wünschen, um open government in den kommunen voranzubringen:
+1.gesetzliche regelungen, die bürgern direkte mitentscheidung mittels verschiedener, problemgerechter verfahren sichert.
+2.ein transparenzgesetz, das kommunen verpflichtet, kommunale informationsfreiheitssatzungen nach bestimmten rahmenvorgaben zu erarbeiten.
+3.ein nrw-kompetenzzentrum open government als dienstleiter für kommunen, die aufbereitung von best practices, eine datensammlung, trainingsangebote
+4.ein jährliches open government-festival, um die community zusammenzuführen und wachsen zu lassen.
+5.kommunale partizipationsbeauftragte zwingend vorschreiben, ausbilden und (teilweise) bezahlen.
+6.verfahren zur gemeinwohlprüfung vor kommunalen investitionsentscheidungen
+7.ein permanent offenes internetforum zu open government als diskussionsforum und kontaktbörse; die einrichtung kommunaler seiten
+8.förderung von bürgergenossenschaften; rekommunalisierung mit bürgerbeteiligungsmodellen
+9.finanzierung von on- und offline bürgerbildung, z.b. zum thema haushalt. landeszentrale für politische bildung soll ein budget für die unterstützung von dezentralen bildungsveranstaltungen in den kommunen und regionen zum thema open government bereitstellen. nicht nur die kommunen selbst, sondern auch bürgerinitiativen und vereine sollen unterstützung für ihre opengovernment-bildungsveranstaltungen erhalten. ziel ist die stärkung der kommunalen demokratie.
+10.trainingsangebote „wie macht man gute bürgerbeteiligung?“
+11.evaluationsverfahren zum stand des open government in den kommunen etablieren
+12.open government wiki einrichten
+13.jährlichen open government-report erstellen
+14.land soll sein open government-konzept breit – nicht nur der fachöffentlichkeit– vorstellen und diskutieren.
+15.das open government-konzept muss offene schnittstellen bieten, so dass sich zivilgesellschaftliche akteure jederzeit in den entwicklungsprozess einklinken können.
+ 16. es müssen klare open data-schnittstellen definiert werden.
+ 17. thematische opengovernment-wettbewerbe, z.b. zu energie, gesundheit, bildung etc. durchführen.
+ 18. freie nutzungsrechte für sämtliche – nicht personenbezogene – daten der öffentlichen hand.
+ 19. open government-ansprechpartner/fürsprecher in der landesregierung
+ 20. open government muss ein fortlaufender, ständig die möglichkeit zur weiterentwicklung bietender, prozess sein.
+ 21. open government erfordert interdisziplinarität und ressortübergreifendes denken und handeln
+ 22. die zivilgesellschaftlichen akteure und insbesondere die bürgerinnen und bürger in den kommunen müssen als die treiber der demokratischen erneuerung, die die landesregierung mit der open government-initiative verfolgt, erkannt und gefördert werden. die stärkung der bürgerschaftlichen selbstorganisationskräfte ist – angesichts des fortschreitenden vertrauensverlusts in die problemlösungsfähigkeit von parteien und staatlichen institutionen – dringend geboten.
+
+die open.nrw-strategie der landesregierung, verabschiedet im kabinett im mai 2014, findet man hier http://www.nrw.de/opennrw/opennrw-1/open-nrw-strategie.html" data-pad="https://oknrw.de/wunschliste-was-sollte-nrw-fuer-open-government-in-den-kommunen-tun/" data-padtext="Wunschliste auf oknrw.de öffnen" style="grid-row:6;grid-column:2 / -1"><div class="oksp-meta"><span class="oksp-num">Session 17</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Plenum</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>16:00 Uhr</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 17: Plenums- und Abschlussdiskussion öffnen</button><div class="oksp-part"><h4 class="oksp-title">Plenums- und Abschlussdiskussion</h4><p class="oksp-sub">Was wünschen wir uns vom Land NRW, um Open Government in den Kommunen voranzubringen?</p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">In der gemeinsamen Schlussrunde von Offene Kommunen.NRW 2013 haben wir zusammengetragen, was wir uns von der Landesregierung wünschen, um Open Government in den Kommunen voranzubringen:
+1.Gesetzliche Regelungen, die Bürgern direkte Mitentscheidung mittels verschiedener, problemgerechter Verfahren sichert.
+2.Ein Transparenzgesetz, das Kommunen verpflichtet, kommunale Informationsfreiheitssatzungen nach bestimmten Rahmenvorgaben zu erarbeiten.
+3.Ein NRW-Kompetenzzentrum Open Government als Dienstleiter für Kommunen, die Aufbereitung von Best Practices, eine Datensammlung, Trainingsangebote
+4.Ein jährliches Open Government-Festival, um die Community zusammenzuführen und wachsen zu lassen.
+5.Kommunale Partizipationsbeauftragte zwingend vorschreiben, ausbilden und (teilweise) bezahlen.
+6.Verfahren zur Gemeinwohlprüfung vor kommunalen Investitionsentscheidungen
+7.Ein permanent offenes Internetforum zu Open Government als Diskussionsforum und Kontaktbörse; die Einrichtung kommunaler Seiten
+8.Förderung von Bürgergenossenschaften; Rekommunalisierung mit Bürgerbeteiligungsmodellen
+9.Finanzierung von on- und offline Bürgerbildung, z.B. zum Thema Haushalt. Landeszentrale für politische Bildung soll ein Budget für die Unterstützung von dezentralen Bildungsveranstaltungen in den Kommunen und Regionen zum Thema Open Government bereitstellen. Nicht nur die Kommunen selbst, sondern auch Bürgerinitiativen und Vereine sollen Unterstützung für ihre OpenGovernment-Bildungsveranstaltungen erhalten. Ziel ist die Stärkung der kommunalen Demokratie.
+10.Trainingsangebote „Wie macht man gute Bürgerbeteiligung?“
+11.Evaluationsverfahren zum Stand des Open Government in den Kommunen etablieren
+12.Open Government Wiki einrichten
+13.Jährlichen Open Government-Report erstellen
+14.Land soll sein Open Government-Konzept breit – nicht nur der Fachöffentlichkeit– vorstellen und diskutieren.
+15.Das Open Government-Konzept muss offene Schnittstellen bieten, so dass sich zivilgesellschaftliche Akteure jederzeit in den Entwicklungsprozess einklinken können.
+ 16. Es müssen klare Open Data-Schnittstellen definiert werden.
+ 17. Thematische OpenGovernment-Wettbewerbe, z.B. zu Energie, Gesundheit, Bildung etc. durchführen.
+ 18. Freie Nutzungsrechte für sämtliche – nicht personenbezogene – Daten der öffentlichen Hand.
+ 19. Open Government-Ansprechpartner/Fürsprecher in der Landesregierung
+ 20. Open Government muss ein fortlaufender, ständig die Möglichkeit zur Weiterentwicklung bietender, Prozess sein.
+ 21. Open Government erfordert Interdisziplinarität und ressortübergreifendes Denken und Handeln
+ 22. Die zivilgesellschaftlichen Akteure und insbesondere die Bürgerinnen und Bürger in den Kommunen müssen als die Treiber der demokratischen Erneuerung, die die Landesregierung mit der Open Government-Initiative verfolgt, erkannt und gefördert werden. Die Stärkung der bürgerschaftlichen Selbstorganisationskräfte ist – angesichts des fortschreitenden Vertrauensverlusts in die Problemlösungsfähigkeit von Parteien und staatlichen Institutionen – dringend geboten.
+
+Die Open.NRW-Strategie der Landesregierung, verabschiedet im Kabinett im Mai 2014, findet man hier <a href="http://www.nrw.de/opennrw/opennrw-1/open-nrw-strategie.html" target="_blank" rel="noopener">http://www.nrw.de/opennrw/opennrw-1/open-nrw-strategie.html</a></div></details></article></section>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp13-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp13');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp13-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp13-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    if(mt)mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp13-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp13-s5 */
+    if(/^#oksp13-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

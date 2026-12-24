@@ -1,0 +1,21 @@
+Beschreibung
+
+Freie Software ist von jetzt an Standard in Dortmund!
+
+Der Dortmunder Rat hat Digitalisierung im sog. "Memorandum Digitalisierung 2020
+bis 2025" zu einer politischen Führungsaufgabe erklärt. In diesem Zuge wurden
+am 11.02.2021 zwei zentrale Beschlüsse für Freie Software gefasst:
+
+    "Wo möglich Nutzung von Open Source Software."
+
+    "Von der Verwaltung entwickelte oder zur Entwicklung beauftragte Software
+    wird der Allgemeinheit zur Verfügung gestellt."
+
+In dieser Session gibt es Einblick und Ausblick zur Perspektive von Freier
+Software in Kommunalverwaltungen.
+
+Dokumentation der Session
+
+Kollaborative Mitschrift:
+
+- ....

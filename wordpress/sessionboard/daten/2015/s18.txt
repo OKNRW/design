@@ -1,0 +1,22 @@
+Protokol: [Name entfernt]
+
+- Was ist agile Projektentwicklung?
+- In der Softwareentwicklung:
+- SCRUM
+- Frage nach dem Ziel
+- inspect and adept
+- alle zwei Wochen wird der Kunde um Feedback gebeten
+- iterativer Prozess, Annäherung an das Ziel
+- Transparenz
+- Arbeitspakete werden in Sprints verpackt
+- Anspruchssteller sind schwierig unter einen Hut zu bringen
+- Priorisierung von ihnen im moderierten Prozess erarbeiten lassen
+Diskussion
+- In der Politik:
+- Alle finden sich und die eigenen Probleme wichtig
+- Verschiedene Intressengruppen und Prioritäten
+- Kaum Rückkanäle
+- Agile Lösung:
+* priorisierte Liste
+- regelmäßige Kadenz (monatlich)
+- öffentliches Feedback: Online Video

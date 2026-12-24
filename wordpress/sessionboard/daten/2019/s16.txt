@@ -1,0 +1,73 @@
+*Freie Software für Kommunen / Kommunen für freie Software
+
+Will man in Dortmund mehr sehen, braucht aber mehr Bündnispartner. Häufig gibt es Beziehungen Behörde - Unternehmen, aber keinen Austausch zwischen Kommunen.
+
+1987 - Welterschöpfungstag war Dezember
+2019 - 29.7. war dort Welterschöpfungstag weltweit, beschleunigt sich. (in .de ist das aber 3. Mai, ab da auf Pump, ökologisch gesehen).
+
+Problem dabei auch Digitalisierung - braucht viel Strom. Daher geht es um Effizienz.
+
+Daher auch die Frage: Wie gestalten wir Verwaltung. Ist kein Unternehmen wie jedes andere, manchmal ein bisschen zäh, ist aber vom Grundgedanken so angelegt.
+
+*Wie sieht Verwaltung in Dortmund aus?
+
+- extrem überaltert (35% der Belegschaft verliert man in den nächsten 10 Jahren)
+- Daher soll viel durch Digitalisierung aufgefangen werden
+- Wie erhalten wir unsere digitale Souveränität?
+
+*DIgitale Souveränität
+
+- bedeutet freie Software / Open Source ist Grundbaustein.
+- Unabhängigkeit von SW-Anbietern
+- zentral aus Bürger*innen-Perspektive.
+- Wenn ich schon alles durchdigitalisiere, dann will ich auch alle Rechte daran haben
+- als Bürger: Ich will wissen, wie meine Verwaltung die meine Daten verarbeitet
+- Man will Veränderungen auch mit anderen teilen und Synergien schaffen
+- Wenn möglich, auch bundesweites Teilen / funktionale Transparenz
+- wenn ich einmal was vergeben habe (in Partnerschaften zu Unternehmen), will ich es auch zurückholen können. Wollen es selber machen oder von einem Unternehmen an anderes Unternehmen vergeben
+- Stand derzeit: Die gesamte Infrastruktur gehört nicht der Stadt, sondern Microsoft
+
+*Freie Software in Dortmund
+
+- Wieso machen die das nicht einfach? Warum nicht LIbreOffice nehmen? Grund: Herstellereinschluss.
+- Es wurde eine Kooperation mit dem städtischen Dienstleister erstellt. Potentialanalyse
+- Sozial wächst es auch zusammen
+- Glossar erstellt, was ist freie SW, was ist Freeware.
+- Im Januar dann Ausschusssitzung dazu
+- Danach 2 Jahre Expert*innen-Anhörung
+
+*Wer macht die Strategie für Dortmund?
+
+- In Dortmund gibt es Do-FOSS, als Bürgergruppierung: https://blog.do-foss.de/organisation/masterplan-digitale-stadtverwaltung-dosys-und-do-foss-gemeinsam-in-der-ag-freie-software/
+- man ist dann auf die Verwaltung zugegangen
+- alle die Fragen in dem Bereich (siehe oben) wurden an die Verwaltung gestellt. Widersprüche wurden deutlich
+- Viele Gründe für EInsatz von nicht FOSS: Einfacher, da fertige Lösung, integriert sich gut mit dem Rest der Lösungen des Herstellers.
+
+*Kommunale Open Government Konferenz
+
+- In Zusammenarbeit mit OKNRW
+- Q1/2022
+- wahrscheinlich im Barcamp-Format
+- Nach der Konferenz Ergebnisse dann in den Rat geben
+- Soll Ansatz einer IT-Strategie werden.
+
+*Kooperationen
+
+- DOSYS (Dortmunder IT-Dienstleister)
+- FSF Europe
+- ver.di (da Akzeptanzüberlegung. Es soll mit den Personalräten geschehen)
+- OKNRW
+- Paulus-Kirche (wegen digitaler Teilhabe, da sie viel da gemacht hat)
+- Studentengruppe (FOSS AG)
+
+Diskussion
+
+- Was ist denn in München passiert, hat sich das nicht bewährt? Doch, aber war eine politische Entscheidung und viel Druck von Microsoft. Man wollte Proof of Concept verhindern.
+- Positiv-Beispiel: Schwäbisch-Hall, haben seit 10 Jahren MS abgeschafft. http://www.schwaebischhall.de/buergerstadt/rathaus/linux/migration.html
+- weiteres Positiv-Beispiel: Langenfeld (wurde da mal erwähnt)
+- Es kann sein, dass einzelne Mitarbeiter der Verwaltung aus verschiedenen Gründen gegen eine solche Änderung opponieren.
+- Was passiert, wenn Microsoft plötzlich Office und Windows als Open Source anbietet? Was ist mit Patenten, die ggf. auf Standards liegen?
+- Durch Outsourcing wurde viel Wissen in der Verwaltung vernichtet. Daher schwierig, überhaupt solche Entscheidungen treffen zu können
+- Wenn man ein servicemodell hat, würde es einem auch nicht helfen, wenn Windows Open Source ist.
+- Datenschutz-Papier zu windows 10: Datenschutz nach geltendem Recht nicht zu machen.
+- (Nachträglicher Punkt): Thema Fachanwendungen: abseits der großen Anwendungen a la Office und Mailclient gibt es viele Fachanwendungen, die man sehr gut durch OpenSource-Varianten mit offenen Standards ersetzen könnte - auch ohne nennenswerte Zusatzkosten, da es bei Fachanwendungen durchaus relevante Mengen Individualsoftware gibt, wo die Stadt einen großen Gestaltungsspielraum hat. Problem dort ist nur, dass dies langfristig mitgedacht werden muss und bereits bei der Ausschreibung festgelegt werden muss. Aktuell macht es als Entwickler aber vielmehr Arbeit, FOSS durchzusetzen, weil es beim städtischen Auftraggebern drölfmillionen Bedenken dagegen gibt. Das sorgt aber gerade bei individuellen Fachanwendungen für für die Stadt teure Lock-In-Effekte, da man durch geschlossene Software und durch fehlende Unterstützung offener Standards als Stadt nicht mehr an seine eigenen Daten drankommt. ([Name entfernt])

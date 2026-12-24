@@ -1,0 +1,64 @@
+- [Namen entfernt]
+
+Eine OD-STrategie gibt es noch nicht, soll aber erarbeitet werden.
+Ausgangspunkt 2 Nationaler Aktionsplan
+
+Bis Mai 2020 soll die OD-Strategie erarbeitet werden
+Es soll im Rahmen eInes offenen Dialtoge stattfinden, wozu hier der Anfang gemacht wurde.
+
+Knackpunkte auf kommunaler Ebene
+
+Frage: wie weit sind wir zur Zeit?
+- Es soll politischer werden
+- Datenqualität, Weiterverarbeitung im Tagesgeschäft
+  - Toilettenhäuschen-Beispiel
+  - Rohdaten sind nur der erste Schritt
+  - Prototypen
+  - Einheitliche Daten-Standards und Strukturen
+    - Metadatensubsets (ausgehend vom EU-Standard DCAT-AP)
+    - Datenlizenz DE zu Grabe tragen, da sie zur Verunsicherung führt. Vielmehr auf CC wechseln oder ähnlich
+      - DE-Lizenz erzeugt Rechtsunsicherheit
+      - Verbrauchswert von Daten kann damit erhöht werden
+      - Open by default!
+
+Frage: Wie kommt man an die Daten in vernünftiger Qualität
+
+Frage: wer kann die Formate lesen? Und wie sollen die Daten aufbereitet werden?
+
+Forderung: Es fehlt eine einheitliche Taxonomie
+
+Forderung: Die Strukturen sollten vorgegeben werden
+
+Forderung: Die Applikatonen müssen aus Zivilgesellschaft oder Wirtschaft kommen
+
+Forderung: Musterdatenkatalog für den Bund
+
+Forderung: Open By default & design: In allen Digitalisierungsprojekten sollte der Aspekt Open Data mitgedacht werden.
+
+Forderung: Auswertemöglichkeiten zur Verfügung stellen
+
+Forderung: Opendata Strategie sollte einen Kulturwandel anstoßen.
+
+Open Government Manifest NRW: www.opengovernmentmanifest.nrw
+
+Forderung: Mehr dynamische (Echtzeit-)Daten bzw. Stichtage oder feste Rhythmen für die Aktualisierung
+
+Open Data Gesetz: https://www.bmi.bund.de/DE/themen/moderne-verwaltung/open-government/open-data/open-data-node.html
+
+Forderung: Offene Standardisierungen sollten unterstützt werden (Bsp.: Wahldatenstandard)
+
+Forderung: Daten so schnell wie möglich rausgeben; dynamische Aspekte können später kommen
+
+Forderung: Zusammenführung/Weiterverarbeitung von Datensätzen vereinfachen
+
+Forderung: Vorlauf beim 3. Nationalen Open Government Partnership Aktionsplan erhöhen und mehr Partner/Teilnehmer ansprechen/einbeziehen — bessere Kolaboration
+
+Forderung: Einkaufsdaten öffnen (Beschaffung und Vergabe auf allen Ebenen)
+
+Forderung: Bei technischen Systemen in Ausschreibungen ebenfalls open by default vorraussetzen
+
+Forderung: Register europaweit modernisieren/validieren
+
+Forderung: Zivilgesellschaftlich getriebene Daten-Standardisierung fördern. Aktueller Zustand: Industriestandards sind oft fürchterlicher Ranz, öffentlich entstandene überkomplex (siehe die ganze X-Reihe). Förderungen zielen mit Eigenanteil immer auf eine wirtschaftliche Verwertung ab, weswegen viele geförderte Standards nur so halb frei sind. Das muss besser gehen.
+
+Die Kommunen sollten mehr Unterstützung bekommen, um ihre Daten offen zu legen und Verwaltungen auf allen staatlichen Ebenen müssen Know-how aufbauen, um Open Data wertschöpfend nutzen zu können.

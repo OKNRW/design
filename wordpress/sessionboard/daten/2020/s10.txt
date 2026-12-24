@@ -1,0 +1,161 @@
+Dresden hat mit dem Zukunftsstadt-Prozess einen breiten Beteiligungsprozess erprobt, der Bürgerhandeln mit Verwaltungshandeln verbindet, und in dem Bürger*innen eigene stadtrelevante Projekte planen und umsetzen. Um solcherart Prozesse digital zu unterstützen haben wir eine Software FutureCityProjects entwickelt, die von Kommunen eingesetzt werden kann, um ähnliche Beteiligungsverfahren aufzusetzen und zu unterstützen.
+
+Der Zukunftsstadt-Prozess und die Software sollen vorgestellt und ihre Einsatzmöglichkeit und kommunalen Voraussetzungen diskutiert werden.
+
+Hintergrundinfos zum Beteiligungsverfahren und zur vorgestellten Plattform:
+     https://www.futurecityprojects.de
+
+Dokumentation der Session
+
+SDGs Local umsetzen 17 Ziele
+Transformation muss lokal passieren
+Denn alle CO2-Moleküle stammen aus konkreten, lokalen Maschinen = jede davon muss lokal bearbeitet werden
+
+Antworten müssen komplexer sein: Einzelmaßnahmen müssen vernetzt sein, Akteure müssen aus verschiedenen Sektoren kommen = nicht nur Verwaltung
+Beteiligungsverfahren = Wettbewerb läuft noch: Zukunftsstadt mit Fokus auf Nachhaltigkeit!
+
+konsultierende Bürgerbeteiligung = wird oft missverstanden
+
+Eher setzen auch Umsetzung: Wie funktionieren Koopartionen / Kollaboration mit dem Ziel der Umsetzung?
+
+Bürgerräte wären eine Möglichkeit
+
+Umsetzung durch die Bürger selbst; Planung und Umsetzung auch die Bürger federführend betreiben können  - so ist nicht nur die Verwaltung in der Verantwortung
+Was wollt denn ihr? Die Ideen werden durch die Bürger selbst abgearbeitet
+·        Teams
+·        Planung
+·        Umsetzung
+·        Fazit: Verwaltung ist ein Akteur der umsetzung aber nicht der alleinige
+
+Frage: welche Projekte wollt ihr denn machen (Bürger) - und wie kann das umgesetzt werden?
+Containerfunktion für Informationen / Planungsvorlauf etc. / Projektprofile / Zwischenkonferenz als Plattform für die ersten Ergebnisse
+
+Folie wird gezeigt: von der Projektidee zum Reallabor = Zukunftsstadt  (heben auf die digitale Ebene)
+
+- Idee kann jeder generieren, Projektmarktplatz zeigt erste Ideen  Wichtig ist, dass man Ideen im öffentlichen Raum hält = also diese sichtbar macht und hält
+- Idee nehmen und weiterentwickeln, Teams bilden sich um die Projektideen
+- Komplexität reduzieren durch einen klaren Ablauf
+- AM Ende eines Projektes entsteht ein konkreter Förderantrag / Fördertopf definiert
+
+Beispiel Dresden
+Kombination Digital und Analog : Online Tool mit Offline Werkzeugen verbinden. Kneipentools : Wanted, gute Ideen für die Stadt
+Funktionen:
+
+- Projektplanungsplattform mit Arbeitspaketen / Verantwortlichkeiten für einzelne Teams oder Personen
+- Software plant Ressourcenbedarf    (Excel ist ätzend dagegen)
+- fertige Dateien generieren = die direkt in der Förderung enden können
+
+Potential
+Es müssen nicht nur Bürger sein, die mitmachen, sondern auch Forschung, Wirtschaft
+Dresden: die Woche des guten Lebens (Beispiel) = Dresdner Neustadt für einen Tag autofrei machen
+Akteure sagen: Wir haben eine Idee, wir machen das jetzt und am Ende entsteht konkret etwas, so weicht man ab von üblichen Wegen, erst Politik kennen zu lernen und zu wissen, wie Entscheidungswege funktionieren
+
+Diskussion:
+
+Haltung der Politik/ Verwaltung : Städtewettbewerb ist schon mal gut zu haben
+
+Abwehrhaltung ist immer vorhanden: Denken in Projekten ist schwierig; Bürgerbeteiligung ist kaum bekannt, weil das eher passiv ist; Ausbildung und Aufklärung in der Politik notwendig; hängt an der Haltung der Verwaltungsbeauftragten: offen oder nicht.
+Beispiel: Schulgestaltung / Schulhof = wird als Einmischung verstanden vom Schulamt.
+
+Diskussion und Weiterbildung zum besseren Verständnis notwendig!! Kulturwandel
+
+Bürgerbudget und vorgestelltes TOOL: Frage der Umsetzung ist immer im Vordergrund: Ideensammlung, Weiterentwicklung, Zuspitzung und Verwaltung mit ins Boot holen, Idee anpassen = So ein Prozess würde zur qualitativen Weiterentwikclung von Bürgerbudgets beitragen !!!!   Daumen hoch
+
+Wie bekommt man mehr Verantwortung der Bürgerschaft dazu. Zentrale Frage
+
+Tool ist digital und analog: Pluspunkt!
+
+Frage der Repräsentanz: wer formuliert die Stimme der Bürger / Teilhabe nur derer, die das können, die Zeit und Kompetenz haben?
+Sind diese Gruppen repräsentativ etwa bei autofreier Innenstadt? Sollte man nicht unterschiedliche Vertreter eines Quartiers nicht definiert werden? Angst vor Anspruch einer großen und kompetenten Lobbygruppe
+
+Das klärt die Plattform nicht - ist eine politische Fragestellung.
+
+Wichtig ist, den Diskurs bei der Planung direkt zu berücksichtigen, man kann aber viel besser entscheiden, wenn ein Projektplan vorliegt
+
+Hinweis: Wäre ideal wenn es auf Quartiersebene auch die Strukturen gäbe und solche Beteiligungs- und pLanungstools zu nutzen gäbe z.b. Bürgerräter, Bürgerhaushalte. ... Die Eigenverantwortung der Quartiere ist so wichtig, belegt durch die Cochrane Datenbank (Wissenschaftlich evaluiert)
+Alternativ:  Wurzeln für die lebende Stadt = https://www.oekom.de/person/harris-c-m-tiddens-727?p=1
+
+Tool ist Unterstützung, es braucht auch eine Begleitung mit Workshops
+Anzahl der Involvierten kann man vergrößern, wenn man einen digitalen Raum hat.
+Befähigung zur Bedienung des Tools
+
+Idee: Zum Einstieg eine Stadtteilkonferenz, bevor das Tool eingesetzt wird
+
+Wir reden in DE über Bürgerbeteiligung : wir brauchen unterschiedliche Verfahren - die ganze Facette, die um diese Begriffe gruppiert sind.
+Schnittstellen sind ganz wichtig: lasst uns gemeinsam lobbiieren für neue Verfahren der B-Beteiligung.
+Das muss wachsen, wie ein Pilz, der sich langsam seine Myzele baut.
+
+"Die Stadt" gibt es nicht, gemeint ist meistens "Die Stadtverwaltung" : also gibt es einzelne Ansprechpartner.
+jeder Einzelne (Mitarbeiter) ist eine Schnittstelle, selbst Mitarbeiter in den Verwaltungen haben Probleme neue Schnittstellen zu finden, es gibt viele Progressive. Es entsteht eine Kluft.
+
+Wie findet man die Treiber in der Verwaltung / wie gelingt der Kulturwandel?
+
+Wenn Bürger verstehen, wie Verwaltung funktioniert, können wir mit den einzelnen Veränderungswilligen etwas bewegen. Wenn wir ein Bild haben, dann können wir versuchen Packenden zu finden (Kommunikationskanal öffnen)
+
+Das wichtigste ist: Verwaltung mit ins Boot holen.
+
+Ich habe hier mal den Chat mit eingefügt:
+
+    [Name entfernt]
+2:46 PM
+danke für den Impuls!
+
+Dr. [Name entfernt], Bonn Im Wandel E.V.
+2:46 PM
+Erst mal danke da ist ganz viel potential drin
+
+[Name entfernt]
+2:49 PM
+Frage - Input beim Bundesnetzwerk Bürgerbeteiligung
+
+[Name entfernt]
+2:50 PM
+Wortmeldung
+
+[Name entfernt]
+2:51 PM
+Wirklich toll! Ich finde, dass sollte jede Kommune per default haben :)
+
+Dr. [Name entfernt], Bonn Im Wandel E.V.
+2:51 PM
+Bürgerbudget, Nehme ich in Bonn auch so wahr, es gibt ein paar Ideen, ein paar Diskussionen aber nur selten richtig gute Vorlagen, so ein Prozess würde die Qualität sehr steigern
+
+Dr. [Name entfernt], Bonn Im Wandel E.V.
+2:58 PM
+VEränderung geschieht da wo wir wohnen, leben, liebe und arbeiten (WHO 1986)
+
+[Name entfernt]
+2:58 PM
+Wurzeln für die lebende Stadt = https://www.oekom.de/person/harris-c-m-tiddens-727?p=1
+
+[Name entfernt]
+3:01 PM
+Quartiers- und Sozialraummangagement mit Anlaufstelle und Kümmerer
+
+[Name entfernt]
+3:01 PM
+In vielen Kölner Sozialräumen werden Stadtteilkonferenzen durchgeführt
+
+[Name entfernt]
+3:04 PM
+DANKE!
+
+[Name entfernt]
+3:05 PM
+Norbert, für deinen Kommentar zu "Stadt"/"Stadtverwaltung"
+
+[Name entfernt]
+3:05 PM
+https://www.vdi.de/ueber-uns/presse/publikationen/details/vdi-initiative-stadtdenken-erkenntnisse-und-anregungen-fuer-die-stadt-der-zukunft
+
+[Name entfernt]
+3:08 PM
+Ja, es braucht auch "Staatsbürgerkunde", ich wünschte mir dazu Angebote der Kölner VHS wie Politik und Verwaltung funktioniert...
+
+Man steht am Anfang zum Einsatz des Tools: bisher wenige Rückmeldungen / Haltungen auf das Tool. Dresden ist schon dabei.
+
+Man braucht eine Investition am Anfang: Schnittstellen, Erfahrungen, dann Produktivmodus, es fehlten die Mittel bisher. Strategie: Wie machen wir das konkret mit unseren Bürgern - fehlt.
+
+Also ist es auch eine Frage der Budgetierung im Haushalt. Es braucht Förderprogramme. BMBF etwa.
+
+Mehr Städte erwünscht, die Pilotstädte sind: Forschungsprojekt auf EU - Ebene

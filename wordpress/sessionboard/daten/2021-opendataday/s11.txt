@@ -1,0 +1,100 @@
+Beschreibung
+
+Open Data, Open Government, Ehrenamt, Förderprogramme, tolle Projekte und Nachhaltigkeit, das geht oft nicht zusammen. Es wird nicht zusammen gedacht. Das muss sich ändern, aber wie?
+
+Worum geht es uns?
+
+    - OPARL
+    - kleineAnfragen.de
+    - luftdaten.info
+    - offener Haushalt
+    - PrototypFund (gedacht zur Erprobung von Ideen)
+    - mein Stadtarchiv
+
+Diese und viele andere, hauptsächlich ehrenamtliche Projekte sind tot oder aktuell nur noch so lala online:
+
+- -Weil ehrenamtlich ab einer gewissen Größe nicht mehr alleine geht
+- -Weil ehrenamtlich und nur von 1 Person getrieben, die nicht mehr kann/will
+- -Weil Hürden Richtung Verwaltung zu hoch
+- -Weil zu wenige davon wissen
+- -Weil Förderungen zeitlich begrenzt sind
+- -Weil Förderungen auf Leuchttürme zielen, nicht auf nachhaltige Entwicklung
+- -Weil Förderungen Produktförderungen sind und keine öffentl. Infrastruktur zum Ziel haben
+- -Weil Nachhaltigkeit von Beginn an nicht mitgedacht wird
+- -Weil ……
+
+Lasst uns doch zusammen überlegen:
+
+- -Was müsste sich ändern?
+- -Welche Ideen haben wir?
+
+Power On, Diskussion und lasst das Pad glühen!
+
+Dokumentation der Session
+
+Intro zu "Leuchttürmen" und wie diese oft "ausglühen" nach zu kurzer Zeit. Wie geht es nachhaltiger?
+
+siehe auch mal 1. Session von [Name entfernt] aus Münster
+
+Idee: Digitale Spielwiese (e.V.?)
+Spielwiese ist das Koordinations-Gremium
+mit je Projekt, vertraglich gebunden:
+- technischer Pate
+- inhaltlicher Pate
+- monetärer Pate
+
+Unterteilung: Prototypen-Entwicklung und Operations (Betrieb) wichtig, denn ersteres passt zu Community-Events und Hackathons. Förderung könnte ersteres wie auch zweiteres betreffen. I. A. weigern sich staatliche Akteure, Projekte in den (eigenen) Betrieb zu übernehmen.
+
+Vielleicht eine Code-Genossenschaft oder e.V., die Projekte manage.
+Hinweise auf:
+
+- https://opencollective.com/
+- https://wechange.de
+
+Auch die OKF ist (trotz des Namens) keine Stiftung sondern ein eingetr. Verein, der sich über Drittmittel (Projektförderungen) finanziert. Eine Stiftung für die Betriebsförderung wäre aber wohl ein spannendes Konzept/Dauerprojekt, das derzeit fehlt. Evtl. könnte codefor.de aber in eine "Dauerlösung" transformiert werden.
+
+Genossenschaft wäre neben Verein auch eine denkbare Form. Auch das Modell einer öffentlich-rechtlichen Einrichtung wurde eingeworfen, hier gilt es allerdings das Rad nicht neu zu erfinden.
+
+Beispiel: Code for Romania https://code4.ro/en
+
+redaktionelle Arbeit ist auch sehr wichtig (und wird teilweise auch als "Betrieb" verstanden)
+
+Hinweis zum Förderungsziel: Es betrifft den gesamten Lifecycle von der ersten Entwicklung über das initiale Deployment und in dauerhaften Iterationen inhaltliche und technische Pflege, wofür jemand ansprechbar sein muss und die Arbeit jemand machen muss.
+
+https://ladot.io/wp-content/uploads/2019/01/TransportationTechnologyStrategy_2016.pdf
+
+Idee dazu: Pull-Request-Fund ++++++
+
+Landeseigene/kommunale/staatliche Betriebe brauchen ein Level-Up (z.B. Kubernetes, Docker, etc.) – Leider besteht dort ein gewisser Fachkräftemangel. Wenn nicht sogar ein erheblicher Fachkräftemangel.
+
+[Name entfernt] fragt nach dem »Warum?«
+»Ganz viel wie, ganz viel was, aber warum?«
+https://www.smartinsights.com/wp-content/uploads/2020/03/The-theory-of-Golden-Circle-model.png
+
+https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action
+
+Wir brauchen ein dem "Golden Circle" würdiges Mission Statement. Das der Wikimedia Foundation ist sehr gelungen: https://wikimediafoundation.org/about/mission/
+
+Einige Projekte sind jedoch gar nicht nachhaltig, sind auch nicht so beabsichtigt, es wird also kein Dauerbetrieb angestrebt. Der Erfolg ist dann bereits nach Projektabschluss erbracht und löst im besten Fall weitere Impulse aus.
+
+Es gibt aber zu viele Beispiele, wo für teuer öffentliches Geld in Ignoranz bestehender Community Projekte das nachgebaut wird (oft schlechter), was es längst funktionierend, offen und auch sonst state of the art gibt.
+
+#OZG (Onlinezugangsgesetz) Thema Wahlergebnisse / Wahldatenstandard  (Antrag gestellt in NRW über das Thema OZG fördern zu lassen / spätere API , dann kann man sich die Ergebnisse rausziehen = auf Plattform bereit stellen und jedem zur Verfügung zu stellen (gerne Diskussion dazu, regt an: Kalli Pick)
+
+Ich bin da bei [Name entfernt] Beispiel von heute Mittag: es geht um die nachhaltige Bereitstellung der Abflussrohre, also eines funktionierenden offenen Unterbaus, auf dem Weiterentwicklungen aufsetzen können.
+Die Frage ist halt wie die Leute die dann neue Apps/Prototypen schaffen auch erfahren das es bereits nen Abwassernetzt gibt, auf das sie aufsetzen können und sich nicht jeder immer seine eigene Campingtoilette mit bringt... (Das Bild, Community-getriebene Projekte mit Campingtoiletten zu versinnbildlichen, ist etwas problematisch, aber: ja!)
+
+Mitglied als Verwaltung über sowas wie die KGST nur eben in einer Struktur, die verbandsorientiert ist, gemeinwohlorientiert.
+
+aus dem Chat:
+
+[Name entfernt] 16:37
+Wie verhindert man dann aber an der Stelle, dass man zur naechsten KGSt® wird und Blockchainseminare macht? Oder was halt immer grad Hype ist?
+
+[Name entfernt] 16:37
+https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html
+Beratung evtl. Über kommunale IT Dienstleister?
+
+FöderalCloud = nachhaltige Positionierung anstreben / Nachhaltigkeit / wenn die OKF darüber nicht nachdenkt, müssen wir darüber nachdenken gaia-x
+
+Mal überlegen ob nicht eine Beratung der Kommunen zu OpenData/OPenGovernment nicht auf Landesebene möglich ist.

@@ -1,0 +1,298 @@
+{
+  "id": "oksp16",
+  "jahr": 2016,
+  "tage": [
+    {
+      "titel": "Samstag",
+      "zusatz": "12. November",
+      "spalten": [
+        {
+          "titel": "Raum B127"
+        },
+        {
+          "titel": "Raum B131"
+        },
+        {
+          "titel": "Raum B220"
+        },
+        {
+          "titel": "Raum B222"
+        }
+      ]
+    },
+    {
+      "titel": "Sonntag",
+      "zusatz": "13. November",
+      "ende": {
+        "11:00": "11:50",
+        "12:00": "12:50",
+        "14:00": "14:50",
+        "15:00": "15:50"
+      },
+      "spalten": [
+        {
+          "titel": "Raum B127"
+        },
+        {
+          "titel": "Raum B131"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "tag": 1,
+      "zeit": "11:30",
+      "spalte": 1,
+      "titel": "Open Knowledge Round Table / Open Gov Pakt",
+      "gebende": "Björn Fleischer",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S1-B127",
+      "notizen": "2016/s01.txt"
+    },
+    {
+      "nr": 2,
+      "tag": 1,
+      "zeit": "11:30",
+      "spalte": 2,
+      "titel": "Zusammenarbeit Datenjournalisten und Kommunen",
+      "gebende": "Kira Schacht, Moritz Zajonz, Sophie Rotgeri",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S1-B131",
+      "notizen": "2016/s02.txt"
+    },
+    {
+      "nr": 3,
+      "tag": 1,
+      "zeit": "11:30",
+      "spalte": 3,
+      "titel": "VISSIM",
+      "gebende": "Manfred Kreische",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S1-B220",
+      "notizen": "2016/s03.txt"
+    },
+    {
+      "nr": 4,
+      "tag": 1,
+      "zeit": "11:30",
+      "spalte": 4,
+      "titel": "Learnings einer Bürgermeisterkandidatin",
+      "gebende": "Anke Knopp",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S1-B222",
+      "notizen": "2016/s04.txt"
+    },
+    {
+      "nr": 5,
+      "tag": 1,
+      "zeit": "12:30",
+      "spalte": 1,
+      "titel": "Ideen verstetigen – vom Hackathon zum Förderprojekt",
+      "gebende": "Marc Kleemann",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S2-B127",
+      "notizen": "2016/s05.txt"
+    },
+    {
+      "nr": 6,
+      "tag": 1,
+      "zeit": "12:30",
+      "spalte": 2,
+      "titel": "Politik bei uns",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S2-B131",
+      "notizen": "2016/s06.txt"
+    },
+    {
+      "nr": 7,
+      "tag": 1,
+      "zeit": "12:30",
+      "spalte": 3,
+      "titel": "Wie Schulden unsichtbar werden – vom ÖPP zum Investorenauswahlverfahren",
+      "gebende": "Anne Schulze-Allen",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S2-B220",
+      "notizen": "2016/s07.txt"
+    },
+    {
+      "nr": 8,
+      "tag": 1,
+      "zeit": "12:30",
+      "spalte": 4,
+      "titel": "Lokale Netzwerke für nachhaltige Mobilität",
+      "gebende": "Katharina Uhlig und Cora Arbach, Verbraucherzentrale NRW",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S2-B222",
+      "notizen": "2016/s08.txt"
+    },
+    {
+      "nr": 9,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "Begeisterung und Vision",
+      "untertitel": "OK Labs",
+      "gebende": "Martin Schurig",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S3-B127",
+      "notizen": "2016/s09.txt"
+    },
+    {
+      "nr": 10,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Digitale Mobilität",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S3-B131",
+      "notizen": "2016/s10.txt"
+    },
+    {
+      "nr": 11,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 3,
+      "titel": "ChatBots in der Verwaltung",
+      "gebende": "Theo Steinhardt & Michael",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S3-B220",
+      "notizen": "2016/s11.txt"
+    },
+    {
+      "nr": 12,
+      "tag": 1,
+      "zeit": "14:30",
+      "spalte": 4,
+      "titel": "E-Mobilität in Wuppertal / Fahrgastbeirat Wuppertal",
+      "gebende": "Reiner Niessen",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S3-B222",
+      "notizen": "2016/s12.txt"
+    },
+    {
+      "nr": 13,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 1,
+      "titel": "Architektur von E-Partizipationswerkzeug",
+      "gebende": "Björn Fleischer",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S4-B127"
+    },
+    {
+      "nr": 14,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 2,
+      "titel": "Haushaltsdaten öffnen",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S4-B131",
+      "notizen": "2016/s14.txt"
+    },
+    {
+      "nr": 15,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 3,
+      "titel": "Open Government Manifest NRW: Was ist das? Was soll das? Wie geht es weiter?",
+      "gebende": "Dieter Hofmann",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S4-B220",
+      "notizen": "2016/s15.txt"
+    },
+    {
+      "nr": 16,
+      "tag": 1,
+      "zeit": "15:30",
+      "spalte": 4,
+      "titel": "Kritischer Blick auf Wuppertaler Mobilität + Lösungsansätze",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S4-B222"
+    },
+    {
+      "nr": 17,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 1,
+      "titel": "Open Knowledge Foundation",
+      "gebende": "Fiona Krakenbürger",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S5-B127",
+      "notizen": "2016/s17.txt"
+    },
+    {
+      "nr": 18,
+      "tag": 1,
+      "zeit": "16:30",
+      "spalte": 2,
+      "titel": "Wie soll eine lokale Mobilitätsplattform aussehen?",
+      "quelle": "https://unserpad.de/p/OKNRW2016-S5-B131"
+    },
+    {
+      "nr": 19,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Finanzdatenhack zum offenen Haushalt (Datenfrust!)",
+      "gebende": "Anna Alberts, Open Knowledge Foundation",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S1-B127",
+      "notizen": "2016/s19.txt"
+    },
+    {
+      "nr": 20,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Nachhaltige Mobilitätskultur",
+      "untertitel": "Zwischen Wissenschaft und Reallabor",
+      "gebende": "Claus Seibt & Jan Lutz",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S1-B131",
+      "notizen": "2016/s20.txt"
+    },
+    {
+      "nr": 21,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Handycaps (Sprachbarrieren zwischen Communities und Verwaltungen) und Code Sprint (Zwischen Hackathon und Start-Up)",
+      "gebende": "Sven Hense, Jörg Werbeck",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S2-B127",
+      "notizen": "2016/s21.txt"
+    },
+    {
+      "nr": 22,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Mobilitätshacks am Beispiel von Cyclehack / Fahrrad in Köln",
+      "gebende": "Sam und Wolfram",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S2-B131",
+      "notizen": "2016/s22.txt"
+    },
+    {
+      "nr": 23,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 1,
+      "beginn": "14:30",
+      "titel": "Smalltalk zu Wahldaten",
+      "gebende": "Fiona",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S3-B127"
+    },
+    {
+      "nr": 24,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Bericht von UN Habitat III in Quito (Suppenlochfüller) und Mobilitätslabor Stuttgart",
+      "gebende": "Claus Seibt",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S3-B131",
+      "notizen": "2016/s24.txt"
+    },
+    {
+      "nr": 25,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "GIS (Grafische Informationssysteme) besser vernetzen",
+      "gebende": "Jörg Werbeck",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S4-B127",
+      "notizen": "2016/s25.txt"
+    },
+    {
+      "nr": 26,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "Was wird der Nachfolger von „Wo ist Markt“ für 2017",
+      "quelle": "https://unserpad.de/p/OKNRW2016-Tag2-S4-B131"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+Verlauf / Inhalte der Session
+
+- Geoportale oder GIS sind begrenzt und nicht kooperativ
+- Beispiele: Regionalbebauungspläne
+- www.geoportal.nrw
+- Regionalplan auf der Seite der Bundesregierung:
+- http://www.brd.nrw.de/planen_bauen/regionalplan/regionalplanfortschreibung.html
+- WTF-URL des Wuppertaler Geoportals:
+- http://geoportal.wuppertal.de/deegree/invoke.jsp
+- OpenStreetMap (OSM)
+- www.kartenkarte.org
+- http://overpass-turbo.eu
+- GEO JSON
+- Muss es nicht von der Verwaltung aus in OSM gepusht werden?
+- WMS ist die Beschreibung einer Serviceschnittstelle
+- Im Prinzip sammeln Firmen die Geo-Daten, die dann nicht mehr offen sind
+- Nur sehr spezielle Datensätze werden noch von den Städten selbst gesammelt
+- Es gibt dann Nutzungsverträge
+- Eigentümerrecht
+- Es gibt keinen Geo-Service der Kommunen mehr
+- OSM ist immer der Badguy
+- ungenau
+- da können falsche Daten eingebracht werden
+- etc. pp
+- Trotzdem brauchen es alle
+- Verschlagwortung!
+- Bei der Uni Münster wird auch Geo-Mathematik studiert.
+- Der einfache Mitbürger muss mitgenommen werden. Karten können da gut helfen.
+www.opengeospatial.org
+
+Ausgangslage (Um was geht es in der Session?)
+Veschiedene Behörden unterschiedliche GeoPortale / GIS Lösungen

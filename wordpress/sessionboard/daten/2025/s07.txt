@@ -1,0 +1,81 @@
+Kurze Vorstellungsrunde mit Austausch von Wünschen und Erwartungen an die Session
+
+Es wird genannt: Erfahrungen aus Bubbles, wie funktioniert die Vernetzung
+
+- Herausforderung, sich über Blasen/Bubbles hinaus sich zu vernetzen
+
+Wir bilden Kleingruppen
+
+Bande: Gruppe von Wesen die sich zusammengetan hat, um etwas zu erreichen.
+
+- Was funktioniert gut, was ist wichtig bei der Bandenbildung
+
+Lernt community management mit offenen Dokumenten in Lerngruppen kennen
+
+https://cogneon.github.io/lernos-cmgmt/de/1-00-Bevor_ihr_loslegt/
+
+Was ist wichtig
+
+"Wozu" als zentraler Aspekt -> Erfolg feiern; Ziel und Charakter der Gruppe, Wertschätzung und safe space, kurzfristig konkret werden, ausgesprochene Werte und Regeln, Kommunikation
+
+- digitale (sichere) Kommunikationskanäle
+- Strukturen
+- juristische Person
+- Diversity/Vielfalt
+- gute Ideen
+- Begegnung regelmäßig
+- sich besser kennen
+- Mindset der Wertschätzung
+- gemeinsame Mission und Ziele
+- Offenheit
+- ein kleinster gemeinsamer Nenner
+- Selbstwirksamkeit
+- Sichtbarkeit
+- Verbindlichkeit
+- Hartnäckigkeit (Durchhaltevermögen)
+- psychologische Sicherheit
+
+Bandenbindung, was funktioniert gut?
+
+- Niedigerschwelliger Einstieg
+- Gegenseitiges Vertrauen
+- Kultur der Transparenz * FAQs
+- Vielfalt immer mitdenken
+- Öffnung nach außen
+- Achtsamkeit Selbstreflektion soll
+- Willkommenskultur
+
+Dezentrale Banden
+
+- Einfacher Zugang
+- Vertrauenswürdiges Medium
+
+Was ist wichtig?
+
+- offene wertschätzende Kommunkation
+- Vielfalt immer mitdenken
+- Kultur der Transparenz * FAQs
+- Solidarität innerhalb der Gruppe
+- Räume sich zu unterstützen
+- gesehen fühlen
+- gegenseitig stärken
+- Selbstwirksamkeit
+- Spaß
+- Einfache Sprache
+- Verbindlichkeit (es gibt auch andere Einstellungen dazu)
+- Vertrauen
+- Willkommensgefühl
+
+Verbindung funktioniert über eine persönliche Ebene.
+
+Input: "Erkläre den Leuten nicht vorher die Methode sondern mache sie einfach." Erkläre sie gerne im Anschluss
+
+nicht jeder braucht alle Fähigkeiten
+
+wichtig ist jemand, der Organisationsfähigkeiten hat und mit Zustimmung der anderen Dinge wie Meetings organisiert
+
+Methoden und Tools: https://liberatingstructures.de/
+
+Es gibt Tools wie Nextcloud, wie Cryptpad https://cryptpad.fr/  Chat Matrix  Es ist nie so bequem, wie die , die die Daten haben wollen, anbieten. Für den digitalen Chat: Matrix, Signal ein bisschen und eine Nextcloud Switching Software
+
+Wir sollten dokumentieren, welchen Tech-Stack wir benutzen.

@@ -1,0 +1,17 @@
+Raum  Moers
+
+1. Session: Wie finde ich Forschungsdaten?
+
+Nicht nur Forschende an Hochschulen, auch  Bürgerforscher, Schüler und Journalisten fragen nach Forschungsdaten, die  bereits vorhanden sind. Dadurch können Forschungsergebnisse überprüft und  Doppelarbeit vermieden werden. Die Suche nach Forschungsdaten unterscheidet  sich von der nach Literatur oder kommunalen Daten. In der Session werden  Suchstrategien vorgestellt und eine Suche vorgeführt. Vor- und Nachteile der  Strategien werden diskutiert und - falls dafür noch Zeit ist - Nutzen und  Bedingungen der Jedermannforschung.
+
+Dokumentation der Session
+
+Links zu Datensätzen
+re3data.org
+risources.dfg.de
+
+Qualität öffentlich verfügbarer Forschungsdaten? --> unterschiedlich, aber generell gut
+
+sind ausreichende Metadaten stets vorhanden? --> ja, überwiegend
+
+Disziplinen bevorzugt? Geisteswissenschaften auch bedacht? Schwerpunkt auf MINT/insb. NatWiss/Geo, aber auch viele weitere Datensätze vorhanden

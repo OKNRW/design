@@ -1,0 +1,19 @@
+Damian Paderta
+
+In dieser Session werden die Erfahrungen und Lehren vom bonn-o-mat.de geteilt und ein Ausblick auf künftige Wahlpositionsvergleichswerkzeuge erarbeit werden.
+
+Links:
+https://bonn-o-mat.de/
+https://bonn-o-mat.de/2015.html
+https://o-mat.nrw/
+https://www.talomat.de/
+
+Hallo Damian, finde ich, [Name entfernt], sehr gut gemacht:
+
+https://www.klimawahlhelfer.koeln/
+Der Klimawahlhelfer basiert auf dem Mahlowat.
+https://github.com/hszemi/mahlowat
+
+Aber auch diese Adaption ist spannend und so etwas möchte ich für Wuppertals Garteninitiativen umsetzen:
+Lüneburger Mitwirk-O-Mat - Finde die Initiative die zu dir passt:
+ https://lebendiges-lueneburg.de/mitwirk-o-mat/

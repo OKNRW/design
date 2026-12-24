@@ -1,0 +1,81 @@
+Raum  Moers
+
+5. Session: Wofür brauchen wir ein Open Data Kompetenzzentrum NRW?
+
+Open Data-Gesetze auf Bundes- und Landesebene haben zur Folge, dass immer mehr Open Data bereitgestellt werden muss. Um Open Data effizient bereitstellen und Zur Lösung gesellschaftlicher Problemstellungen effektiv nutzen zu können, muss Dringend viel mehr Know-how aufgebaut werden.
+In NRW arbeitet OKNRW an der Idee, ein Open Data Kompetenzzentrum ins Leben zu Rufen. Auf Bundesebene gibt es eine Initiativgruppe, die ein deutsches Open Data Institut nach dem Vorbild des britischen ODI gründen möchte. Die Vorhaben werden von Dieter Hofmann. OKNRW und Dr. Pencho Kuzev, Konrad
+Adenauer-Stiftung, vorgestellt. Anschließend Diskussion.
+
+Dokumentation der Session
+
+Zielsetzung eines Open Data-Kompetenzzentrum NRW:
+- Know how aufbauen, um Open Data effizient zu generieren und effektiv zu nutzen.
+- inspiriert von ODI UK: https://theodi.org/
+- Fokus auf NRW
+
+(The ODI was co-founded in 2012 by the inventor of the web Sir Tim Berners-Lee and Artificial Intelligence expert Sir Nigel Shadbolt to advocate for the innovative use of open data to affect positive change across the globe.)
+
+Es gibt Bestrebungen, ein deutsches ODI zu gründen (Penzo Kuzev, Bertelsmannstiftung u. a.)
+
+Penzo Kuzev berichtet, dass ihn das Thema seit 5 Jahren umtreibt:
+- im NRW-Gesetz ist Chance verpasst worden, echter Vorreiter für Open Data zu sein
+- Ein Kompetenzzentrum Open Data gibt es bereits auf Bundesebene (max. 5 Personen, wenig Zugriff auf Bundesdaten, keine OD-Kompetenz) --> Name daher irreführend
+https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html
+https://twitter.com/OpenDataBundDe
+[Kontaktangabe entfernt]
+
+- Bundesbehörden fühlen sich nicht angesprochen
+- Das Thema wird stiefmütterlich behandelt
+- Das zweite Open Data Gesetz ist auch eher zurückhaltend
+
+- Man muss das Rad nicht neu erfinden: ein Blick zu den Britten reicht
+- Open Knowledge Foundation ist vorbildlich!
+- Technologie Stiftung in Berlin
+- Fraunhofer
+- Holistischer Aproach fehlt in der Debatte in DE
+
+- Guru-Persona à la Tim Berners Lee fehlt in DE
+- Schlüssel für Zusammenarbeit fehlt
+- Ein neues Institut neben allen anderen funktioniert nicht, wenn es keine Verbindung zu den anderen gibt
+- Draft der Datenstrategie hat diese Notwendigkeit festgestellt — es gibt dazu jetzt im Feb 2021 eine Studie
+- Mitglieder der Gruppe sind große Open Data Aktivisten
+- Hoffnung ist es das Ziel ODI DE zu erreichen
+- Veröffentlichung, Schöpfung und Wertschätzung von Daten
+- Deutsches Datenökosystem
+- Data Literacy
+- Maßnahmen begleiten, Marketing etc. pp
+
+Dieter Hofmann: in Berlin gibt es viel Know-How. Hier in NRW eher weniger - bitte auch diese Region mitbedenken.
+
+Gibt es Überlegungen dazu?
+
+Pencho: Klar in der Datenwelt. Wir brauchen Ökosysteme. Was in Moers funktioniert, passt aber in Berlin nicht. Die Probleme sind überall ähnlich.
+
+Juristische Grundlage ist schwach. Erkannt aber: der Auftrag ist da, wir brauchen Zusammenarbeit zwischen öffentlichkeit und Regierung
+
+Es gibt Daten, die sind zu nutzen, auch personenbezogene Daten sind zu nutzen, aber mit Datenschutz. Wir wollen keine begrenzte Perspektive nur auf Daten, sondern breitere Perspektive.
+
+Möglicherweise Daten in Gesundheitswirtschaft
+
+Hat die Wissenschaft überhaupt Nutzen von Daten in der Pandemie ? Wissenschaft: leider nicht.
+Wir brauchen eine moderner Approach zum Thema.
+
+Open Data Summit: die positive Stimmung beim Umganag mit Daten, das müssen wir erstmal erreichen.
+Negative Stimmung, wenn wir Daten als Begriff verwenden.  Eu-Kommission: EU-Datenspaces
+
+Corona und Daten: Werden wir Daten nun mehr nutzen?
+
+Es ist ein Minenfeld für die Poltiik, auch die, die glauben, wir brauchen Korrektur, das wird nicht öffentlich gemacht, Nichts Revolutionäres: DSGVO - da sind kaum Empfehlungen vorhanden, wie wir vorran kommen.
+
+Wir brauchen Leader, mutige Politik, fraktionsübergreifend.  Kompetenzzentrum: da sind die Hürden zu hoch!!
+Wenn wir so was brauchen, dann unterstützen, aber dabei ist die Landesregierung wichtig.
+
+Open NRW- Idee (Schlesiger)
+ODI und die Diskussion haben sie auf dem Schirm . Vorbild für alle.
+Aus Sicht der OpenNRW: es ist wichtig, 70 Projekte seit es OpenNRW gibt. Über die Projekte haben wir die Leute auf den Geschmack gebracht. Anwendungsmöglichkeiten - wir wollen auf Projektperspektive gehen. Mit Mitteln und personen hinterlegt, möglich noch im Dezember verabschiedet, um Dateninventur zu machen, um Campagnen zu machen. OpenNRW sind Pioniere. Evaluieren. Service-Beratungsstelle: hat es was gebracht, was passiert mit den Daten. Mit den Kommunen eine Diskussion: noch zu abstarkt, die Leute müssen auf den Geschmack kommen. Ergänzung. Mehr Ökosystem, desto besser.
+
+Jörg Freynick, MdL NRW, FDP:
+Daten in Deutschland: wird mit größter Vorsicht behandelt. Einerseits wollen die Menschen datensparsam sein, andererseits verschwenden sie Daten an die großen Tech-Unternehmen. IN NRW wollen wir versuchen , die bürokratischen Mauern einreißen. Die Deutschen haben die Bürokratie erfunden und ausdifferenziert. Nutzen muss erkennbar sein. E-Government-Gesetz ist reformiert und verabschiedet. Die Behörden sind verfplichtet , dihre Daten zugänglich zu machen. Auch gut, das Portal OPEN NRW:
+
+    Komeptenzzentrum, vielleicht, aber erstmal die Strukturen ausbauen, die wir haben. Bisher zu wenig, was da passiert.
+Ob das Kompetenzzentrum in NRW oder Berlin ist, egal.

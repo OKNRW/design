@@ -1,0 +1,67 @@
+3. Sitzung: Verbesserung der Nutzbarkeit von Open Data auf Basis eines semantischen Datenmarktplatzes
+
+In dieser Sitzung wird ein Datenmarktplatz https://datamarketplace.org/ ausgewählt, sein im Projekt „Bergisch.Smart_Mobility“ https://www.bergischsmartmobility.dean der Bergischen Universität Wuppertal in Zusammenarbeit mit den Städten Wuppertal, Remscheid und Solingen wird wird. Der Marktplatz soll es gehören, Unternehmen und Bürgerinnen und Rechte, und ihre Batch- und Streaming-Daten alle interessierten Stakeholdern zur Verfügung zu stellen. Hierbei erhalten der Datenmarktplatz auf Konzepte des semantischen Datenmanagements. Durch unser Einsatz wird die Verwaltung von Datenquellen auf Informationsebene ermöglicht, so dass die Verwaltung wie auch die Zugänglichkeit, Klarheit, Struktur und Verständlichkeit der Nutzunger Open Data wird wird. Ziel des Projektes ist es am Ende der Entwicklung von Applikationen Entwicklung von der syntaktischen Struktur der originalen Daten zu verwalten,
+
+Dokumentation der Sitzung
+
+Bedeutungsbezogene Datenbanken -> Datenmarkt zur übersichtlichen Abbildung
+
+Heterogenität ein riesiges Problem: Formate, Modelle, Semantiken, ... - und QUALITÄT! (leider auch heterogen)
+
+Gegeben werden im Gegebenen im Projekt geändert.
+
+Marktplatz muss auf AI-Ansätzen
+
+Marktplatz ermöglicht Applikationsentwicklung auf Basis der Daten
+
+Unternehmen stellen Daten zzur Anordnung, die nicht Open Data sind.
+Zielgruppe des Datenmarktplatzes sind die Bürger, weil die wollen mit den Daten etwas machen, zB bei einem Hackathon, den Bergisch Smart Mobility geerade zur Entscheidung gehört.
+
+Ontologiebasiertes Datenmanagement soll dabei helfen, mit den heterogenen Daten produktiv zu tun.
+
+Aus dem Chat:
+[Name entfernt]
+14:48
+ist das jetzt eher Mikroformat oder sowas wie Wikibase?
+
+[Name entfernt]
+14:52
+Wer hat das Projekt/den Datenmarktplatz konzipiert? Mit welchen Communities wurde das im Vorfeld diskutiert?
+Antwort: Nicht bekannt
+[Name entfernt]
+14:53
+Wie kommt man an die Daten denn dran? Und welche Lizenzen haben die? Ich hätte da ne sehr konkrete Frage nach euren Ladesäulen-Daten :)
+Antwort: Es gibt noch keine Lizenzform. Es ist ein Forschungsprojekt
+[Name entfernt]
+14:53
+Primäre Anwenderzielgruppe sind die BürgerInnen, richtig?
+Antwort: Anwendung ist nicht ganz so einfach. Bürgerinnen und Bürger und Unternehmen, da ja Open Data
+[Name entfernt]
+14:56
+[Name entfernt], ich wuerde mal sagen, Zielgruppe sind Menschen, die mit Knowledge Graphs umgehen normalerweise so. Also z.B. Leute, die schon mit Wikidata firm sind
+
+[Name entfernt]
+14:53
+na welche Lizenzen ausser CC-0 waeren denn ueberhaupt fuer Faktendaten rechtlich haltbar? ^^
+
+[Name entfernt]
+14:53
+[Name entfernt]: ist auch Ladenetz, und das könnte ... welll ... popcornig werden? ;D
+
+[Name entfernt]
+14:53
+[Name entfernt] Lustige selbstgebaute Lizenzen ;)
+
+[Name entfernt]
+14:54
+[Name entfernt]: Do you want Klagen wegen Schutzrechtsberuehmung? Because this is how you get Klagen wegen Schutzrechtsberuehmung :D
+
+[Name entfernt]
+14:56
+Wie habt ihr die Solinger TankE-Daten mit den Wuppertaler Ladenetz-Daten verschnitten so dass man die in irgendeiner Art weiterverwenden kann? *g
+
+Welche Aufgabe hat die AI?
+Semantische Modellierung und Erstellung eines einheitlichen Knowledgegraphen.  Plus Buzzword
+
+Wie habt ihr die Solinger TankE-Daten mit den Wuppertaler Ladenetz-Daten verschnitten so dass man die in irgendeiner Art weiterverwenden kann?
+Antwort: Wurde noch nicht gemacht. Semantische Vorbereitung von Daten soll einen Weg ausloten.

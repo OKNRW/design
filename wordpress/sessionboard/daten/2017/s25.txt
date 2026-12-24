@@ -1,0 +1,13 @@
+*The Things Network: Smart City/Smart Country und IoT in eigener Hand
+
+*Präsentationen
+
+- Allgemeine Präsentation zu IoT, LoRa/LoRaWAN und The Things Network: https://speakerdeck.com/arnexyz/the-things-network-allgemeine-einfuhrung
+- Präsentation zum The Things Network Wuppertal: https://speakerdeck.com/arnexyz/the-things-network-wuppertal-2017
+
+Links
+
+- The Things Network: https://www.thethingsnetwork.org/
+- The Things Network Wuppertal: https://www.thethingsnetwork.org/community/wuppertal/
+- The Things Network Hennef: https://www.thethingsnetwork.org/community/hennef/
+- The Things Network Bonn: https://www.thethingsnetwork.org/community/bonn/

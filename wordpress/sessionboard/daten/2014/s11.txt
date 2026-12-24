@@ -1,0 +1,51 @@
+Präsentation:  Caroline Groneberg und Max Exner von der Universität Wuppertal
+
+Der Verein Neue Arbeit Neue Kultur bergische Region e.V. www.arbeit-kultur-wtal.de (NANK) wurde vor gut 4 Jahren in Wuppertal gegründet und befasst sich unter anderem mit der Entwicklung von Urban Gardening-Projekten in Wuppertal. Diese Gartenprojekte entstehen bisher ausschließlich auf kommunalen Brachflächen. Die Stadt Wuppertal stellt die Flächen dafür unentgeltlich zur Verfügung. Alle Projekte sind Low-oder No Budget-Projekte. Der Verein ist gemeinnützig und verfolgt keine Gewinnerzielungsabsichten.
+
+Die bisher vorhandene Gartenkarte
+https://maps.google.com/maps/ms?msa=0&msid=216792708481916105991.0004c39b8aa43f5010384&hl=de&ie=UTF8&ll=51.261744,7.141477&spn=0.011051,0.009624&t=m&source=embed
+
+Die Gartenseite des Vereins NANK http://www.blog.arbeit-kultur-wtal.de/wandelgarten      wird vorrangig zur Information und Dokumentation genutzt und soll auch weiterhin so fortbestehen.
+
+Im kommenden Jahr will der Verein NANK e.V. zusätzlich Selbsterntegärten in Kooperation mit Landwirten oder professionellen Gärtnern entwickeln.
+Einige Vorbilder für dieses Vorhaben findet man hier:
+
+http://www.oekolandbau.de/verbraucher/wissen/infopaket-fuer-biogaertner/gemueseselbsternte/?0=
+
+http://www.bauerngarten.net/
+
+http://www.meine-ernte.de/startseite.html
+
+http://www.dorftv.at/tags/urban-gardening-0
+
+Die beiden Studenten präsentieren ihre selbstentworfenen App’s „gesät, getan“ und „Stadt Paradies“
+
+- Verwendung von Open Source Software
+- Webseite/App soll Information, Kommunikation und Kollaboration rund um Urban Gardening ermöglichen
+- Webseite/App soll Orientierung über Flächen/Gärten in Wuppertal bieten und potentielle Nutzer zusammenführen
+- Webseite/App soll Informationen über das Gärtnern im Jahresverlauf bieten
+- Es ist angedacht, die Vergabe von Flächen für das Urban Gardening mit einem Zeitwährungssystem zu koppeln, so dass die Nutzer der Flächen ein bestimmtes Stundenkontingent gemeinnützige Arbeit als Pacht leisten müssen.
+
+Soll-Konzept
+- Information, Kommunikation und Kollaboration via Webseite/App
+- Ideengeneration
+- Matchmaking
+- User-Dokumentation der Gartenaktivitäten
+- räumliche Orientierung via Kartenapplikation (GIS)
+- Knowledge-Base Gartenkunde
+- Abbildung virtuelle Zeitwährung
+
+Sie erklären, dass es in Wuppertal viel ungenutzte Landflächen gibt, die man sinnvoll nutzen sollte. Hierauf kann der Bürger zum Beispiel sein eigenes, selbst zu erntendes Gemüse anbauen.
+
+-Die App’s thematisieren das „Urban Garding“ und sollen dies auch dem einzelnen Bürger näher bringen.
+-Die App’s funktionieren mit integrierten Kartenapplikationen zur Landsuche, Landbuchung und Landangebot. Hierbei hat jeder Nutzer die Möglichkeit neue Landflächen zu registrieren oder zu buchen. Somit tritt z.B. der Bauer in Kontakt mit der Stadtbevölkerung und eine neue Comunity entsteht.
+-Basis der Idee ist vor allem die nachhaltige Stadtentwicklung. Aber auch die Nahrungsmittelproduktion und soziale Aspekte, wie Nachbarschaftskommunikation und Gesellschaft, spielen dabei eine zentrale Rolle.
+
+Bisher sind die App’s konzipiert und designed, nicht jedoch programmiert.
+Die Herausforderung liegt jetzt darin einen Weg zu finden wie die Konzeption umgesetzt und dauerhaft stabil betrieben werden kann.
+Jedoch sind Bürger interessiert und freuen sich auf die Aktivierung der App’s.
+
+Weitere Informationen:
+
+www.caro-gro.tumblr.com
+www.max-exner.de

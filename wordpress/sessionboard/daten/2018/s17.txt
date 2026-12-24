@@ -1,0 +1,42 @@
+Thema
+Diskussion / Inhalte / Notizen
+
+- Interview-Leitfaden wurde entwickelt und wird auch weiterentwickelt
+- Scheu in der Verwaltung beim Thema OpenData
+  - Sicherheitsbedenken
+  - Arbeitsmehraufwand
+- Es ist sinnvoll strukturiert an Termine mit Ämtern heranzugehen
+- Durch den Leitfaden wurden Daten entdeckt, die vorher nicht bekannt waren
+- Ergebnisse sind sehr gut
+- Wenn Amtsleiter mauern, hilft der Leitfaden dennoch nichts
+- Besseres Standing:
+  - »Wir haben da jemanden von der Hochschule.«
+  - Termin bekommt offizielleren Charakter
+- Karteikarte mit Fragen wird vorher beantwortet, um sich auf dem Gesprächspartner vorzubereiten
+  - Mitarbeiter
+  - Amtsleiter
+  - Techniker
+- Es sollen größtmögliche Datensätze geborgen werden
+- OpenDataPortal Düsseldorf: Deutschland Zero 2.0 Lizenz
+- Konsolidierung der Daten für alle Ämter
+- Das schöne an der Verwaltung: »Alles ist geregelt.«
+  - Alles braucht eine Dienstanweisung!
+- Man kann Anfragen an das OpenDataPortal stellen: »Ich möchte gerne wissen … ?«
+- Es muss auch einen Druck aus der Community geben, die mit den Daten umgehen kann
+- Selbsterkenntnis muss stattfinden
+  - Burgendenken abbauen
+- Nach den menschlichen Hürden müssen dann die technischen Hürden abgebaut werden
+  - Wenn man Beispiele zeigt wird es auf einmal ganz einfach
+- Was kann man tun, wenn die eigene Stadt sich den offenen Daten verschließt?
+  - Die Verwaltung nerven (Daten anfragen, nicht abschrecken lassen)
+    - Informationsfreiheitsgesetz
+  - Negative Öffentlichkeit (Presse)
+  - Bürgerschaftlich Portale betreiben
+- Offenheit und Transparenz sind auch Machtverluste und erzeugen Respekt, aber das Feedback der Leute ist durchweg positiv und schafft Vertrauen in die Stadt
+- Leitfaden:
+  - Was versteht man unter Open Data
+  - Liste von Sicherheitsbedenken ausmerzen
+  - Auf die Daten zu sprechen kommen
+- Den Leitfaden öffentlich zur Verfügung zu stellen wäre ein schönes Weihnachtsgeschenk
+
+- Leitfaden: wird - voraussichtlich - als OpenData veröffentlicht ;)

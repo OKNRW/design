@@ -1,0 +1,66 @@
+- Session 2, Track 6, Raum 204
+- Sessiongeber: Jan Ulrich Hasecke
+- Open Source hat das Internet gebaut und groß gemacht
+- Big Tech hat ganz oben den Sack zugemacht, um damit reich zu werden
+- Trump
+- Löscht Regierungswebseiten mit immensen Datenmengen
+- Droht mit Strafzöllen
+- Sperrt E-Mail-Konten in anderen Ländern
+- Bundesdigitalministerium hat bei Mastodon über den Digitalen Souveränitätsgipfel mit Macron hingewiesen
+- Wird jetzt alles gut? Eher nicht …
+- Wir wollen ein anderes Internet
+- Was allen gehört
+- Was demokratisch ist
+- Was Menschen zusammenbringt anstatt sie zu spalten
+- Das Internet als Commons
+- Exkurs: Genossenschaft vs. Verein? => Genossenschaft ist ein Wirtschaftsunternehmen, Sinn und Zweck ist lt. §1 Genossenschaftsgesetz, die Wirtschaft der Genossenschaftsmitglieder zu fördern => Gegensatz zum Verein
+- Produktionsgenossenschaft vs. Konsumgenossenschaft
+- Elinor Ostrom — Governing the commons (1990)
+- Begründerin der Commonsforschung
+- Artikelserie zu diesem Thema:
+- https://www.hostsharing.net/blog/2023/ostrom-designprinzipien-00/
+- (^ die weiteren Artikel sind unten auf der Seite verlinkt)
+- Silke Helfrich
+- Grenzen
+- Das Gemeinressourcensystem und die Nutzungsberechtigten sind klar abgegrenzt
+- Umsetzungsmöglichkeit: Genossenschaftlicher Geschäftsprinzip
+- Kongruenz
+- Die Regeln für Aneignung, Reproduktion und Nutzung sind proportional ("Die Verteilung der Kosten entspricht der Verteilung des Nutzens")
+- Genossenschaften: Kosten werden auf Verursacher umgelegt, Voraussetzung dafür ist Kostentransparenz, sollte erreicht werden durch den jährlichen Geschäftsbericht
+- Gemeinschaftliches Entscheiden
+- Genossenschaft: Demokratischer Aufbau
+- Mitglieder befragen: Was möchtet ihr? Was benötigt ihr? Preisaushandlung
+- Monitoring der Nutzer und der Ressourcen
+- Abgestufte Sanktionen
+- Verhängte Sanktionen sollen in einem vernünftigen Verhältnis stehen
+- Sanktionen sind Kommunikationsmaßnahmen
+- Konfliktlösungsmechanismen
+- Genossenschaft
+- Aufsichtsrat als Ansprechpartner
+- Generalversammlung als letzte Instanz
+- Setzen Institutionen voraus
+- Anerkennung
+- Mindestmaß staatlicher Anerkennung ist erforderlich
+- Genossenschaft
+- Genossenschaftsgesetz in Deutschland
+- Informelle Anerkennung fehlt
+- Eingebettete Institutionen
+- Gemeinressorcen verbunden mit Ressourcensystem
+- Internationales Jahr der Genossenschaften 2025 (IYC 2025)
+- Am 19. Juni 2024 erklärte die UN-Generalversammlung das Jahr 2025 zum Internationalen Jahr der Genossenschaften unter dem Motto
+- „Genossenschaften bauen eine bessere Welt“ – Anerkennung ihrer Rolle bei der Förderung nachhaltiger Entwicklung und die Förderung der UN-SDGs.
+- https://2025.coop/de/
+- https://www.dgrv.de/genossenschaftsjahr/
+- Früher war die Genossenschaftsbewegung stärker
+- Denic ist eine Genossenschaft
+- Aufbau wirtschaftlicher Macht
+- mehr Genossenschaften!
+- mehr Mitglieder!
+- Verwaltungsaufwand
+- Renditenausschüttung ist ein höher Aufwand
+- Prüfungspflicht: Bilanz anschauen
+- Buchführung über den Steuerberater oder intern?
+- Gründungsprozedere ist ätzend
+- Gründungsprotokoll
+- Satzung
+- Über Notar beim Registergericht einreichen

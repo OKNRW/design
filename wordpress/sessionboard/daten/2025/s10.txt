@@ -1,0 +1,47 @@
+*Worum geht es? Digitale Verwaltungsangebote wirken oft uneinheitlich und schwer zugänglich. Der KERN Design-Standard (https://www.kern-ux.de/) möchte das ändern. In dieser Session schauen wir uns an, wie ein offener Standard und ein gemeinsames Designsystem helfen, digitale Leistungen verständlicher, barrierefrei und konsistent zu gestalten. Wir werfen einen Blick in das System, erkunden Beispiele und sprechen darüber, für wen KERN gedacht ist und wie die Community gemeinsam daran arbeitet. Die Session ist offen für alle, die neugierig auf nutzungsorientierte digitale Verwaltung sind.
+
+Sessiongeberin: Jana Pahlkötter
+
+Präsentation zum Download: https://www.transfernow.net/dl/20251122Vp00TjBc
+
+Linksammlung von Jana:
+
+- KERN Website: https://www.kern-ux.de/
+- KERN Figma Design-Kit: https://www.figma.com/community/file/1473343618578766910
+- KERN Demo Anwendungen: http://kern-demo.mein-service.net/
+- KERN Gitlab: https://gitlab.opencode.de/kern-ux
+- KERN Ticketboard: https://gitlab.opencode.de/kern-ux/pattern-library/-/boards/2889
+- KERN Dialog-Editor: https://kern-editor-b1e851.usercontent.opencode.de
+
+*Notizen aus der Session
+
+Protokollergänzungen:   Frage: Erfahrung mit Onlinediensten     Antwort: Geteiltes Stimmungsbild bei Erfahrung mit Onlinediensten im publikum Figma: Propietär, Penpot ist als Alternative im Gespräch
+
+Pitchdeck -> Evtlt. Ticket einstellen
+
+- Q: Gibt es ein Pitchdeck, um einzelnen Ideen/Herausforderungen zu platzieren?
+- A: Dafür ließe sich das offene Ticketsystem verwenden.
+
+Lizenz ist EUPL, Dachmarke ist jedoch zu in der Verbindung zu berücksichtigen, Spam und Phisching
+
+- Q: Welche Lizenz wird verwendet?
+- A: EUPL1.2
+
+Community: Häufig, Dienstleister und Verwaltung Ist Kern in Open Source Projekten auch über Verwaltung hinaus nutzbar oder in anderen Verwaltungen?
+
+- Q: Wer verwendet KERN? Als Beispiel - darf man das auch privat verwenden?
+- A: Durch die EUPL1.2 darf es jede PErson verwenden.
+- Hinweis auf die "Dachmarke" des Bundes als übergeordnete Ebene zu KERN. Bundesweit im IT-Planungsrat beschlossen, dass es wirklich nachweislich als "offizieller" Auftritt optisch, technisch und rechtlich einstufbar ist.
+- A: Die Community ist bunt – wenig Bürger:innen aber viele Fachleute verschiedener Ausrichtungen.
+
+Hinweis: Der GSB (Government Site Builder), der mittlerweile auf Typo3 basiert, ist ähnlich strukturiert aufgebaut – und auch frei verwendbar.
+
+Wahl der richtigen Schriftart ist wichtig, Switch von Noto zu Fira Sans.
+
+- Q: Dank mit Blick auf Schriftgestaltung – diese ist notwendig und ein Wildwuchs an Schriftarten zu vermeiden. Wunsch wären auch Projekte, die sich nicht nur an "Endkunden" wenden, sondern "innerhalb" der öffentlichen Verwaltung verwendet wird. Hierbei gibt es eine optische Diskrepanz und diese ist häufig auch nicht barrierefrei.
+
+Ein "internes" System sollte versuchen, diese Grundsätze in Oberflächen und Dialogen einfliessen zu lassen.
+
+- A: Schriftart (Font) war "Noto" – müsste jetzt "Fira Sans" sein. (lokal installierbar/Angebot von Google) – Formulare waren der Ausgangspunkt – eine Ausweitung auf gesamte Site steht jetzt an. In der Folge stehen interne Vorgänge bereits auf der Agend. Wurden insgesamt aber erstmal niedriger oriorisiert.
+- Q: Gibt es eine Feedbackback/Evaluation mit Langzeitplanung bspw. über Usability-Tests in "echter" Umgebung?
+- A: Befindet sich aktuell in der ersten Startphase.

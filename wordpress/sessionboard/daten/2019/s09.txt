@@ -1,0 +1,76 @@
+Andrea Kamphuis
+Biologin
+
+Zusammenhänge Biodiversität und Klimawandel - Auswirkungen sind nachweisbar, z.T. dramatisch
+In
+Zeiten verändern sich: Aktivität, Blüte etc. Phänologische Jahreszeiten
+Dramatische Vorverlagerung der Blütezeiten, wäre an sich nicht dramatisch aber Ökosysteme ziehen nicht schnell nach. Verschiedene Arten reagieren unterschiedlich auf Dürrezeiten, Temperaturänderung etc. Ausbreitungsgebiete verschieben sich. Manche Arten sind auf bestimmte Futterquellen angewiesen und zwar zu bestimmten Zeiten.
+Bestäuber reagieren verspätet auf Blütezeiten, das wurde beobachtet, die Ursachen sind aber vielfältig und nicht geklärt.
+
+Phänomene auch im urbanen Raum deutlich beobachtbar.
+Wunsch: Projekte im Citizen Science Bereich in den lokalen (OK)-Labs starten und durchführen. z.B. Stickoxid-Sensoren. Anreicherung / Ergänzung (oder gar Infragestellung?) von "offiziellen" Daten mit Bürgerdaten.
+
+Projekt aus NL - Evolution in urbanen Räumen, Singvögel, Farbe von Gehäuseschnecken (Veränderung zur helleren Farbe als Schutz vor Wärme).
+
+Herausforderung:
+Große Datenmengen und lange Messreihein sind notwendig um statistisch signifikante Ergebnisse zu erzielen und Tendenzen zu erkennen.
+
+Es gibt bereits Datenreihen
+Düsseldorf: Phänologischer Garten: https://www.duesseldorf.de/umweltamt/umweltthemen-von-a-z/klimaschutz/phaenologischergarten.html
+Vorschlag [Name entfernt]: an Schulen herangehen, z.B. Setzlinge (Klons) in die Breite bringen und systematisch beobachten - Vergleichbarkeit durch genetische Einheitlichkeit.
+
+Digitalisierung bereits geführter Reihen notwendig
+DWD ist restriktiv mit Daten, Daten sind teilweise nicht frei
+
+Urbanes Klima anders als ländlicher Raum.
+Schulprojekte wären denkbar
+
+NABU erhebt jährlich Daten zu Vögeln, Insekten. Anstoß zur Klärung: Austausch von Daten.
+NABU macht Florenkartierung, leider in nicht weiterverabeitbaren Formaten.
+https://naturgucker.de/naturgucker.html
+
+Köln Grünflchenamt: Projekte "Klimawald"
+Erfahrungen mussen besser genutzt werden, weitergegeben und erfasst werden. Es braucht mehr Systematik.
+
+Es gibt Baumerkennungs-Apps. Früher wurde die Taxonomie totgeredet. Die hat sich als falsch erwiesen. Die App sollen relativ zuverlässig sein und die Daten sollen statistisch verwertbar sein. Die Nutzerbasis sei zu klein.
+
+Grünflchenamt Düsseldorf tut sich schwer in der aktualisierung des Baumkatasters. Datenlage ist leider sehr schlecht. Ein Citizen-Science-Projekt könnte hier abhelfen, ggf. auch in Kombination mit genannten Apps. Auch andere Daten wären interessant.
+
+https://www.ecosia.org/search?q=baumkataster+open+data
+https://baumsicht.de/koordinaten-mit-smartphone-erfassen/
+https://baum.watch/
+
+Hamburg:
+https://www.smarticipate.eu/wp-content/uploads/20161003_Hamburg_Urban-Story_Strassenbaumkataster_GERMAN.pdf
+https://www.hamburg.de/mein-baum-meine-stadt/4127930/hintergrund/ (Datenbasis)
+
+Offizielle Kartierung wird angezweifelt. Hier prüfen Citizen-Science-Projekte nach ([Name entfernt], Köln).
+
+Kommunale Grüpflege findet nicht nach ökologischen Prinzipein statt, sondern nach wirtschaftlichen.
+
+Frage: Wo ist das "Science"? Daten können gesammelt werden, aber wie kommt man in Kontakt mit Wissenschaftlern/Experten, die diese Daten auswerten (können).
+
+Bundesregierung hebt Citizen-Science-Projekte hervor, hieraus könnte man schließen, dass aus der Richtung auch Bestrebungen/Unterstüzung kommen kann. Es gebe schon Ausschreibungen.
+Österreich: https://www.citizen-science.at/ https://www.hbm4eu-vienna2018.com/
+Deutschland: https://www.bmbf.de/de/citizen-science-wissenschaft-erreicht-die-mitte-der-gesellschaft-225.html
+https://www.buergerschaffenwissen.de/
+https://www.forschung-und-lehre.de/forschung/bmbf-investiert-weiter-in-buergerforschung-2227/
+
+Hamburg - Zoologisches Museum: Digitalisiert Forschungsdaten. "Geeignete Kristallisationskeime für Ehrenamtliches Engagement"
+
+Dokumentation von Projekten ist wichtig: Wie erfolgreich sind diese? Man muss auf Erfahrungen zurrückgreifen können.
+
+Konzept "Invasive Arten" ist absurd. Jede Art, die überleben will wird zu einer solchen. In einem dynamischen System müssen Arten sich anpassen. Bemerkenswert ist aktuell das Tempo des Wandels (Faktor 1000 schneller als vor 50 Jahren).
+
+Wissen muss an die Leute, die Projekte unternehmen, zurückgebracht werden. Bildung und Befähiung sind hier notwendig.
+
+Langsame Entwicklung in statistischen Beobachtungen kann demotivierend sein.
+
+Bodenqualität kann wichtiges Datum sein. Hier fehlt ggf. die Methodig die Erfassung einfach zu gestalten. Spannender Versuch in dem Zusammenhang: https://www.umweltbundesamt.de/themen/wie-sie-zwei-teebeuteln-boden-klimaforscher-werden
+http://www.teatime4science.org/method/stepwise-protocol/
+
+Lehrer können wegen Zeitmangel "zusätzliche Aufgaben" nicht tragen.
+
+(Volks-)Hochschulen sind Zielgruppen für Citizen-Science-Projekte.
+
+Landesgartenschau sollte angesprochen werden und Ziel für Citizen-Science-Projekte werden.

@@ -1,0 +1,23 @@
+- OKLab Wuppertal
+- geimeinsam mit Stadt Wuppertal OpenData Portal gelauncht.
+- Bürger unsicher, was sie mit den offenen Daten anfangen können.
+- buergerdashboard.de als Domain registriert.
+- eine mögliche Idee für eine Plattform.
+- momentan nur maschinell lesbare Daten, nicht für jeden Bürger lesbar
+- Wie kann man die vorhandenen Daten besser visualisieren?
+- Mit Subdomains in die Tiefe gehen. -> für verschiedene Kommunen.
+- Niederschwelliger Zugang
+- Forschungsprojekt "Bürgerdashboard"?
+- LorAWAN -> Funktechnik für große Reichweite/ geringe Bandbreite -> Übermittlung von Statusinformationen.
+- Feinstaubsensoren -> luftdaten.info
+- Personalisierbarkeit
+- Datenschutz
+- Domain unabhängig von @SZEINI machen, Übertragung an Open Knowledge Foundation
+
+- Bestanfdsaufnahme: Was gibt es an Portalen?
+- Nutzung von <iframes>?
+- Agile Methoden verwenden.
+- Ort, um mit Bürgern zusammenzukommen.
+- Litfaßsäule als Dashboard
+- datenwaben.de -> Plattform, wo gibt es offene Daten?
+- Alternative zum IFG

@@ -1,0 +1,44 @@
+Beschreibung
+
+Was soll es leisten und wie kriegt man es zustande?
+
+Dokumentation der Session
+
+Sam zeigt ein Meme (man kann nicht "einfach" ein Dashboard basteln....
+
+Idee, ein Dashboard in Wuppertal zu machen (ODD 2018)
+
+Digital Literacy = ist nicht nur digitale Mündigkeit, sondern viel mehr
+
+Digital Maturity
+
+Wie kann man die reale, analoge Welt mit der digitalen so verbinden, dass sie auch anschlussfähig ist?
+Der Weg zur Data/Digital Literacy geht über Befassung mit der Materie und Lernen.
+Mündige Bürger müssen Data Literacy entwickeln.
+
+Orientierung holen bei Sustainable Development Goals, UN-Nachhaltigkeitsziele
+Und
+https://medienkompetenzrahmen.nrw/
+und
+https://www.digitalcheck.nrw/
+und
+https://upgrader.gapminder.org/
+
+Mein Corona-Lieblingsboard der Destatis ist ja "Mobilität" --> https://dashboard-deutschland.de/#/themen/mobilitaet/mobilitaet
+
+zur erwähnten Maturity --> https://www.europeandataportal.eu/de/dashboard/2020
+
+https://dashboard-deutschland.de/#/
+
+Ich kann absolut mit dem Beispiel was anfangen, der Hackathon #wirvsvirus ist ein Beispiel dass ich als erste Große Initiative für Brücken zwischen Zivilgesellschaften und Digitalen Prozessen nennen würde
+
+Die Frage warum etwas dann nicht weiterläuft ist aus meiner Sicht eine sehr gute Frage, aber speziell im von Dir genannten Beispiel ist es eventuell auch immer eine kleine Wundertüte jeder Projekt manche enden aus »unerfindlichen« Gründen weil sich eventuell sogar die »Positionen« der Einzelnen Interessen nicht »verstehen« ich würde da gerne was zu sagen aber ich hoffe man versteht ein wenig was ich meine hier im geschriebenem Wort
+
+Vielleicht liegt da auch ein bisschen der »Zauber« im Loslassen. Nicht erst alles fertig entwickeln und dann abgeben, sondern immer auch schneller testen und mehr experimentieren immer design prozesse und dann testen prozess abstimmen testen ;)
+
+Begehrlichkeiten." – ist ein Satz, den ich tatsächlich des öfteren aus "Teilen" der Verwaltung höre ;)
+
+genau, public service designprozesse zurückspiegeln! super aufgeschrieben
+Data Ansprechpartner:innen könnten wie »Lotsen« zw. zivilgesellschaftlichen und BürgerInnen-Expertisen hier als allg.wort für design Prozesse als Multiplikatoren wirken
+
+Bürger-Dashboard: Wer hat welche persönlichen Daten (Google , Verwaltungen z.B. Zertifikate, Firmen z.B. Bewerbungen) und wie gebe ich meine Daten mit Blockchain frei (Digital Twin)?

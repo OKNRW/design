@@ -1,0 +1,84 @@
+Stand Open.NRW
+- Aufbau, personell vollständig
+- Open Data kein Selbstläufer -> Paradigmenwechsel
+- Onlinebeiteligung funktioniert gut: Beispiele Braunkohle, Digitaler Neutstart,
+- BGB: Begriffe wie Dateneigentümerschaft noch aktuell?
+- Open.NRW Nahziel Beteiligungsland, Transparenzland braucht etwas mehr Zeit
+- Politische Farben nicht wichtig, sondern handelnde Menschen
+- Nur Landesverwaltung? Erste Linie Landeseben:e, aber mit Blick auf kommunalen Szenen
+- Open Government-Pakt -> Open Gov Netzwerk
+- open-gov-pakt.nrw.de
+- bessere Vernetzung
+- Online mit Präsenz verbinden ist clever
+- Beispiel Leitentscheidung Braunkohle: https://www.leitentscheidung-braunkohle.nrw/perspektiven/de/home
+- Wissenschaftliche Begleitung
+- Vorgehensweise Umsetzung:
+- Kommentare werden gruppiert -> Clustern (Beispiel: DE Mail)
+- Cluster werden bewertet mit Blick auf Diskurs
+- Unterschiedliche Entscheidungsgremien
+- Lernen aus Beteiligung reinbringen
+- Transparenz
+- Sich begründen ist Teil des Dialogs auf Augenhöhe
+- Würdigung der Beteiligung
+- Digitalstrategie
+- Auswahlprozess Beteiligungsprozess für welche Gesetzgebung? Strategien (z.B. Digital)? Kriterien?
+- Entsteht aus Fachbereichen und Referate (Bottom up)
+- Aktiv, pro-aktive: Aufzeigen, was möglich ist
+- Online oder Offline Entscheidung:
+- Spezialthemen lieber direkt, oft online (twitter)
+- Großthemen mit Bürgern (Gesellschaftlicher Diskurs), Präsenzveranstaltung
+- Digitaler Neutstart: Veranstaltung mit Beckendahl (netzpolitik.org)
+- Politische Beteiligung?
+- Parteien geben feedback
+- Ministerübergreifender Austausch, Arbeitsgruppen
+- Rückmeldung von Verbändeanhörung
+- Danach Landtag
+- Feedback von Bürgern, bevor es in den Landtag geht?
+- Signal aus der Politik in Richtung Transparenzgesetz(?)
+- Open.NRW wartet gerade auch
+- OpenNRW Strategie? Interaktion mit den AGs in Ministerien?
+- Umsetzungsgeschwindigkeit im Vergleich schnell
+- Komplexes Handlungsumfeld
+- Informelle Arbeit, vertrauensbildende Maßnahmen
+- EU weite Ausschreibung
+- Beteiligungen an sich
+- Zusammenarbeit läuft gut, Ansprechpartner existieren, setzen aber unterschiedliche Schwerpunkte
+- Informell funktioniert gut, Voraussetzungen sind gut
+- Evaluation mit Blick auf Institutionalisierung?
+- Strategie bis 2018 terminiert und finanziert
+- Evaluation ist vorgesehen
+- Kommentare anonymisert als Open Data als Grundlage für Evaluation, dazu vorher/nachher Vergleich der Dokumente
+- Wissenschaftliche Kooperationen
+- Arbeiten an Institutionalisierung, ggf. rechtlich begünstigt durch Erweiterung des Informationsfreiheitsgesetz (?)
+- Verbindlichkeit/Selbstverständlichkeit
+- benötigt gute Resonanz und Fürsprecher
+- Evaluierung von Entscheidungen sind systemimmanent nicht möglich
+- Ergebnisse und Erzeugnisse sollten daher von Entwicklern und Anwendern an Open.NRW zurückgespiegelt werden (Best Practices)
+- Leitfäden für Kommunen?
+- Open Data Landkarte Visualisierung
+- Leitfäden mit offener Lizens
+- Vernetzung
+- KGST Positionspapier: Guter Einstieg
+- KDZ Wien: Vorgehensmodell
+- Innovationszirkel KGST
+- An wen wenden, wenn man konrete Daten haben möchte?
+- Open.NRW
+- Offene Daten zusammenführen:
+- Werden bei Open.NRW zusammengeführt
+- Erkennbar, von welcher Kommune die Stadt
+- https://www.offenesdatenportal.de
+- CKAN Standard
+- Anreize für Kommunen (Preismodell)
+- Stadplanwerk als Open Data
+- Zu wenig Beteiligte, dass Konkurrenz entsteht
+- Land soll aber nicht Dientsleister für Kommunen werden
+- Open.NRW Uplink zum Bund
+- Standards, z.B. OPAL, im Vorfeld bestimmen
+- Open Goverment Metadata als defacto Standard
+- Open Gov arbeitet auf der Basis an einem Stardard
+- Hamburg kümmert sich darum, das zu standardisieren
+- IT.NRW Einbindung?
+- Initialdaten, z.B. amtliche Statistik als Open Data
+- Lizenzheterogenität
+- Datenschutz (Anonymisierung)
+- Rohdatenbereitstellung nicht möglich wegen Datenschutz

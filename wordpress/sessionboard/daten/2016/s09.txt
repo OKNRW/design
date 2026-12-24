@@ -1,0 +1,55 @@
+Verlauf / Inhalte der Session
+
+Meet-ups z.b. OK Labs: freiwillige Leute motivieren, gemeinsame Ziele finden
+
+Wie kann man Leute motivieren? Wie neue Leute einbinden? Wie arbeiten alle zusammen, anstatt, dass einer redet und sich die anderen berieseln lassen?
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+Gemeinsame Ziele sollten nicht schwammig sein, sondern konkret formuliert werden.
+
+Verantwortung verteilen! STOP, nein, Verantwortlichkeit ist negativ besetzt. Wir wollen Koodinatoren:
+Koordinatoren haben den Überbick und sind Ansprechpartner, für alle, die sich einbringen wollen. Sie deligieren und verteilen Aufgaben an andere.
+
+Wenn neue Leute mit ganz viel Motivation kommen, kann man die Ziele als Ausgangspunkt nehmen, damit die Neuen Anschluss finden.
+
+Wenn  man Ziele hat, kann man auch Erfolge feiern.
+
+Beispiel-Projekt aus dem OKLab Berlin:
+
+Ziele:
+- Mit einer Behörde Kontakt haben
+- Mit dieser Behörde ein Projekt umgesetzt
+
+Ziele haben Unter- oder Zwischenziele
+
+Mit dieser Behörde ein Projekt umgesetzt:
+- Wir haben einen Datensatz
+- Die Projektidee ist entwickelt
+- Das Team für die Umsetzung ist festgelegt
+- Es steht ein Plan für die Veröffentlichung und die Vermarktung
+
+Zwischenziele haben weitere Zwischenziele
+
+Auf der untersten Ebene einfach umzusetzten
+
+Wann Unterziele ausformulieren?
+Manche Zwischenziele ergeben sich erst.
+
+Beispiel aus dem OKLab Ruhrgebiet:
+
+- Unsere Ziele sind in einem Dokument eingetragen (100%)
+- Unsere aktuellen Projekte sind auf der Website aufgelistet (0%)
+- Die Marketing-Texte auf der Website sind unserem aktuellen Status angepasst (Wir sind nicht mehr im Aufbau) (0%)
+- Der Twitter-Account wird regelmäßig bespielt DOOF! messbar machen: Der Twitter-Account wird 2x wöchentlich bespielt (0%)
+- Es können min. zwei Personen Treffen einleiten und veranstalten (0%)
+
+Ungefähren Fortschritt eintragen und bei jedem Treffen auf den neusten Stand bringen.
+Wenn neue Leute kommen, kann man denen so konkret sagen, was getan werden muss und welche Aufgaben zu ihren Fähigkeiten passen.
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+Hilfstools für die Projektübersicht auf einer Homepage:
+- http://codeformuenster.org/ siehe dort unter "Projekte"
+- Quellcode dazu: https://github.com/codeformuenster/codeformuenster.github.io
+- Anfragen dazu gerne einfach in die Issues dort :)

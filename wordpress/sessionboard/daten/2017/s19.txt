@@ -1,0 +1,152 @@
+14:32 Uhr, gleich geht es los...
+
+mit #openNRW und [Name entfernt] unterstützt durch #IFOK
+
+Juchhu, es kommen ganz viele Zuhörer in den Raum.
+
+Wie könnte ein OpenDataGesetz des Landes NRW zustande kommen und aussehen?
+
+Aufgabe der Länder ist es, dem Bund nachzueifern.
+NRW macht sich auf den Weg ( nach den Wahlen in NRW steht das auch im Koalitionsvertrag)
+
+Björn Fleischer stellt die jeweiligen Schritte vor.
+
+Open Data Gesetz Bund: Ziele, Problematisierung des Datenbegriffs, Bereich der Veröffentlichung, Diskussion um Metadaten, Bereich der Veröffentlichung = nur öffentlich-rechtliche Tätigkeit von Behörden? Welche Daten sollten vielleicht nicht veröffentlich werden? Kosten der
+
+..... leider ohne Netz
+
+Weiter mit Themenständen und der Moderation an den einzelnen Themen:
+
+1. Open Data Gesetz NRW:
+
+open als default
+Vorgaben, welcher Metadatenstand genutzt wird
+Erklärbär dazu
+Software mitdenken
+BürgerVerständnis mitdenken
+Gesetzesinhalt verständlich wiedergeben
+Beispiele rein zur Verdeutlichung? (Leichte verständliche Sprache)
+Handbuch zur Umsetzung des Open Government
+Aufsetzen auf Geschäftsprozessen, die schon vorhanden sind
+IT-SChnittstellen
+Förderrichtlinien: Landesförderung nur dann noch gewährt, wenn OpenGedanke implizit drin ist
+
+Gut, wenn Gesetz in NRW nicht was Anderes ist als in anderen Gesetzen drin steht (Widerspruch)
+
+Bezüge Klar: IFG und Open Data Gesetz (Dinge zusammen denken)
+mit ins vorgesehene Transparenzgesetz integrieren (-> /w Verfahren bei ThürTG mal bei [Name entfernt] anfragen)
+Gleich auch bei anderen Gesetzen wie UEG (UIG wird ins ThürTG integriert)
+
+Gesetzesbegründung: Wäre schön, wenn da drin stände "Haltung der Öffnung".
+
+Wenn Systeme angelegt werden, muss man immer nachdenken, ob das auch in Offene Daten Version geht. (XML)
+Selbst, wenn die Daten heute noch nicht zu veröffentlichen sind, müssen sie künftig öffentlich sein KÖNNEN (Offene Lizenz als absoluten Standard)
+Kritisch: wir haben schon viele Datenportale = was dazu führt, die Datenbestände nur zu einem geringen Teil eingestellt werden könnnen
+Zwischenschritt? Zeitnah auch Daten, die nicht alle technischen Offenheitsstandards entsprechen, sollten auch zu veröffentlichen sein.
+besser überhaupt veröffentlichen als darauf zu warten, dass die Daten veröffentlicht werden
+
+Open Data Portale: da fliegt viel raus. Viele Daten sind gar nicht sichtbar.
+Argument: damit kann man nichts anfangen - trotzdem muss man die online stellen
+Daten lieber in irgend einem Format als in dem perfekten Format
+Problematisch: E-Government: wenn ich dem Amt per Mail schreibe, dann darf das Amt mir aber immer noch einen Brief schreiben = Achtung Ausreden und Achtung Schlupflöcher!!
+Wer diskutiert die Lizenzen? standardentscheidung gefragt. Standardinstanz = das gilt für alles.
+Handlungssicherheit schaffen.
+Sonst muss jedes Ministerium die Lizenzen durchprüfen.
+Welchen Einfluss hat das Open Data Gesetz dann für die Kommunen.
+= GEht mit Geld.
+= Konnexitätsprinzip
+= mit kommunaler Selbstverwaltung kommt man irgendwie drum herum.
+WIE KÖNNEN WIR KOMMUNEN EINBINDEN?
+vielleicht mit Support?
+Wunschliste:
+
+Community = Wissensaustausch und Vernetzung - wie geht der Prozess weiter?
+Bürgerbeteilgiung weiter denken, nicht nur die, die eh aktiv sind
+Welche Prozesse müssen wir ändern, damit die Daten in den Umlauf kommen
+Open Government Gedanken stärken, also offene Kultur und das als Kulturwandel in Richtung Kooperation und Coproduktion
+
+2. Stand: Vertreibung Offener Daten
+Keiner war an der Stellwand
+
+3.Stand: Bereitstellung offener Daten
+
+Stand: Ausnahmen
+
+Initialer Vortrag
+
+- kein Zeitplan, nur Stufen
+- Welche Daten sollten unbedingt veröffentlicht werden?
+- Welche Daten sind eigentlich schützenswert?
+- Daten können aber ggf. auch repersonalisiert werden
+
+Bereitstellung:
+- Wie sollen die Daten bereitgestellt werden?
+- Was sind die Erwartungshaltungen?
+
+Verbreitung:
+- Welche Maßnahmen sind zur stärkeren Nutzung der Daten notwendig?
+
+Ziel: Möglichst viel Input
+
+*Tisch Open Data Gesetz NRW
+
+- Offen als Standard ("open as default")
+- gesetzlich vorgegebener Metadatenstandard
+- implizit auch immer die Software mitdenken, also Open Source (essentiell! Macht aber in Thüringen obwohl im r2g KoaV. fixiert, Schwierigkeiten bei der Umsetzung ..., mal kurzschließen wo da die Säge klemmt ...)
+- es sollte so einfach wie möglich sein zu verstehen (einfache Sprache usw). ähnlich CC-Lizenzen, einfach und schwer
+- Mit Beispielen und Problemen beginnen und versuchen, die zu lösen und dann darauf aufbauend juristische Text erzeugen
+- danach das genauer dokumentieren
+- kann ggf. als Vorlage für andere Länder gelten, indem man keine speziellen NRW-Lizenzen oder so macht. Einheitlich und nichts neues erfinden.
+- Bezüge zwischen IFG und Transparenzgesetz definieren. Wie hängen die zusammen, sollte sich nichts widersprechen. Einheitliche Ansprechpartner
+- kutureller Wandel, wie machen? Offene Kultur, OpenGov als Anspruch formulieren
+- sind all die Anforderungen ggf. hinderlich, um viele Daten zu erhalten? Muss alles technisch richtig sein? Kann man das nach und nach verbessern?
+  - ist das dann etwas, womit man sich rausreden kann?
+  - viele Lizenzen geben viel Rechtsunsicherheit, einfacher ist besser
+  - also ggf. nur technisch etwas lockerer sein?
+- Wer diskutiert die Lizenzen eigentlich? Ist meist eine Standardentscheidung von oben.
+- Gilt es nur für Land oder auch für Kommunen
+  - geht schon, aber wahrscheinlich mit Geld
+
+*Tisch Bereitstellung offener Daten
+
+- Gleiche Datendstandards
+  - Industriestandards
+  - Internationale Standards als Grundlage (wie bei DCAT-AP.DE)
+  - Vereinheitlichung unterschiedlicher Datenformate
+
+- Offene Schnittstellen müssen verpflichtend in die IT-Beschaffung
+  - gute Dokumentation der Schnittstellen (Open API, Standards im Swagger)
+  - Nach einer Zeit von X jahren (2 <= X <= 5): Veröffentlichtung aller Daten als Linked Data unter Verwendung geeigneter Vokabulare
+  - Bereitstellung durch API's -> Prinzip der Datensparsamkeit
+  - keine redundante Datenhaltung
+
+- Rückkanal
+  - für Datenanfragen
+  - Rückmeldung über Datennutzung
+  - DAT
+
+*Tisch Ausnahmen
+
+- Orientierung am Bundesgesetz
+- Keine Ausnahmen außer privatbereich betreffend
+- personenbezogene Daten müssen geschützt werden
+- keine Veröffentlichung von personenbezogenen Daten
+- Verhindern der De-Anonymisierung
+
+- Missbrauch des Datenschutzes muss verhindert werden
+  - Best-practice-Katalog für Datenschutz
+  - externe Prüfung der Fälle
+  - zentrale Datenschutzberatungsstelle einrichten
+  - Belegpflicht für Datenschutzfälle
+
+- Missbrauch des Geschäftsgeheimnis muss verhindert werden
+  - staatliche Unternehmen sollten nicht wie private Unternehmen bewertet werden
+  - staatliche Unternehmen sollten nichts geheimhalten dürfen
+
+- Daten von nationaler Sicherheit müssen geschützt werden
+  - Aber staatliche Überwachung muss transparenter werden
+  - Bürger sollten wissen was der Staat macht
+
+- Urheberrecht ist weniger relevant im staatlichen Kontext
+- Ressourcenmangel sollte auf Landesebene kein Ausnahmefall sein
+  - Bei Kommunen ist die Ressourcenfrage relevanter

@@ -1,0 +1,76 @@
+Sessiongeber
+
+Website(s) politik-bei-uns.de
+
+Ausgangslage (Um was geht es in der Session?):
+
+- Ernesto ist beim Verein ruhrmobil-E
+
+- Wunsch: Vereinheitlichung unterschiedlicher Mobilitätsangebote
+- Blog "Westrad.de": Leute in Wuppertal aufs Fahrrad bekommen („Lobby-Arbeit")
+- Initiative "Rad ab": Studierenden an der Uni Lust aufs Pedelec-Fahren machen
+- "Critical Mass": Fahrrad-Flashmob (z.B. in Wuppertal)
+- jeden ersten Freitag im Monat, 19 Uhr vorm Cinemaxx
+- gibt es auch an anderen Freitagen in Essen, Köln, Dortmund, Solingen und vielen weiteren Städten
+- Link für alle teilnehmenden Städte: http://itstartedwithafight.de/critical-mass-deutschland/
+- Ökonomische Nutzung von ÖPNV in ländlichen Gebieten
+- Neues Bike-Sharing ("Nextbike") in Köln
+- Daten scrapen: Bewegungsmuster
+- Projekt "Ruhrpilot": Erfassungsschleifen unter Ampeln etc.
+- Alternative zu Stauauswertungen (z.B. von Google)
+
+Fragen (Welche Fragen / Probleme gibt es)?
+
+- Wie kann man Daten auswerten, um die bestehenden Systeme zu verbessern? (z.B. Bike-Sharing)
+- Auswertungen z.B. bei Fahrradverleih
+- Verfügbarkeit von Ehrenamtlichen
+- stadtübergreifend?
+- Problem: Datenschutz beim Tracking
+- Problem: Fußgänger etc. auf Trassen nicht mitzählen
+- Zu viele Anbieter von Car-Sharing etc.
+- aufwändige Nutzung mehrerer Anbieter
+- Gibt es Metadaten-Standards? Wohl noch nicht.
+- Wie müssten gemeinsamen Schnittstellen aussehen?
+- Was gibt es denn für bestehende APIs? Und was sind APIs?
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+- weniger Autos in der Innenstadt
+- Car-Sharing
+- Live-Anzeige von Bussen
+- Baustellendaten als Datensatz
+- Mobilität reduzieren
+- z.B. durch Home-Office-Zeiten
+- virtuelle Zusammenarbeit
+- Trend ist leider gegenläufig (Arbeiten an unterschiedlichen Orten)
+- Autonome Autos & Car-Sharing kombinieren
+- "Letzte Meile" durch ÖPNV abdecken
+- Modulare (je nach Ziel) selbstfahrende Minibusse (soll es ab 2020 geben)
+- Automobilindustrie transformiert in Richtung Mobilitätsdienstleister
+- Zögern bei Freigabe von APIs
+- Vereinheitlichung der Schnittstellen unterschiedlicher Anbieter
+- Finanzierung von ÖPNV-Tickets für alle
+- per Crowdfunding?
+- durch Universität (wie z.B. in Wuppertal mit Nextbike). http://www.metropolradruhr.de/de/
+- dabei auch unterschiedliche Anbieter einbinden
+- Autofahrer zum Umsteigen animieren
+- Städte auf Open.NRW hinweisen
+- Mobilitätskonzept: selbstfahrende, modulare Elektroautos, die auch aneinender andocken können
+- man kann darin umsteigen, arbeiten, Meetings halten oder auch ein Bistro-Element andocken lassen
+- mehr Infos unter www.next-future-mobility.com - hier sind auch die Vor- und Nachteile gegenüber Autos, Carsharing und Busverkehr dargestellt
+- und auf YouTube: https://youtu.be/Wk12TmZ3GiQ
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+
+Ziel: Daten verschiedener Mobilitätsanbieter zusammenführen in einer App?
+
+- Ernesto Ruge
+- ....? (Interessierte für Mobilitäts-Apps / -Projekte bitte hier eintragen!)
+- KVB-Rad-App aus Köln https://github.com/weberius/kvbrad (noch in der Entwicklung)
+- Basierend auf der nextbike-XML-API: http://nextbike.net/maps/nextbike-live.xml?city=14
+- Daten für alle Städte, z.B. Bochum, Duisburg, Essen, Düsseldorf,... http://nextbike.net/maps/nextbike-live.xml
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+- App für zentrale Abfahrtsauskunft
+- burgerticket.info

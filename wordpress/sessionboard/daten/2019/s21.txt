@@ -1,0 +1,22 @@
+- https://codeformuenster.org/klimawatch/
+- Idee Klimawatch: Tool/Visualisierung/Website, die es interessierten BürgerInnen möglichst einfach macht sich über Klimathemen zu informieren
+- vorhandene Klimaschutzkonzepte und -daten sind oft versteckt
+- Podiumsdiskussion in Münster: Unsere globale Verantwortung - Münster und die Pariser Klimaziele -> Anlass, um Klimawatch tatsächlich umzusetzen
+- Fridays For Future in Münster: "Münster kann mehr", Forderung der Klimaneutralität bis 2030
+- Daten für Klimawatch aus Energie- und Klimabilanzen der Stadt
+- Frage: Auch Erhebung der CO2-Werte eingeplant?
+  - Momentan: Abbildung der Realität (tatsächliche Werte + linearer Trend) und der Ziele (aus Klimaschutzprogramm, Pariser Ziele) -> Münster ist noch nicht klimaneutral
+- Weitere Entwicklung: Module und Handlungsfelder in den Klimaschutzkonzepten (z.B. Parkraummanagement) mit Sachstandsberichten -> Bsp. Parkraummanagement, Reduzierung der Autos in der Stadt -> quasi nichts passiert laut Sachstandsbericht
+  - Frage: Warum tut sich seit 10 Jahren nichts?
+  - Wie können wir der Verwaltung "auf die Füße treten"?
+- Anmerkung: soziale Komponente momentan zu schwach vertreten
+- BürgerInnen anderer Städte/Kommunen können Thomas Daten (csv-Dateien) schicken, sodass daraus eine Seite "Stadt xy wird klimaneutral" entstehen kann
+- Visualisierung der Module und dessen Sachstand durch Farbcodierung (rot = nichts passiert)
+- Frage: Wer ist Zielgruppe? Antwort: Interessierte BürgerInnen, die sich bislang noch wenig mit dem Thema auseinandergesetzt haben; dadurch Sensibilisierung in Sachen Klimadaten in der eigenen Stadt/Region
+- Anmerkung: Verbesserung der Visualisierungen wären sinnvoll, möglichst viel Bild, wenig Text, Vorlage wäre sinnvoll, die durch die Städte befüllt werden kann
+- Münster ist eigentlich gut aufgestellt in Sachen Klimaschutz, trotzdem reicht es nicht
+- Gestaltung zusammen mit BürgerInnen, Politik und Verwaltung im Miteinander
+- Idee: Bei der Kommunikation der Informationen nicht die negativen Seiten in der Vordergrund stellen, sondern die potentiellen Benefits aus Maßnahmen und Konzepten, z.B. was biete ich als Ersatz?
+- Idee: Preise verteilen für besonders gute Beispiele, oder auch Negativbeispiele
+- Aufruf: Wenn solch eine Visualisierung für die eigene Kommune gewünscht ist, Thomas anschreiben und Daten senden (Kontaktdaten:https://kartoffelsalat.ddns.net/)
+  - bald gibt es auch eine Anleitung, welche Daten in welcher Form genau benötigt werden

@@ -1,0 +1,352 @@
+{
+  "id": "oksp15",
+  "jahr": 2015,
+  "tage": [
+    {
+      "titel": "Samstag",
+      "zusatz": "14. November",
+      "spalten": [
+        {
+          "titel": "Raum A112"
+        },
+        {
+          "titel": "Raum A201"
+        },
+        {
+          "titel": "Raum B127"
+        },
+        {
+          "titel": "Raum B220"
+        },
+        {
+          "titel": "Raum B222"
+        }
+      ]
+    },
+    {
+      "titel": "Sonntag",
+      "zusatz": "15. November",
+      "spalten": [
+        {
+          "titel": "Forum",
+          "forum": true
+        },
+        {
+          "titel": "Raum A201"
+        },
+        {
+          "titel": "Raum B220"
+        },
+        {
+          "titel": "Raum B127B"
+        },
+        {
+          "titel": "Raum B132"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "tag": 1,
+      "zeit": "11:00",
+      "spalte": 1,
+      "titel": "Offene Ratsinformationssysteme",
+      "untertitel": "Politik bei uns / OParl",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum02-11uhr",
+      "notizen": "2015/s01.txt"
+    },
+    {
+      "nr": 2,
+      "tag": 1,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Engagement braucht Leadership",
+      "gebende": "Monika Lottmann",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum03-11uhr",
+      "notizen": "2015/s02.txt"
+    },
+    {
+      "nr": 3,
+      "tag": 1,
+      "zeit": "11:00",
+      "spalte": 3,
+      "titel": "Handeln für den Wandel (Teil 1)",
+      "untertitel": "Wuppertaler Netzwerke für den Wandel – Wie handeln?",
+      "gebende": "Beate Petersen",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum04-11uhr",
+      "notizen": "2015/s03.txt"
+    },
+    {
+      "nr": 4,
+      "tag": 1,
+      "zeit": "11:00",
+      "spalte": 4,
+      "titel": "Fragestunde Open.NRW",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum05-11uhr",
+      "notizen": "2015/s04.txt"
+    },
+    {
+      "nr": 5,
+      "tag": 1,
+      "zeit": "11:00",
+      "spalte": 5,
+      "titel": "Europe – What are you?",
+      "gebende": "Elmar Burke",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum06-11uhr",
+      "notizen": "2015/s05.txt"
+    },
+    {
+      "nr": 6,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 1,
+      "titel": "Open Mobility – Mobilitätskonzepte",
+      "gebende": "Ernesto Ruge",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum02-12uhr",
+      "notizen": "2015/s06.txt"
+    },
+    {
+      "nr": 7,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 2,
+      "titel": "Beispiel für ein Regionalwiki / Die Stadtwiki-Bewegung",
+      "gebende": "Friedel Völker / Anton Simons",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum03-12uhr",
+      "notizen": "2015/s07.txt"
+    },
+    {
+      "nr": 8,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 3,
+      "titel": "Handeln für den Wandel (Teil 2)",
+      "untertitel": "Netzwerke – Wie? Beispiel Finanzreferendum, auch in NRW?",
+      "gebende": "Beate Petersen und Prof. Dr. Holger Schiele",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum04-12uhr",
+      "notizen": "2015/s08.txt"
+    },
+    {
+      "nr": 9,
+      "tag": 1,
+      "zeit": "12:00",
+      "spalte": 5,
+      "titel": "Open.NRW Expertennetzwerk",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum06-12uhr",
+      "notizen": "2015/s09.txt"
+    },
+    {
+      "nr": 10,
+      "tag": 1,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Wikipedia-Projekte",
+      "gebende": "Friedel Völker",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum02-14uhr",
+      "notizen": "2015/s10.txt"
+    },
+    {
+      "nr": 11,
+      "tag": 1,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Projekt: Einwohner DE",
+      "gebende": "Christopher Kraft",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum03-14uhr",
+      "notizen": "2015/s11.txt"
+    },
+    {
+      "nr": 12,
+      "tag": 1,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "BarCamp für Organisationen",
+      "untertitel": "Weiterbildung? Wissensmanagement? Grundlagen & Gründe",
+      "gebende": "Stefan Evertz",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum04-14uhr",
+      "notizen": "2015/s12.txt"
+    },
+    {
+      "nr": 13,
+      "tag": 1,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "Beteiligungsplattform „Lernen für den digitalen Wandel“",
+      "gebende": "Andreas Hahn, Staatskanzlei NRW",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum05-14uhr",
+      "notizen": "2015/s13.txt"
+    },
+    {
+      "nr": 14,
+      "tag": 1,
+      "zeit": "14:00",
+      "spalte": 5,
+      "titel": "Soziales Wohnen neu denken!",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum06-14uhr",
+      "notizen": "2015/s14.txt"
+    },
+    {
+      "nr": 15,
+      "tag": 1,
+      "zeit": "15:00",
+      "spalte": 1,
+      "titel": "Ergebnisse / Wünsche & Forderungen OpenGov",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum02-15uhr",
+      "notizen": "2015/s15.txt"
+    },
+    {
+      "nr": 16,
+      "tag": 1,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "Wie Regionalverlage von Regionalwikis profitieren können"
+    },
+    {
+      "nr": 17,
+      "tag": 1,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Open Data als Instrument in Nord-Holland und 9 Gemeinden",
+      "untertitel": "Erfahrungen, was ging, was nicht",
+      "gebende": "Ton Zijlstra",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum04-15uhr",
+      "notizen": "2015/s17.txt"
+    },
+    {
+      "nr": 18,
+      "tag": 1,
+      "zeit": "15:00",
+      "spalte": 4,
+      "titel": "Agile Politik nach Beispielen aus Projekt-/Produktmanagement",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum05-15uhr",
+      "notizen": "2015/s18.txt"
+    },
+    {
+      "nr": 19,
+      "tag": 1,
+      "zeit": "15:00",
+      "spalte": 5,
+      "titel": "Vorbereitung Refugee-Hackathon",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum06-15uhr",
+      "notizen": "2015/s19.txt"
+    },
+    {
+      "nr": 20,
+      "tag": 1,
+      "zeit": "16:00",
+      "spalte": 2,
+      "titel": "Kommunale Beteiligungsprojekte – Erfahrungsaustausch"
+    },
+    {
+      "nr": 21,
+      "tag": 1,
+      "zeit": "16:00",
+      "spalte": 4,
+      "titel": "Kommunale Transparenzsatzung",
+      "gebende": "P. Paschalis / Mehr Demokratie",
+      "quelle": "https://unserpad.de/p/OKNRW2015-raum05-16uhr",
+      "notizen": "2015/s21.txt"
+    },
+    {
+      "nr": 22,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 2,
+      "titel": "Öffentliche Steckdosen",
+      "gebende": "Damian Paderta",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-11uhr",
+      "notizen": "2015/s22.txt"
+    },
+    {
+      "nr": 23,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 4,
+      "runden": 2,
+      "titel": "Helfer- und Spenden-Koordination",
+      "gebende": "Jonathan-Benedict Hütter und Karen Schwane",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b127b-11uhr",
+      "notizen": "2015/s23.txt"
+    },
+    {
+      "nr": 24,
+      "tag": 2,
+      "zeit": "11:00",
+      "spalte": 5,
+      "titel": "Content für Nicht-Techniker",
+      "gebende": "Stephan Tanneberger, Matthias Bock, Christian Knebel",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b132-11uhr",
+      "notizen": "2015/s24.txt"
+    },
+    {
+      "nr": 25,
+      "tag": 2,
+      "zeit": "12:00",
+      "spalte": 5,
+      "titel": "Stadtwiki und Flüchtlingshilfe",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b132-12uhr",
+      "notizen": "2015/s25.txt"
+    },
+    {
+      "nr": 26,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 1,
+      "runden": 2,
+      "titel": "Open Government Manifest & Broschüre OKNRW 2015",
+      "gebende": "Dieter Hofmann",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b127a-14uhr",
+      "notizen": "2015/s26.txt"
+    },
+    {
+      "nr": 27,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Germany Says Welcome",
+      "gebende": "Anna Bertsch",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-14uhr",
+      "notizen": "2015/s27.txt"
+    },
+    {
+      "nr": 28,
+      "tag": 2,
+      "zeit": "14:00",
+      "spalte": 5,
+      "runden": 2,
+      "titel": "Überblick Projekte #RefugeeHackathon",
+      "gebende": "Christian Knebel",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-b132-14uhr",
+      "notizen": "2015/s28.txt"
+    },
+    {
+      "nr": 29,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 2,
+      "titel": "Echte Beteiligung und Mobilisierung, Marketing und PR für Hilfsprojekte",
+      "gebende": "Bertram Simon, Stefan Evertz",
+      "quelle": "https://unserpad.de/p/OKNRW2015-tag2-a201-15uhr",
+      "notizen": "2015/s29.txt"
+    },
+    {
+      "nr": 30,
+      "tag": 2,
+      "zeit": "15:00",
+      "spalte": 3,
+      "titel": "Situation in Kroatien"
+    },
+    {
+      "nr": 31,
+      "tag": 2,
+      "zeit": "16:00",
+      "plenum": true,
+      "titel": "Abschlusssession",
+      "quelle": "https://unserpad.de/p/OKNRW2015-Abschlusssession",
+      "notizen": "2015/s31.txt"
+    }
+  ]
+}

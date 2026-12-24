@@ -1,0 +1,48 @@
+- Standards sind sinnvoll
+- APIs sind sinnvoll
+- Aber wie kommt man zu Standards?
+- Beispiel: www.oparl.org
+- Bottom up, benötigt:
+  - Treiber
+  - die Hilfe der Hersteller
+  - Kooperationen von verschiedenen Kommunen
+- Vorschläge:
+  - Haushaltsdaten
+    - andere Herangehensweise als OParl
+    - Backend auf kommunaler/öffentlicher Infrastruktur aufstetzen
+      - Schafft Vertrauen auf der kommunalen Seiten
+      - Ist skallierbar und kostengünstig
+    - Frontend bei der OKF
+      - www.offenerhaushalt.de
+    - Es soll alles open sein
+    - Die Kommunen müssen sich dann einkaufen (für +/- 0 des Rechenzentrums Frechen)
+    - Interesse ist da
+    - Verständnis muss aber geschaffen werden
+    - Es ist ein Experiment
+    - »Verstetigen« ist ein sehr wichtiges Thema
+      - Regelbetrieb erreichen
+      - Ohne Unterstützung geht es da aber nicht
+    - Wo will man das Sieb einziehen?
+      - direkt in der Kommune
+      - an der Schnittstelle zwischen Kommune und Rechenzentrum
+      - an der Schnittstelle zwischen Rechenzentrum und API zum Frontend
+    - Standardisierung ist auch ein Politikum
+  - Wahldaten
+    - Deutschland/Europa-Standard: https://www.dcat-ap.de
+    - Standard als CSV
+    - Dokumentation ist sehr wichtig
+    - Aktueller Anbieter: VoteIT/VoteManager
+    - Zur Zeit viel noch per Fax oder Mail
+    - »Von der Turnhalle bis zum Bundeswahlleiter benötigt man ein System«
+    - Public Money, Public Code
+    - Fokus auf der Presse
+      - Journalisten bekommen die Daten zur Zeit zu spät
+    - Das vorläufige, amtliche Endergebnis kann bereits öffentlich zur Verfügung gestellt werden
+    - Gesucht wird: u.a. Qualitätssicherung
+    - Wahlen sind sehr gut durch spezialisiert: Statistiker etc.
+    - Bei Wahlen entstehen Fehler, das ist menschlich
+- OpenData sind Resourcen
+- Mit OpenData kann man Unfälle produzieren
+- Wenn es keinen Standard gibt, kann man nicht querdenken
+- Verbrauchswert an das technische Optimun annähern
+- Zieheffekte erzeugen

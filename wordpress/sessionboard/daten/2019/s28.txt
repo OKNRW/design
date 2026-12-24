@@ -1,0 +1,39 @@
+- [Name entfernt]
+
+- Christian ist bei der Klimaschutzstelle der Stadt Dortmund
+- Er hat nur eine Aufgabe: den Klimaschutz
+- Was kann eine Verwaltung zum Klimaschutz beitragen? Zwei Themen.
+- Erstes Thema: Der Formalkram lockt niemanden hinter dem Ofen hervor
+- Aber: die Verwaltung kann vor allen Dingen Formalitäten schaffen und verstetigen
+- Den Rahmen schaffen
+- Viele ehrenamtliche Organisationen/Vereine sterben in absehbarer Zukunft einfach aus
+- Wie schafft man es höherwertige Organisationsmodelle zu schaffen: für Aufbau/Abbau ist gesorgt, wir suchen Expertise
+- Zweite Thema: Skalierung
+- Open Source kann sich der Umgebung entsprechend anpassen und wird dadurch resilient
+- Buchempfehlungen:
+  - https://www.transcript-verlag.de/978-3-8376-3377-1/die-welt-reparieren/ Die Welt reparieren bei transcript Verlag
+  - https://www.oekom-crowd.de/projekte/was-bits-und-baeume-verbindet/ Was Bits & Bäume verbindet (Anja Höfner, Vivian Frick)
+- Inklusiver Ansatz der postkapitlistischen Idee
+- Modularität
+- Die digitale Welt hat auch einen Fußabdruck in der realen Welt: die Verbindung zwischen materiellen und immateriellen Welt
+- Open Source ist ein sehr soziales System: jeder kann Software nutzen, aber die Leistung wird auch wertgeschätzt
+- Agile Projektentwicklung: ist fließend und dynamisch
+- https://media.ccc.de/c/bub2018
+- Home Office, Coworking-Space: Es ist wichtig die Balance zu finden
+- Saatgut
+  - Es gibt zwei Sorten:
+    - Samenfestes Saatgut
+    - Hybridsaatgut
+  - Rechtliches Thema: Wem gehörts?
+  - Aus Marburg kommt Copy Left Saatgut: es bleibt frei
+    - https://www.opensourceseeds.org/startseite
+  - Die Stadt Dortmund verteilt die Open Source Tomate (die von der solidarischen Landwirtschaft angebaut wird)
+- Bayer/Monsanto kümmert sich nur um wirtschaftliches Saatgut
+- Da hängt auch die kulturelle Vielfalt dran
+  - Das Wissen ist verloren gegangen
+- Es gibt Saatgutbanken
+- Es braucht Zeit für samenfestes Saatgut
+  - Zum Wachsen
+- Menschen dürfen nicht mehr (als Kunde) auf Distanz gehalten werden, sondern sollen Teil des Prozesses werden, Verantwortung übernehmen
+- Die Sonne ist auch Open Source
+- Man muss auch immer das Wissen, das Immaterielle, mitdenken

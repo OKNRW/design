@@ -1,0 +1,99 @@
+{
+  "id": "oksp14",
+  "jahr": 2014,
+  "sessions": [
+    {
+      "nr": 1,
+      "titel": "Demokratie im Quartier wagen",
+      "gebende": "Manfred Kreische",
+      "quelle": "https://unserpad.de/p/Demokratie_im_Quartier-wagen",
+      "notizen": "2014/s01.txt"
+    },
+    {
+      "nr": 2,
+      "titel": "Divestment",
+      "gebende": "Anne Osenbrück",
+      "quelle": "https://unserpad.de/p/Divestment",
+      "notizen": "2014/s02.txt"
+    },
+    {
+      "nr": 3,
+      "titel": "Einführung Open Data",
+      "gebende": "Sabine Möwes, Leiterin eGovernment Stadt Köln",
+      "quelle": "https://unserpad.de/p/EinführungOpenData",
+      "notizen": "2014/s03.txt"
+    },
+    {
+      "nr": 4,
+      "titel": "Gesamtgesellschaftliche Lösungsfindung und Legitimierung",
+      "gebende": "Michael Jochmann",
+      "quelle": "https://unserpad.de/p/Gesamtgesellschaftliche_Lösungsfindung",
+      "notizen": "2014/s04.txt"
+    },
+    {
+      "nr": 5,
+      "titel": "Koalition gegen Korruption",
+      "untertitel": "Transparenz in kommunalen Gesellschaften",
+      "gebende": "Dr. Helmut Brocke, Transparency International",
+      "quelle": "https://unserpad.de/p/Koalition_gegen_Korruption",
+      "notizen": "2014/s05.txt"
+    },
+    {
+      "nr": 6,
+      "titel": "Kommunale Energiekonzepte",
+      "gebende": "Joseph Kossinis und Gerhard Wohlauf",
+      "quelle": "https://unserpad.de/p/KommunaleEnergiekonzepte",
+      "notizen": "2014/s06.txt"
+    },
+    {
+      "nr": 7,
+      "titel": "Konzepte zu Gesellschaft und Nachhaltigkeit",
+      "untertitel": "Eine Auswahl noch nicht umgesetzter (innovativer) Konzepte",
+      "gebende": "Michael Jochmann",
+      "quelle": "https://unserpad.de/p/Konzepte_Gesellschaft_Nachhaltigkeit",
+      "notizen": "2014/s07.txt"
+    },
+    {
+      "nr": 8,
+      "titel": "Open Government in Kommunen vorantreiben",
+      "gebende": "Claus Arndt und Dieter Hofmann",
+      "quelle": "https://unserpad.de/p/OpenGovernment_in_Kommunen_vorantreiben",
+      "notizen": "2014/s08.txt"
+    },
+    {
+      "nr": 9,
+      "titel": "Vorstellung der Open NRW-Strategie",
+      "gebende": "Christian Dinnus, OpenNRW-Geschäftsstelle",
+      "quelle": "https://unserpad.de/p/OpenNRW-Strategie",
+      "notizen": "2014/s09.txt"
+    },
+    {
+      "nr": 10,
+      "titel": "Soziale Energiepolitik",
+      "untertitel": "Offene Gesprächsrunde ohne Leitung",
+      "quelle": "https://unserpad.de/p/Soziale_Energiepolitik",
+      "notizen": "2014/s10.txt"
+    },
+    {
+      "nr": 11,
+      "titel": "Zwei App-Ideen zum Urban Gardening in Wuppertal",
+      "gebende": "Caroline Groneberg und Max Exner, Universität Wuppertal",
+      "quelle": "https://unserpad.de/p/UrbanGardening-App-Konzeption",
+      "notizen": "2014/s11.txt"
+    },
+    {
+      "nr": 12,
+      "titel": "Marketingkonzept Urban Gardening",
+      "untertitel": "Neue Arbeit Neue Kultur Bergische Region e.V. und Bergische Universität Wuppertal",
+      "quelle": "https://unserpad.de/p/UrbanGardening-Marketingkonzept",
+      "notizen": "2014/s12.txt"
+    },
+    {
+      "nr": 13,
+      "titel": "Vision „EnergiE – Stadt Wuppertal“",
+      "gebende": "Beate Petersen",
+      "quelle": "https://unserpad.de/p/Vision_EnergiE",
+      "notizen": "2014/s13.txt"
+    }
+  ]
+}

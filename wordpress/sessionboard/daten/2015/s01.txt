@@ -1,0 +1,72 @@
+Sessiongeber
+
+Name(n) rSessiongeber: Ernesto Ruge
+Website(s) politik-bei-uns.de
+
+Ausgangslage (Um was geht es in der Session?):
+
+Neue Plattform "Politik bei uns" (von OKF und anderen)
+
+Grund für neue Plattform: offene Ratsbeschlüsse nur schwer einzusehen
+
+Es gibt ca. 6 verschiedene große RIS.
+
+Politik bei uns: bessere Plattform.straßenbasierte Suche, Vorschau, Herunterladen, direkt verlinken.
+
+- ursprünglich für Bochum gebaut
+- konfigurierbar für andere Städte
+- Wuppertal, Berlin
+
+Funktionsweise:
+- Scraping: derzeit für SessionNet, Euris
+- Vorteil: durchsuchbar per Google
+- API enthält noch mehr Daten, als über Web-Oberfläche einsehbar
+- Soll Ergänzung zu bestehenden Systemen sein
+
+zukünftige Schnittstelle: OPARL, für Anbindung aller Kommunen
+Städteübergreifende Suche
+
+Regionale Projekte sollen sich für OPARL entscheiden und dann selbst was machen
+
+Probleme:
+
+- Rechtsfragen: Urheberrechtsverletzungen, private Daten
+- Daten waren nie dafür gedacht, von Google durchsuchbar zu sein
+- Ratsmitglieder müssen aufpassen, ihre privaten Daten in Zukunft zu schützen
+- positiv gesehen können sie damit auch Anwesenheiten bzw. Aktivitäten belegen
+- außerdem stehen Personendaten auch auf Wahlzettel
+- Ehrenamtliche Entwickler fehlen
+
+Fragen:
+
+*    Finanzierung der Weiterentwicklung?
+- zum Teil durch die OKF finanziert
+- Scraper etc. müssen zum Teil ehremamtlich entwickelt werden
+- Sollen Ehrenamtliche auch ähnlich transparent werden (inkl. privater Personendaten)?
+
+ Weiteres:
+
+- in Mönchengladbach gibts auch Bebauungspläne online
+- OPARL-Leitfaden (zur Einführung in Kommunen) wird gerade entwickelt
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+
+- Vorschläge von "Bürger baut Stadt" einbringen?
+- Weitere Anwendungsmöglichkeiten von OPARL?
+- Anwesenheitskontrolle der Ratsmitglieder, z.B. auch bei Abstimmungen
+- => Transparenz, interessante Erkenntnisse
+- Ratsmitglieder sollen bei OPARL-Einführung entscheiden können, ob sie "transparent werden wollen"
+- Mehr Zusammenarbeit von Städten und OKF, damit Dinge nicht doppelt entwickelt werden müssen
+- Datenschutz-Audit der API durch Städte finanzieren lassen?
+- Plattformen zur Ansicht für Städte (gegen Geld)
+
+Wer (Wer will weiter daran arbeiten / hat Input gegeben)?
+
+- OKF (finanziert tlw. Freiberufler)
+- Ernesto Ruge, [Name entfernt]
+- Ehrenamtliche
+
+Weitere zentrale Diskussionsbeiträge / Erkenntnisse
+
+- Abmahnungen wegen Daten, die aus bestehenden Systemen übernommen wurden
+- bestehende RIS legen zum Teil auch sensible Daten nach außen hin offen

@@ -1,0 +1,50 @@
+Diskussion
+
+Quellen, Materialien:
+
+CSV on the Web: A Primer
+W3C Working Group Note 25 February 2016
+https://www.w3.org/TR/tabular-data-primer/
+
+JSON-LD 1.0
+A JSON-based Serialization for Linked Data
+W3C Recommendation 16 January 2014
+https://www.w3.org/TR/json-ld/
+
+Linked Data, Tim Berners-Lee
+https://www.w3.org/DesignIssues/LinkedData.html
+
+Studie: Open Government Data Deutschland
+Fraunhofer FOKUS, 2012
+https://www.fokus.fraunhofer.de/de/sqc/projekte/open_government_data
+
+Studie: Open Data Köln
+Fraunhofer FOKUS, 2012
+https://www.fokus.fraunhofer.de/download/Open_Data_Koeln
+
+Open Data - Neue Konzepte erfolgreich umsetzen, Leitfaden
+[zweifelhafte Empfehlungen zugunsten von APIs:
+    "Es kann daher heute als klare Best Practice angesehen werden, eine
+  - API-basierte Zugriffsschicht auf die bereitgestellten Daten zu
+  - veröffentlichen. Die konkreten Techniken orientieren sich dabei
+  - klar am aktuellen Stand der Technik und sind heute vor allen Dingen
+  - durch SOAP und Rest/JSON geprägt."]
+BITKOM, 01.11.2017
+https://www.bitkom.org/Bitkom/Publikationen/Open-Data-Neue-Konzepte-erfolgreich-umsetzen.html
+
+The lie of the API
+    ["When you ask for an API, you will get one, even though you never needed it.
+
+  - Really, nobody takes your
+  - website serious anymore if you don’t offer an API. And that’s
+  - what everybody did: they got themselves a nice API. An enormous
+  - amount of money and energy is wasted on developing APIs that are
+  - hard to create and even harder to use. This is wonderful news for
+  - developers, who get paid to build two pieces of software—a server
+  - and a client—that were actually never needed in the first place.
+  - The API was there already: it’s your website itself. Shockingly, a
+  - majority of developers seems unable to embrace the Web and the
+  - important role URLs and hypermedia play on it. The lie called “API”
+  - has trapped many publishers, ...“"]
+Ruben Verborgh, 29.11.2013
+https://ruben.verborgh.org/blog/2013/11/29/the-lie-of-the-api/

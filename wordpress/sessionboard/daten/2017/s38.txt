@@ -1,0 +1,29 @@
+Die vorgestellten Beispiele haben auf der Software von www.opendatasoft.com basiert:
+
+Die Software ermöglicht eine schnelle und unkomplizierte Betrachtung von Datensätzen. Datensätze können, wenn geo-Informationen mitgeliefert werden, z.B. auf einer Karte visualisiert werden. Datensätze können als Web-API genutzt werden. Anwenderfreundliche Filtermechanismen erlauben die Einschränkung der Resultate. Die Schnittstelle kann weitergegeben werden, sodass sie z.B. in externen Anwendungen zur Verfügung steht
+
+Anhand folgender Open Data Portale wurden die Eigenschaften vorgestellt:
+
+- Issy-les-Moulineaux: https://data.issy.com/ --> Die Stadt nutzt u.a. ihr Open-Data-Portal, um mit den dort veröffentlichten Daten und Visualisierungen jedes Jahr die folgende Haushaltsseite zu genieren: http://rapportfinancier.issy.com/2016/
+- Paris: https://opendata.paris.fr
+- Lille: https://opendata.lillemetropole.fr --> Die Stadt tauscht über Ihre Plattform Daten mit WAZE aus. Der Navigationsdienst bietet Daten zum Verkhersfluss in der Stadt, während die Stadt Informationen zu geplanten Baustellen teilt. Ein anderes offenes Datensatz-Beispiel: Anzahl internationaler Besucher während des UEFA Euro Cups 2016: https://goo.gl/2Pw82w --> Solche Daten können zum Beispiel für den Tourismus oder Einzelhandel interessant sein...
+- Toulouse: https://data.toulouse-metropole.fr --> Datensatz-Beispiel: Wettervorhersagen an bestimmten Orten in der Stadt: https://goo.gl/dWTSKm
+- Rennes: https://data.rennesmetropole.fr --> Die Stadt Rennes hat ein wahres Open-Data-Ökosystem geschaffen. Jede Woche melden sich ca. 2-3 neue Nutzer im Forum an. Der ÖPNV-Betreiber Keolis bietet ebenfalls ein Open-Data-Portal (https://data.explore.star.fr), auf welchen dieser u.a. Echtzeitdaten der Positionen von Bussen veröffentlicht (https://data.explore.star.fr/explore/dataset/tco-bus-vehicules-position-tr/?disjunctive.numerobus&disjunctive.nomcourtligne). Daraus sind zahlreiche Anwendungen entstanden wie z.B. http://ouestmonbus.com. Die Stadt Rennes federiert ebenfalls diese für die Bürger interessanten Datensätze auf ihrem Portal.
+- Mannheim: https://mannheim.opendatasoft.com --> Die Stadt Mannheim war die erste deutsche Stadt, die mit einem OpenDataSoft-Portal Anfang dieses Jahres online ging.
+- Engie: https://opendata-renewables.engie.com
+
+Mit Engie bietet ein wichtiger französischer Energieversorger Daten als OpenData an. Die wichtigsten Gründe für die Entscheidung OpenData zur Verfügung zu stellen: Klären, ob durch Open Data die Performance gesteigert werden kann; Open Data als Grundlage für Hackathons; Open Data als Grundlage für die Zusammenarbeit mit Universitäten; Open Data als Grundlage für eine zusätzliche Zusammenarbeit.
+
+Harvesting:
+
+OpenDataSoft erlaubt es andere Portale zu harvesten. Dabei werden die Daten des geharvesteten Portals in die eigenen Daten übernommen. Weitere Informationen find sich im Blog von OpenDataSoft: https://www.opendatasoft.de/2017/08/25/open-data-abc-leichtes-harvesting-grosse-ernte/#more-19350
+
+Daten:
+
+Grundsätzlich werden die Daten immer in das System importiert, um diese somit automatisch visualisieren, in weitere Standardformate und in Schnittstellen (JSON RESTful APIs) umwandeln zu können. Damit entscheidet es sich grundsätzlich von CKAN- und DKAN-Lösungen, wo lediglich Dateien abgelegt werden.
+es ist nicht möglich, wie z.B. bei CKAN einfach Verweise auf Datensätze zu hinterlegen.
+Auch bei OpenDataSoft besteht die Möglichkeit, lediglich auf Datensätze zu verlinken - dann allerdings ohne von den erwähnten Funktionen profitieren zu können (Umwandlung in APIs & Visualisierungen etc.).
+
+Hosting:
+
+Die Software wird als Cloud-Lösung zur Verfügung gestellt. Es ist möglich, den Cloud-Anbieter und damit den Standort der Daten zu wählen. Damit können Daten z.B. explizit in Deutschland mit deutschem Datenschutz gehostet werden. (wobei dies bei reinen Open Data Lösungen nur bedingt eine Rolle spielen dürfte).

@@ -1,0 +1,35 @@
+# 00 Abschlusssession
+
+Dieter Hofmann - Abschlussveranstaltung
+
+Protokoll 1 von [Name entfernt]
+
+Veranstaltung soll über den Tag hinaus nachwirken, daher Idee: Open-Government-Manifest soll erarbeitet werden, aus Sicht der Kommunen und der Zivilgesellschaft
+Vorbild: in GB gibt es schon so ein Manifest
+Fokus auf NRW, Zusammenspiel zwischen Kommunen und Land
+Dazu gibt es ein Pad und eine Arbeitsgruppe für morgen
+Dokumentationspads können nachträglich noch ergänzt, kommentiert und bearbeitet werden
+Möglichkeit: Bestimmte Themen publizieren, Open Government-Wiki
+
+Refugee-Hackathon morgen:
+Vier Hauptbereiche: Verlässliche Zahlen über Flüchtlinge, Familienzusammenführung, Übersetzungen mit Sprachausgabe, Volunteerkoordination
+
+Vorschläge fürs nächste Jahr:
+* Slots aufnehmen (Audio)
+* Barcamp vielleicht Freitag/Samstag? Abstimmung: mehr für Samstag/Sonntag
+* Aktueller Stand der in den vergangenen Jahren vorgestellten Projekte sollte vorgestellt werden
+
+Protokoll 2
+(...)
+Es gibt die Möglichkeit, zusätzliche Informationen in die Pads einzutragen.
+
+[Name entfernt] stellte die Ideen der Refugee-Hackathon-Vorbereitungssession vor (http://www.unserpad.de/p/OKNRW2015-raum06-15uhr).
+
+Wie sieht die gesamte Datenbankstruktur einer Kommune aus? Wie können wir diese verknüpfen?
+
+Freitag und Samstag statt Samstag und Sonntag?
+Meinungsbild 1/3 Fr/Sa & 2/3 für Sa/So
+
+Barcamp morgen: Hackathon & Barcamp in Einem.
+
+Berichte zu vergangenen Barcamp-Ideen bei zukünftigen OKs erwünscht.

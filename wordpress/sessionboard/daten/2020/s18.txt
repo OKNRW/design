@@ -1,0 +1,53 @@
+Das Reallabor Niederrhein ist ein Vorhaben im Rahmen des Förderprogramms des Bundesministeriums des Innern, für Bau und Heimat sowie der kommunalen Spitzenverbände. Insgesamt sind deutschlandweit 13 solche Labore von 2020 bis 2022 eingerichtet.
+In der Region Niederrhein schlossen sich die drei Städte Kleve, Geldern und Moers zusammen, um das Thema Open Government stärker in der Gesellschaft zu verankern und sich gemeinsam den Herausforderungen durch den Strukturwandel im Rheinischen Revier zu stellen.
+Weitere Partner für die wissenschaftliche Begleitung, Umsetzung von experimentellen Vorhaben und die Zusammenarbeit mit der Zivilgesellschaft sind die Hochschule Rhein-Waal, das NRW-Forschungskolleg Online-Partizipation der Heinrich-Heine-Universität Düsseldorf, der Offene Kommunen.NRW Institut e.V. und der Open Knowledge Foundation Deutschland e.V..
+https://reallabor-niederrhein.de/hintergrund
+
+Dokumentation der Session
+
+https://reallabor-niederrhein.de/
+https://open-government-kommunen.de/
+
+- Regionallabore sind quasi Nachfolgeprojekt der Modellkommunen
+- Stärkere Einbeziehung der Zivilgesellschaft
+- Kern der Laborarbeit: Open Data
+- Ansätze für die Institutionalisierung in der Region ableiten
+- Entwicklung eines über die Region hinaus nutzbaren anwendungsorientierten Transferkonzeptes
+
+- Schnittstellen müssen programmiert werden
+- & Organisatorische Schnittstellen aufgrund mehrerer Fachbereiche
+- Wie kann Mehrwert erzielt werden?
+- Inhouse-Problematik
+- Nutzendiskussion komplett auszublenden ist nicht zeitgemäß und der OpenData-Bewegung nicht zuträglich
+- Wie definiere ich Nutzen? Downloads? Einzelfallanalyse?
+- Transferkonzepte entwickeln
+- White-Books sind fehl am Platze
+- Aus der Bürgerschaft kommen wenig Anfragen
+- Proaktiv Daten zu veröffentlichen kann am Bedarf vorbeigehen
+
+- RLNR: drei Städte mit sehr unterschiedlichen Vorraussetzungen
+
+- Durch Corona war der Start etwas holprig
+- Keine großen Veranstaltungen, meistens Hybrid-Veranstaltungen
+- Deshalb erstmal prakmatisch: Was können/wollen die Kommunen an Daten nach draußen geben?
+- Laborarbeit lebt von Partizipation
+- Gerade in Geldern: erstmal Grundlagenarbeit nötig
+
+Besteht Interesse an einem Austausch/einer Mitarbeit?
+Habt Ihr Impulse, die für die Laborarbeit wichtig wären?
+Meldet Euch und macht mit!!!
+
+Zusammenarbeit mit dem Ministerium:
+  - Die zuständige Mitarbeiterin lebt das Thema
+  - Es hängt aber nicht an den handelnden Personen
+  - Der Geldgeber vertritt aber stellenweise andere Ideen
+
+Wie nähert man sich der Nutzendiskussion — aber nicht akademisch?
+Es macht keinen Sinn Gott und die Welt mitzunehmen?  zu erklären, denn Open Data ist letztendlich ein technisches Thema!
+
+OKLabs und Verwaltung sind Blasen … es ist schwer da raus und in den Querschnitt der Gesellschaft zu kommen.
+
+- Öffentliche Bibliotheken als mögliche Multiplikatoren
+
+[Name entfernt] (OKLab Leipzig)
+Sich von aktuellen Themen sich nähern, z.B. Trockenheit, andere Themen und dann schauen, welche Daten brauche ich dafür, gibt es schon, müssen welche noch bereitgestellt werden.

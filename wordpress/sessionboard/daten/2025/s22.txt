@@ -1,0 +1,56 @@
+Notizen:
+
+- Daten sind in Fachanwendungen "gefangen"
+- Beispiel: Kölner Friedhofsdaten
+- p2d2-Zyklus entwickelt
+- Daten als Massenimport in OSM-Community integriert
+- Rückmeldungen von Community zum Friedhofsamt
+- Ziel: Daten der Verwaltung auf dem gleichen Stand wie Daten der Öffentlichkeit
+- Daher auch DNA-Idee: zwei Stränge
+- Projekt: https://www.data-dna.eu/
+- Dokumentation: https://doc.data-dna.eu/de/
+- Nach Beginn des Projekts, hat die Stadt Köln Interesse an weiteren Daten bekundet, die geteilt werden können
+- Wenn Verwaltungsdaten Basis bilden, erhalten wir hohe Datenqualität als offene Daten, die wiederum von z.B. Unternehmen veröffentlicht werden können
+- Ziel: mehr als Geodaten; z.B. soziale Daten oder Umweltdaten, aus denen wir Fakten ableiten können und Analysen durchführen können
+- Ziel der Session: Information dazu, welche Fachämter anzusprechen sind, welche Daten interessant für mögliche Nutzende sind
+- Friedhofsdaten als Beispiel: nur christliche Friedhof als Daten der Verwaltung verfügbar, bei anderen Religionen sind das die jeweiligen Glaubensgemeinschaften
+- Open Data existiert, Datensätze weden veröffentlicht, aber Nachfrageseite fehlt bislang
+- Wie kann man da ansetzen, damit die Gesellschaft einen Mehrwert hat?
+- Ggf. Verlinkung bei Datensätzen hinzufügen, wofür sie genutzt werden, wo man teilhaben/partizipieren kann und welche Anwendungsbeispiele es mit diesen Datensätzen gibt
+- Verweis zum Markt der Möglichkeiten: QR-Code auf Mülleimern (meldeeimer.de)
+- direkte, einfache Zugänglichkeit
+- Krux an der Sache: Wo sind die Mehrwerte für die Gesellschaft? Wo kann man da ansetzen?
+- Wie einfach oder schwer bekommt man die Daten raus?
+- Kontakt mit Hersteller: statt CSV-Datei, SQL-Query, die direkt Ergebnisse zurückliefert
+- Ziel: Originaldaten aus Systemen nicht nochmal durch Fachanwendungen filtern lassen, sondern möglichst direkt in Open Data Portal exportieren können
+- Anwendungsidee: Bauen (Bauvorschriften, Grundstücke, etc.)
+- Beispiel eines Unternehmens, dass das bereits macht: syte.de (Ehemaliges Startup aus Münster, die nutzen deutschlandweite ALKIS-Datensätze und weitere Daten wie z.B. Bebauungspläne und extrahieren per KI Informationen, und können das für Gebäude dann darstellen)
+- Grenzen, etc. "Hat mein Nachbar da richtig gebaut?" etc.
+- Anwendungsidee:
+- Ich weiß, dass Personen auf einem Friedhof beerdigt sind, weiß aber nicht wo sie liegen.
+- Auf einer schlechten Karte kaum erkennbar und schlecht zu finden; digitale Karte o.ä. könnte dabei helfen als eine Art Smart City Projekt (z.B. für Wuppertal)
+- Frage, ob Friedhöfe schon geografisch erschlossen sind (Polygone für Grabstellen und Grabnummern etc.)
+- Datenebene: GeoJSON, Feedback zurück z.B. als GeoRSS
+- Idee: Urban Green Plan auf EU-Ebene
+- gewisse Menge "grün" in der Stadt; Vorgabe sieht vor, dass diese Menge/Anzahl nicht sinkt, sondern steigt
+- Tracking des Urban Green Planning; dazu Geodaten + Daten aus Fachverfahren als Basis
+- [Name entfernt] (Experte) könnte hier ein guter Ansprechpartner sein
+- Daten kommen zurück zur OSM, OSM bildet damit dann das Gesamtbild ab (damit auch private Bestände)
+- Idee: Bereich Sicherheit und Notfall
+- Notfallinformationen "zufällig" in Abfallkalender für 2026 gefunden
+- Frage: Wo findet man solche Informationen?
+- Idee: Müllreduzierung, insbesondere Sperrmüll
+- gesetzliche Regelung: sobald als "Müll" deklariert, darf man es nicht mitnehmen
+- Lösung: Schild "zum mitnehmen/zu verschenken" davor stellen
+- hier: hochdynamische Daten, das wäre organisatorisch schwer darzustellen
+- Blick zu Citizen Science: ggf. Kooperation mit SenseBox (https://sensebox.de/)
+- auch mobile Datenerhebung, z.B. auf Fahrrädern
+- Idee: Wirtschaftszweigdaten z.B. für Gewerbe
+- Welche Gewerbe gibt es in meiner Kommune? Was ist wo angemeldet?
+- Idee: Leerstand von Gebäuden
+- auch wichtig für Kommunen, auch Zwischennutzungsszenarien
+- Idee: Stadt-Apps
+- nicht immer positiv, aber teils Mitwirkung durch Bürgerinnen und Bürger möglich
+- digitale Führung durch Städte, teils auch mit Rätseln etc.; Förderung der Wirtschaft vor Ort
+- wie Geocaching, nur dass die Bürger*innen auch direkt mitmachen
+- als Zweig für Stadtmarketing

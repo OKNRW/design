@@ -1,0 +1,26 @@
+*Sascha Foerster
+
+- Sascha ist Mitbegründer der Social Media Agentur https://bonn.digital in Bonn
+- Früh in Social Media aktiv
+- Aufgrund der Entwicklungen im Social Media Bereich (weniger Eigentümer bestimmen die Spielregeln) hat er sich entschieden alternative Social Media selber zur Verfügung zu stellen
+- Auf Mastodon: https://bonn.social/@sascha
+
+*Fediverse Allgemein: https://digitalcourage.de/digitale-selbstverteidigung/fediverse So ähnlich wie e-mail, man kann sich beliebigen Provider aussuchen und es funktioniert trotzdem. Das heißt man kann mit Instagram nicht Leute auf Twitter oder TikTok oder ... folgen Fediverse is eine Social Web Lösung - funktioniert wie das Web: man kann sich von überall her
+
+*Alternativen zu existierenden Social Media Plattformen: Beispiele: Mastodon  so ähnlich wie Twitter: https://joinmastodon.org/de oder für Menschen mit Affinität zu Bonn: https://bonn.social Pixelfed: so ähnlich wie Instagram: https://pixelfed.de/
+
+*Wie kriege ich meine Freunde ins Fediverse? Dadurch, daß man seine Follower:innen immer mitnehmen kann, ist es egal welches Social Media man wirklich nutzt und man kann immer wecheln. Im Fediverse kann man App-übergreifend Accounts folgen oder gefolgt werden Also: in letztes mal migrieren und dann ist gut.
+
+Wie finde ich meine "Leute"? --> Suchfunkltion nutzen, da potentiell alle Server miteinander verbunden sind
+
+Es gibt aber auch geschlossene Fediverse Server, die aus verschiedenen Gründen das so halten.
+
+*Geschäftsmodell im Fediverse Die einzelnen Social Media Plattformen im Fediverse sind von Haus aus dezentral. Jede/jeder kann selber eine eigenen Server aufsetzten
+
+Stadt Bonn als Kommune ist auf https://nrw.social/@BundesstadtBonn
+
+- Was schön wäre
+
+Mediatheken im Fediverse, dann könnte man sie einfach aufrufen  Wenn Kommunen alternative Social Media Plattformen für ihre Bürger:innen betreiben und anbieten würden
+
+Ergänzung im OFF: Gibt es ja schon mehr oder weniger mit PeerTube - Kanäle kann man über andere Fedi-Dienste wie Mastodon abonnieren dann ist es gebündelt - toll wäre wenn die Öffentlich-rechtlichen eigene server hätten - ist aber vermutlich ein enormer Mehraufwand.

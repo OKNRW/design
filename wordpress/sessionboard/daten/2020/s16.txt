@@ -1,0 +1,37 @@
+Beim MÜNSTERHACK (www.muensterhack.de / #MSHACK20) kommt seit 2016 die Tech-Szene in Münster zusammen und entwickelt gemeinsam Ideen und Prototypen, um die eigene Stadt noch lebenswerter zu machen. In diesem Sinne ist der Hackathon ein Ausdruck für neue Stadt-Bürger-Beziehungen, die Kooperationen zwischen unterschiedlichen Akteuren aus Verwaltung und Zivilgesellschaft ermöglichen. In der Session teile ich ein paar "Lessons Learned" aus vier Jahren MÜNSTERHACK und möchte gerne Erfahrungen zur Organisation von Hackathons austauschen.
+
+Dokumentation der Session
+
+Münsterhack ist gemeinwohlorientiert
+
+ideen und Prototypen entwickeln. Die eigene Stadt noch lebenswerter zu machen.
+
+Entwickler gesucht, Stadtvisionäre, also auch Leute, die nicht programmieren können
+
+Studierenden mit im Boot.
+
+Aber alles digital. Prototypen erfinden.
+
+70-80 TN , in zwei Tagen Vollzeit
+
+in Corona auch remote möglich (2020)
+
+In Münster: gleich zur Sache kommen, kurze Grußworte :-)))))
+die meisten Teams bringen ihre Ideen schon mit, die meisten kommen mit eigenen Teams schon dahin
+
+Netzwerken der Fähigkeiten / Workshops mit Open Data
+
+Immer auch Socializing drumherum - bringt die meisten Leute zum Thema Smart City zusammen / unterschiedliche Personenkreise
+
+Frage: was ist denn sowas Hackathon ? Nerds etc. / Schirmherr war der OB von Münster, das hilft, auch in der städtischen Wirtschaft neue Partner zu finden : ist jetzt fast ein Selbstläufer, jetzt sogar Fragen wie man Partner wird, möglichst viele einbinden wollen.
+
+OB hat Video gedreht. you tube Münster-Hack
+
+breite Streuung der Inhalte
+
+Münster hat ein eigenes Smart City-Team kreiert.
+Smart-City-Community
+
+Code for Münster war zentral - als Partner und vor allem als Treiber - ohne die wäre es schwieriger geworden
+
+Partnerstruktur ist vielfältiger geworden.

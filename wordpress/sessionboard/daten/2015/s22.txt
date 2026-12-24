@@ -1,0 +1,30 @@
+Rahmen der Session
+
+Autor Protokoll (Name / Twitter):
+[Namen entfernt]
+
+Ausgangslage (Um was geht es in der Session?)
+- Single Topic
+- großes Öffentliches Interesse
+- Kommunen anfragen?
+- Steckdosenstandorte sammeln und eintragen?
+- Ist Streitthema
+- Brauchen Flüchtlinge öffentliche Steck dosen (in z.B. Wuppertal) überhaupt?
+- Fragestellung (muss konkret sein, bevor man anfängt): Braucht es mehr Infrastruktur oder muss man auf die bestehende hinweisen?
+- https://de.chargemap.com/stadt/wuppertal/ --> Es gibt eine Chargemap
+- An dieser Stelle sollte man anfragen, ob man die Daten bekommt.
+- Offener Datensatz?
+- http://www.openchargemap.org/site/
+- Offene USB Anschlüsse sollten auch mitdiskutiert werden.
+
+Ideen (Welche Lösungen wurden vorgeschlagen)?
+- Grade http://www.openchargemap.org/site/ ist als Quelle für Daten super.
+- Man muss schauen, wie aktuell und vollständig die Daten sind, nachfragen was die Kommunen beisteuern können
+- Man kann nachfragen, ob man mit den Machern in Kontakt tritt und darum bitten, den Ladepunkt Schuko mit aufnimmt.
+- https://plus.google.com/communities/112113799071360649945
+- Daten generieren (selber eintragen bzw. crowed source data)
+- Daten einfordern (öffentlicher Sektor, Wirtschaft)
+
+Links zur Session (Präsentationen, etc):
+
+Ich möchte helfen (bitte mit Name, Twitter, E-Mail und Fokus (z.B. Design, Programmierung etc.)):
