@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login – OKNRW Designsystem</title>
+<link rel="stylesheet" href="../dist/oknrw.css">
+<style>body{background:var(--ok-bg-base)}</style>
+</head>
+<body>
+<div class="ok-stage ok-stage--mint ok-stage--grid">
+ <div><span class="ok-cap">Normal</span><form class="ok-login" onsubmit="return false">
+  <div class="ok-field"><label class="ok-label" for="a-name">Benutzername oder E-Mail-Adresse</label><input class="ok-input" id="a-name" type="text" autocomplete="username"></div>
+  <div class="ok-field"><label class="ok-label" for="a-pw">Passwort</label><input class="ok-input" id="a-pw" type="password" autocomplete="current-password"></div>
+  <label class="ok-choice"><input type="checkbox"><span>Angemeldet bleiben</span></label>
+  <div class="ok-login__aktionen"><button class="ok-btn ok-btn--primary" type="submit">Anmelden</button><a class="ok-link" href="#">Passwort vergessen</a></div>
+ </form></div>
+ <div><span class="ok-cap">Hover und Fokus</span><form class="ok-login" onsubmit="return false">
+  <div class="ok-field"><label class="ok-label" for="b-name">Benutzername oder E-Mail-Adresse</label><input class="ok-input is-focus" id="b-name" type="text" autocomplete="username"></div>
+  <div class="ok-field"><label class="ok-label" for="b-pw">Passwort</label><input class="ok-input is-hover" id="b-pw" type="password" autocomplete="current-password"></div>
+  <label class="ok-choice"><input type="checkbox" class="is-focus"><span>Angemeldet bleiben</span></label>
+  <div class="ok-login__aktionen"><button class="ok-btn ok-btn--primary is-hover" type="submit">Anmelden</button><a class="ok-link is-hover" href="#">Passwort vergessen</a></div>
+ </form></div>
+ <div><span class="ok-cap">Fehler</span><form class="ok-login" onsubmit="return false">
+  <div class="ok-alert ok-alert--error" id="c-fehler" role="alert"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><div><span class="ok-alert__title">Anmeldung nicht möglich</span><p>Benutzername oder Passwort stimmen nicht. Bitte prüfe beide Angaben.</p></div></div>
+  <div class="ok-field"><label class="ok-label" for="c-name">Benutzername oder E-Mail-Adresse</label><input class="ok-input" id="c-name" type="text" autocomplete="username" aria-invalid="true" aria-describedby="c-fehler"></div>
+  <div class="ok-field"><label class="ok-label" for="c-pw">Passwort</label><input class="ok-input" id="c-pw" type="password" autocomplete="current-password" aria-invalid="true" aria-describedby="c-fehler"></div>
+  <label class="ok-choice"><input type="checkbox"><span>Angemeldet bleiben</span></label>
+  <div class="ok-login__aktionen"><button class="ok-btn ok-btn--primary" type="submit">Anmelden</button><a class="ok-link" href="#">Passwort vergessen</a></div>
+ </form></div>
+ <div><span class="ok-cap">Bereits angemeldet</span><div class="ok-login"><p class="ok-login__status"><svg aria-hidden="true" focusable="false" class="ok-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Du bist angemeldet als <strong>[Name]</strong>.</span></p><div class="ok-login__aktionen"><a class="ok-btn ok-btn--primary" href="#">Zum Dashboard</a><a class="ok-btn ok-btn--secondary" href="#">Abmelden</a></div></div></div>
+</div>
+<script src="../js/oknrw.js"></script>
+</body>
+</html>

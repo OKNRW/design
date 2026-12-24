@@ -29,6 +29,9 @@ require_once __DIR__ . '/inc/fuss.php';
 // Einheitlicher Seitenkopf: Kicker mit dem Menübereich über dem Seitentitel von Betheme (Version 0.14).
 require_once __DIR__ . '/inc/seitenkopf.php';
 
+// Anmeldefeld für WordPress als Shortcode ok_login (Version 0.22).
+require_once __DIR__ . '/inc/anmeldung.php';
+
 /**
  * Designsystem nach Betheme laden, damit die Brücken-Datei bei gleicher Spezifität gewinnt.
  * Betheme-Handles (be.min.css, static.css) werden nur als Abhängigkeit gesetzt, wenn sie
