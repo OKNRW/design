@@ -1,0 +1,56 @@
+https://www.gut-zur-linden.de/gartenlust/
+Experimentierfeld
+
+Container mit Wasser, Kampf ums Wasser: Weite Anfahrten, kein Wasser, kein Bedarf
+Lehmhaltiger Boden: Wann muss denn wirklich gegossen werden?
+LoraWAN-Sensor (100€ mit Schlüssel, Zertifikat aus China, The Things Netwwork): Offenes Gateway
+Zwang zur Digitalität: Kommunikation: Webinterface mit Passwort: Blog
+Diebstahlprävention: Sensor verstecken
+Richtige Stelle: LoraNetz Funkverbindung
+
+Server: NodeRed
+
+Feedback: wird genutzt,
+
+Klimadaten: Wirksamkeit von lokalen Daten
+Region Fläming (klima.daten Bad Belzig) trockene Region
+neuland 21: Klimawerkstatt  Fläming
+
+Teilprojekt: bad-belzig.klima-daten.de (Wordpress-Seite)
+Themenbereiche: Regionalatlas, dynamische Daten, Datenvisualisierung (Wertung, Auswertung)
+Karten- und Diagrammansichten
+Transparenz für Hintergründe, Initaitiven & Maßnahmen
+Grafana-Seite
+
+Bodenfeuchte in unterschiedlichen Tiefen
+
+Veränderung der Wahrnehmung, Bewußtsein,
+
+Nutzung der Daten durch Initiativen?
+Metaebene: GitHub: Klima-dashboard: Offene Daten & Repsotirory, Wiki
+Klimaagenda der Verwaltung: Klimaschutzmanager
+
+Infrastruktur vorhanden oder selbst aufgebaut? Netzwerken und Partizipationen
+Gateways öffentliche Gebäude (Fördergelder) Dauer? Basisinfrastruktur? -> Smart Village e.V. Vernetzung, Fördermittel, Consul Beteiligungsplattform
+OkLab Potsdam, Berlin
+
+Fördertopf BMI & Smart City
+CoWorking: CoConut: Kristalisationspunkt -> Smart Village
+
+Lern.ort Ahrensnest -> Infrastruktur Lora-Netz
+
+Klimadashboard Münster: kein Lifedashboard
+Monitoringpflicht: Klimabilanzen
+
+ufz-Dürremonitor: Download von Daten: esoterisches Datenformat
+DWD-Opendtata-Portal: Verzeichnisstrukturen
+Forst-Brandenburg: Nur als PDF keine API
+Links:
+  https://neuland21.de/projekte/klimawerkstatt/
+  https://github.com/Klima-Dashboard/data-tools/wiki/2.2.-Bundesebene-(Zivilgesellschaft)
+  https://grafana.bad-belzig.klima-daten.de/d/T7xHzcZIk/geomap-sensoren-bodenfeuchte?orgId=1&var-type=Bodenfeuchte%2060cm&var-location=All&var-measurement=All
+  https://grafana.bad-belzig.klima-daten.de/d/bKSFqNkIz/sensordaten?var-device_id=eui-8cf957200008990d&orgId=1&from=now-90d&to=now
+  https://bad-belzig.klima-daten.de/massnahmen-projekte/
+  https://schaeferei-arensnest.de/lernort
+  https://www.ufz.de/index.php?de=37937
+https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/more_precip/historical/

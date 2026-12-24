@@ -1,0 +1,31 @@
+Wir geben Einblick in aktuelle Aktivitäten der Geschäftsstelle Open.NRW, mit denen wir das Thema Open Government in NRW voranbringen wollen. Im Mittelpunkt steht dabei das zentrale Beteiligungsportal des Landes, das wir seit Februar 2022 erfolgreich in NRW ausrollen und der Aufbau von Kompetenzen für mehr Offenheit bei Beschäftigten der Verwaltung. Gemeinsam wollen wir diskutieren, wo Nordrhein-Westfalen beim Thema Open Government steht und welche Zukunftsthemen und Handlungsbedarfe bestehen.
+
+- Geht aus der Open.NRW-Initiative hervor --> Referat Open Government im MHKBD NRW
+- Launch des Beteiligungsportals "Beteiligung.NRW" vor 2 Jahren
+- Vision von Open.NRW: Digitale Infrastruktur und Zusammenarbeit fördern - verkompliziert durch die Zerstreutheit der digitalen Infrastruktur in NRW --> Daraus folgte die Idee eines zentralen Beteiligungsportals für NRW für mehr (digitale) Bürgerbeteiligung
+- Das Portal soll sowohl für den Bürger als auch für die Verwaltung kostenlos und einfach zu nutzen sein
+- Es gibt verschiedene Optionen Tools, die Verwaltungen auf dem Portal nutzen können:
+  - Dialoge
+  - Regionalplanungsverfahren
+  - Veranstaltungen
+  - Umfragen
+  - Meldeverfahren
+  - Lärmaktionsplanungen
+  - etc.
+- Beteiligungsgeber sind Landesbehörden und v.a. Kommunen --> Jede kann ein eigenes "Unterportal", einen Mandanten, aufbauen
+- Lessons learned bisher:
+  - Föderale Zusammenarbeit mit den Partnern Sachsen und Hessen funktioniert sehr gut
+  - Das Portal wächst immer weiter; v.a. Mängelmelder sind sehr beliebt
+  - Intensive Werbung und Akquise von Behörden für den Bürger ist wichtig --> Eine tolle Softwarelösung bringt nichts, wenn niemand davon weiß
+  - Behörden fangen häufig mit einem Modul an (z.B. Veranstaltung) und lernen dann die anderen kennen
+- Aktivitäten über das Portal hinaus:
+  - Kompetenzvermittlung zum Thema Bürgerbeteiligung mit digitalen Veranstaltungsformaten (Coffee Lectures)
+  - Ausblick: OpenGov Academy: Wissensplattform mit Wissen über Bürgerbeteiligung, Open Government, Open Data und Fortbildungsangebote
+
+Diskussion
+
+- Frage: Wieso ist die Plattform nicht Open Source & bindet man sich nicht zu stark an die Entwicklerfirma in Sachsen? --> Zur Zeit des Inauftraggebens war Open Source noch kein so großes Thema
+- Frage: Wie lange werden die Daten archiviert? -->  Die Verfahren haben keine begrenzte Lebensdauer, sie werden in einer oracle-DB gespeichert. Für personenbezogene Daten gibt es beim Anlegen von Beteiligungen das Feld "Anonymisiert ab" (Pflichtfeld), welches angibt, zu welchem Zeitpunkt eine Anonymisierung stattfinden soll. Bei diesem Prozess werden dann alle personenbezogene Daten aus der DB gelöscht.
+- Frage: Gibt es eine Schnittstelle für einen ggf. exit einer Kommune? --> Die Daten können in unterschiedlichen Formaten heruntergeladen werden. Zur Auswahl stehen CSV, Excel, Word und PDF.
+
+Kontakt: kontakt@open.nrw.de --> Bei Fragen gerne eine Mail schreiben!

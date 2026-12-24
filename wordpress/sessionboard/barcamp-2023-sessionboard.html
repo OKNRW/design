@@ -1,0 +1,1023 @@
+<div class="oksp" id="oksp23" data-view="auto">
+<style>
+.oksp{--ok-green:#3AAA35;--ok-green-hover:#5BBC56;--ok-link:#287A25;--ok-text:#1A1A1A;--ok-text-2:#4F6672;--ok-grey:#8EA6B2;--ok-mint:#DFF1D9;--ok-mint-dark:#BFE0B5;--ok-red:#C20E1A;--ok-white:#fff;--ok-radius:4px;
+  --oksp-head:"Poppins",system-ui,sans-serif;--oksp-body:"Open Sans",system-ui,sans-serif;
+  font-family:var(--oksp-body);color:var(--ok-text);font-size:16px;line-height:1.5;text-align:left}
+.oksp *,.oksp *::before,.oksp *::after{box-sizing:border-box}
+.oksp button,.oksp input{appearance:none;-webkit-appearance:none;margin:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;text-shadow:none;line-height:1.3;width:auto;height:auto;min-height:0;float:none}
+.oksp button{background:none;border:0;padding:0;cursor:pointer;border-radius:var(--ok-radius)}
+.oksp h2,.oksp h3,.oksp h4,.oksp p{margin:0;padding:0;font-weight:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:none}
+.oksp a{color:var(--ok-link);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.oksp a:hover{text-decoration-thickness:2px}
+.oksp :focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp-ic{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em}
+.oksp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Kopf */
+.oksp-intro{margin-bottom:24px;max-width:46rem}
+.oksp-kicker{font-family:var(--oksp-head);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok-link);margin-bottom:6px}
+.oksp .oksp-h{font-family:var(--oksp-head);font-weight:700;font-size:clamp(28px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.oksp-lead{font-size:18px;color:var(--ok-text-2)}
+
+/* Werkzeuge */
+.oksp-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.oksp-searchwrap{position:relative;flex:1 1 260px;max-width:420px}
+.oksp-searchwrap>.oksp-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ok-text-2);font-size:18px}
+.oksp .oksp-search{width:100%;background:var(--ok-white);border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);padding:10px 12px 10px 40px;font-size:16px}
+.oksp .oksp-search:focus{border-color:var(--ok-link);outline:none}
+.oksp-views{display:inline-flex;border:2px solid var(--ok-mint-dark);border-radius:var(--ok-radius);overflow:hidden}
+.oksp .oksp-view{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:0;font-weight:600;font-size:15px;background:var(--ok-white)}
+.oksp .oksp-view[aria-pressed="true"]{background:var(--ok-mint-dark)}
+.oksp .oksp-btn{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;background:var(--ok-green);color:var(--ok-text);font-weight:600;font-size:15px;transition:background .15s}
+.oksp .oksp-btn:hover{background:var(--ok-green-hover)}
+
+.oksp-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.oksp-tagcloud{display:contents}
+.oksp-more{display:contents}
+.oksp.is-js:not(.tags-open) .oksp-more{display:none}
+.oksp .oksp-moretoggle{font-size:14px;font-weight:600;color:var(--ok-link);padding:3px 6px;text-decoration:underline;text-underline-offset:2px}
+.oksp:not(.is-js) .oksp-moretoggle{display:none}
+.oksp .oksp-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;font-size:13.5px;font-weight:600;background:var(--ok-mint);color:var(--ok-text);border:1px solid transparent;transition:background .15s,border-color .15s}
+.oksp .oksp-tag:hover{border-color:var(--ok-link)}
+.oksp .oksp-tag[aria-pressed="true"],.oksp .oksp-tag.is-on{background:var(--ok-green);border-color:var(--ok-green)}
+.oksp-count{font-weight:400;font-size:12px;color:var(--ok-text-2)}
+.oksp .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-text)}
+.oksp .oksp-onlynotes{background:var(--ok-white);border-color:var(--ok-mint-dark)}
+.oksp .oksp-reset{font-size:14px;color:var(--ok-link);text-decoration:underline;padding:3px 4px}
+.oksp-status{font-size:14px;color:var(--ok-text-2);min-height:1.5em;margin:6px 0 14px}
+
+/* Raster */
+.oksp-grid{display:grid;grid-template-columns:64px repeat(6,minmax(0,1fr));gap:10px;background:var(--ok-mint);padding:14px;border-radius:var(--ok-radius)}
+.oksp-slot{display:contents}
+.oksp-head{font-family:var(--oksp-head);padding:4px 2px 2px;display:flex;flex-direction:column}
+.oksp-head-t{font-weight:700;font-size:15px}
+.oksp-head-r{font-size:13px;color:var(--ok-text-2)}
+.oksp .oksp-slot-h{font-family:var(--oksp-head);font-weight:700;font-size:20px;line-height:1.1;padding-top:10px;display:flex;flex-direction:column}
+.oksp-slot-h small{font-size:12px;font-weight:500;color:var(--ok-text-2)}
+.oksp-gap{border:1.5px dashed var(--ok-mint-dark);border-radius:var(--ok-radius);min-height:60px}
+
+/* Karte */
+.oksp-card{position:relative;background:var(--ok-white);border-radius:var(--ok-radius);padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--ok-green);transition:transform .15s,box-shadow .15s,opacity .2s;min-width:0}
+.oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+.oksp-card.is-dim{opacity:.28}
+.oksp-card.is-dim:hover{opacity:.6}
+.oksp-card--plenum{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--ok-mint-dark)}
+.oksp-meta{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--ok-text-2);align-items:center}
+.oksp-num{font-family:var(--oksp-head);font-weight:600;color:var(--ok-text);font-size:13px}
+.oksp-room,.oksp-time{display:none;gap:4px;align-items:center}
+.oksp .oksp-open{position:absolute;inset:0;z-index:1;font-size:0;color:transparent;border-radius:var(--ok-radius)}
+.oksp .oksp-open:focus-visible{outline:3px solid var(--ok-link);outline-offset:2px}
+.oksp .oksp-title{font-family:var(--oksp-head);font-weight:600;font-size:15.5px;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+.oksp-sub{font-size:13.5px;color:var(--ok-text-2);line-height:1.4}
+.oksp-host{display:flex;gap:5px;align-items:baseline;font-size:13.5px;margin-top:3px}
+.oksp-host .oksp-ic{color:var(--ok-text-2);transform:translateY(2px)}
+.oksp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;position:relative;z-index:2;pointer-events:none}
+.oksp-tags .oksp-tag{pointer-events:auto}
+.oksp-tags .oksp-tag{font-size:12px;padding:1px 6px;font-weight:500}
+.oksp-and{font-family:var(--oksp-head);font-weight:700;color:var(--ok-grey);font-size:14px;line-height:1}
+.oksp-foot{margin-top:auto;padding-top:4px}
+.oksp-flag{display:inline-flex;gap:5px;align-items:center;font-size:12.5px;font-weight:600}
+.oksp-flag--yes{color:var(--ok-link)}
+.oksp-flag--no{color:var(--ok-text-2);font-weight:400}
+.oksp-notes summary{cursor:pointer;color:var(--ok-link);font-weight:600;font-size:14px;position:relative;z-index:2}
+.oksp-notes-body,.oksp-d-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.oksp.is-js .oksp-notes{display:none}
+.oksp:not(.is-js) .oksp-open{display:none}
+
+/* Liste */
+.oksp[data-view="list"] .oksp-grid{display:block;padding:0;background:none}
+.oksp[data-view="list"] .oksp-head,.oksp[data-view="list"] .oksp-gap{display:none}
+.oksp[data-view="list"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.oksp[data-view="list"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+.oksp[data-view="list"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+.oksp[data-view="list"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+.oksp[data-view="list"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+.oksp[data-view="list"] .oksp-room{display:inline-flex}
+.oksp[data-view="list"] .oksp-card--plenum{grid-column:1/-1!important}
+
+@media (max-width:999px){
+  .oksp[data-view="auto"] .oksp-grid{display:block;padding:0;background:none}
+  .oksp[data-view="auto"] .oksp-head,.oksp[data-view="auto"] .oksp-gap{display:none}
+  .oksp[data-view="auto"] .oksp-slot{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+  .oksp[data-view="auto"] .oksp-slot-h{grid-column:1/-1!important;grid-row:auto!important;flex-direction:row;align-items:baseline;gap:6px;position:static;padding:0 0 2px;border-bottom:2px solid var(--ok-mint-dark);font-size:22px}
+  .oksp[data-view="auto"] .oksp-card{grid-row:auto!important;grid-column:auto!important;border:1px solid var(--ok-mint-dark);border-top:4px solid var(--ok-green)}
+  .oksp[data-view="auto"] .oksp-card[data-lane="0"]{border-top-color:var(--ok-text)}
+  .oksp[data-view="auto"] .oksp-card--empty{border-top-color:var(--ok-grey)}
+  .oksp[data-view="auto"] .oksp-room{display:inline-flex}
+  .oksp[data-view="auto"] .oksp-card--plenum{grid-column:1/-1!important}
+  .oksp-views{display:none}
+}
+
+/* Dialog */
+.oksp-dialog{border:0;padding:0;border-radius:var(--ok-radius);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ok-text);background:var(--ok-white);box-shadow:0 20px 60px rgba(26,26,26,.3);font-family:var(--oksp-body)}
+.oksp-dialog::backdrop{background:rgba(26,26,26,.55)}
+.oksp-dialog[open]{animation:oksp-in .18s ease-out}
+@keyframes oksp-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.oksp-d-inner{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.oksp-d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px 12px;background:var(--ok-mint);border-top:6px solid var(--ok-green)}
+.oksp-d-head.is-forum{border-top-color:var(--ok-text)}
+.oksp-d-meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ok-text-2);align-items:center}
+.oksp-d-meta span{display:inline-flex;gap:5px;align-items:center}
+.oksp-d-meta .oksp-num{font-size:15px}
+.oksp .oksp-d-close{font-size:22px;padding:6px;display:inline-flex;margin:-6px -6px 0 0}
+.oksp .oksp-d-close:hover{background:var(--ok-mint-dark)}
+.oksp-d-body{overflow:auto;padding:18px 20px 8px;overscroll-behavior:contain}
+.oksp-d-body .oksp-part+.oksp-part{border-top:1px solid var(--ok-mint-dark);padding-top:14px;margin-top:14px}
+.oksp-d-body .oksp-title{font-size:clamp(20px,2.4vw,24px);line-height:1.25;margin-bottom:4px}
+.oksp-d-body .oksp-sub{font-size:16px}
+.oksp-d-body .oksp-host{font-size:16px}
+.oksp-d-body .oksp-tags .oksp-tag{font-size:13px;padding:2px 8px}
+.oksp-d-sec{margin-top:22px}
+.oksp .oksp-d-sec h4{font-family:var(--oksp-head);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ok-text-2);margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.oksp-d-notes{font-size:16px;line-height:1.6;background:#F6FBF4;border-left:4px solid var(--ok-mint-dark);padding:12px 14px;border-radius:var(--ok-radius)}
+.oksp-d-empty{color:var(--ok-text-2);font-style:italic}
+.oksp-d-pad{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600}
+.oksp-d-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--ok-mint-dark)}
+.oksp .oksp-d-nav{display:inline-flex;gap:4px;align-items:center;padding:8px 12px;font-weight:600;font-size:15px}
+.oksp .oksp-d-nav:hover{background:var(--ok-mint)}
+.oksp .oksp-d-nav:disabled{opacity:.35;cursor:default;background:none}
+.oksp-d-pos{font-size:13px;color:var(--ok-text-2)}
+@media (prefers-reduced-motion:reduce){.oksp *{transition:none!important;animation:none!important}}
+
+/* Dunkelgrün mit weißer Schrift, Schrift ab 14 px, Klickflächen 48 px */
+#oksp23{--ok-green:#287A25;--ok-green-hover:#287A25;--ok-radius:6px}
+#oksp23 .oksp-grid{grid-template-columns:64px repeat(4,minmax(0,1fr))}
+#oksp23 .oksp-btn,#oksp23 .oksp-filter[aria-pressed="true"],#oksp23 .oksp-onlynotes[aria-pressed="true"],#oksp23 .oksp-tag.is-on,#oksp23 .oksp-tag[aria-pressed="true"] .oksp-count{color:var(--ok-white)}
+#oksp23 .oksp-onlynotes[aria-pressed="true"]{background:var(--ok-green);border-color:var(--ok-green)}
+#oksp23 .oksp-btn{transition:transform .18s,box-shadow .18s}
+#oksp23 .oksp-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,26,.12)}
+#oksp23 .oksp-btn,#oksp23 .oksp-search,#oksp23 .oksp-view,#oksp23 .oksp-d-nav{min-height:48px}
+#oksp23 .oksp-d-close{min-width:48px;min-height:48px;align-items:center;justify-content:center}
+#oksp23 .oksp-filters .oksp-tag,#oksp23 .oksp-moretoggle,#oksp23 .oksp-reset{min-height:48px;font-size:14px}
+#oksp23 .oksp-count,#oksp23 .oksp-head-r,#oksp23 .oksp-slot-h small,#oksp23 .oksp-meta,#oksp23 .oksp-num,#oksp23 .oksp-sub,#oksp23 .oksp-host,#oksp23 .oksp-tags .oksp-tag,#oksp23 .oksp-flag,#oksp23 .oksp-d-pos{font-size:14px}
+#oksp23 .oksp-d-body .oksp-sub,#oksp23 .oksp-d-body .oksp-host{font-size:16px}
+#oksp23 .oksp-notes-body,#oksp23 .oksp-d-notes{tab-size:2}
+@media (prefers-reduced-motion:reduce){#oksp23 .oksp-btn:hover,#oksp23 .oksp-card:hover{transform:none}}
+</style>
+<div class="oksp-intro">
+  Ein Klick auf eine Session öffnet alle Angaben und die Mitschrift.
+</div>
+<div class="oksp-tools">
+  <div class="oksp-searchwrap"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="oksp-sr" for="oksp23-q">Sessions durchsuchen</label>
+    <input id="oksp23-q" class="oksp-search" type="search" placeholder="Titel, Name oder Stichwort" autocomplete="off"></div>
+  <div class="oksp-views" role="group" aria-label="Ansicht">
+    <button type="button" class="oksp-view" data-view="grid" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Raster</button>
+    <button type="button" class="oksp-view" data-view="list" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>Liste</button>
+  </div>
+  <button type="button" class="oksp-btn oksp-random"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>Zufällige Session</button>
+</div>
+<div class="oksp-filters">
+  <button type="button" class="oksp-tag oksp-onlynotes" aria-pressed="false"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>nur mit Notizen</button>
+  <div class="oksp-tagcloud" role="group" aria-label="Nach Hashtag filtern"><button type="button" class="oksp-tag oksp-filter" data-tag="#OpenData" aria-pressed="false">#OpenData<span class="oksp-count">2</span></button><span class="oksp-more" id="oksp23-more"><button type="button" class="oksp-tag oksp-filter" data-tag="#AI" aria-pressed="false">#AI<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#App" aria-pressed="false">#App<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#BEGs" aria-pressed="false">#BEGs<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Bürger-Empowerment" aria-pressed="false">#Bürger-Empowerment<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#ContainerBahnhofNRW" aria-pressed="false">#ContainerBahnhofNRW<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Ecosia" aria-pressed="false">#Ecosia<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Klima" aria-pressed="false">#Klima<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Lichterkette" aria-pressed="false">#Lichterkette<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#MINT" aria-pressed="false">#MINT<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#OpenSource" aria-pressed="false">#OpenSource<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#ScienceTrack" aria-pressed="false">#ScienceTrack<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#seeds" aria-pressed="false">#seeds<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#smartgardening" aria-pressed="false">#smartgardening<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Solarpunk" aria-pressed="false">#Solarpunk<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Visualisierung" aria-pressed="false">#Visualisierung<span class="oksp-count">1</span></button><button type="button" class="oksp-tag oksp-filter" data-tag="#Wahldaten" aria-pressed="false">#Wahldaten<span class="oksp-count">1</span></button></span><button type="button" class="oksp-moretoggle" aria-expanded="false" aria-controls="oksp23-more" data-n="16">+ 16 weitere Hashtags</button></div>
+  <button type="button" class="oksp-reset" hidden>Filter zurücksetzen</button>
+</div>
+<p class="oksp-status" role="status" aria-live="polite"></p>
+<div class="oksp-grid">
+<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div><div class="oksp-head" style="grid-row:1;grid-column:2" aria-hidden="true"><span class="oksp-head-t">Forum</span><span class="oksp-head-r">Plenum</span></div><div class="oksp-head" style="grid-row:1;grid-column:3" aria-hidden="true"><span class="oksp-head-t">Raum A203</span></div><div class="oksp-head" style="grid-row:1;grid-column:4" aria-hidden="true"><span class="oksp-head-t">Raum A204</span></div><div class="oksp-head" style="grid-row:1;grid-column:5" aria-hidden="true"><span class="oksp-head-t">Raum A206</span></div>
+<section class="oksp-slot" aria-labelledby="oksp23-slot-1100"><h3 class="oksp-slot-h" id="oksp23-slot-1100" style="grid-row:2;grid-column:1"><span>11:00</span><small>Uhr</small></h3><div class="oksp-gap" style="grid-row:2;grid-column:2" aria-hidden="true"></div><article class="oksp-card" id="oksp23-s1" data-id="s1" data-lane="2" data-tags="#Klima|#OpenData|#Visualisierung|#smartgardening" data-notes="1" data-search="session 1 klima-daten-dashboard node-red + influxdb + grafana + wordpress: klimadaten visualisieren smart gardening bürgerliches engagement auf augenhöhe auf bodenhöhe sam zeini #klima #opendata #visualisierung #smartgardening https://www.gut-zur-linden.de/gartenlust/
+experimentierfeld
+
+container mit wasser, kampf ums wasser: weite anfahrten, kein wasser, kein bedarf
+lehmhaltiger boden: wann muss denn wirklich gegossen werden?
+lorawan-sensor (100€ mit schlüssel, zertifikat aus china, the things netwwork): offenes gateway
+zwang zur digitalität: kommunikation: webinterface mit passwort: blog
+diebstahlprävention: sensor verstecken
+richtige stelle: loranetz funkverbindung
+
+server: nodered
+
+feedback: wird genutzt,
+
+klimadaten: wirksamkeit von lokalen daten
+region fläming (klima.daten bad belzig) trockene region
+neuland 21: klimawerkstatt  fläming
+
+teilprojekt: bad-belzig.klima-daten.de (wordpress-seite)
+themenbereiche: regionalatlas, dynamische daten, datenvisualisierung (wertung, auswertung)
+karten- und diagrammansichten
+transparenz für hintergründe, initaitiven &amp; maßnahmen
+grafana-seite
+
+bodenfeuchte in unterschiedlichen tiefen
+
+veränderung der wahrnehmung, bewußtsein,
+
+nutzung der daten durch initiativen?
+metaebene: github: klima-dashboard: offene daten &amp; repsotirory, wiki
+klimaagenda der verwaltung: klimaschutzmanager
+
+infrastruktur vorhanden oder selbst aufgebaut? netzwerken und partizipationen
+gateways öffentliche gebäude (fördergelder) dauer? basisinfrastruktur? -&gt; smart village e.v. vernetzung, fördermittel, consul beteiligungsplattform
+oklab potsdam, berlin
+
+fördertopf bmi &amp; smart city
+coworking: coconut: kristalisationspunkt -&gt; smart village
+
+lern.ort ahrensnest -&gt; infrastruktur lora-netz
+
+klimadashboard münster: kein lifedashboard
+monitoringpflicht: klimabilanzen
+
+ufz-dürremonitor: download von daten: esoterisches datenformat
+dwd-opendtata-portal: verzeichnisstrukturen
+forst-brandenburg: nur als pdf keine api
+links:
+  https://neuland21.de/projekte/klimawerkstatt/
+  https://github.com/klima-dashboard/data-tools/wiki/2.2.-bundesebene-(zivilgesellschaft)
+  https://grafana.bad-belzig.klima-daten.de/d/t7xhzczik/geomap-sensoren-bodenfeuchte?orgid=1&amp;var-type=bodenfeuchte%2060cm&amp;var-location=all&amp;var-measurement=all
+  https://grafana.bad-belzig.klima-daten.de/d/bksfqnkiz/sensordaten?var-device_id=eui-8cf957200008990d&amp;orgid=1&amp;from=now-90d&amp;to=now
+  https://bad-belzig.klima-daten.de/massnahmen-projekte/
+  https://schaeferei-arensnest.de/lernort
+  https://www.ufz.de/index.php?de=37937
+https://opendata.dwd.de/climate_environment/cdc/observations_germany/climate/daily/more_precip/historical/" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:2;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 1</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 1: Klima-Daten-Dashboard &amp; Smart Gardening öffnen</button><div class="oksp-part"><h4 class="oksp-title">Klima-Daten-Dashboard</h4><p class="oksp-sub">Node-RED + InfluxDB + Grafana + WordPress: Klimadaten visualisieren</p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#Klima">#Klima</button><button type="button" class="oksp-tag" data-tag="#OpenData">#OpenData</button><button type="button" class="oksp-tag" data-tag="#Visualisierung">#Visualisierung</button></div></div><p class="oksp-and" aria-hidden="true">&amp;</p><div class="oksp-part"><h4 class="oksp-title">Smart Gardening</h4><p class="oksp-sub">Bürgerliches Engagement auf Augenhöhe auf Bodenhöhe</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Sam Zeini</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#smartgardening">#smartgardening</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body"><a href="https://www.gut-zur-linden.de/gartenlust/" target="_blank" rel="noopener">https://www.gut-zur-linden.de/gartenlust/</a>
+Experimentierfeld
+
+Container mit Wasser, Kampf ums Wasser: Weite Anfahrten, kein Wasser, kein Bedarf
+Lehmhaltiger Boden: Wann muss denn wirklich gegossen werden?
+LoraWAN-Sensor (100€ mit Schlüssel, Zertifikat aus China, The Things Netwwork): Offenes Gateway
+Zwang zur Digitalität: Kommunikation: Webinterface mit Passwort: Blog
+Diebstahlprävention: Sensor verstecken
+Richtige Stelle: LoraNetz Funkverbindung
+
+Server: NodeRed
+
+Feedback: wird genutzt,
+
+Klimadaten: Wirksamkeit von lokalen Daten
+Region Fläming (klima.daten Bad Belzig) trockene Region
+neuland 21: Klimawerkstatt  Fläming
+
+Teilprojekt: bad-belzig.klima-daten.de (Wordpress-Seite)
+Themenbereiche: Regionalatlas, dynamische Daten, Datenvisualisierung (Wertung, Auswertung)
+Karten- und Diagrammansichten
+Transparenz für Hintergründe, Initaitiven &amp; Maßnahmen
+Grafana-Seite
+
+Bodenfeuchte in unterschiedlichen Tiefen
+
+Veränderung der Wahrnehmung, Bewußtsein,
+
+Nutzung der Daten durch Initiativen?
+Metaebene: GitHub: Klima-dashboard: Offene Daten &amp; Repsotirory, Wiki
+Klimaagenda der Verwaltung: Klimaschutzmanager
+
+Infrastruktur vorhanden oder selbst aufgebaut? Netzwerken und Partizipationen
+Gateways öffentliche Gebäude (Fördergelder) Dauer? Basisinfrastruktur? -&gt; Smart Village e.V. Vernetzung, Fördermittel, Consul Beteiligungsplattform
+OkLab Potsdam, Berlin
+
+Fördertopf BMI &amp; Smart City
+CoWorking: CoConut: Kristalisationspunkt -&gt; Smart Village
+
+Lern.ort Ahrensnest -&gt; Infrastruktur Lora-Netz
+
+Klimadashboard Münster: kein Lifedashboard
+Monitoringpflicht: Klimabilanzen
+
+ufz-Dürremonitor: Download von Daten: esoterisches Datenformat
+DWD-Opendtata-Portal: Verzeichnisstrukturen
+Forst-Brandenburg: Nur als PDF keine API
+Links:
+  <a href="https://neuland21.de/projekte/klimawerkstatt/" target="_blank" rel="noopener">https://neuland21.de/projekte/klimawerkstatt/</a>
+  <a href="https://github.com/Klima-Dashboard/data-tools/wiki/2.2.-Bundesebene-(Zivilgesellschaft)" target="_blank" rel="noopener">https://github.com/Klima-Dashboard/data-tools/wiki/2.2.-Bundesebene-(Zivilgesellschaft)</a>
+  <a href="https://grafana.bad-belzig.klima-daten.de/d/T7xHzcZIk/geomap-sensoren-bodenfeuchte?orgId=1&amp;var-type=Bodenfeuchte%2060cm&amp;var-location=All&amp;var-measurement=All" target="_blank" rel="noopener">https://grafana.bad-belzig.klima-daten.de/d/T7xHzcZIk/geomap-sensoren-bodenfeuchte?orgId=1&amp;var-type=Bodenfeuchte%2060cm&amp;var-location=All&amp;var-measurement=All</a>
+  <a href="https://grafana.bad-belzig.klima-daten.de/d/bKSFqNkIz/sensordaten?var-device_id=eui-8cf957200008990d&amp;orgId=1&amp;from=now-90d&amp;to=now" target="_blank" rel="noopener">https://grafana.bad-belzig.klima-daten.de/d/bKSFqNkIz/sensordaten?var-device_id=eui-8cf957200008990d&amp;orgId=1&amp;from=now-90d&amp;to=now</a>
+  <a href="https://bad-belzig.klima-daten.de/massnahmen-projekte/" target="_blank" rel="noopener">https://bad-belzig.klima-daten.de/massnahmen-projekte/</a>
+  <a href="https://schaeferei-arensnest.de/lernort" target="_blank" rel="noopener">https://schaeferei-arensnest.de/lernort</a>
+  <a href="https://www.ufz.de/index.php?de=37937" target="_blank" rel="noopener">https://www.ufz.de/index.php?de=37937</a>
+<a href="https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/more_precip/historical/" target="_blank" rel="noopener">https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/more_precip/historical/</a></div></details></article><article class="oksp-card" id="oksp23-s2" data-id="s2" data-lane="3" data-tags="" data-notes="1" data-search="session 2 barrieren schaffen welche barrieren gibt es in der verwaltung? zugang, mitbestimmen ermöglichen rony barrierefreiheit bedeutet nicht nur die bitv umzusetzen
+barrierefreiheit betrifft auch verfahren: druckmöglichkeit von dokumenten, mobilität, ausweise, öffnungszeiten (zeit)
+generelle faktoren:
+
+- sprache
+- technik
+- kultur
+- alter
+- zeit
+- mobilität
+
+fehlende barrierrfreiheit führt zu fehlender teilhabe, vertrauensverlust, spaltung
+
+verwaltungskultur ist preußisch, langsam, alt, gesetzen fehlt ein digitales mindset, sie sind konservativ gedacht
+digitalisierung von bestehen prozessen oder digitalisierung der verwaltung?
+ein onlinezugansgesetz macht keinen guten online-zugang
+müssen menschen steuererklärungen prüfen oder kann das auch eine ki mit einer fehlertoleranz?
+wie gerecht müssen verfahren sein, kann die 80/20-regel auch fütr verwaltung gelten?
+it kostet geld!
+digitalisierung braucht bessere gesetzeliche rahmenbedingungen
+autarkie der verwaltung wird aufgebrochen durch outsourcen von it-einheiten auf dienstleister und längsschnitte und datenkompabilität von eu -&gt; brd -&gt;land -&gt; kommune" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:2;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 2</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00–11:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 2: Barrieren schaffen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Barrieren schaffen</h4><p class="oksp-sub">Welche Barrieren gibt es in der Verwaltung? Zugang, Mitbestimmen ermöglichen</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>rony</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Barrierefreiheit bedeutet nicht nur die BITV umzusetzen
+Barrierefreiheit betrifft auch Verfahren: Druckmöglichkeit von Dokumenten, Mobilität, Ausweise, Öffnungszeiten (Zeit)
+Generelle Faktoren:
+
+- Sprache
+- Technik
+- Kultur
+- Alter
+- Zeit
+- Mobilität
+
+Fehlende Barrierrfreiheit führt zu fehlender Teilhabe, Vertrauensverlust, Spaltung
+
+Verwaltungskultur ist preußisch, langsam, alt, Gesetzen fehlt ein digitales Mindset, sie sind konservativ gedacht
+Digitalisierung von bestehen Prozessen oder Digitalisierung der Verwaltung?
+Ein Onlinezugansgesetz macht keinen guten Online-Zugang
+Müssen Menschen Steuererklärungen prüfen oder kann das auch eine KI mit einer Fehlertoleranz?
+Wie gerecht müssen Verfahren sein, kann die 80/20-Regel auch fütr Verwaltung gelten?
+IT kostet Geld!
+Digitalisierung braucht bessere gesetzeliche Rahmenbedingungen
+Autarkie der Verwaltung wird aufgebrochen durch outsourcen von IT-Einheiten auf Dienstleister und Längsschnitte und Datenkompabilität von EU -&gt; BRD -&gt;Land -&gt; Kommune</div></details></article><article class="oksp-card" id="oksp23-s3" data-id="s3" data-lane="4" data-tags="#ContainerBahnhofNRW|#BEGs|#Ecosia" data-notes="1" data-search="session 3 brauchen wir einen it-container-bahnhof für die nrw-kommunen? peter.koenig@gruene.social wie die „open source big 3“ gemeinsam digitale souveränität in der verwaltung voranbringen werden und die rolle der zivilgesellschaft do-foss gemeinsam für gemeinwohl #begs … oder „weiter so“? #ecosia … oder google? beate petersen #containerbahnhofnrw #begs #ecosia “hilferuf” von sven hense (stadt bonn): kommunalverwaltungen sind keine it-entwickler (https://blog.bonn.de/digitaleverwaltung/kommunalverwaltungen-sind-keine-it-entwickler/) ..
+
+die kommunen werden von den entwicklungen in der it überrollt: neuentwicklungen, alte software auf legacy-infrastrukturen, störend lange updates zur arbeitszeit und der lock-in in proprietäre software, der trotz hoher kosten sicherheitstechnisch ein verloren zu sein, erzeugt frust in den verwaltungen und bei den bürgern. dass verwaltungen ihr administrations-personal zur software-entwicklung abstellen, ist angesichts der herausforderungen absurd.
+
+moderne software – egal, ob die ki zum aufbau von digitalen assistenten oder der der opendesk des bmi – setzt zwingend auf container-infrastruktur. diese setzen auf freie software und ermöglichen digitale souveränität der kommunen. zu den bestehenden problemen kommt daher auch die anforderung, dass die admins der kommunalen verwaltungen nun zu devops werden mussten. aufgrund der überforderung wird das thema container-infrastruktur bislang weitgehend ausgeblendet.
+
+.. und das ist gut so
+
+wenn die kommunen kein personal für die container-entwicklung bereitstellen kann, wie können die kommunen in nrw dann den schritt zu innovation und digitaler souveränität schaffen? wir haben bereits eine komponente, die sich intensiv mit der beschaffung von software beschafft: den kdn.
+
+kann man den kdn mit den angeschlossenen rechenzentren nicht zu einem container-bahnhof für die kommunen in nrw umbauen? diese frage soll es in diesem workshop diskutiert werden.
+
+impuls: open source big 3
+
+- verwaltungsdigitalisierung: »arbeit an der frustkante«
+- es gab einen wandel:
+  - früher: was ist open source — und brauchen wir das?
+  - heute: viele angebote im öffentlichen dienst. die fragen lauten:
+    - wie machen wir das?
+    - wie kommen wir aus dem hersteller-einschluss (vendor-login) raus?
+    - welche instrumente braucht verwaltung, um mit open source umzugehen? (kgst-bericht)
+    - wie aktiviere ich eine programmier-eigenleistung?
+- »das wissen der verwaltung steckt in ihren vordrucken«
+- die stadt dortmund kann diesen themenkomplex (durch eine entsprechende stelle) pilotieren und auch der kgst wieder zur verfügung zu stellen
+- big 3 bzw. big x
+  - aktuell: dortmund, berlin, münchen zur initialisierung
+  - perspektivisch: offen für mehr
+- zendis: zentrum für digitale souveränität
+  - sitz in bochum
+  - opencode: öffentliches verwaltungs-git
+  - digitale souveränität made in the ruhrgebiet
+- wie können sich kommunen konkret organisieren, um sich aus dem hersteller-einschluss zu befreien?
+  - bei einer umstellung darf kein rechnungslauf verpasst werden
+  - strategischer pfad wichtig
+- weiterführendes video: https://unserpad.de/p/oknrw-barcamp-23
+
+impuls: gemeinsam für gemeinwohl
+
+- 1. spannungsbogen: transparenz vs. geschlossen
+- 2. spannungsbogen: purpose unternehmen vs. big tech
+- photovoltaik-freiflächenanlage in wuppertal
+  - biotope als planflächen
+  - umweltausschuss nicht mit eingeplant
+  - bürgerschaft ist aktiv geworden
+  - beteiligung eingefordert
+  - www.ris-wuppertal.de
+- karte von morgen
+  - www.kartevonmorgen.org
+- bürgerenergiegenossenschaft
+  - energiewende selber machen
+  - größere projekte
+    - w-tech, schulen etc.
+    - über 130 dach-anlagen
+  - über 800 steckersolar-anlagen
+  - es gibt 1000 beg in deutschland
+  - www.bbeg.de
+  - www.beg_58.de
+- carbontracker
+  - daten müssen auf den tisch
+  - profitmaximierungsintressen nach hinten stellen
+  - https://www.carbontracker.org
+
+impuls: it-container-bahnhof für nrw
+
+- it-fachverfahren hängen an einzelnen personen
+  - sind nicht agil
+  - plan, build, run
+- es muss schneller gehen
+- weniger downtimes
+- heutzutage: wird mit containern gearbeitet
+- aber:
+  - es gibt niemanden, der damit umgehen kann
+  - es gibt keine vorhandene infrastruktur
+- sind container eine extra (zwischen-)schicht?
+  - dienstleister stellen software als container zur verfügung
+- kdn
+  - kennen kommunen
+  - kennen ausschreibungen
+  - hosting
+  - kontakt über open@kdn.de
+  - hidden champion!
+- zendis macht auch opendesk
+  - nextcloud etc.
+  - alles container
+- das wäre wahnsinn es auf kommunaler ebene zu machen
+  - admins schulen etc.
+- anforderungen:
+  - vergaberechtlich (container, open source)
+
+diskussion
+
+- am anfang steht: process-mining
+  - wie wird mit welcher leistung an welcher stelle in den kommunen gearbeitet?
+- fachverfahren müssen offen entwickelt werden
+  - am beispiel entwickeln
+- anschließend pooling
+  - eine art app-store (z.b. bei der fitko)
+  - kostenbeteiligung ist ungeklärt
+- »prozesse in den kommunen sind zu 95% gleich«
+  - eine art process-store
+  - fim (föderales informationsmanagement) und xöv
+  - hersteller machen stimmung gegen standards
+- entwicklung von fachverfahren basiert auf herrschaftswissen
+  - wenn ich nicht weiß wie die hundesteuer funktioniert, dann kann ich kein fachverfahren dafür entwickeln
+  - graues wissen
+- durch bestimmte infrastruktur-komponenten würden container auch zum standard werden
+- kommunen können partnerschaft für standards übernehmen
+  - kann staatsvorgabe werden
+- prozessstandardisierung und container sind zwei paar schuhe
+- digitalisierung von fachverfahren in deutschland: 32/5xx über ozg und fim definiert
+- über efa-prinzip (eine für alle) ist die nachnutzung möglich
+- »es ist nicht kernaufgabe der verwaltung software zu entwickeln«
+  - interessante diskussion:
+    - wer betreibt den sch*** und wer macht den support?
+- was ist den überhaupt open source?
+  - nutzbarkeit (build tools und build chains) uns nachvollziehbarkeit
+  - dokumentation ist sehr wichtig
+  - »public money = public code« muss normativ eingefordert werden
+  - nachhaltigkeit, wartbarkeit, standardisierung
+- rant: register-modernisierung
+  - sicherheitsprobleme
+- »einzelne kommunen, die einzelne software ausschreiben, ist ein unding«
+- zivilgesellschaftliche initiativen können lernprozesse in der verwaltung anstoßen
+  - sehr wirksame erfahrung
+  - wunsch: mehr strategische orientierung
+  - manche initiativen verpuffen
+  - »beharlich im bemühen aber bescheiden in den erfolgserwartungen«
+- wichtig sind niederschwellige angebote
+- fachpolitiker*innen sind einander parteiübergreifend oft näher
+- »kommunen brauchen eine allianz der willigen um den kdn als steuerungselement in nrw zu etablieren«
+  - druck auf den kdn als schlüsselspieler bringen
+  - »wir möchten im kdn informiert werden welchen entwicklungsstand gibt es im bereich digitale souveränität und open source bei der kgst?«
+- föderalismus richtig verstehen:
+  - als kommune muss ich nicht alles selbst machen, nur weil ich es kann
+  - als kommune kann ich auch mit mehreren zusammenarbeiten, muss aber nicht
+- an die verwaltung: »stellt uns mal den diskussionsstand bei der kgst zum thema open source dar.«
+- nicht in alten ideologischen diskussionen und grabenkämpfe verfallen
+- an die schmerzpunkte in den kommunen gehen
+- was wären strategische ziele? (mehr als: open source ist doch duffte …)
+- gemeinsame musteranfrage an kommunen formulieren
+  - gemeinwohl-bilanz
+  - open source
+- veränderung ist das neue normal
+- »ist mir egal wer das macht, hauptsache das problem wird gelöst.« stimme aus der politik
+  - es muss ein fertiges produkt sein
+- bits und bäume:
+  - umweltbewegung ist viel aktivistischer unterwegs als der it-bereich
+  - digitalisierung hat eine ganz andere dimension als die greifbarkeit der umweltbewegung
+- gemeinwohl-ökonomie
+  - gibt es ein software-haus?
+    - wechange bspw.
+- open source tomate ist greif- und essbar und eine gute metapher
+  - https://www.dortmund.de/themen/umwelt-nachhaltigkeit-und-klimaschutz/klimaschutz-und-klimafolgenanpassung/open-source-saatgut/
+- open source first!
+- https://opensource.muenchen.de/
+- es gibt lösungen wir müssen sie nur forcieren!
+- ausschreibungstexte: https://opendata.stadt-muenster.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:2 / span 2;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 3</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A206</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 3: Brauchen wir einen IT-Container-Bahnhof für die NRW-Kommunen? &amp; Wie die „Open Source Big 3“ gemeinsam Digitale Souveränität in der Verwaltung voranbringen werden &amp; Gemeinsam für Gemeinwohl öffnen</button><div class="oksp-part"><h4 class="oksp-title">Brauchen wir einen IT-Container-Bahnhof für die NRW-Kommunen?</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>peter.koenig@gruene.social</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#ContainerBahnhofNRW">#ContainerBahnhofNRW</button></div></div><p class="oksp-and" aria-hidden="true">&amp;</p><div class="oksp-part"><h4 class="oksp-title">Wie die „Open Source Big 3“ gemeinsam Digitale Souveränität in der Verwaltung voranbringen werden</h4><p class="oksp-sub">und die Rolle der Zivilgesellschaft</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Do-FOSS</span></p></div><p class="oksp-and" aria-hidden="true">&amp;</p><div class="oksp-part"><h4 class="oksp-title">Gemeinsam für Gemeinwohl</h4><p class="oksp-sub">#BEGs … oder „weiter so“? #Ecosia … oder Google?</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Beate Petersen</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#BEGs">#BEGs</button><button type="button" class="oksp-tag" data-tag="#Ecosia">#Ecosia</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">“Hilferuf” von Sven Hense (Stadt Bonn): Kommunalverwaltungen sind keine IT-Entwickler (<a href="https://blog.bonn.de/digitaleverwaltung/kommunalverwaltungen-sind-keine-it-entwickler/" target="_blank" rel="noopener">https://blog.bonn.de/digitaleverwaltung/kommunalverwaltungen-sind-keine-it-entwickler/</a>) ..
+
+Die Kommunen werden von den Entwicklungen in der IT überrollt: Neuentwicklungen, alte Software auf Legacy-Infrastrukturen, störend lange Updates zur Arbeitszeit und der Lock-In in proprietäre Software, der trotz hoher Kosten sicherheitstechnisch ein verloren zu sein, erzeugt Frust in den Verwaltungen und bei den Bürgern. Dass Verwaltungen ihr Administrations-Personal zur Software-Entwicklung abstellen, ist angesichts der Herausforderungen absurd.
+
+Moderne Software – egal, ob die KI zum Aufbau von digitalen Assistenten oder der der OpenDesk des BMI – setzt zwingend auf Container-Infrastruktur. Diese setzen auf freie Software und ermöglichen digitale Souveränität der Kommunen. Zu den bestehenden Problemen kommt daher auch die Anforderung, dass die Admins der kommunalen Verwaltungen nun zu DevOps werden mussten. Aufgrund der Überforderung wird das Thema Container-Infrastruktur bislang weitgehend ausgeblendet.
+
+.. und das ist gut so
+
+Wenn die Kommunen kein Personal für die Container-Entwicklung bereitstellen kann, wie können die Kommunen in NRW dann den Schritt zu Innovation und digitaler Souveränität schaffen? Wir haben bereits eine Komponente, die sich intensiv mit der Beschaffung von Software beschafft: Den KDN.
+
+Kann man den KDN mit den angeschlossenen Rechenzentren nicht zu einem Container-Bahnhof für die Kommunen in NRW umbauen? Diese Frage soll es in diesem Workshop diskutiert werden.
+
+Impuls: Open Source Big 3
+
+- Verwaltungsdigitalisierung: »Arbeit an der Frustkante«
+- Es gab einen Wandel:
+  - Früher: Was ist Open Source — und brauchen wir das?
+  - Heute: Viele Angebote im öffentlichen Dienst. Die Fragen lauten:
+    - Wie machen wir das?
+    - Wie kommen wir aus dem Hersteller-Einschluss (Vendor-Login) raus?
+    - Welche Instrumente braucht Verwaltung, um mit Open Source umzugehen? (KGST-Bericht)
+    - Wie aktiviere ich eine Programmier-Eigenleistung?
+- »Das Wissen der Verwaltung steckt in ihren Vordrucken«
+- Die Stadt Dortmund kann diesen Themenkomplex (durch eine entsprechende Stelle) pilotieren und auch der KGST wieder zur Verfügung zu stellen
+- Big 3 bzw. Big X
+  - Aktuell: Dortmund, Berlin, München zur Initialisierung
+  - Perspektivisch: offen für mehr
+- ZenDiS: Zentrum für Digitale Souveränität
+  - Sitz in Bochum
+  - OpenCoDE: öffentliches Verwaltungs-GIT
+  - Digitale Souveränität made in THE RUHRGEBIET
+- Wie können sich Kommunen konkret organisieren, um sich aus dem Hersteller-Einschluss zu befreien?
+  - Bei einer Umstellung darf kein Rechnungslauf verpasst werden
+  - Strategischer Pfad wichtig
+- Weiterführendes Video: <a href="https://unserpad.de/p/oknrw-barcamp-23" target="_blank" rel="noopener">https://unserpad.de/p/oknrw-barcamp-23</a>
+
+Impuls: Gemeinsam für Gemeinwohl
+
+- 1. Spannungsbogen: Transparenz vs. Geschlossen
+- 2. Spannungsbogen: Purpose Unternehmen vs. Big Tech
+- Photovoltaik-Freiflächenanlage in Wuppertal
+  - Biotope als Planflächen
+  - Umweltausschuss nicht mit eingeplant
+  - Bürgerschaft ist aktiv geworden
+  - Beteiligung eingefordert
+  - www.ris-wuppertal.de
+- Karte von Morgen
+  - www.kartevonmorgen.org
+- Bürgerenergiegenossenschaft
+  - Energiewende selber machen
+  - Größere Projekte
+    - W-Tech, Schulen etc.
+    - über 130 Dach-Anlagen
+  - Über 800 Steckersolar-Anlagen
+  - Es gibt 1000 BEG in Deutschland
+  - www.bbeg.de
+  - www.beg_58.de
+- Carbontracker
+  - Daten müssen auf den Tisch
+  - Profitmaximierungsintressen nach hinten stellen
+  - <a href="https://www.carbontracker.org" target="_blank" rel="noopener">https://www.carbontracker.org</a>
+
+Impuls: IT-Container-Bahnhof für NRW
+
+- IT-Fachverfahren hängen an einzelnen Personen
+  - Sind nicht agil
+  - Plan, Build, Run
+- Es muss schneller gehen
+- Weniger Downtimes
+- Heutzutage: wird mit Containern gearbeitet
+- Aber:
+  - es gibt niemanden, der damit umgehen kann
+  - es gibt keine vorhandene Infrastruktur
+- Sind Container eine extra (Zwischen-)Schicht?
+  - Dienstleister stellen Software als Container zur Verfügung
+- KDN
+  - kennen Kommunen
+  - kennen Ausschreibungen
+  - Hosting
+  - Kontakt über open@kdn.de
+  - Hidden Champion!
+- ZenDiS macht auch OpenDesk
+  - NextCloud etc.
+  - Alles Container
+- Das wäre Wahnsinn es auf kommunaler Ebene zu machen
+  - Admins schulen etc.
+- Anforderungen:
+  - Vergaberechtlich (Container, Open Source)
+
+Diskussion
+
+- Am Anfang steht: Process-Mining
+  - Wie wird mit welcher Leistung an welcher Stelle in den Kommunen gearbeitet?
+- Fachverfahren müssen offen entwickelt werden
+  - Am Beispiel entwickeln
+- Anschließend Pooling
+  - Eine Art App-Store (z.B. bei der FitKo)
+  - Kostenbeteiligung ist ungeklärt
+- »Prozesse in den Kommunen sind zu 95% gleich«
+  - Eine Art Process-Store
+  - FIM (Föderales Informationsmanagement) und XÖV
+  - Hersteller machen Stimmung gegen Standards
+- Entwicklung von Fachverfahren basiert auf Herrschaftswissen
+  - Wenn ich nicht weiß wie die Hundesteuer funktioniert, dann kann ich kein Fachverfahren dafür entwickeln
+  - Graues Wissen
+- Durch bestimmte Infrastruktur-Komponenten würden Container auch zum Standard werden
+- Kommunen können Partnerschaft für Standards übernehmen
+  - Kann Staatsvorgabe werden
+- Prozessstandardisierung und Container sind zwei Paar Schuhe
+- Digitalisierung von Fachverfahren in Deutschland: 32/5XX über OZG und FIM definiert
+- Über Efa-Prinzip (Eine für Alle) ist die Nachnutzung möglich
+- »Es ist nicht Kernaufgabe der Verwaltung Software zu entwickeln«
+  - Interessante Diskussion:
+    - Wer betreibt den Sch*** und wer macht den Support?
+- Was ist den überhaupt Open Source?
+  - Nutzbarkeit (Build Tools und Build Chains) uns Nachvollziehbarkeit
+  - Dokumentation ist sehr wichtig
+  - »Public Money = Public Code« muss normativ eingefordert werden
+  - Nachhaltigkeit, Wartbarkeit, Standardisierung
+- Rant: Register-Modernisierung
+  - Sicherheitsprobleme
+- »Einzelne Kommunen, die einzelne Software ausschreiben, ist ein Unding«
+- Zivilgesellschaftliche Initiativen können Lernprozesse in der Verwaltung anstoßen
+  - Sehr wirksame Erfahrung
+  - Wunsch: mehr strategische Orientierung
+  - Manche Initiativen verpuffen
+  - »Beharlich im Bemühen aber bescheiden in den Erfolgserwartungen«
+- Wichtig sind Niederschwellige Angebote
+- Fachpolitiker*innen sind einander parteiübergreifend oft näher
+- »Kommunen brauchen eine Allianz der Willigen um den KDN als Steuerungselement in NRW zu etablieren«
+  - Druck auf den KDN als Schlüsselspieler bringen
+  - »Wir möchten im KDN informiert werden welchen Entwicklungsstand gibt es im Bereich Digitale Souveränität und Open Source bei der KGST?«
+- Föderalismus richtig verstehen:
+  - Als Kommune MUSS ich nicht alles selbst machen, nur weil ich es KANN
+  - Als Kommune KANN ich auch mit mehreren zusammenarbeiten, MUSS aber nicht
+- An die Verwaltung: »Stellt uns mal den Diskussionsstand bei der KGST zum Thema Open Source dar.«
+- Nicht in alten ideologischen Diskussionen und Grabenkämpfe verfallen
+- An die Schmerzpunkte in den Kommunen gehen
+- Was wären strategische Ziele? (Mehr als: Open Source ist doch duffte …)
+- Gemeinsame Musteranfrage an Kommunen formulieren
+  - Gemeinwohl-Bilanz
+  - Open Source
+- Veränderung ist das neue Normal
+- »Ist mir egal wer das macht, Hauptsache das Problem wird gelöst.« Stimme aus der Politik
+  - Es muss ein fertiges Produkt sein
+- Bits und Bäume:
+  - Umweltbewegung ist viel aktivistischer unterwegs als der IT-Bereich
+  - Digitalisierung hat eine ganz andere Dimension als die Greifbarkeit der Umweltbewegung
+- Gemeinwohl-Ökonomie
+  - Gibt es ein Software-Haus?
+    - WeChange bspw.
+- Open Source Tomate ist greif- und essbar und eine gute Metapher
+  - <a href="https://www.dortmund.de/themen/umwelt-nachhaltigkeit-und-klimaschutz/klimaschutz-und-klimafolgenanpassung/open-source-saatgut/" target="_blank" rel="noopener">https://www.dortmund.de/themen/umwelt-nachhaltigkeit-und-klimaschutz/klimaschutz-und-klimafolgenanpassung/open-source-saatgut/</a>
+- Open Source First!
+- <a href="https://opensource.muenchen.de/" target="_blank" rel="noopener">https://opensource.muenchen.de/</a>
+- Es gibt Lösungen wir müssen sie nur forcieren!
+- Ausschreibungstexte: <a href="https://opendata.stadt-muenster.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10" target="_blank" rel="noopener">https://opendata.stadt-muenster.de/blog/mustervorlage-datenhoheit-bei-it-beschaffungen-version-10</a></div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp23-slot-1200"><h3 class="oksp-slot-h" id="oksp23-slot-1200" style="grid-row:3;grid-column:1"><span>12:00</span><small>Uhr</small></h3><div class="oksp-gap" style="grid-row:3;grid-column:2" aria-hidden="true"></div><article class="oksp-card" id="oksp23-s4" data-id="s4" data-lane="2" data-tags="#seeds" data-notes="1" data-search="session 4 saatgutinitiativen michael felstau #seeds open source seeds
+weitergabe (schenken, kaufen)
+open source patente
+stadt dortmund verteilt saatgut an bürger
+open source brot (ernährungsrat köln)
+bergische gartenarche
+sortenvielfalt, auch bei nicht hier gängigen sachen  wie reis
+pflanzen brauchen zeit zum lernen
+saatgutdatenbanken (physisch)
+saatgutringe
+stadtbibliotheken machen mit, wissen fehlt jedoch. ven hat material für bibliotheken erstellt
+ausleihe über bibliotheken
+spitzbergen
+sortenvielfalt gegen risiko von monokulturen bei klimaproblemen" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:3;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 4</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 4: Saatgutinitiativen öffnen</button><div class="oksp-part"><h4 class="oksp-title">Saatgutinitiativen</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Michael Felstau</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#seeds">#seeds</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Open Source Seeds
+Weitergabe (schenken, kaufen)
+Open Source Patente
+Stadt Dortmund verteilt Saatgut an Bürger
+Open Source Brot (Ernährungsrat Köln)
+Bergische Gartenarche
+Sortenvielfalt, auch bei nicht hier gängigen Sachen  wie Reis
+Pflanzen brauchen Zeit zum lernen
+Saatgutdatenbanken (physisch)
+Saatgutringe
+Stadtbibliotheken machen mit, Wissen fehlt jedoch. VEN hat Material für Bibliotheken erstellt
+Ausleihe über Bibliotheken
+Spitzbergen
+Sortenvielfalt gegen Risiko von Monokulturen bei Klimaproblemen</div></details></article><article class="oksp-card" id="oksp23-s5" data-id="s5" data-lane="3" data-tags="" data-notes="1" data-search="session 5 beteiligung nrw lessons learned + ausblick. open // nrw / partizipation @opennrw, sandra schlesiger / simon kogel wir geben einblick in aktuelle aktivitäten der geschäftsstelle open.nrw, mit denen wir das thema open government in nrw voranbringen wollen. im mittelpunkt steht dabei das zentrale beteiligungsportal des landes, das wir seit februar 2022 erfolgreich in nrw ausrollen und der aufbau von kompetenzen für mehr offenheit bei beschäftigten der verwaltung. gemeinsam wollen wir diskutieren, wo nordrhein-westfalen beim thema open government steht und welche zukunftsthemen und handlungsbedarfe bestehen.
+
+- geht aus der open.nrw-initiative hervor --&gt; referat open government im mhkbd nrw
+- launch des beteiligungsportals &quot;beteiligung.nrw&quot; vor 2 jahren
+- vision von open.nrw: digitale infrastruktur und zusammenarbeit fördern - verkompliziert durch die zerstreutheit der digitalen infrastruktur in nrw --&gt; daraus folgte die idee eines zentralen beteiligungsportals für nrw für mehr (digitale) bürgerbeteiligung
+- das portal soll sowohl für den bürger als auch für die verwaltung kostenlos und einfach zu nutzen sein
+- es gibt verschiedene optionen tools, die verwaltungen auf dem portal nutzen können:
+  - dialoge
+  - regionalplanungsverfahren
+  - veranstaltungen
+  - umfragen
+  - meldeverfahren
+  - lärmaktionsplanungen
+  - etc.
+- beteiligungsgeber sind landesbehörden und v.a. kommunen --&gt; jede kann ein eigenes &quot;unterportal&quot;, einen mandanten, aufbauen
+- lessons learned bisher:
+  - föderale zusammenarbeit mit den partnern sachsen und hessen funktioniert sehr gut
+  - das portal wächst immer weiter; v.a. mängelmelder sind sehr beliebt
+  - intensive werbung und akquise von behörden für den bürger ist wichtig --&gt; eine tolle softwarelösung bringt nichts, wenn niemand davon weiß
+  - behörden fangen häufig mit einem modul an (z.b. veranstaltung) und lernen dann die anderen kennen
+- aktivitäten über das portal hinaus:
+  - kompetenzvermittlung zum thema bürgerbeteiligung mit digitalen veranstaltungsformaten (coffee lectures)
+  - ausblick: opengov academy: wissensplattform mit wissen über bürgerbeteiligung, open government, open data und fortbildungsangebote
+
+diskussion
+
+- frage: wieso ist die plattform nicht open source &amp; bindet man sich nicht zu stark an die entwicklerfirma in sachsen? --&gt; zur zeit des inauftraggebens war open source noch kein so großes thema
+- frage: wie lange werden die daten archiviert? --&gt;  die verfahren haben keine begrenzte lebensdauer, sie werden in einer oracle-db gespeichert. für personenbezogene daten gibt es beim anlegen von beteiligungen das feld &quot;anonymisiert ab&quot; (pflichtfeld), welches angibt, zu welchem zeitpunkt eine anonymisierung stattfinden soll. bei diesem prozess werden dann alle personenbezogene daten aus der db gelöscht.
+- frage: gibt es eine schnittstelle für einen ggf. exit einer kommune? --&gt; die daten können in unterschiedlichen formaten heruntergeladen werden. zur auswahl stehen csv, excel, word und pdf.
+
+kontakt: kontakt@open.nrw.de --&gt; bei fragen gerne eine mail schreiben!" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:3;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 5</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12:00–12:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 5: Beteiligung NRW öffnen</button><div class="oksp-part"><h4 class="oksp-title">Beteiligung NRW</h4><p class="oksp-sub">Lessons learned + Ausblick. Open // NRW / Partizipation</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>@OpenNRW, Sandra Schlesiger / Simon Kogel</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Wir geben Einblick in aktuelle Aktivitäten der Geschäftsstelle Open.NRW, mit denen wir das Thema Open Government in NRW voranbringen wollen. Im Mittelpunkt steht dabei das zentrale Beteiligungsportal des Landes, das wir seit Februar 2022 erfolgreich in NRW ausrollen und der Aufbau von Kompetenzen für mehr Offenheit bei Beschäftigten der Verwaltung. Gemeinsam wollen wir diskutieren, wo Nordrhein-Westfalen beim Thema Open Government steht und welche Zukunftsthemen und Handlungsbedarfe bestehen.
+
+- Geht aus der Open.NRW-Initiative hervor --&gt; Referat Open Government im MHKBD NRW
+- Launch des Beteiligungsportals &quot;Beteiligung.NRW&quot; vor 2 Jahren
+- Vision von Open.NRW: Digitale Infrastruktur und Zusammenarbeit fördern - verkompliziert durch die Zerstreutheit der digitalen Infrastruktur in NRW --&gt; Daraus folgte die Idee eines zentralen Beteiligungsportals für NRW für mehr (digitale) Bürgerbeteiligung
+- Das Portal soll sowohl für den Bürger als auch für die Verwaltung kostenlos und einfach zu nutzen sein
+- Es gibt verschiedene Optionen Tools, die Verwaltungen auf dem Portal nutzen können:
+  - Dialoge
+  - Regionalplanungsverfahren
+  - Veranstaltungen
+  - Umfragen
+  - Meldeverfahren
+  - Lärmaktionsplanungen
+  - etc.
+- Beteiligungsgeber sind Landesbehörden und v.a. Kommunen --&gt; Jede kann ein eigenes &quot;Unterportal&quot;, einen Mandanten, aufbauen
+- Lessons learned bisher:
+  - Föderale Zusammenarbeit mit den Partnern Sachsen und Hessen funktioniert sehr gut
+  - Das Portal wächst immer weiter; v.a. Mängelmelder sind sehr beliebt
+  - Intensive Werbung und Akquise von Behörden für den Bürger ist wichtig --&gt; Eine tolle Softwarelösung bringt nichts, wenn niemand davon weiß
+  - Behörden fangen häufig mit einem Modul an (z.B. Veranstaltung) und lernen dann die anderen kennen
+- Aktivitäten über das Portal hinaus:
+  - Kompetenzvermittlung zum Thema Bürgerbeteiligung mit digitalen Veranstaltungsformaten (Coffee Lectures)
+  - Ausblick: OpenGov Academy: Wissensplattform mit Wissen über Bürgerbeteiligung, Open Government, Open Data und Fortbildungsangebote
+
+Diskussion
+
+- Frage: Wieso ist die Plattform nicht Open Source &amp; bindet man sich nicht zu stark an die Entwicklerfirma in Sachsen? --&gt; Zur Zeit des Inauftraggebens war Open Source noch kein so großes Thema
+- Frage: Wie lange werden die Daten archiviert? --&gt;  Die Verfahren haben keine begrenzte Lebensdauer, sie werden in einer oracle-DB gespeichert. Für personenbezogene Daten gibt es beim Anlegen von Beteiligungen das Feld &quot;Anonymisiert ab&quot; (Pflichtfeld), welches angibt, zu welchem Zeitpunkt eine Anonymisierung stattfinden soll. Bei diesem Prozess werden dann alle personenbezogene Daten aus der DB gelöscht.
+- Frage: Gibt es eine Schnittstelle für einen ggf. exit einer Kommune? --&gt; Die Daten können in unterschiedlichen Formaten heruntergeladen werden. Zur Auswahl stehen CSV, Excel, Word und PDF.
+
+Kontakt: kontakt@open.nrw.de --&gt; Bei Fragen gerne eine Mail schreiben!</div></details></article></section>
+<section class="oksp-slot" aria-labelledby="oksp23-slot-1400"><h3 class="oksp-slot-h" id="oksp23-slot-1400" style="grid-row:4;grid-column:1"><span>14:00</span><small>Uhr</small></h3><article class="oksp-card oksp-card--empty" id="oksp23-s6" data-id="s6" data-lane="0" data-tags="#AI|#ScienceTrack" data-notes="0" data-search="session 6 halbautomatische datenfreigabe @greveler #ai #sciencetrack" data-pad="https://oknrw.de/oknrw-barcamp-2023-science-track-sammelband/" data-padtext="Sammelband zum Science Track öffnen" style="grid-row:4;grid-column:2"><div class="oksp-meta"><span class="oksp-num">Session 6</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Forum</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 6: Halbautomatische Datenfreigabe öffnen</button><div class="oksp-part"><h4 class="oksp-title">Halbautomatische Datenfreigabe</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>@greveler</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#AI">#AI</button><button type="button" class="oksp-tag" data-tag="#ScienceTrack">#ScienceTrack</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article><article class="oksp-card" id="oksp23-s7" data-id="s7" data-lane="2" data-tags="#Solarpunk" data-notes="1" data-search="session 7 #solarpunk positive narrative helfen die zukunft zu gestalten christopher reinbothe, @phneutral #solarpunk - präsentation
+- gegenbewegung zu cyberpunk als utopie
+- solarpunk gibt es seit jahren als bewegung
+- utopia2045 klimaneutralität ziele
+- ist es nur eine klima-fiktion oder ist es eine bewegung (diskussionsfrage)
+- tag des guten lebens
+- einzelne vs. gigantismus der konzerne
+- entstehung: das erste mal erwähnung 2010 (2008?)
+- punk ist einfach tun und spaß dabei haben.
+- positive bilder von der solarpunk bewegung sind vielseitig verwendbar
+- https://www.re-des.org/es/ein-solarpunk-manifest-deutsch/
+- [name entfernt] als solar punk figur.
+- [name entfernt] als solarpunk
+- andere fehlerkultur
+- institutionalisierung -&gt; solarpunk als meta-bewegung?
+- wo verläuft die ethische linie?
+- https://www.tor-online.de/magazin/science-fiction/solarpunk-alles-was-du-ueber-das-genre-wissen-musst
+- https://fragmentansichten.com/2023/09/11/solarpunk-folien-zum-clifi-symposium/" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:4;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 7</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 7: #Solarpunk öffnen</button><div class="oksp-part"><h4 class="oksp-title">#Solarpunk</h4><p class="oksp-sub">Positive Narrative helfen die Zukunft zu gestalten</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Christopher Reinbothe, @phneutral</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#Solarpunk">#Solarpunk</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">- Präsentation
+- Gegenbewegung zu Cyberpunk als Utopie
+- Solarpunk gibt es seit Jahren als Bewegung
+- Utopia2045 Klimaneutralität Ziele
+- Ist es nur eine Klima-Fiktion oder ist es eine Bewegung (Diskussionsfrage)
+- Tag des guten Lebens
+- Einzelne vs. Gigantismus der Konzerne
+- Entstehung: das erste Mal Erwähnung 2010 (2008?)
+- Punk ist einfach tun und Spaß dabei haben.
+- Positive Bilder von der Solarpunk Bewegung sind vielseitig verwendbar
+- <a href="https://www.re-des.org/es/ein-solarpunk-manifest-deutsch/" target="_blank" rel="noopener">https://www.re-des.org/es/ein-solarpunk-manifest-deutsch/</a>
+- [Name entfernt] als Solar Punk Figur.
+- [Name entfernt] als Solarpunk
+- Andere Fehlerkultur
+- Institutionalisierung -&gt; Solarpunk als Meta-Bewegung?
+- Wo verläuft die ethische Linie?
+- <a href="https://www.tor-online.de/magazin/science-fiction/solarpunk-alles-was-du-ueber-das-genre-wissen-musst" target="_blank" rel="noopener">https://www.tor-online.de/magazin/science-fiction/solarpunk-alles-was-du-ueber-das-genre-wissen-musst</a>
+- <a href="https://fragmentansichten.com/2023/09/11/solarpunk-folien-zum-clifi-symposium/" target="_blank" rel="noopener">https://fragmentansichten.com/2023/09/11/solarpunk-folien-zum-clifi-symposium/</a></div></details></article><article class="oksp-card" id="oksp23-s8" data-id="s8" data-lane="3" data-tags="#Wahldaten|#OpenData|#Bürger-Empowerment" data-notes="1" data-search="session 8 demokratie-wegweiser „verantwortung ein gesicht geben“ klas roggenkamp / kevin arutyunyan #wahldaten #opendata #bürger-empowerment [ankündigung aus dem planungspad, eine mitschrift liegt nicht vor]
+
+wir erzählen über den stand unseres projektes, bei dem wir mandatsträger auf kommunaler, landes- und bundesebene in einer anwendung bündeln und jedem bürger zeigen, wer sein kontakt in die politik ist. da die meisten daten nicht in der notwendigen form öffentlich sind erzählen wir, wie wir trotzdem unseren prototyp für nrw zusammenstellen konnten. da wir am 13.12. launchen wollen, gibt es ggf. schon eine preview. wenn nicht, dann freuen wir uns auf hinweise, unterstützung und input für das weitere roll-out: bundesweit und mit themenführung." data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:4;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 8</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 8: Demokratie-Wegweiser öffnen</button><div class="oksp-part"><h4 class="oksp-title">Demokratie-Wegweiser</h4><p class="oksp-sub">„Verantwortung ein Gesicht geben“</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Klas Roggenkamp / Kevin Arutyunyan</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#Wahldaten">#Wahldaten</button><button type="button" class="oksp-tag" data-tag="#OpenData">#OpenData</button><button type="button" class="oksp-tag" data-tag="#Bürger-Empowerment">#Bürger-Empowerment</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">[Ankündigung aus dem Planungspad, eine Mitschrift liegt nicht vor]
+
+Wir erzählen über den Stand unseres Projektes, bei dem wir Mandatsträger auf kommunaler, Landes- und Bundesebene in einer Anwendung bündeln und jedem Bürger zeigen, wer sein Kontakt in die Politik ist. Da die meisten Daten nicht in der notwendigen Form öffentlich sind erzählen wir, wie wir trotzdem unseren Prototyp für NRW zusammenstellen konnten. Da wir am 13.12. launchen wollen, gibt es ggf. schon eine Preview. Wenn nicht, dann freuen wir uns auf Hinweise, Unterstützung und Input für das weitere Roll-Out: bundesweit und mit Themenführung.</div></details></article><article class="oksp-card oksp-card--empty" id="oksp23-s9" data-id="s9" data-lane="4" data-tags="" data-notes="0" data-search="session 9 forschungsdaten: wie suche ich die? wo bekomme ich unterstützung? torsten rathmann" data-pad="https://oknrw.de/oknrw-barcamp-2023-science-track-sammelband/" data-padtext="Sammelband zum Science Track öffnen" style="grid-row:4;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 9</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A206</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00–14:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 9: Forschungsdaten: Wie suche ich die? Wo bekomme ich Unterstützung? öffnen</button><div class="oksp-part"><h4 class="oksp-title">Forschungsdaten: Wie suche ich die? Wo bekomme ich Unterstützung?</h4><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Torsten Rathmann</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div></article></section>
+<section class="oksp-slot" aria-labelledby="oksp23-slot-1500"><h3 class="oksp-slot-h" id="oksp23-slot-1500" style="grid-row:5;grid-column:1"><span>15:00</span><small>Uhr</small></h3><div class="oksp-gap" style="grid-row:5;grid-column:2" aria-hidden="true"></div><article class="oksp-card" id="oksp23-s10" data-id="s10" data-lane="2" data-tags="" data-notes="1" data-search="session 10 ki-assistenten mit gpts low code, openai, förderbot andreas impulsvideo: https://www.youtube.com/live/u9mjuukhuzk?feature=shared
+
+- openai als plattform https://openai.com/blog/introducing-gpts
+- ki-chatbot statt googeln
+- projektbeispiel:  https://chat.openai.com/g/g-eleubc3kv-kolner-fordermittel" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:5;grid-column:3"><div class="oksp-meta"><span class="oksp-num">Session 10</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A203</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 10: KI-Assistenten mit GPTs öffnen</button><div class="oksp-part"><h4 class="oksp-title">KI-Assistenten mit GPTs</h4><p class="oksp-sub">Low Code, OpenAI, FörderBot</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Andreas</span></p></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">Impulsvideo: <a href="https://www.youtube.com/live/U9mJuUkhUzk?feature=shared" target="_blank" rel="noopener">https://www.youtube.com/live/U9mJuUkhUzk?feature=shared</a>
+
+- OpenAI als Plattform <a href="https://openai.com/blog/introducing-gpts" target="_blank" rel="noopener">https://openai.com/blog/introducing-gpts</a>
+- KI-Chatbot statt Googeln
+- Projektbeispiel:  <a href="https://chat.openai.com/g/g-EleUBc3KV-kolner-fordermittel" target="_blank" rel="noopener">https://chat.openai.com/g/g-EleUBc3KV-kolner-fordermittel</a></div></details></article><article class="oksp-card" id="oksp23-s11" data-id="s11" data-lane="3" data-tags="#App|#OpenSource|#Lichterkette" data-notes="1" data-search="session 11 smart village app open-source-app-baukasten für kommunen + landkreise philipp wilimzig #app #opensource #lichterkette in bereits über 500 orten und städten informieren sich bürger:innen in lokale apps über aktuellen nachrichten, anstehenden veranstaltungen, sehenswerte orte oder die zuständigkeiten in der verwaltung. gemeinsamkeit dieser apps: sie stammen alle aus dem baukasten “smart village app”, der 2018 in brandenburg auf den weg gebracht wurde. ich möchte gerne über die anwendungsmöglichkeiten informieren, best practice beispiele zeigen und gemeinsam über lokalen einsatzszenarien in nrw sprechen. vielleicht kann ich sogar schon eine erste app einer nrw-kommune zeigen.
+
+- keine werbeveranstaltung!
+- es gibt verschiedene anbieter
+  - https://citykey.app/
+  - https://solingen.digital/projekte/mensch-solingen-app-deine-stadt-immer-dabei
+  - https://bliggit.de/
+- wie erreicht man leute niederschwellig
+- lokaljournalismus
+- kritisches kartieren: orte weiter denken und was draus machen
+- smart village solutions
+  - https://coconat-space.com/de/
+  - bad belzig app
+  - https://github.com/smart-village-solutions
+  - kommunen in 6 bundesländern
+  - in nrw: legden und detmold
+  - denken von bürger*innen aus
+  - api-first-ansatz
+  - modulares warnsystem des bundes
+  - 4 mitarbeitende (im hintergrund: 30 bei tpwd in berlin)
+- fitconnect, fim in zukunft anbinden
+- das chat-basierte ist sehr nutzerfreundlich
+- das handy als persönlichen datenspeicher
+- die app ist mehr opengovernment als egovernment
+- aktuelle nachrichten, veranstaltungen
+- ehrenamt2go, beteiligung
+  - spanische bürgerbeteiligungsplattform: consul
+- in zukunft: singlesignon
+- spielt die stadtgröße bei der annahme einer app eine rolle?
+  - urban data management
+  - marketing spielt eine große rolle
+  - augemented reality" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:5;grid-column:4"><div class="oksp-meta"><span class="oksp-num">Session 11</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A204</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 11: Smart Village App öffnen</button><div class="oksp-part"><h4 class="oksp-title">Smart Village App</h4><p class="oksp-sub">Open-Source-App-Baukasten für Kommunen + Landkreise</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Philipp Wilimzig</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#App">#App</button><button type="button" class="oksp-tag" data-tag="#OpenSource">#OpenSource</button><button type="button" class="oksp-tag" data-tag="#Lichterkette">#Lichterkette</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">In bereits über 500 Orten und Städten informieren sich Bürger:innen in lokale Apps über aktuellen Nachrichten, anstehenden Veranstaltungen, sehenswerte Orte oder die Zuständigkeiten in der Verwaltung. Gemeinsamkeit dieser Apps: Sie stammen alle aus dem Baukasten “Smart Village App”, der 2018 in Brandenburg auf den Weg gebracht wurde. Ich möchte gerne über die Anwendungsmöglichkeiten informieren, Best Practice Beispiele zeigen und gemeinsam über lokalen Einsatzszenarien in NRW sprechen. Vielleicht kann ich sogar schon eine erste App einer NRW-Kommune zeigen.
+
+- Keine Werbeveranstaltung!
+- Es gibt verschiedene Anbieter
+  - <a href="https://citykey.app/" target="_blank" rel="noopener">https://citykey.app/</a>
+  - <a href="https://solingen.digital/projekte/mensch-solingen-app-deine-stadt-immer-dabei" target="_blank" rel="noopener">https://solingen.digital/projekte/mensch-solingen-app-deine-stadt-immer-dabei</a>
+  - <a href="https://bliggit.de/" target="_blank" rel="noopener">https://bliggit.de/</a>
+- Wie erreicht man Leute niederschwellig
+- Lokaljournalismus
+- Kritisches Kartieren: Orte weiter denken und was draus machen
+- Smart Village Solutions
+  - <a href="https://coconat-space.com/de/" target="_blank" rel="noopener">https://coconat-space.com/de/</a>
+  - Bad Belzig App
+  - <a href="https://github.com/smart-village-solutions" target="_blank" rel="noopener">https://github.com/smart-village-solutions</a>
+  - Kommunen in 6 Bundesländern
+  - In NRW: Legden und Detmold
+  - Denken von Bürger*innen aus
+  - API-first-Ansatz
+  - Modulares Warnsystem des Bundes
+  - 4 Mitarbeitende (Im Hintergrund: 30 bei TPWD in Berlin)
+- FitConnect, FIM in Zukunft anbinden
+- Das Chat-Basierte ist sehr nutzerfreundlich
+- Das Handy als persönlichen Datenspeicher
+- Die App ist mehr OpenGovernment als eGovernment
+- Aktuelle Nachrichten, Veranstaltungen
+- Ehrenamt2Go, Beteiligung
+  - Spanische Bürgerbeteiligungsplattform: Consul
+- In Zukunft: SingleSignOn
+- Spielt die Stadtgröße bei der Annahme einer App eine Rolle?
+  - Urban Data Management
+  - Marketing spielt eine große Rolle
+  - Augemented Reality</div></details></article><article class="oksp-card" id="oksp23-s12" data-id="s12" data-lane="4" data-tags="#MINT" data-notes="1" data-search="session 12 mint ist doof?! jedenfalls der begriff. caspar armster #mint https://www.dasdigidings.de/
+https://www.dasdigidings.de/bildung-fuer-kinder-und-jugendliche/
+https://www.dasdigidings.de/termine-und-aktuelles/
+
+assoziation &quot;mint&quot; -&gt; schule.. es ist zu dicht an den naturwissenschaften drangehangen, aber sie sehen das mehr im kreativen bereich
+amerika: stem -&gt; steam (a für arts)
+
+technologie außerhalb des naturwiss. kontexts
+neue zielgruppe erreichen
+einfach so ergibt sich ein ausgeglichenes geschlechterverhältnis
+nicht wie in der schule grundlagen vorweg, sondern direkt mit anwendungsfällen heranbringen
+hoher betreuungsschlüssel
+beispiele: booknooks, verschiedene roboter, tanzmatte-controller
+einsatz von technologien wie im makerspace z. b. lasercutter
+z. b. 2 tage gebastelt, 2 tage programmiert
+alles selber machen, wenig eingreifen von den betreuenden
+konzepte fürs programmieren z. b. mit scratch erlernen statt erst syntax von programmiersprachen beibringen
+regelmäßiges arbeiten an cosplays (nähmaschinen, 3d-druck etc.) mit höhepunkt gamescom-besuch, 14-16jährige
+-&gt; hat mit naturwissenschaften wenig zu tun - kunst &amp; technologie
+https://www.instagram.com/p/cxya0j5t2go/
+man nimmt das mit nachhause, schöne objekte zum erinnern und zeigen. wäre mit hightechrobotern nicht möglich.
+eher nichts zusammen mit schulen - freiwillig in der freizeit in die schule nicht so beliebt, lieber z. b. ins jugendhaus. organisatorisch auch einfacher.
+wie macht ihr werbung? eigene website, website der stadt.. kurse innerhalb von tagen voll
+was fehlt? ehrenamtler
+co2-ampeln gebaut, nur 2 betreuer - betreuungsschlüssel von 1:8 nicht toll.
+ehrenamtler schützen vor burnout im ehrenamt
+vorwissen für ehrenamtler quasi 0. mit kindern u. jugendlichen gut umgehen können, den rest bekommst du beigebracht
+auch 2 jugendliche mit juleica, aber weiter erwachsene betreuer dabei. jugendliche betreuer machen das meiste inhaltliche
+förderung: telekom-stiftung wirft mit geld um sich. und lokale banken/stiftungen
+https://www.mint-rhein-sieg.de/
+workshops für erwachsene? zu wenig bisher
+bei fragen zum selber machen - caspar fragen" data-pad="https://unserpad.de/p/oknrw-barcamp-23" style="grid-row:5;grid-column:5"><div class="oksp-meta"><span class="oksp-num">Session 12</span><span class="oksp-room"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Raum A206</span><span class="oksp-time"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15:00–15:50</span></div><button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session 12: MINT ist doof?! öffnen</button><div class="oksp-part"><h4 class="oksp-title">MINT ist doof?!</h4><p class="oksp-sub">Jedenfalls der Begriff.</p><p class="oksp-host"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Caspar Armster</span></p><div class="oksp-tags"><button type="button" class="oksp-tag" data-tag="#MINT">#MINT</button></div></div><div class="oksp-foot"><span class="oksp-flag oksp-flag--yes"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body"><a href="https://www.dasdigidings.de/" target="_blank" rel="noopener">https://www.dasdigidings.de/</a>
+<a href="https://www.dasdigidings.de/bildung-fuer-kinder-und-jugendliche/" target="_blank" rel="noopener">https://www.dasdigidings.de/bildung-fuer-kinder-und-jugendliche/</a>
+<a href="https://www.dasdigidings.de/termine-und-aktuelles/" target="_blank" rel="noopener">https://www.dasdigidings.de/termine-und-aktuelles/</a>
+
+Assoziation &quot;MINT&quot; -&gt; Schule.. Es ist zu dicht an den Naturwissenschaften drangehangen, aber sie sehen das mehr im kreativen Bereich
+Amerika: STEM -&gt; STEAM (A für Arts)
+
+Technologie außerhalb des naturwiss. Kontexts
+Neue Zielgruppe erreichen
+Einfach so ergibt sich ein ausgeglichenes Geschlechterverhältnis
+Nicht wie in der Schule Grundlagen vorweg, sondern direkt mit Anwendungsfällen heranbringen
+Hoher Betreuungsschlüssel
+Beispiele: Booknooks, verschiedene Roboter, Tanzmatte-Controller
+Einsatz von Technologien wie im Makerspace z. B. Lasercutter
+Z. B. 2 Tage gebastelt, 2 Tage programmiert
+Alles selber machen, wenig eingreifen von den Betreuenden
+Konzepte fürs Programmieren z. B. mit Scratch erlernen statt erst Syntax von Programmiersprachen beibringen
+Regelmäßiges Arbeiten an Cosplays (Nähmaschinen, 3D-Druck etc.) mit Höhepunkt Gamescom-Besuch, 14-16jährige
+-&gt; hat mit Naturwissenschaften wenig zu tun - Kunst &amp; Technologie
+<a href="https://www.instagram.com/p/CxyA0j5t2Go/" target="_blank" rel="noopener">https://www.instagram.com/p/CxyA0j5t2Go/</a>
+Man nimmt das mit nachhause, schöne Objekte zum Erinnern und Zeigen. Wäre mit Hightechrobotern nicht möglich.
+Eher nichts zusammen mit Schulen - freiwillig in der Freizeit in die Schule nicht so beliebt, lieber z. B. ins Jugendhaus. Organisatorisch auch einfacher.
+Wie macht ihr Werbung? Eigene Website, Website der Stadt.. Kurse innerhalb von Tagen voll
+Was fehlt? Ehrenamtler
+CO2-Ampeln gebaut, nur 2 Betreuer - Betreuungsschlüssel von 1:8 nicht toll.
+Ehrenamtler schützen vor Burnout im Ehrenamt
+Vorwissen für Ehrenamtler quasi 0. Mit Kindern u. Jugendlichen gut umgehen können, den Rest bekommst du beigebracht
+Auch 2 Jugendliche mit Juleica, aber weiter erwachsene Betreuer dabei. Jugendliche Betreuer machen das meiste inhaltliche
+Förderung: Telekom-Stiftung wirft mit Geld um sich. Und lokale Banken/Stiftungen
+<a href="https://www.mint-rhein-sieg.de/" target="_blank" rel="noopener">https://www.mint-rhein-sieg.de/</a>
+Workshops für Erwachsene? Zu wenig bisher
+Bei Fragen zum selber machen - Caspar fragen</div></details></article></section>
+</div>
+<dialog class="oksp-dialog" aria-labelledby="oksp23-d-title">
+  <div class="oksp-d-inner">
+    <header class="oksp-d-head">
+      <div class="oksp-d-meta"></div>
+      <button type="button" class="oksp-d-close" aria-label="Schließen"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="oksp-d-body"></div>
+    <footer class="oksp-d-foot">
+      <button type="button" class="oksp-d-nav" data-dir="-1"><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>vorherige</span></button>
+      <span class="oksp-d-pos"></span>
+      <button type="button" class="oksp-d-nav" data-dir="1"><span>nächste</span><svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  function init(){
+    var root=document.getElementById('oksp23');
+    if(!root||root.classList.contains('is-js'))return;
+    root.classList.add('is-js');
+    var cards=[].slice.call(root.querySelectorAll('.oksp-card'));
+    var dlg=root.querySelector('.oksp-dialog');
+    var dMeta=dlg.querySelector('.oksp-d-meta'),dBody=dlg.querySelector('.oksp-d-body'),dHead=dlg.querySelector('.oksp-d-head');
+    var dPos=dlg.querySelector('.oksp-d-pos'),navs=dlg.querySelectorAll('.oksp-d-nav');
+    var q=root.querySelector('.oksp-search'),status=root.querySelector('.oksp-status'),reset=root.querySelector('.oksp-reset');
+    var onlyNotes=root.querySelector('.oksp-onlynotes'),filters=[].slice.call(root.querySelectorAll('.oksp-filter'));
+    var state={tags:[],notes:false,q:''},current=null,lastFocus=null;
+    var canDialog=typeof dlg.showModal==='function';
+
+    /* Ansicht */
+    var views=[].slice.call(root.querySelectorAll('.oksp-view'));
+    function setView(v){root.setAttribute('data-view',v);views.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v));});
+      try{localStorage.setItem('oksp23-view',v);}catch(e){}}
+    var saved=null;try{saved=localStorage.getItem('oksp23-view');}catch(e){}
+    if(window.matchMedia('(min-width:1000px)').matches){setView(saved==='list'?'list':'grid');}
+    views.forEach(function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-view'));});});
+
+    /* Filter */
+    function matches(c){
+      if(state.notes&&c.getAttribute('data-notes')!=='1')return false;
+      if(state.tags.length){var t=c.getAttribute('data-tags').split('|');
+        for(var i=0;i<state.tags.length;i++){if(t.indexOf(state.tags[i])<0)return false;}}
+      if(state.q){var s=c.getAttribute('data-search');var w=state.q.split(' ').filter(function(x){return x;});
+        for(var j=0;j<w.length;j++){if(w[j]&&s.indexOf(w[j])<0)return false;}}
+      return true;
+    }
+    function apply(){
+      var n=0,active=state.notes||state.tags.length||state.q;
+      cards.forEach(function(c){var m=matches(c);c.classList.toggle('is-dim',!!active&&!m);if(m)n++;});
+      filters.forEach(function(b){b.setAttribute('aria-pressed',String(state.tags.indexOf(b.getAttribute('data-tag'))>-1));});
+      root.querySelectorAll('.oksp-tags .oksp-tag').forEach(function(b){b.classList.toggle('is-on',state.tags.indexOf(b.getAttribute('data-tag'))>-1);});
+      onlyNotes.setAttribute('aria-pressed',String(state.notes));
+      reset.hidden=!active;
+      status.textContent=active?(n===1?'1 Session passt.':n+' Sessions passen.')+(n?'':' Versuche einen anderen Begriff.'):'';
+    }
+    function toggleTag(t){var fb=root.querySelector('.oksp-more .oksp-filter[data-tag="'+t.replace(/"/g,'')+'"]');if(fb&&!root.classList.contains('tags-open'))root.querySelector('.oksp-moretoggle').click();var i=state.tags.indexOf(t);if(i>-1)state.tags.splice(i,1);else state.tags.push(t);apply();}
+    root.addEventListener('click',function(ev){
+      var b=ev.target.closest('.oksp-tag[data-tag]');
+      if(b&&root.contains(b)){ev.preventDefault();ev.stopPropagation();
+        if(dlg.open&&dlg.contains(b))closeDlg();
+        toggleTag(b.getAttribute('data-tag'));return;}
+      var o=ev.target.closest('.oksp-open');
+      if(o){openCard(o.closest('.oksp-card'));}
+    });
+    var mt=root.querySelector('.oksp-moretoggle');
+    mt.addEventListener('click',function(){var o=root.classList.toggle('tags-open');mt.setAttribute('aria-expanded',String(o));
+      mt.textContent=o?'weniger Hashtags':'+ '+mt.getAttribute('data-n')+' weitere Hashtags';});
+    onlyNotes.addEventListener('click',function(){state.notes=!state.notes;apply();});
+    reset.addEventListener('click',function(){state={tags:[],notes:false,q:''};q.value='';apply();});
+    var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){state.q=q.value.trim().toLowerCase();apply();},120);});
+
+    /* Dialog */
+    function visible(){var v=cards.filter(function(c){return !c.classList.contains('is-dim');});return v.length?v:cards;}
+    function openCard(c){
+      if(!c)return;
+      if(!canDialog){var d=c.querySelector('details');if(d){d.open=!d.open;}return;}
+      current=c;
+      var meta=c.querySelector('.oksp-meta').cloneNode(true);
+      [].slice.call(meta.querySelectorAll('.oksp-room,.oksp-time')).forEach(function(s){s.style.display='inline-flex';});
+      dMeta.innerHTML='';[].slice.call(meta.childNodes).forEach(function(n){dMeta.appendChild(n);});
+      dHead.classList.toggle('is-forum',c.getAttribute('data-lane')==='0');
+      var html='',parts=c.querySelectorAll('.oksp-part');
+      parts.forEach(function(p){html+='<div class="oksp-part">'+p.innerHTML+'</div>';});
+      html=html.replace('<h4 class="oksp-title">','<h4 class="oksp-title" id="oksp23-d-title">');
+      var notes=c.querySelector('.oksp-notes-body'),pad=c.getAttribute('data-pad');
+      html+='<section class="oksp-d-sec"><h4>Notizen aus dem Pad</h4>';
+      html+=notes?'<div class="oksp-d-notes">'+notes.innerHTML+'</div>':'<p class="oksp-d-empty">Zu dieser Session gibt es keine Notizen.</p>';
+      if(pad)html+='<a class="oksp-d-pad" href="'+pad+'" target="_blank" rel="noopener">'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg class="oksp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></svg></a>';
+      html+='</section>';
+      dBody.innerHTML=html;dBody.scrollTop=0;
+      var list=visible(),i=list.indexOf(c);
+      dPos.textContent=(i>-1?(i+1)+' von '+list.length:'');
+      navs[0].disabled=i<=0;navs[1].disabled=i<0||i>=list.length-1;
+      if(!dlg.open){lastFocus=document.activeElement;dlg.showModal();document.documentElement.style.overflow='hidden';}
+      try{history.replaceState(null,'','#'+c.id);}catch(e){}
+    }
+    function step(d){var list=visible(),i=list.indexOf(current);if(i>-1&&list[i+d])openCard(list[i+d]);}
+    function closeDlg(){if(dlg.open)dlg.close();}
+    dlg.addEventListener('close',function(){document.documentElement.style.overflow='';
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+      if(current){var o=current.querySelector('.oksp-open');if(o)o.focus();}});
+    dlg.querySelector('.oksp-d-close').addEventListener('click',closeDlg);
+    navs.forEach(function(b){b.addEventListener('click',function(){step(+b.getAttribute('data-dir'));});});
+    dlg.addEventListener('click',function(ev){if(ev.target===dlg)closeDlg();});
+    dlg.addEventListener('keydown',function(ev){
+      if(ev.target.tagName==='INPUT')return;
+      if(ev.key==='ArrowRight'){step(1);ev.preventDefault();}
+      if(ev.key==='ArrowLeft'){step(-1);ev.preventDefault();}
+    });
+    root.querySelector('.oksp-random').addEventListener('click',function(){
+      var pool=visible().filter(function(c){return c.getAttribute('data-notes')==='1'&&c!==current;});
+      if(!pool.length)pool=visible();
+      openCard(pool[Math.floor(Math.random()*pool.length)]);
+    });
+    /* Direktlink #oksp23-s5 */
+    if(/^#oksp23-/.test(location.hash)){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('oksp-card'))openCard(t);}
+    apply();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</div>

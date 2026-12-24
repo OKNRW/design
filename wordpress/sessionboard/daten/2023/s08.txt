@@ -1,0 +1,3 @@
+[Ankündigung aus dem Planungspad, eine Mitschrift liegt nicht vor]
+
+Wir erzählen über den Stand unseres Projektes, bei dem wir Mandatsträger auf kommunaler, Landes- und Bundesebene in einer Anwendung bündeln und jedem Bürger zeigen, wer sein Kontakt in die Politik ist. Da die meisten Daten nicht in der notwendigen Form öffentlich sind erzählen wir, wie wir trotzdem unseren Prototyp für NRW zusammenstellen konnten. Da wir am 13.12. launchen wollen, gibt es ggf. schon eine Preview. Wenn nicht, dann freuen wir uns auf Hinweise, Unterstützung und Input für das weitere Roll-Out: bundesweit und mit Themenführung.

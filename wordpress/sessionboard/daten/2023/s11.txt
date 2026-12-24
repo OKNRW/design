@@ -1,0 +1,32 @@
+In bereits über 500 Orten und Städten informieren sich Bürger:innen in lokale Apps über aktuellen Nachrichten, anstehenden Veranstaltungen, sehenswerte Orte oder die Zuständigkeiten in der Verwaltung. Gemeinsamkeit dieser Apps: Sie stammen alle aus dem Baukasten “Smart Village App”, der 2018 in Brandenburg auf den Weg gebracht wurde. Ich möchte gerne über die Anwendungsmöglichkeiten informieren, Best Practice Beispiele zeigen und gemeinsam über lokalen Einsatzszenarien in NRW sprechen. Vielleicht kann ich sogar schon eine erste App einer NRW-Kommune zeigen.
+
+- Keine Werbeveranstaltung!
+- Es gibt verschiedene Anbieter
+  - https://citykey.app/
+  - https://solingen.digital/projekte/mensch-solingen-app-deine-stadt-immer-dabei
+  - https://bliggit.de/
+- Wie erreicht man Leute niederschwellig
+- Lokaljournalismus
+- Kritisches Kartieren: Orte weiter denken und was draus machen
+- Smart Village Solutions
+  - https://coconat-space.com/de/
+  - Bad Belzig App
+  - https://github.com/smart-village-solutions
+  - Kommunen in 6 Bundesländern
+  - In NRW: Legden und Detmold
+  - Denken von Bürger*innen aus
+  - API-first-Ansatz
+  - Modulares Warnsystem des Bundes
+  - 4 Mitarbeitende (Im Hintergrund: 30 bei TPWD in Berlin)
+- FitConnect, FIM in Zukunft anbinden
+- Das Chat-Basierte ist sehr nutzerfreundlich
+- Das Handy als persönlichen Datenspeicher
+- Die App ist mehr OpenGovernment als eGovernment
+- Aktuelle Nachrichten, Veranstaltungen
+- Ehrenamt2Go, Beteiligung
+  - Spanische Bürgerbeteiligungsplattform: Consul
+- In Zukunft: SingleSignOn
+- Spielt die Stadtgröße bei der Annahme einer App eine Rolle?
+  - Urban Data Management
+  - Marketing spielt eine große Rolle
+  - Augemented Reality

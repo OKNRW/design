@@ -20,11 +20,16 @@ const id = daten.id;
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-// Webadressen verlinken; Satzzeichen am Ende gehören nicht zur Adresse.
+// Webadressen verlinken; Satzzeichen und überzählige Klammern am Ende gehören nicht zur Adresse.
 function mitLinks(text) {
-  return text.split(/(https?:\/\/[^\s<>"„“)]+)/).map((teil, i) => {
+  return text.split(/(https?:\/\/[^\s<>"„“]+)/).map((teil, i) => {
     if (i % 2 === 0) return esc(teil);
-    const url = teil.replace(/[.,;:!?]+$/, '');
+    let url = teil;
+    for (;;) {
+      const ueberzaehlig = url.endsWith(')') && url.split(')').length > url.split('(').length;
+      if (!ueberzaehlig && !/[.,;:!?]$/.test(url)) break;
+      url = url.slice(0, -1);
+    }
     return `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a>${esc(teil.slice(url.length))}`;
   }).join('');
 }
@@ -65,25 +70,43 @@ const anpassung = `
 
 const zeiten = [...new Set(daten.sessions.map((s) => s.zeit))].sort();
 
-function karte(s, zeile) {
-  const raum = daten.spalten[s.spalte - 1].titel;
-  const notizen = s.notizen ? readFileSync(join(ordner, 'daten', s.notizen), 'utf8').replace(/\n+$/, '') : '';
-  const tags = s.hashtags ?? [];
-  const zeit = s.bis ? `${s.zeit}–${s.bis}` : `${s.zeit} Uhr`;
-  const suche = [`session ${s.nr}`, s.titel, s.untertitel, s.gebende, tags.join(' '), notizen].filter(Boolean).join(' ').toLowerCase();
-  return `<article class="oksp-card${notizen ? '' : ' oksp-card--empty'}" id="${id}-s${s.nr}" data-id="s${s.nr}" data-lane="${s.spalte}" data-tags="${esc(tags.join('|'))}" data-notes="${notizen ? 1 : 0}" data-search="${esc(suche)}" data-pad="${esc(s.quelle ?? '')}" style="grid-row:${zeile};grid-column:${s.spalte + 1}">`
-    + `<div class="oksp-meta"><span class="oksp-num">Session ${s.nr}</span><span class="oksp-room">${icRaum}${esc(raum)}</span><span class="oksp-time">${icZeit}${zeit}</span></div>`
-    + `<button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session ${s.nr}: ${esc(s.titel)} öffnen</button>`
-    + `<div class="oksp-part"><h4 class="oksp-title">${esc(s.titel)}</h4>`
-    + (s.untertitel ? `<p class="oksp-sub">${esc(s.untertitel)}</p>` : '')
-    + (s.gebende ? `<p class="oksp-host">${icPerson}<span>${esc(s.gebende)}</span></p>` : '')
+// Eine Karte hat einen Teil oder, bei zusammengelegten Sessions, mehrere Teile.
+function kartenteil(teil) {
+  const tags = teil.hashtags ?? [];
+  return `<div class="oksp-part"><h4 class="oksp-title">${esc(teil.titel)}</h4>`
+    + (teil.untertitel ? `<p class="oksp-sub">${esc(teil.untertitel)}</p>` : '')
+    + (teil.gebende ? `<p class="oksp-host">${icPerson}<span>${esc(teil.gebende)}</span></p>` : '')
     + (tags.length ? `<div class="oksp-tags">${tags.map((t) => `<button type="button" class="oksp-tag" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '')
-    + '</div>'
+    + '</div>';
+}
+
+const teileVon = (s) => s.teile ?? [s];
+const tagsVon = (s) => [...new Set(teileVon(s).flatMap((x) => x.hashtags ?? []))];
+
+function karte(s, zeile) {
+  const spalte = daten.spalten[s.spalte - 1];
+  const notizen = s.notizen ? readFileSync(join(ordner, 'daten', s.notizen), 'utf8').replace(/\n+$/, '') : '';
+  const teile = teileVon(s);
+  const tags = tagsVon(s);
+  const titel = teile.map((x) => x.titel).join(' & ');
+  const bis = s.bis ?? daten.ende?.[s.zeit];
+  const zeit = bis ? `${s.zeit}–${bis}` : `${s.zeit} Uhr`;
+  const suche = [`session ${s.nr}`, ...teile.flatMap((x) => [x.titel, x.untertitel, x.gebende]), tags.join(' '), notizen].filter(Boolean).join(' ').toLowerCase();
+  return `<article class="oksp-card${notizen ? '' : ' oksp-card--empty'}" id="${id}-s${s.nr}" data-id="s${s.nr}" data-lane="${spalte.forum ? 0 : s.spalte}" data-tags="${esc(tags.join('|'))}" data-notes="${notizen ? 1 : 0}" data-search="${esc(suche)}" data-pad="${esc(s.quelle ?? '')}"${s.quellentext ? ` data-padtext="${esc(s.quellentext)}"` : ''} style="grid-row:${zeile}${s.runden ? ` / span ${s.runden}` : ''};grid-column:${s.spalte + 1}">`
+    + `<div class="oksp-meta"><span class="oksp-num">Session ${s.nr}</span><span class="oksp-room">${icRaum}${esc(spalte.titel)}</span><span class="oksp-time">${icZeit}${zeit}</span></div>`
+    + `<button type="button" class="oksp-open" aria-haspopup="dialog">Details zu Session ${s.nr}: ${esc(titel)} öffnen</button>`
+    + teile.map(kartenteil).join('<p class="oksp-and" aria-hidden="true">&amp;</p>')
     + (notizen
       ? `<div class="oksp-foot"><span class="oksp-flag oksp-flag--yes">${icNotiz}Notizen</span></div><details class="oksp-notes"><summary>Notizen aus dem Pad</summary><div class="oksp-notes-body">${mitLinks(notizen)}</div></details>`
       : '<div class="oksp-foot"><span class="oksp-flag oksp-flag--no">keine Notizen</span></div>')
     + '</article>';
 }
+
+// Geht eine Session über mehrere Runden, bleibt ihr Platz in den folgenden Runden ohne Lückenfeld.
+const belegt = (spalte, runde) => daten.sessions.some((s) => {
+  const start = zeiten.indexOf(s.zeit);
+  return s.spalte === spalte && start < runde && runde < start + (s.runden ?? 1);
+});
 
 const kopf = '<div class="oksp-head oksp-corner" style="grid-row:1;grid-column:1" aria-hidden="true"></div>'
   + daten.spalten.map((c, i) => `<div class="oksp-head" style="grid-row:1;grid-column:${i + 2}" aria-hidden="true"><span class="oksp-head-t">${esc(c.titel)}</span>${c.zusatz ? `<span class="oksp-head-r">${esc(c.zusatz)}</span>` : ''}</div>`).join('');
@@ -93,14 +116,15 @@ const raster = zeiten.map((z, i) => {
   const slot = `${id}-slot-${z.replace(':', '')}`;
   const felder = daten.spalten.map((_, c) => {
     const s = daten.sessions.find((x) => x.zeit === z && x.spalte === c + 1);
-    return s ? karte(s, zeile) : `<div class="oksp-gap" style="grid-row:${zeile};grid-column:${c + 2}" aria-hidden="true"></div>`;
+    if (s) return karte(s, zeile);
+    return belegt(c + 1, i) ? '' : `<div class="oksp-gap" style="grid-row:${zeile};grid-column:${c + 2}" aria-hidden="true"></div>`;
   }).join('');
   return `<section class="oksp-slot" aria-labelledby="${slot}"><h3 class="oksp-slot-h" id="${slot}" style="grid-row:${zeile};grid-column:1"><span>${z}</span><small>Uhr</small></h3>${felder}</section>`;
 }).join('\n');
 
 // Hashtags: mehrfach vergebene zuerst, die übrigen hinter „weitere Hashtags“.
 const zahl = new Map();
-for (const s of daten.sessions) for (const t of s.hashtags ?? []) zahl.set(t, (zahl.get(t) ?? 0) + 1);
+for (const s of daten.sessions) for (const t of tagsVon(s)) zahl.set(t, (zahl.get(t) ?? 0) + 1);
 const sortiert = [...zahl].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'de'));
 const knopf = ([t, n]) => `<button type="button" class="oksp-tag oksp-filter" data-tag="${esc(t)}" aria-pressed="false">${esc(t)}<span class="oksp-count">${n}</span></button>`;
 const vorn = sortiert.filter(([, n]) => n > 1);
@@ -126,6 +150,7 @@ unten = ersetze(unten, "setItem('oksp-view'", `setItem('${id}-view'`);
 unten = ersetze(unten, "getItem('oksp-view'", `getItem('${id}-view'`);
 unten = ersetze(unten, '/^#oksp-/', `/^#${id}-/`);
 unten = ersetze(unten, '#oksp-s5', `#${id}-s5`);
+unten = ersetze(unten, '>Pad öffnen<svg', `>'+(c.getAttribute('data-padtext')||'Pad öffnen')+'<svg`);
 if (unten.includes('\\')) throw new Error('Das Skript enthält einen Backslash; WordPress kann ihn entfernen.');
 
 const ziel = join(ordner, `barcamp-${jahr}-sessionboard.html`);
