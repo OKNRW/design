@@ -1579,6 +1579,12 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   height: auto;
   max-height: 52px;
 }
+/* SVG-Logos ohne feste Größe hätten sonst die Breite 0 (z. B. WSW, ab 0.23.6): Breite der Karte,
+   Seitenverhältnis bleibt, nichts wird verzerrt. */
+.mcb-column.ok-bb-partner .photo_wrapper img[src$=".svg"] {
+  width: 100%;
+  object-fit: contain;
+}
 .mcb-column.ok-bb-partner .desc_wrapper:empty {
   display: none;
 }
