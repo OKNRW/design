@@ -171,3 +171,9 @@
 - [ ] Nach dem Theme-Update an oknrw.de prüfen: Zahlen der Filter, Textstellen von BeBuilder-Seiten (Meta-Feld `mfn-page-items-seo`), interne Seiten nicht in den Ergebnissen und mit noindex, Lupe auf Desktop und Handy.
 - [ ] `[ok_suche]` in den Seitenkopf der Seite „Wissensarchiv“ einsetzen.
 - [ ] Der schwebende Kopf (Entscheidung 69) startete mit LiteSpeed nicht, weil das Skript vor `oknrw.js` lief; ab 0.23 behoben, live prüfen.
+
+## Zwischenspeicher und Kacheln (Version 0.23.1, Entscheidung 91)
+
+- [ ] Nach dem Theme-Update an oknrw.de prüfen: Seiten antworten mit `Cache-Control: no-cache, must-revalidate, max-age=0`, auch wenn sie aus dem LiteSpeed-Cache kommen (vorher LiteSpeed-Cache leeren).
+- [ ] Die Frist von 30 Tagen für HTML stammt vermutlich aus der `.htaccess` oder vom Hoster; dort für `text/html` entfernen, dann kann `inc/zwischenspeicher.php` entfallen.
+- [ ] Institut, Bereich „Arbeitsfelder“: Bei 1.000 bis 1.239 px stehen vier Kacheln von je rund 210 px nebeneinander. Die Silbentrennung hält den Text in der Kachel; ruhiger wären dort zwei Spalten (Einstellung „Laptop“ im BeBuilder).

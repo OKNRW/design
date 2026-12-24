@@ -1394,6 +1394,13 @@ body:not(.single-post):not(:has(.mcb-section.ok-section--hero)) #Header_wrapper:
   margin: 0;
   padding: 0;
   text-align: left;
+  /* Lange Wörter (z. B. „Forschungsergebnisse“) bleiben in schmalen Kacheln: Das Textfeld darf schrumpfen,
+     Wörter ab zwölf Zeichen werden getrennt (ab 0.23.1). */
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  hyphenate-limit-chars: 12 5 5;
 }
 .mcb-column:is(.ok-bb-tile, .ok-bb-tile--weiss, .ok-bb-kanal) .desc_wrapper .title {
   margin: 0;

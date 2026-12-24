@@ -29,6 +29,9 @@ require_once __DIR__ . '/inc/fuss.php';
 // Einheitlicher Seitenkopf: Kicker mit dem Menübereich über dem Seitentitel von Betheme (Version 0.14).
 require_once __DIR__ . '/inc/seitenkopf.php';
 
+// HTML-Seiten nicht 30 Tage im Browser zwischenspeichern (Version 0.23.1, Entscheidung 91).
+require_once __DIR__ . '/inc/zwischenspeicher.php';
+
 // Anmeldefeld für WordPress als Shortcode ok_login (Version 0.22).
 require_once __DIR__ . '/inc/anmeldung.php';
 

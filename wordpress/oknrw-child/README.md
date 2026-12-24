@@ -35,6 +35,7 @@ inc/anmeldung.php       Anmeldefeld als Shortcode ok_login (ab 0.22); Rückkehr 
 inc/suche.php           Suche (ab 0.23): Lupe und Suchleiste im Kopf, Shortcode ok_suche, zehn Treffer je Seite, interne Seiten
                         ausgenommen; Filter oknrw_suche_intern
 search.php              Suchergebnisse (ab 0.23), ersetzt die Vorlage von Betheme
+inc/zwischenspeicher.php  HTML-Seiten nicht im Browser zwischenspeichern (ab 0.23.1); Filter oknrw_html_nicht_zwischenspeichern
 inc/beitrag.php         Abschluss unter Blogbeiträgen (ab 0.11)
 inc/bausteine.php       Shortcodes ok_kennzahlen, ok_laufband, ok_themenfelder, ok_themenverlauf, ok_feldverlauf,
                         ok_chronik, ok_kalenderblatt (ab 0.5; ok_feldverlauf ab 0.6;
