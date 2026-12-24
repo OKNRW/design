@@ -8,8 +8,8 @@
       "motto": "Gemeinsam (un)abhängig? Demokratie und Technik zum Selbermachen",
       "datum": "21. November 2026",
       "ort": "Wuppertal",
-      "seite": "https://oknrw.de/veranstaltungen/offene-kommunen-nrw-2026/",
-      "sessions": "https://oknrw.de/veranstaltungen/offene-kommunen-nrw-2026/sessionplan/",
+      "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2026/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2026/sessionplan/",
       "rueckblende": null,
       "sammelband": null,
       "beitraege": []
@@ -35,7 +35,7 @@
       "datum": "23. November 2024",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2024/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2024/sessionplan/",
       "rueckblende": "https://oknrw.de/das-war-das-oknrw-barcamp-2024/",
       "sammelband": "https://oknrw.de/oknrw-barcamp-2024-science-track-sammelband/",
       "beitraege": []
@@ -48,7 +48,7 @@
       "datum": "25. November 2023",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2023/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2023/sessionplan/",
       "rueckblende": "https://oknrw.de/das-war-das-oknrw-barcamp-2023/",
       "sammelband": "https://oknrw.de/oknrw-barcamp-2023-science-track-sammelband/",
       "beitraege": []
@@ -61,7 +61,7 @@
       "datum": "19. November 2022",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2022/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2022/sessionplan/",
       "rueckblende": "https://oknrw.de/rueckblende-oknrw-barcamp-2022/",
       "sammelband": null,
       "beitraege": []
@@ -87,7 +87,7 @@
       "datum": "20. November 2021",
       "ort": "online",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021/",
-      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021/programmablauf/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021/sessionplan/",
       "rueckblende": null,
       "sammelband": "https://oknrw.de/oknrw-barcamp-2021-science-track-sammelband-veroeffentlicht/",
       "beitraege": []
@@ -100,7 +100,7 @@
       "datum": "6. März 2021",
       "ort": "online",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021-opendataday/",
-      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021-opendataday/programmablauf/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2021-opendataday/sessionplan/",
       "rueckblende": "https://oknrw.de/rueckblende-digitaler-oknrw-open-data-day-2021/",
       "sammelband": null,
       "beitraege": [
@@ -118,7 +118,7 @@
       "datum": "28. November 2020",
       "ort": "online",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2020/",
-      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2020/programm-ablauf/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2020/sessionplan/",
       "rueckblende": "https://oknrw.de/rueckblende-digitales-oknrw-barcamp-2020/",
       "sammelband": "https://oknrw.de/oknrw-barcamp-2020-science-track-sammelband-veroeffentlicht/",
       "beitraege": [
@@ -136,7 +136,7 @@
       "datum": "16. und 17. November 2019",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2019/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2019/sessionplan/",
       "rueckblende": "https://oknrw.de/rueckblick-klima-unkonferenz/",
       "sammelband": null,
       "beitraege": [
@@ -158,7 +158,7 @@
       "datum": "17. und 18. November 2018",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2018/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2018/sessionplan/",
       "rueckblende": "https://oknrw.de/rueckblick-barcamp-oknrw-2018/",
       "sammelband": null,
       "beitraege": [
@@ -180,7 +180,7 @@
       "datum": "4. September 2018",
       "ort": "Köln",
       "seite": null,
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/kogk-2018-sessionplan/",
       "rueckblende": "https://oknrw.de/1-kommunale-open-government-konferenz-nrw/",
       "sammelband": null,
       "beitraege": []
@@ -193,7 +193,7 @@
       "datum": "11. und 12. November 2017",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2017/",
-      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2017/sessions/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2017/sessionplan/",
       "rueckblende": "https://oknrw.de/rueckblick-barcamp-oknrw-2017/",
       "sammelband": null,
       "beitraege": [
@@ -235,7 +235,7 @@
       "datum": "12. und 13. November 2016",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2016/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2016/sessionplan/",
       "rueckblende": null,
       "sammelband": null,
       "beitraege": [
@@ -257,7 +257,7 @@
       "datum": "14. und 15. November 2015",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2015/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2015/sessionplan/",
       "rueckblende": null,
       "sammelband": null,
       "beitraege": [
@@ -283,7 +283,7 @@
       "datum": "8. November 2014",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2014/",
-      "sessions": null,
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2014/sessionplan/",
       "rueckblende": null,
       "sammelband": null,
       "beitraege": []
@@ -296,7 +296,7 @@
       "datum": "9. November 2013",
       "ort": "Wuppertal",
       "seite": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2013/",
-      "sessions": "https://oknrw.de/liste-der-sessions-2013/",
+      "sessions": "https://oknrw.de/vergangene-veranstaltungen/offene-kommunen-nrw-2013/sessionplan/",
       "rueckblende": null,
       "sammelband": null,
       "beitraege": [
