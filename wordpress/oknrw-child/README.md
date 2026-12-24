@@ -44,13 +44,13 @@ Welche Klasse an welches BeBuilder-Element gehört: docs/bebuilder.md.
 
 ## Aktualisierungen
 
-Bei jeder Aktualisierungsprüfung von WordPress (von sich aus etwa alle zwölf Stunden) liest das Theme das neueste Release unter https://github.com/OKNRW/design/releases (Entscheidung 38); die Antwort von GitHub wird bis zu einer Stunde zwischengespeichert (ab 0.13.1; vorher sechs Stunden). Ist die Version des Releases höher als die installierte, erscheint die Aktualisierung unter Dashboard → Aktualisierungen und unter Design → Themes. Dort lässt sie sich mit einem Klick installieren oder als automatische Aktualisierung einschalten. „Erneut prüfen“ unter Dashboard → Aktualisierungen fragt GitHub ab 0.18.2 sofort neu ab. Bis 0.18.1 leerte der erste Klick nur den Zwischenspeicher; die neue Version erschien erst beim zweiten Klick, frühestens eine Minute später.
+Bei jeder Aktualisierungsprüfung von WordPress (von sich aus etwa alle zwölf Stunden) liest das Theme das neueste Release unter https://github.com/OKNRW/design/releases (Entscheidung 38); die Antwort von GitHub wird bis zu einer Stunde zwischengespeichert (ab 0.13.1; vorher sechs Stunden). Ist die Version des Releases höher als die installierte, erscheint die Aktualisierung unter Dashboard → Aktualisierungen und unter Design → Themes. Dort lässt sie sich mit einem Klick installieren oder als automatische Aktualisierung einschalten. Ab 0.21.1 fragt jedes Öffnen von Dashboard → Aktualisierungen GitHub neu ab (0.18.2 bis 0.21.0 nur nach „Erneut prüfen“). Antwortet die GitHub-Schnittstelle nicht, etwa weil andere Websites auf demselben Server die Abfragegrenze ausgeschöpft haben, liest das Theme die Version aus der Weiterleitung von `releases/latest`; eine gescheiterte Abfrage wird nur noch fünf Minuten zwischengespeichert.
 
 Eine neue Version entsteht so:
 
 1. Version in `package.json` erhöhen, etwa von 0.3.0 auf 0.3.1, und auf `main` zusammenführen.
 2. GitHub Actions baut das Theme und legt das Release `v0.3.1` mit `oknrw-child-0.3.1.zip` an.
-3. WordPress zeigt die Aktualisierung bei der nächsten Prüfung an, sofort nach „Erneut prüfen“.
+3. WordPress zeigt die Aktualisierung unter Dashboard → Aktualisierungen an, sobald das Release steht.
 
 Voraussetzung: Das Theme ist aktiv und liegt im Ordner `oknrw-child` (so wie in der ZIP-Datei). Theme-Optionen und Inhalte bleiben bei der Aktualisierung erhalten; ersetzt werden nur die Dateien des Child-Themes.
 

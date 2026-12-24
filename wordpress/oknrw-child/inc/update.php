@@ -19,8 +19,9 @@ const OKNRW_UPDATE_REPO      = 'OKNRW/design';
 const OKNRW_UPDATE_TRANSIENT = 'oknrw_child_release';
 
 /**
- * Neuestes Release von GitHub, zwischengespeichert (1 Stunde, ab Version 0.13.1; vorher 6 Stunden).
- * GitHub erlaubt ohne Schlüssel 60 Abfragen je Stunde und Adresse; eine je Stunde bleibt weit darunter.
+ * Neuestes Release von GitHub, zwischengespeichert (1 Stunde, nach einer gescheiterten Abfrage 5 Minuten).
+ * Die GitHub-Schnittstelle erlaubt ohne Schlüssel 60 Abfragen je Stunde und Serveradresse. Auf geteiltem
+ * Hosting können andere Websites diese Grenze ausschöpfen; dann hilft oknrw_child_release_ohne_api() (ab 0.21.1).
  *
  * @return array|null ['version' => '0.3.1', 'package' => 'https://…zip', 'url' => 'https://…'] oder null.
  */
@@ -61,8 +62,36 @@ function oknrw_child_latest_release() {
 		}
 	}
 
-	set_site_transient(OKNRW_UPDATE_TRANSIENT, $release ? $release : array(), HOUR_IN_SECONDS);
+	if (!$release) {
+		$release = oknrw_child_release_ohne_api();
+	}
+
+	set_site_transient(OKNRW_UPDATE_TRANSIENT, $release ? $release : array(), $release ? HOUR_IN_SECONDS : 5 * MINUTE_IN_SECONDS);
 	return $release;
+}
+
+/**
+ * Ersatzweg ohne Schnittstelle: github.com/…/releases/latest leitet auf das neueste Release weiter.
+ * Aus der Zieladresse ergibt sich die Version; der Name der ZIP-Datei folgt immer demselben Muster
+ * (.github/workflows/release.yml).
+ *
+ * @return array|null Wie oknrw_child_latest_release().
+ */
+function oknrw_child_release_ohne_api() {
+	$basis    = 'https://github.com/' . OKNRW_UPDATE_REPO . '/releases/';
+	$response = wp_remote_head($basis . 'latest', array('timeout' => 10, 'redirection' => 0));
+	if (is_wp_error($response)) {
+		return null;
+	}
+	$ziel = (string) wp_remote_retrieve_header($response, 'location');
+	if (!preg_match('#^' . preg_quote($basis, '#') . 'tag/v(\d+\.\d+\.\d+)$#i', $ziel, $m)) {
+		return null;
+	}
+	return array(
+		'version' => $m[1],
+		'package' => $basis . 'download/v' . $m[1] . '/oknrw-child-' . $m[1] . '.zip',
+		'url'     => $basis . 'tag/v' . $m[1],
+	);
 }
 
 /**
@@ -102,14 +131,13 @@ add_filter('pre_set_site_transient_update_themes', function ($transient) {
 });
 
 /**
- * „Erneut prüfen“ unter Dashboard → Aktualisierungen soll auch GitHub neu abfragen.
+ * Dashboard → Aktualisierungen fragt GitHub bei jedem Öffnen neu ab (ab 0.21.1; vorher nur bei „Erneut prüfen“).
+ * WordPress selbst prüft auf dieser Seite höchstens einmal je Minute.
  * Priorität 1, damit der Zwischenspeicher vor der Prüfung von WordPress (wp_update_themes,
  * ebenfalls an load-update-core.php, Priorität 10) geleert ist (ab Version 0.18.2).
  */
 add_action('load-update-core.php', function () {
-	if (isset($_GET['force-check'])) {
-		delete_site_transient(OKNRW_UPDATE_TRANSIENT);
-	}
+	delete_site_transient(OKNRW_UPDATE_TRANSIENT);
 }, 1);
 
 /**
