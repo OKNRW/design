@@ -1,0 +1,100 @@
+Referenten: Holger Hammes, Stadtsparkasse Wuppertal und Reneé Münch, Wuppertaler Stadtwerke
+
+4. Session: Bliggit, die neue digitale City-Plattform
+
+Bliggit https://bliggit.de/ ist eine neue digitale City-Plattform mit dem Ziel, in einem 360
+Grad-Ansatz (vom Blogger, Verein, über Verwaltung, Schulen, Handel, Gastronomie
+bis zum Grpßunternehmen) die bunte Vielfalt von Wuppertal dauerhaft über EIN
+zentrales Frontend erlebbar zu machen. Bliggit ist am  20.11.2020 gestartet.
+
+Dokumentation der Session
+
+Kurze Präsentation mit Charts
+https://oknrw.de/wordpress/wp-content/uploads/2020/12/20-11-28-Bliggit_FOLIEN-WMG.pdf
+
+Bliggit _ wie sind wir darauf gekommen? 2017 Stadtwerke etc. - Reise nach Estland, die Klarheit und Strukturiertheit in Estland zu erleben. Vom Staat bis hin zur Privatwirtschaft in einer digitalen Infrastruktur - das war die Grundidee.
+
+Ab 2018 Überlegungen wie kann man diese digitale Idee adaptieren und auf Wuppertal übertragen? (Unterschied natürlich zu Estland, weil die ganz neu angefangen haben und nicht föderal strukturiert sind)
+
+Ein zentraler digitaler Anlaufpunkt für die Stadt (360 Grad -Blickwinkel) .
+Bürger möchte auf alles direkt zugreifen können, nicht 20 Apps auf dem Handy. Klarheit = das war der Ansatz
+
+2018 - 2019 Plattform entwickelt.
+
+Eine Plattform mit Anmeldung für die Bürger.
+Schulen mit drin
+Uni mit drin
+Nachrichtenangebot
+Einzelhandel mit drin
+Kultur mit drin
+Taxi bestellen
+
+Idee: Nukleus: die Plattform Bliggit bauen.
+
+Einfacher Zugang (Sparkassenmodell)
+
+Stadt auch als Kooperationspartner, alle städtischen Services überführen und Zugang verbinden  (COOOOOL)
+
+Verwaltungsdinge über digitale Strecke bearbeiten. Nicht nur allein Termin vereinbaren, sondern noch weiter entwickeln. Verwaltung helfen, Verwaltungsakte auch hierüber anbinden.
+Hier sind die Verwaltungs-APIs https://ozg.kdn.de/verwaltungssuchmaschine
+
+Auch Services vom Bund : verbinden
+
+Digital, ABER vor Ort.  Gegenpart gegen die großen Tech-Anbieter (Google etc.)
+
+Interaktion
+Transaktion sind gleichermaßen wichtig.
+
+Handwerker und Vereine sollen ganz einfach selbst Angebote kreieren können.
+
+Cockpit-Ansicht: App ist im App-Store ladbar.  Einladung: Download uns stöbern.
+
+Konzeption: Nähern von der User-Seite.
+Muss für Menschen einfach sein: Digital fassbare Stadt - über 100 Interviews dafür geführt. Mit den zukünftigen Usern.
+Eher Navigationslastig, ist die Beta-Version.
+
+Erklärung der Toolbar der App.
+
+hier kurz Copy des Chats in BBB
+[Name entfernt]
+3:25 PM
+bliggit als digital twin der Kommune?
+Antwort: Soll nicht nur für Wuppertal tauglich sein.
+
+[Name entfernt] (OKNRW)
+3:26 PM
+Hier sind die Verwaltungs-APIs https://ozg.kdn.de/verwaltungssuchmaschine
+
+Push-Nachrichten auf Basis persönlicher Profile
+
+"Meine Viertel"  (Reiter) markieren der Lieblingsbereiche / Revier
+
+Verwaltung und Altagsassistenz: Finanzen und Mobilität etwa. Alle Themen, die mich im Alltag bewegen.
+
+Partner: Alle Anbieter . vom Kindergarten, über Kirche bis Vereine etc.
+Business- Portal CRM System . Profil pflegen, Content erzeugen.
+
+Lokales Unternehmen: Ich will meine Stadt erreichen, automatische Targetierung.
+
+Content soll ausschließlich User gernerated Content sein?
+
+Wie wurden die Stakeholder (die alle ihre eigenen Interessen haben) abgeholt und eingebunden?
+Stadtwerke und Sparkasse als große kommunale Player haben ihre Vorstände und dann die Stadtspitze (Stadt als strategischer Kooperationspartner) ins Boot geholt. "Digitalisierung mit starker Vision:"
+
+Verschiedene Gremienläufe: starke Vision. Den Einzelnen mit der Gemeinschaft zu verbinden.
+
+Grundfrage: Wie sieht denn die Stadt in drei Jahren aus?
+
+Haupttreiber für den Erfolg: glaubhaft versichert, dass wir alle (!) mitnehmen wollen - hat gut ein Jahr gedauert, bis alle an Bord waren.
+
+[Name entfernt]
+15:37
+Alternative zu Lieferando und Lieferheld?
+
+[Name entfernt] (MrTopf)
+15:41
+ok, das mag natürlich helfen, wenn man schon ein bisschen Teil des Systems ist.
+
+[Name entfernt]
+15:41
+Die Überfülle der Infos, sollte/muss/kann vom User gefiltert werden. Das grenzt an Überforderung ... Die Frage ist die Konfiguration meiner Interessen.

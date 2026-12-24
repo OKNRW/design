@@ -1,0 +1,68 @@
+Raum öffentlichen Plan
+
+2. Sitzung : Der Betrieb von beliebten OpenData-Anwendungen ist kaputt. War tun?
+
+OpenData-Anwendungen sind kaputt, weil sie ein Betreuungs-Problem haben. Lokale Rechte, Kleineanfragen, Politik bei uns, Offener Einkommen usw. ist durchweg am sterben. Wir als OpenData-Community sind gut dadrin Ideen zu entwickeln, aber die professionalisierte Kontrolle und damit der Betrieb Betrieb klappt nicht. War tun?
+
+Dokumentation der Sitzung
+
+- Ganze Reihe an Volksschauen - Beispiel e:
+
+lokal gehört.de?
+https://politik-bei-uns.de
+https://kleineanfragen.de
+https://offenerhaushalt.de
+
+- Vereinfachter Zugang, Indexierung bei Suchmaschinen
+- Förderprogramme enden immer, der Bedarf bleibt
+- Professionelles Erscheinungsbild, professioneller Support wird erledigt, doch man kann es sicher nicht so machen - keine Mittel
+- Gemeinnützig passe nicht dazu
+- Betreuung durch Kommunen Interessen
+- Bei Bestandsprojekten ist es sich darum, weitere, weitere Förderungen zu erhalten
+- Als neutrale Plattform besser nicht in Firmenhand aufgehoben
+- Kernwahlrecht: Wurde ein Mann mit diesen gleichen Umständen verwaltet, sein Betrieb in keinster Weise sicher ist ist?
+
+[Name entfernt]: Tolle Projekte bei mFund
+https://www.bmvi.de/DE/Themen/Digitales/mFund/Ueberblick/ueberblick.html
+Aber auch nicht verhaltenig
+-> Auch Erfahrung von Ernestro: Eigenanteile sorgen für Verluste, da es sich um eine gemeinwohlorientierte Plattform gehandelt hat, Förderprogramme so nicht geeignet
+
+[Name entfernt], sitze gerade in der Lounge und kann daher nicht online teinehmen. Fände es cool mal zu dem Thema die Köppe aller Intressierten zusammen zu stecken und zu überlegen ob es da aufh Dauer ne Idee gibt.....
+
+C. Spengler/L.Scholten
+Zum Thema Digitale Plattformen für Bürger*innenprojekte liegen auch bereits Forschungsergebnisse vor...
+
+Zum Beispiel haben Dr. Sophie Naue und Anna Wildhack (urbanista) am 16. November 2020 dazu hier einen sehr guten Vortrag gehalten:
+https://www.vhw.de/nachricht/quartiere-neu-denken-online-tagung-mit-ueber-140-teilnehmenden/
+
+Uwe Schneidewind: Überkommunale Projekte müssen möglich sein
+
+[Name entfernt]: Es benötigt erstmal politische oder strategische Ansätze — anstatt technische Lösungen
+Über Jahre hinweg auch intern in der Stadt keine Fortschritte; übergreifender Ansatz wäre willkommen
+
+Gemeinsame Softwareentwicklung als Institution gibt es bisher nicht wirklich? Anders strukturiert als es notwendig ist
+
+Innenstadtnetzwerk NRW?
+Müsste aus Landesebene installiert werden
+
+Für den reinen Betrieb bestehender Software über Dachverbände ..
+
+Idee: Entwicklungsplattform mit Prototypen, für Kommunen -> Verständnis und Problemlösungskapazitäten erhöhen
+-> bei Open.NRW gut aufgehoben? Land hat eher zu wenige Mittel zur Verfügung
+... Problem ist dauerhafter BEtrieb und Weiterentiwcklung bedeutet Aufwand, ehrenamtlich geht hier nix. Gelder gibt es für so was auch keine.
+Hier müsste klar kommuniziert werden, dass geförderte Leuchttürne schön sind, aber keine dauerhafte Lösung sind. Regelbetrieb aber finanzielle Ressourcen benötigt. Das wollen aber zu wenige oder sind die Kommunen vielelicht noch gar nciht gefragt worden....?
+
+Betrieb von Software bedeutet auch Weiterentwicklung, darauf sind Dienstleister nicht vorbereitet, ebenso wenig wie auf bestimmte Technologien
+Gemeinsamer Ort für solche Ideen und Bedürfnisse siehe vorheriger Punkt wäre gut
+
+[Name entfernt]:
+
+    - PPP/Gemeinwohl-Konzept (Bonn), bei dem Wirtschaft, Verwaltung, Politik und Politik auf einer Plattform an den Zukunftsfragen von Leben und Arbeiten arbeiten. Eine solche Plattform kann auch die Aufgabe der Pflege und stetigen Fortentwicklung (CI/CD) der Open-Data adressieren.
+    - Initiative der Kommunen, um im Rahmen des europäischen Digital Service Act einheitliche Datenschnittstellen bei großen Plattformen einzufordern, um daraus sowohl Open Data relevante informationen über definierte Schnittstellen abfragen zu können und andererseits, wenn es die Bürger wünschen, auch Rückfluss von den großen Plattformenin kommunale  Plattformen fließen zu lassen.
+
+weiterer Beitrag: "zur Energiewende haben wir eine sehr gute Bürger*innen-orientierte Plattform, die ea-nrw! Allerdings plant das MWIDE, diese auszulösen! DAS müssen wir verhindern!"
+
+Modellkommunen:
+  - Paderborn entwickelt einige Standards
+
+zur Energiewende haben wir eine sehr gute Bürger*innen-orientierte Plattform, die ea-nrw! Allerdings plant das MWIDE, diese aufzulösen! DAS müssen wir verhindern!

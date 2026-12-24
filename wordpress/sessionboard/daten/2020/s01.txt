@@ -1,0 +1,53 @@
+Dokumentation der Session
+
+Digitalisierung restrukturiert Gesellschaften
+Potentiale für demokratische Gesellschaften,
+Dezentrale Kommunikation gegen Verwässerung demokratischer Prozesse:
+Anregungen für die Zukunft Wuppertals
+
+2 Themen zur Diskussion:
+a)
+Ökonomische Dynamiken: Okönomische Digitalisierungssynamiken, globaler online Handel, Lieferservices (Lieferand0) Erhalt regionaler dezentraler Strukturen, Mobilität in Städten als Wertschöpfung,
+
+b)
+Bürgerbeteiligung: : Kommunikationsschnittselle Stadt Bürger: Gestaltung der Kommunikation.
+Welche Plattform: Privat, Stadt (offiziell) Testphase mit provatem Account.
+Beteiligungsformate: Selektive Beteiligung?! Methodensuche zur Angemessen Beteiligung
+
+[Name entfernt]: Mobilitätsplattform, Daten beim Dienstleister, Zugriff auf die Daten: offenes Ökosystem. Nutzung der Daten. Beste Practice: Herrenberg, Umfeld Ulm. Infrastrukturdaten sind schlecht verfügbar.
+
+https://stadtnavi.de/ - besagte Plattform. Ist ein OpenData und OpenSource Projekt mit ner recht aktiven Community.
+
+[Name entfernt]: Plattform der Kommunikation. Dahin gehen wo die Bürger sind. Auch Facebook. Wünsche mir Kommunikation über Twitter: Pest Practise: Dortmund, Köln Bürgermeisterin
+ans Bürgerkonto koppeln: eigene Infrastruktur -> Frankreich
+Sparkasse: Investorentage: Geld anlegen; nachhaltig in Wuppertal anlegen
+
+[Name entfernt] zum Thema Plattform: www.consulproject.org !!!
+
+[Name entfernt]: Nicht nur über Facebook (kritisches datensammeln), besser lokale Lösungen, Mastodon
+
+Uwe: Bliggit , Twitter als Mittelweg. Verzicht auch faebook, instagramm ??!
+
+[Name entfernt], Köln Einzelhandelsplattform atalanta, Beispiel Siegen, Initiative IHK und Stadtsparkasse mit Lieferdienst: http://lozuka.com
+https://siegen.lozuka.de/
+https://atalanda.com/wuppertal
+
+Arrenberg, klimaneutrales Quartier, Stand der Dinge?
+Uwe: Kita in der Villa Media
+Parallelbetrieb Bürgerschaft und Politisch: besser Vernetzen beim OB-Büro, Strategiewechsel
+
+[Name entfernt]: IT-Digiatisierung der Stadt Wuppertal:
+Zwei Stränge: verwaltungsintern hohes Niveau, Home-Office, Gute Prozesse nach innen
+Im OB-Büro: Smart City, schwächer ausgeprägt, externe Lösungen (bliggit) , Player: Stadtwerke, Sparkasse einbeziehen
+
+Session knüpft nahtlos an: https://unserpad.de/p/OKNRW-2020-2
+
+Ergänzung:
+Zum Thema Digitale Plattformen für Bürger*innenprojekte liegen auch bereits Forschungsergebnisse vor...
+
+Zum Beispiel haben Dr. Sophie Naue und Anna Wildhack (urbanista) am 16. November 2020 dazu hier einen sehr guten Vortrag gehalten:
+https://www.vhw.de/nachricht/quartiere-neu-denken-online-tagung-mit-ueber-140-teilnehmenden/
+
+Zum Hintergrund des Forschungsberichts:
+https://www.vhw.de/nachricht/online-workshop-im-projekt-stadtmachen-auf-digitalen-plattformen/
+Es handelt sich um Forschung im Auftrag  des vhw  zu  digitalen  Plattformen,  die  auf  das  Entwickeln und  Finanzieren  von Bürgerprojekten  in  der  Stadtentwicklung ausgelegt sind. Die Studie untersucht, inwiefern  die  Plattformen  für  das  Initiieren  und  Umsetzen eigener Ideen zur Gestaltung von Stadt ein hilfreiches Werkzeug sind.

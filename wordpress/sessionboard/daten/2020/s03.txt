@@ -1,0 +1,28 @@
+Im Zuge der Diskussionen um die digitale Souveränität steht auch das Thema Open Source auf der politisch-strategischen Agenda der Kommunen. Gemeinsam wollen sie als Teil eines OS-Ökosystems die Entwicklung von OSS fördern und so zu mehr OSS in der Verwaltung kommen. Doch welche Rolle haben sie dabei? Wie gelingt eine Zusammenarbeit zwischen Community und Verwaltung? Und was sind heute noch typische Hürden? Welche Erfolgsgeschichten gibt es?
+
+Dokumentation der Session
+
+Digitale Souveränität der Verwaltung / Kommunen stärken
+[Name entfernt]: wird immer schwieriger, was Neues auszuprobieren, durch rechtliche Vorgaben, durch fehlende Mitstreiteraus anderen Städten (weil zum Teil an Anbieter gebunden)
+[Name entfernt]: trifft immer auf Bedenkenträger, sitzt mit Rechtsanwälten / Datenschutzbeauftragten zusammen
+Anika: in UK haben OpenSource-Entwickler schon LegalTeams
+[Name entfernt]: müssen immer die Antworten vom Dienstleister bekommen, in den Verwaltungen muss Know-How aufgebaut werden
+[Name entfernt]: Community-Sicht: Aufmerksamkeit, Vertrauen, Maintenance (Pflege über Kommunengrenzen hinwegsicherstellen)
+Wrap-Up: Regularieren hinterfragen (Governance-Fragen), Kompetenzthema in der Verwaltung (wie Gapschließen?), Aufmerksamkeit für Ehrenamts-Community,
+
+Wrap-up:
+
+Open Source braucht eine andere Governance in den Verwaltungen
+- rechtliche / vertragliche Hürden, bspw. auch zu den öff. IT-DL, müssen geöffnet werden, damit die Verwaltungen auch mit der OS Community experimentieren können
+- offene Standards / Schnittstellen müssen konsequent gefördert und gefordert werden
+- es braucht mehr Professionalität in den Kommunen, gerade im Bereich Lizenzen etc. ("Legal Teams") Stichwort: Open Source Program Offices
+- Open Source Strategie muss all diese Aspekte berücksichtigen
+
+Know-how Gap
+- Know-how dazu braucht es auch in den Verwaltungen
+- Verwaltungsakademien sollten dieses Thema stärker in den Fokus nehmen
+- Teilnahme der Kommunalen an OK Labs etc.
+
+Ehrenamt braucht Aufmerksamkeit
+- Mitwirkung auch über die klassischen Dienstzeiten hinaus ;)
+- Teilnahme an Barcamps etc.

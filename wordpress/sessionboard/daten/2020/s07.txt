@@ -1,0 +1,19 @@
+Nordrhein-Westfalen gehört zu den ersten Bundesländern, die sich am Zweiten Nationalen Aktionsplan zur Open Government Partnership (OGP) beteiligen. Mit drei Selbstverpflichtungen bringt sich das Land aktuell in den von der Bundesregierung im vergangenen Herbst verabschiedeten Aktionsplan für die Jahren 2019-2021 ein und unterstreicht damit seine Vorreiterrolle beim Thema Open Government. Wir stellen Euch erste Ergebnisse und Erfahrungen vor: Was konnte von den Meilensteinen bislang umgesetzt werden? Welchen Nutzen bringt eine Teilnahme an der OGP? Was sind die lessons learned? Was gilt es noch umzusetzen? Dabei wollen wir an einem digitalen Ideenbord auch einen Blick in die Zukunft wagen: Wie können wir das Thema Open Government in NRW noch weiter stärken?
+
+Dokumentation der Session
+
+- OGP offizielle Website https://www.opengovpartnership.org (Profil Deutschland: https://www.opengovpartnership.org/members/germany/ )
+- Open.NRW https://open.nrw/
+- Offizielles Informationsangebot Bundesregierung https://www.open-government-deutschland.de
+- hier der 2. Nationale Aktionsplan https://www.bundesregierung.de/breg-de/service/publikationen/open-government-deutschland-zweiter-nationaler-aktionsplan-2019-2021-1710184 und hier der Zwischenbericht dazu: https://www.open-government-deutschland.de/opengov-de/zwischenbericht-zum-2-ogp-aktionsplan-verabschiedet-1797604 (außerdem der unabhängige Zwischenbericht des OGP Gutachters: https://www.opengovpartnership.org/documents/germany-design-report-2019-2021/ )
+- Musterdatenkatalog https://www.bertelsmann-stiftung.de/de/unsere-projekte/smart-country/projektnachrichten/musterdatenkatalog-welche-offenen-daten-stellen-kommunen-zur-verfuegung
+- EGovGesetz NRW (Open Data: §16 + §16a) https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=73520171220150354215
+- Datensouveränität in der Smart City https://www.pd-g.de/assets/Presse/Fachpresse/200213_PD-Impulse_Datensouveraenitaet_Smart_City.pdf
+- OGP Local, das Programm der OGP für die vom nationalen Prozess unabhängigen Teilnahme von Bundesländern, REgionen, Kreisen, Kommunen etc. https://www.opengovpartnership.org/ogp-local/
+- https://flinga.fi/s/FPMVSRV
+
+Diskussion und Blick in die Zukunft: OpenData/OpenGovernment gelangt mehr Aufmerksamkeit (Beiträge in den überregionalen Medien, Interesse der OGP an NRW)
+
+Siehe auch die Grafik im FLinga-Board  https://flinga.fi/s/FPMVSRV
+
+Wunsch: Macht mal eine Umfrage unter der Bevölkerung : Kennen Sie Open Government?

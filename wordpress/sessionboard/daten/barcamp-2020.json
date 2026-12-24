@@ -1,0 +1,217 @@
+{
+  "id": "oksp20",
+  "jahr": 2020,
+  "ende": {
+    "13:30": "14:00",
+    "14:00": "14:30",
+    "14:30": "15:00",
+    "15:15": "15:45",
+    "15:45": "16:15",
+    "16:15": "16:45"
+  },
+  "spalten": [
+    {
+      "titel": "Track 1"
+    },
+    {
+      "titel": "Track 2"
+    },
+    {
+      "titel": "Track 3"
+    },
+    {
+      "titel": "Science Track"
+    }
+  ],
+  "sessions": [
+    {
+      "nr": 1,
+      "zeit": "13:30",
+      "spalte": 1,
+      "titel": "Zur Rolle von Kommunikation und Daten in der Wuppertaler Transformation",
+      "gebende": "Uwe Schneidewind, Stadt Wuppertal",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-1",
+      "notizen": "2020/s01.txt"
+    },
+    {
+      "nr": 2,
+      "zeit": "13:30",
+      "spalte": 2,
+      "titel": "(Online-) Bürgerräte in den Zeiten von Corona",
+      "gebende": "Thorsten Sterk, Bürgerrat",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2-1",
+      "notizen": "2020/s02.txt"
+    },
+    {
+      "nr": 3,
+      "zeit": "13:30",
+      "spalte": 3,
+      "titel": "Die Rolle von Kommunen im Open Source Ökosystem",
+      "gebende": "Anika Krellmann, KGSt",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-3-1",
+      "notizen": "2020/s03.txt"
+    },
+    {
+      "nr": 4,
+      "zeit": "13:30",
+      "spalte": 4,
+      "titel": "Wie finde ich Forschungsdaten?",
+      "gebende": "Torsten Rathmann, Bergische Universität Wuppertal",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-science-1",
+      "notizen": "2020/s04.txt"
+    },
+    {
+      "nr": 5,
+      "zeit": "14:00",
+      "spalte": 1,
+      "titel": "Der Betrieb von beliebten OpenData-Anwendungen ist kaputt. Was tun?",
+      "gebende": "Ernesto Ruge, binary butterfly",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2",
+      "notizen": "2020/s05.txt"
+    },
+    {
+      "nr": 6,
+      "zeit": "14:00",
+      "spalte": 2,
+      "titel": "Kurzpräsentation und offene Diskussion zum „Bürger*innenrat Klimaschutz in Wuppertal“",
+      "gebende": "Anna Nora Freier, Bergische Universität Wuppertal",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2-2",
+      "notizen": "2020/s06.txt"
+    },
+    {
+      "nr": 7,
+      "zeit": "14:00",
+      "spalte": 3,
+      "titel": "Open Government Partnership (OGP) – Halbzeitbilanz und Blick in die Zukunft",
+      "gebende": "Laura Frontzek / Sandra Schlesiger, Geschäftsstelle Open.NRW / Digitalministerium NRW",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-3-2",
+      "notizen": "2020/s07.txt"
+    },
+    {
+      "nr": 8,
+      "zeit": "14:00",
+      "spalte": 4,
+      "titel": "Innovationseinheiten in der öffentlichen Verwaltung – ein Videokonferenzsystem in 24 Stunden bereitstellen",
+      "gebende": "Thomas Schäfer, Stadt Bochum",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-science-2",
+      "notizen": "2020/s08.txt"
+    },
+    {
+      "nr": 9,
+      "zeit": "14:30",
+      "spalte": 1,
+      "titel": "How to use Open Source Apps as a Government",
+      "gebende": "Jan Kus, Railslove",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-3",
+      "notizen": "2020/s09.txt"
+    },
+    {
+      "nr": 10,
+      "zeit": "14:30",
+      "spalte": 2,
+      "titel": "Wie bitte geht’s zur Zukunftsstadt?",
+      "gebende": "Norbert Rost, Büro für postfossile Regionalentwicklung",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2-3",
+      "notizen": "2020/s10.txt"
+    },
+    {
+      "nr": 11,
+      "zeit": "14:30",
+      "spalte": 4,
+      "titel": "Verbesserung der Nutzbarkeit von Open Data auf Basis eines semantischen Datenmarktplatzes",
+      "gebende": "Alexander Paulus, Bergisch Smart Mobility",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-science-3",
+      "notizen": "2020/s11.txt"
+    },
+    {
+      "nr": 12,
+      "zeit": "15:15",
+      "spalte": 1,
+      "titel": "Coding da Vinci kommt ins Rheinland und an den Niederrhein",
+      "gebende": "Alice Wiegand, Stadt Düsseldorf",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-4",
+      "notizen": "2020/s12.txt"
+    },
+    {
+      "nr": 13,
+      "zeit": "15:15",
+      "spalte": 2,
+      "titel": "Bonn-o-Mat: Wahlpositionen der Kommunalwahl 2020 in Bonn mit einem Tool verglichen",
+      "gebende": "Damian Paderta",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2-4",
+      "notizen": "2020/s13.txt"
+    },
+    {
+      "nr": 14,
+      "zeit": "15:15",
+      "spalte": 3,
+      "titel": "Bliggit, die neue digitale City-Plattform",
+      "gebende": "Holger Hammes, Stadtsparkasse Wuppertal, und Reneé Münch, Wuppertaler Stadtwerke",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-3-4",
+      "notizen": "2020/s14.txt"
+    },
+    {
+      "nr": 15,
+      "zeit": "15:45",
+      "spalte": 2,
+      "titel": "Klimaneutrale Stadt – Aber wie? Von neuen Kooperationen und digitalen Knoten",
+      "gebende": "Andreas Rüther, Bonn im Wandel e.V.",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2-5",
+      "notizen": "2020/s15.txt"
+    },
+    {
+      "nr": 16,
+      "zeit": "15:45",
+      "spalte": 3,
+      "titel": "Civic Hackathons als Form der partizipativen Stadtentwicklung",
+      "gebende": "Sebastian Köffer, Digital Hub münsterLAND",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-3-5",
+      "notizen": "2020/s16.txt"
+    },
+    {
+      "nr": 17,
+      "zeit": "15:45",
+      "spalte": 4,
+      "titel": "Wofür brauchen wir ein Open Data Kompetenzzentrum NRW?",
+      "gebende": "Dieter Hofmann, Offene Kommunen.NRW Institut e.V.",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-science-5",
+      "notizen": "2020/s17.txt"
+    },
+    {
+      "nr": 18,
+      "zeit": "16:15",
+      "spalte": 1,
+      "titel": "Ausblick Reallabor Niederrhein",
+      "gebende": "Stephan Bernoth, Stadt Moers",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-6",
+      "notizen": "2020/s18.txt"
+    },
+    {
+      "nr": 19,
+      "zeit": "16:15",
+      "spalte": 2,
+      "titel": "OK Labs in NRW und darüber hinaus",
+      "gebende": "Wolfram Eberius, OK Lab Köln, und Tobias Siebenlist, OK Lab Düsseldorf",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-2-6",
+      "notizen": "2020/s19.txt"
+    },
+    {
+      "nr": 20,
+      "zeit": "16:15",
+      "spalte": 3,
+      "titel": "Social Makerthons – Dream it, Make it, Test it, Share it!",
+      "gebende": "Annette Klinkert, city2science GmbH",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-3-6",
+      "notizen": "2020/s20.txt"
+    },
+    {
+      "nr": 21,
+      "zeit": "16:15",
+      "spalte": 4,
+      "titel": "Die Stadt Ulm hat ein Datenethik-Konzept. Wie kam es zustande und wofür ist es gut?",
+      "gebende": "Jörn von Lucke, Zeppelin Universität Friedrichshafen",
+      "quelle": "https://unserpad.de/p/OKNRW-2020-science-6",
+      "notizen": "2020/s21.txt"
+    }
+  ]
+}

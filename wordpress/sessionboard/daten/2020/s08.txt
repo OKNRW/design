@@ -1,0 +1,23 @@
+Raum  Moers
+
+2. Session: Innovationseinheiten in der öffentlichen Verwaltung - ein Videokonferenzsystem in 24 Stunden bereitstellen
+
+Die öffentliche Verwaltung hat ganz besondere Anforderungen an IT-Systeme. OpenSource-Software kann dabei helfen diese Bedürfnisse zu erfüllen. In der Session berichte ich über die kurzfristige Einführung von Jitsi bei der Stadt Bochum und wie gut der Input aus der Zivilgesellschaft und die Vorarbeit einer kommunalen Innovationseinheit dabei geholfen hat. Zudem geht es um die teilweise ganz banalen Hürden imVerwaltungsalltag. Es gibt Zeit für Fragen und zur Diskussion und vielleicht lernen wir ja gemeinsam, wie in Zukunft mehr solche schnell umgesetzten Projekte real werden können.
+
+Dokumentation der Session
+
+1 Jahr Vorlauf, daher war Umsetzung in 24h während Corona-Krise möglich. :-)
+
+Lösung basierte auf Jitsi.
+
+Raumbuchung nicht nötig, tägliche Nutzung
+
+Wird auch für digitalen Unterricht benutzt (z. B. Musikschule)
+
+Besser ausprobieren als "perfekte" Planung.
+
+Audioqualität gut genug für (adaptierten) Musikunterricht -> LehrerIn spielt vor, SchülerInnen spielen nach
+
+Links: https://konferenz.buehl.digital/           https://smartmusikschule.de/
+
+Link zur "Referenzarchitektur" von Freifunk München: https://meet.ffmuc.net
