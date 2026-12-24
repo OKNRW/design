@@ -1,0 +1,45 @@
+Leitung: Sabine Möwes, Leiterin eGovernment Stadt Köln
+
+Was ist OpenData?
+
+Um ins Detail gehen zu können muss erst einmal die Bedeutung des Begriffs  "OpenData" und "Open Government" geklärt werden und die Ziele besprochen werden. Dabei entickelte sich eine lebhafte Diskussion. Dabei wurde u.a. besprochen:
+
+Bürgermeister von Ulm: Open Government ist  eine Haltung
+
+Ziel von Open Data: Offenheit der nichtpersonenbezogenen Daten der Verwaltung
+Die offenen Daten sollen in maschinenlesbarer Form für kommerzielle und nichtkommerzielle Nutzungen kostenfrei zur Verfügung stehen
+Jeder Bürger und auch jedes Unternehmen kann die als Open Data veröffentlichten Daten der öffentlichen Verwaltung einsehen und weiterverwenden, z.B.
+- für Datenvisualisierungen http://beteiligung.monheim.de/discuss/buergerhaushalt2014/openbudget14
+zur Analyse öffentlicher Serviceleistungen http://www.zukunft-mobilitaet.net/17750/analyse/open-data-oepnv-qualitaet/
+oder in Apps, wie
+- einem Müllabfuhrkalender http://www.sector27.de/muellkalender.html
+- Vornamen-App http://www.tursics.de/nameyourbabe/de/
+
+    Die Grenzen von OpenData und die Frage nach gesetzlichen Regelungen.
+    Adressat: die ganze Gesellschaft und nicht nur ein paar Experten.
+    Geklärt werden muss: Welche Daten sollen frei zugänglich sein und welche sind zu schützen?
+    Die Verwaltung von Daten weitet sich mit Open Data auf die Öffentlichkeit als 4. Dimension aus.
+    Das Interesse am Zugang zu Daten entsteht aus konkreten Anlässen.
+    Wer erhält die Deutungshoheit über die Daten, die herausgegeben werden?
+    Sollen Rohdaten oder bereits aufbereitete Daten veröffentlicht werden?
+    Bürger benötigen Kompetenzen, um mit den Daten produktiv umghen zu können
+    Die Daten sollen als Diskussionsgrundlage in der Gesellschaft dienen.
+
+   In OpenData steckt nicht nur ein politisch/gesellschaftiches, sondern auch ein großes wirtschaftliches Potential
+
+   Weitere Infos unter:
+
+    Open Data-Portal Köln http://www.offenedaten-koeln.de/
+    Open Data Leitlinien Stadt Bonn http://www.bonn.de/rat_verwaltung_buergerdienste/aktuelles/open_data/
+    Open Data-Portal Bonn http://opendata.bonn.de/
+    Datenportal der Open Data Community  https://offenedaten.de/
+    Informationsseite zu Open NRW http://www.nrw.de/opennrw/opennrw-1/
+    Positionspapier Open Data in Kommunen von Vitako, DStGB und KGSt http://www.vitako.de/Publikationen/Documents/Vitako-Pressemitteilung_OpenData_Positionspapier.pdf
+    Video der Open Data-Anhörung im Bundestag am 5.11.2014 http://gruen-digital.de/2014/11/video-der-anhoerung-im-bundestag-zu-open-data-am-5-nov-2014/
+    Open Data Aktionsplan der Bundesregierung http://www.bmi.bund.de/SharedDocs/Downloads/DE/Broschueren/2014/aktionsplan-open-data.pdf?__blob=publicationFile
+    BMI: Praktische Beispiele für den Nutzen offener Verwaltungdaten http://de.slideshare.net/govdata/entdecken-sie-deutschlands-datenschatze-2014-03
+    BMI: Chancen, Nutzen und praktische Umsetzung von Open Data http://de.slideshare.net/govdata/geben-sie-ihre-daten-frei?qid=3b397334-b3eb-496d-8c41-7ebeff1b4dd4&v=qf1&b=&from_search=2
+    DACHLI-Workshop im Vorfeld der OGD-DACHLI-Konferenz – ein Rückblick  http://bit.ly/1190hWK
+    Digitales Gold - Nutzen und Wertschöpfung durch Open Data für Berlin http://www.technologiestiftung-berlin.de/fileadmin/daten/media/publikationen/140201_Studie_Digitales_Gold_Open_Data.pdf
+    Open Data around the World http://www.opendatasoft.com/2014/11/04/weekly-open-data-state-open-data-2014/
+    “Datenanalyse für das Gemeinwohl” https://medium.com/@danielkirsch/datenanalyse-f%C3%BCr-das-gemeinwohl-e964566cdd99?source=tw

@@ -1,0 +1,43 @@
+Claus Arndt und Dieter Hofmann thematiseren in einer offenen Gesprächsrunde die technischen, organisatorischen und finanziellen Herausforderungen bei der Umsetzung von Open Government und Open Data in Kommunen und mögliche Lösungswege.
+
+Dieter Hofmann plädiert dafür, mit dem OpenGov- und OpenData-Werkzeugkasten gezielt wichtige gesellschaftliche Aufgabenfelder wie z.B. die Energiewende zu bearbeiten. Er sieht insbesondere im Bereich individueller, betrieblicher und kommunaler Energieeffizienz eine hervorragende Möglichkeit, den praktischen Nutzen von Open Data sehr schnell und eindrücklich zu demonstrieren und damit eine Schrittmacherrolle zu entwickeln.
+
+Dr. Anke Knopp aus Gütersloh hat in einem Blogbeitrag über diesen Workshop berichtet
+
+http://blickpunkt-gt.blogspot.de/2014/11/open-data-als-baustein-fur-innovation.html
+
+....
+
+Nachhaltigkeit von OpenData
+
+Claus Arndt berichtet von einigen herausragenden OpenData Projekte, die nach dem Launch Probleme mit dem Betrieb haben. Es gibt keine Organisation, die nach Erstellung der Website ( meist durch eine aktive Person ) ein Projekt übernehmen kann.
+
+...
+
+Das OpenStreetMap Projekt existiert seit 10 Jahren und hat es geschafft, die Infrastruktur und den Betrieb durch aktive Projektbeteiligte sicherzustellen.
+Eine neue OpenDataDatei "Hausnummernliste NRW" kann von der OSM-Community zur Qualitätssicherung benutzt werden, um die fehlenden Hausnummern in der OpenStreetMap-Datenbank zu finden. Die Liste könnte sofort mit dem Tool Hausnummernauswertung [1] importiert und ausgewertet werden. Es wurde mehrfach versucht, diese Liste zu bekommen. Mit Hinweis auf Lizenzfragen wurde es bisher aber abgelehnt. Eine Klärung durch OpenNRW würde dem Projekt helfen.
+
+....
+
+[1] http://regio-osm.de/hausnummerauswertung/
+
+Categorizing the collaboration and community promotion spaces that make urban innovation ecosystems tick http://blogs.worldbank.org/ic4d/categorizing-collaboration-and-community-promotion-spaces-make-urban-innovation-ecosystems-tick
+
+http://govlabacademy.org/about.html#about-govlab
+
+Status Freifunk in NRW-Kommunen https://nrw-presse.piratenpad.de/270196?
+
+Open Data und Daseinsvorsorge
+Die neue Rolle des Staates in einer post-digitalen Gesellschaft
+Der Begriff des Post-Digitalen beschreibt eine Gesellschaft, die von elektronischen und digitalen Prozessen durchdrungen ist. In dieser Gesellschaft ist das Digitale allgegenwärtig und hat die Produktion von Gütern, unsere sozio-ökonomische Lebenswelten und unser Kommunikationsverhalten nachhaltig verändert. Wie verhält sich daher eine Gesellschaft, in der alle Lebensaspekte digital abgebildet werden? Welche Rolle übernimmt der Staat in dieser volldigitalisierten Gesellschaft und wer sind die eigentlichen InnovationstreiberInnen unter diesen veränderten sozio-ökonomischen Rahmenbedingungen?
+Mariana Mazzucato, eine italienische Ökonomin an der University of Sussex, beschreibt in ihrem Ende 2014 auf Deutsch erschienen Buch „Das Kapital des Staates“ wie wichtig ein unternehmerisch gesinnter Staat ist und hält fest: „... der unternehmerisch gesinnte Staat nimmt dem privaten Sektor nicht einfach nur Risiken ab, sondern entwickelt eine Vorstellung von einem Risikoraum und agiert darin mutig und effizient, um Neues voranzutreiben.“ So schreibt Mazzucato der öffentliche Hand einer aktive Rolle zu, die nicht nur Marktversagen korrigiert oder Marktdefizite kompensiert, sondern gestaltend Innovationen vorantreibt und für Unternehmen neue Marktchancen eröffnet.
+Der Einsatz von Open Source, Open Data und auch Open Design stellen daher einen wichtigen Aspekt der öffentlichen Beschaffung dar. In der Entwicklung der öffentlichen Wirtschaft und der Entwicklung von neuen digitalen öffentlichen Dienstleistungen stellen offene Ansätze und Methoden einen unschätzbaren Vorteil gegenüber properitären und geschlossenen Plattformen, Methoden und Werkzeugen dar.
+Quelle
+http://opencommons.linz.at/cms/veranstaltungen/open-commons-kongress-2015/
+
+Civic Innovation Labs
+Viele Städte stehen nicht nur den neuen Anforderungen der Digitalisierung, sondern auch der Öffnung und BürgerInneninteraktion gegenüber. Bevölkerung und Unternehmen äußern zunehmend Unverständnis, wenn »ihre« Stadt sich nicht genug fortschrittlich zeigt und die Möglichkeiten ausschöpft, um das Zusammenleben in der städtischen Gemeinschaft digital zu verbessern. Häufig aber fehlt das interne Know-how in den neuen Bereichen und externe Ausschreibungen für Unterstützung führen nicht selten zu schweren, langsamen und riskanten Großprojekten. Das entsprechende Risiko versucht man durch Rigidität und kleinteiliges Vorgeben von Anforderungen und pedantischem
+
+Kriterienabfragen im Beschaffungsprozess zu »vermeiden«. Die Folgen davon sind ein noch langsameres Voranschreiten der IT und insgesamt wenig innovative Impulse, da neuartige und risikobehaftete Ideen den o.g. Prozess meist nicht überstehen.
+Eine Antwort darauf könnte das Konzept der “Civic Innovation Labs” sein. Erste Erkenntnisse aus den Fallstudien zu Mexiko City, Philadelphia, und Boston werden präsentiert und Erfolgsfaktoren identifiziert. Außerdem wird die Frage gestellt, wie die Labs auch bei uns etabliert werden könnten und welche Voraussetzungen dafür erfüllt sein müssen.
+http://opencommons.linz.at/cms/marcus-m-dapp/
