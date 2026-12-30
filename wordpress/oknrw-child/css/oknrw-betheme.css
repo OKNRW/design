@@ -176,7 +176,6 @@ a.button_theme,
 #Side_slide a:not(.button),
 #Side_slide #menu > ul > li:is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a {
   color: var(--ok-text-primary);
-  box-shadow: inset 4px 0 0 var(--ok-brand-gruen);
 }
 #Side_slide #menu ul li.submenu .menu-toggle {
   color: var(--ok-text-primary);
@@ -744,9 +743,16 @@ html.ok-kopf-schwebt #Header #Top_bar .menu_wrapper {
     translate: none;
     width: auto;
     max-width: none;
+    border-radius: var(--ok-radius-full); /* Betheme legt hier mobil das Weiß auf #Top_bar statt auf die Pille */
   }
   html.ok-kopf-schwebt #Header #Top_bar .top_bar_left {
+    gap: 0;
     padding: 0 64px 0 var(--ok-space-4);
+  }
+  /* Das Logo gibt nach, sonst liegt die Lupe auf schmalen Smartphones darüber (6.1). */
+  html.ok-kopf-schwebt #Header #Top_bar .logo {
+    flex: 0 1 auto;
+    min-width: 0;
   }
   html.ok-kopf-schwebt #Header #Top_bar #logo img.logo-main {
     width: 240px;
@@ -773,6 +779,30 @@ html.ok-kopf-schwebt #Header #Top_bar .menu_wrapper {
   font-weight: 600;
   line-height: 1.3;
   color: var(--ok-text-primary);
+}
+/* Aktive Seite: Mint und grüner Punkt hinter dem Text (Entscheidung 102), damit sie nicht nur an der Farbe zu erkennen ist. */
+#Side_slide #menu > ul > li:not(.ok-menu-cta):is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a:not(.menu-toggle) {
+  background: var(--ok-bg-mint);
+  box-shadow: 60px 0 0 var(--ok-bg-mint); /* Fläche reicht bis unter das Plus-Zeichen; der Link endet davor */
+}
+#Side_slide #menu > ul > li:not(.ok-menu-cta):is(.current-menu-item, .current_page_item, .current-menu-parent, .current-page-parent, .current-menu-ancestor, .current_page_ancestor) > a:not(.menu-toggle)::after {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: 10px;
+  border-radius: var(--ok-radius-full);
+  background: var(--ok-brand-gruen);
+  vertical-align: middle;
+}
+/* Schließen: Klickfläche 48 px, Kreuz mittig über den Plus-Zeichen. */
+#Side_slide .close-wrapper a.close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ok-ziel-min);
+  height: var(--ok-ziel-min);
+  margin: 6px 6px 0 0;
 }
 #Side_slide #menu ul li ul li a {
   padding-left: 40px;
