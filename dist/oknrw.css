@@ -253,7 +253,9 @@ body{margin:0;font-family:var(--ok-font-body);font-size:18px;line-height:1.6;col
 .ok-mobile__panel ul{list-style:none;margin:0;padding:0}
 .ok-mobile__panel li a{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 var(--ok-space-4);font:600 20px/1.2 var(--ok-font-headline);letter-spacing:-.01em;color:var(--ok-text-primary);text-decoration:none;border-bottom:1px solid var(--ok-border-subtle);transition:background-color var(--ok-dur-base) var(--ok-ease),padding-left var(--ok-dur-base) var(--ok-ease)}
 .ok-mobile__panel li a:hover{background:var(--ok-bg-subtle);padding-left:var(--ok-space-6)}
-.ok-mobile__panel li a[aria-current=page]{box-shadow:inset 4px 0 0 var(--ok-brand-gruen)}
+.ok-mobile__panel li a[aria-current=page]{justify-content:flex-start;gap:10px}
+.ok-mobile__panel li a[aria-current=page] .ok-icon{order:1;margin-left:auto}
+.ok-mobile__panel li a[aria-current=page]::after{content:"";flex:none;width:8px;height:8px;border-radius:var(--ok-radius-full);background:var(--ok-brand-gruen)}
 .ok-mobile__panel .ok-btn{margin:var(--ok-space-6) var(--ok-space-4) 0}
 
 /* Brotkrumen */
